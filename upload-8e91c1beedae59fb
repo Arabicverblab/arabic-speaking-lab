@@ -1,0 +1,27 @@
+{
+ "name": "Arabic Speaking Lab",
+ "short_name": "Speaking Lab",
+ "description": "চারপাশের আরবি — বলার অনুশীলন",
+ "lang": "bn",
+ "dir": "ltr",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#f5f1e8",
+ "theme_color": "#2E6B5E",
+ "icons": [
+  {
+   "src": "upload-5b9367683a0cf367.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "upload-a13ea318fafebb00.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}
