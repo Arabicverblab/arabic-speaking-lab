@@ -1,4 +1,4 @@
-const V='asl-12eb6db3f3';const CORE=["./", "index.html", "manifest.webmanifest", "icon-192.png", "icon-512.png", "app.js", "art.js", "book.js", "ex.js", "extra.js", "gloss.js", "i18n.js", "saudi.js", "data/index.json"];
+const V='asl-38e01881db';const CORE=["./", "index.html", "manifest.webmanifest", "icon-192.png", "icon-512.png", "app.js", "art.js", "book.js", "ex.js", "extra.js", "gloss.js", "i18n.js", "saudi.js", "data/index.json"];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(CORE)).then(()=>self.skipWaiting()));});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==V&&k.startsWith('asl-')).map(k=>caches.delete(k)))).then(()=>self.clients.claim()));});
 self.addEventListener('fetch',e=>{const r=e.request;if(r.method!=='GET')return;const u=new URL(r.url);

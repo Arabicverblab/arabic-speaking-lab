@@ -17,15 +17,19 @@
   function tr(text, deep) {
     const n = norm(text); if (!n) return null;
     let r = tr1(n); if (r !== null) return r;
+    if (!BNL.test(n)) return asc(n);                               // শুধু আরবি/চিহ্ন
     if (deep) return null;
-    let m = n.match(/^([০-৯0-9ক-ঙ]+[.)]\s*)(.+)$/);           // ১. লক্ষ্য
-    if (m) { r = tr(m[2], 1); if (r !== null) return asc(m[1]) + r; }
+    let m = n.match(/^([০-৯0-9ক-ঞ]+[.)]\s*)(.+)$/);           // ১. লক্ষ্য
+    if (m) { r = tr(m[2], 1); if (r !== null) return asc(m[1]).replace(/[ক-ঞ]/g, c => 'ABCDEFGHIJ'['কখগঘঙচছজঝঞ'.indexOf(c)]) + r; }
     m = n.match(/^(.*?\S)(\s*\([^()]*\))$/);                    // সৌদি আরব (ar-SA)
     if (m && !/[\u0985-\u09B9]/.test(m[2])) { r = tr(m[1], 1); if (r !== null) return r + m[2]; }
     m = n.match(/^(.+?)(\s+[:·]\s+|:\s+)(.+)$/);                // পাঠ ১ : বই
     if (m) { const a = tr(m[1], 1), b = tr(m[3]); if (a !== null && b !== null) return a + m[2].replace(/\s+:\s+/, ': ') + b; }
     const ss = n.split(/(?<=[।?!])\s+/);                          // কয়েকটি বাক্য
     if (ss.length > 1) { const out = ss.map(x => tr(x, 1)); if (out.every(x => x !== null)) return out.join(' '); }
+    const ds = n.split(/\s+[—–]\s+/);                              // ক — খ — গ
+    if (ds.length > 1) { const out = ds.map(x => tr(x)); if (out.every(x => x !== null)) return out.join(' — '); }
+    if (ss.length > 1) { const out = ss.map(x => tr(x)); if (out.every(x => x !== null)) return out.join(' '); }
     return null;
   }
   const miss = (k, el, mix) => { const key = norm(k).replace(DIG, '{n}'); const m = I18N_MISS.get(key); if (m) m.c++; else I18N_MISS.set(key, { c: 1, mix: !!mix, cls: el && el.className && String(el.className).slice(0, 40), tag: el && el.tagName }); };

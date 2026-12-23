@@ -426,7 +426,7 @@ R.self = (el, i, l) => {
   el.innerHTML = l.check.map((c, k) => tickHTML(i, 'ck' + k, fmtMixed(c))).join('') +
     `<div class="result"><div>যাচাই-করা অনুশীলনী: ${bnNum(doneK.length)}/${bnNum(keys.length)} অংশ</div><div class="big">${bnNum(a)}/${bnNum(m)}</div><div class="small">পরিচিত হই, পড়ি, অনুশীলনী ও লিখি অংশের স্বয়ংক্রিয় নম্বর</div></div>
     ${st.done ? `<p class="fb ok">এই পাঠ সম্পন্ন। ${i < 2 ? 'পরের পাঠ খুলে গেছে।' : 'ইউনিট পরীক্ষা খুলে গেছে।'}</p><div class="row"><button class="btn p" id="gon">${i < 2 ? 'পরের পাঠে যাই' : 'ইউনিট পরীক্ষায় যাই'}</button></div>`
-      : `<div class="row"><button class="btn p" id="fin" ${ready ? '' : 'disabled'}>পাঠ সম্পন্ন</button></div>${ready ? '' : `<p class="small">«পাঠ সম্পন্ন» চালু হবে সব স্বয়ংক্রিয় অনুশীলনী একবার করার পরে। বাকি: ${keys.filter(k => !st.ex[k]).map(k => KN[k.replace(/\d+$/, '')] || k).join('، ')}</p>`}`}`;
+      : `<div class="row"><button class="btn p" id="fin" ${ready ? '' : 'disabled'}>পাঠ সম্পন্ন</button></div>${ready ? '' : `<p class="small"><span>«পাঠ সম্পন্ন» চালু হবে সব স্বয়ংক্রিয় অনুশীলনী একবার করার পরে।</span> <span>বাকি:</span> ${keys.filter(k => !st.ex[k]).map(k => '<span>' + (KN[k.replace(/\d+$/, '')] || k) + '</span>').join(', ')}</p>`}`}`;
   wireTicks(el, i);
   const f = $('#fin'); if (f) f.onclick = () => { st.done = 1; save(); toast('মাশাআল্লাহ! পাঠ সম্পন্ন।'); renderLesson(); };
   const g = $('#gon'); if (g) g.onclick = () => { location.hash = 'item-' + (i + 1); };
