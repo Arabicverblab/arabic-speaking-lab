@@ -2,6 +2,7 @@
  "name": "Arabic Speaking Lab",
  "short_name": "Speaking Lab",
  "description": "চারপাশের আরবি — বলার অনুশীলন",
+ "id": "./",
  "lang": "bn",
  "dir": "ltr",
  "start_url": "./",
