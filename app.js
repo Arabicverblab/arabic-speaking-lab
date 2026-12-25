@@ -53,7 +53,7 @@ function pickVoice(g) {
 const twoVoices = () => { const a = pickVoice('m'), b = pickVoice('f'); return !!(a && b && a !== b); };
 const FEMRE = /مَرْيَمُ|الْأُمُّ|الْجَدَّةُ|أُمِّي|الْبَائِعَةُ|الْمُوَظَّفَةُ|الصَّيْدَلَانِيَّةُ|فَاطِمَةُ|خَدِيجَةُ|عَائِشَةُ|زَيْنَبُ|سَارَةُ|الْأُخْتُ|الطَّبِيبَةُ|الْخَالَةُ|الْعَمَّةُ|الْجَارَةُ|الْمُعَلِّمَةُ/;
 const gOf = nm => FEMRE.test(nm) ? 'f' : 'm';
-const clean = t => t.replace(/[…]/g, ' ').replace(/\s+—\s+/g, '، ').trim();
+const clean = t => t.replace(/[…]/g, ' ').replace(/\s*\([٠-٩][٠-٩،\s]*\)/g, '').replace(/\s+—\s+/g, '، ').trim();
 function say(text, o = {}) {
   return new Promise(res => {
     if (!syn) { toast('এই ব্রাউজারে কথা বলার সুবিধা নেই। Chrome-এ খুলুন।'); return res(false); }
@@ -189,7 +189,7 @@ function popTips(id) {
   const sec = app.querySelector('section.sec'), body = $('#body'); if (!sec || !body) return;
   const parts = [], isGoals = !!body.querySelector(':scope > .ghero');
   const d = sec.querySelector('details.how'); if (d) { const c = d.querySelector('div'); if (c && c.textContent.trim() && !isGoals) parts.push(`<div class="tipp">${c.innerHTML}</div>`); d.remove(); }
-  body.querySelectorAll(':scope > .ghero, :scope > .goals').forEach(e => { parts.push(e.outerHTML); e.remove(); });
+  body.querySelectorAll(':scope > .ghero, :scope > .goals').forEach(e => { parts.push(e.outerHTML); }); /* লক্ষ্য পাতাতেও থাকে, নইলে বার্তা বন্ধ করলে পাতা ফাঁকা দেখায় */
   body.querySelectorAll(':scope > p.cue, :scope > div.how, :scope > p.how').forEach(e => { parts.push(`<div class="tipp">${e.querySelector('span') && e.classList.contains('cue') ? e.querySelector('span').innerHTML : e.innerHTML}</div>`); e.remove(); });
   if (!parts.length) return;
   const sh = sec.querySelector('.sh');
@@ -242,7 +242,7 @@ function setScore(i, key, s, m) { const l = LS(i); l.ex[key] = { s, m }; save();
 
 const R = {};
 R.goals = (el, i, l) => {
-  el.innerHTML = `${goalsHTML(i, l.goals.map(g => esc(g)))}
+  el.innerHTML = `${goalsHTML(i, l.goals.map(g => esc(g.replace(/^[১-৯]+\.\s*/, ''))))}
   <h4>এই পাঠের ব্যাকরণ</h4><div class="box"><span class="ar" lang="ar" style="font-size:22px">${esc(GRAM[i])}</span></div>
   <h4>সপ্তাহের রুটিন (বই অনুযায়ী)</h4>
   <table class="tbl"><tr><th>দিন</th><th>কাজ</th></tr>
@@ -771,7 +771,7 @@ function G(el, sec, k, n, A, it) {
   const h2 = el.querySelector('[data-hide2]'); if (h2) h2.onchange = () => el.querySelectorAll('.ar.two').forEach(a => a.classList.toggle('hid', h2.checked));
   const ac = el.querySelector('[data-allc]'); if (ac) ac.onclick = () => playSeq([...el.querySelectorAll('.qa .ar[data-say]')].map(a => ({ el: a.closest('.qa'), text: a.dataset.say })));
 }
-const CUE = /(ুন|ুন।|ুন:)(\s|।|$|,)|উত্তর.*শেষে আছে|উত্তরমালায় আছে/;
+const CUE = /(ুন|ুন।|ুন:)(\s|।|$|,)|উত্তর.*শেষে আছে|উত্তরমালায় আছে|নিচের বোতামে আছে/;
 function blockHTML(b, k) {
   if (b[0] === 'h') return `<h4>${mixHTML(b[1])}</h4>`;
   if (b[0] === 'p') return isAr(b[1]) ? `<div class="qq row" style="margin:6px 0">${arDiv(b[1])}${spkBtn(b[1], 1)}</div>` : CUE.test(b[1]) && b[1].length < 160 ? `<p class="cue">${IC.info}<span>${mixHTML(b[1])}</span></p>` : `<p>${mixHTML(b[1])}</p>`;
@@ -851,7 +851,7 @@ const NUM = /^([١-٩][٠-٩]*|[১-৯][০-৯]*)\.\s*/;
 function groupsOf(blocks) {
   const gs = []; let g = null;
   blocks.forEach(b => {
-    if ((b[0] === 'h' && /^[ক-হ]\.|^[১-৯]\./.test(b[1])) || (b[0] === 'p' && /^[ক-হ]\.\s+[\u0980-\u09FF]/.test(b[1]) && b[1].length < 90)) { g = { title: b[1], letter: b[1].split('.')[0].trim(), items: [], pre: [], bank: null, tables: [] }; gs.push(g); return; }
+    if ((b[0] === 'h' && /^[ক-হ]\.|^[১-৯]\./.test(b[1])) || (b[0] === 'p' && /^[ক-হ]\.\s+\S/.test(b[1]) && /[\u0980-\u09FF]/.test(b[1].slice(2)) && b[1].length < 90)) { g = { title: b[1], letter: b[1].split('.')[0].trim(), items: [], pre: [], bank: null, tables: [] }; gs.push(g); return; }
     if (!g) { g = { title: '', letter: '', items: [], pre: [], bank: null, tables: [], lead: true }; gs.push(g); }
     if (b[0] === 'p' && NUM.test(b[1])) g.items.push(b[1].replace(NUM, ''));
     else if (b[0] === 'p' && /\s—\s/.test(b[1]) && isAr(b[1]) && !g.items.length && !/نَمُوذَجٌ|…/.test(b[1]) && !g.bank) g.bank = splitA(b[1]);
@@ -865,20 +865,31 @@ function GEX(el, sec, k, n, A, testCtx) {
   setTimeout(() => setTr(el, A && A['অনুবাদ']), 0);
   el.innerHTML = gs.map((g, gi) => g.lead ? g.pre.concat(g.tables).map(b => blockHTML(b, k)).join('') : /^[ক-হ]\.\s*$/.test(g.title) ? `<span class="score" id="${k}s${gi}" hidden></span><div id="${k}b${gi}"></div>` : `<div class="exb"><div class="eh"><b>${mixHTML(g.title)}</b><span class="score" id="${k}s${gi}"></span></div><div class="eb" id="${k}b${gi}"></div></div>`).join('');
   wirePass(el);
+  const trAll = k === 'read' && A ? (A['অনুবাদ'] || A['সারকথা']) : '', pb = el.querySelector('[data-pall]');
+  if (trAll && pb) {
+    pb.insertAdjacentHTML('afterend', `<button class="btn" data-trb>${IC.eye} ${A['অনুবাদ'] ? 'বাংলা অনুবাদ' : 'বাংলা সারকথা'}</button>`);
+    pb.parentNode.insertAdjacentHTML('afterend', `<div class="reveal" data-trx><p>${esc(trAll)}</p></div>`);
+    el.querySelector('[data-trb]').onclick = () => el.querySelector('[data-trx]').classList.toggle('on');
+  }
   gs.forEach((g, gi) => {
     if (g.lead) return;
     const box = $('#' + k + 'b' + gi), key = k + gi;
     const aKey = testCtx ? testCtx.akey(g) : (prefix ? `${prefix} (${g.letter})` : g.letter);
     let ans = A[aKey]; if (ans === undefined && prefix === 'লিখি' && /অনুচ্ছেদ লিখুন/.test(g.title)) ans = A['লিখি (গ) নমুনা'];
+    if (ans === undefined) { const sub = Object.keys(A).filter(x => x.startsWith(aKey + ' (')); if (sub.length) ans = sub.map(x => A[x]).join(' — '); } /* «ঝ (১)», «ঝ (২)» আলাদা থাকলে একসঙ্গে */
     const o = { n, key, scoreEl: $('#' + k + 's' + gi), test: testCtx, marks: testCtx ? testCtx.marks(g) : 1 };
     buildGroup(box, g, ans, o);
   });
   if (!testCtx) wireTicks(el, n);
 }
 function buildGroup(box, g, ans, o) {
+  /* «১৫ — ২০ — ৪৮»-এর মতো সারি শব্দভাণ্ডার নয়, নিজেই প্রশ্ন */
+  if (g.bank && !g.items.length && ans && splitA(ans).length === g.bank.length) { g.items = g.bank; g.bank = null; }
   const items = g.items, A = ans ? splitA(ans) : [], fit = A.length === items.length;
   const pre = g.pre.map(b => blockHTML(b, 'ex')).join('');
   const t0 = g.tables[0];
+  /* ঘটনার ক্রম: উত্তর হলো বাক্য-নম্বরের ধারা */
+  if (/ক্রম অনুযায়ী/.test(g.title) && fit && A.every(x => /^[১-৯]$/.test(x))) return gOrder(box, pre, items, A.map(x => '১২৩৪৫৬৭৮৯'.indexOf(x)), o);
   /* match */
   if (t0 && t0[1].every(r => r.length === 2 && NUM.test(r[0]) && /^[ক-হ]\./.test(r[1])) && ans && /\d|[১-৯]-/.test(ans)) {
     const L = t0[1].map(r => r[0].replace(NUM, '')), Rr = t0[1].map(r => r[1].replace(/^[ক-হ]\.\s*/, ''));
@@ -938,9 +949,14 @@ function gMatch(box, pre, pairs, o) {
   matchBlock(tmp, pairs, { i: o.n, key: o.key, seed: o.key + o.n, scoreEl: o.scoreEl || document.createElement('span'), onDone: (s, m) => scoreSet(o, s * o.marks, m * o.marks) });
   return true;
 }
+function gOrder(box, pre, items, seq, o) {
+  const tmp = document.createElement('div'); box.innerHTML = pre + '<p class="small">ঘটনাগুলো যে ক্রমে ঘটেছে, সেই ক্রমে বাক্যগুলো একে একে ছুঁয়ে দিন।</p>'; box.appendChild(tmp);
+  ordBlock(tmp, [{ t: items, ok: [seq.map(x => items[x])], end: '', bn: '' }], { i: o.n, key: o.key, seed: o.key + o.n, scoreEl: o.scoreEl, onDone: (s, m) => scoreSet(o, s * o.marks, m * o.marks) });
+  return true;
+}
 function gTiles(box, pre, items, A, o) {
-  const its = items.map((x, j) => { const t = x.split(/\s+\/\s+/).map(s => s.trim()); const end = (A[j].match(/[.؟!]$/) || ['.'])[0]; const okw = A[j].replace(/[.؟!]$/, '').replace(/،/g, '').split(/\s+/); return { t, ok: [okw], end, bn: '' }; });
-  const tmp = document.createElement('div'); box.innerHTML = pre + '<p class="small">আরবিতে অনেক সময় একাধিক শুদ্ধ ক্রম হয়; এখানে বইয়ের ক্রমের সঙ্গে মেলানো হয়।</p>'; box.appendChild(tmp);
+  const its = items.map((x, j) => { const t = x.split(/\s+\/\s+/).map(s => s.trim()); const end = (A[j].match(/[.؟!]$/) || ['.'])[0]; const okw = A[j].replace(/[.؟!]$/, '').replace(/،/g, '').split(/\s+/); return { t, ok: [okw].concat(((window.ORD_ALT || {})[A[j]] || []).map(x => x.split(' '))), end, bn: '' }; });
+  const tmp = document.createElement('div'); box.innerHTML = pre + '<p class="small">আরবিতে অনেক সময় একাধিক শুদ্ধ ক্রম হয়; প্রচলিত শুদ্ধ ক্রমগুলোও ঠিক ধরা হয়।</p>'; box.appendChild(tmp);
   ordBlock(tmp, its, { i: o.n, key: o.key, seed: o.key + o.n, scoreEl: o.scoreEl, each: false, gen: true, onDone: (s, m) => scoreSet(o, s * o.marks, m * o.marks), tileMatch: true });
   return true;
 }

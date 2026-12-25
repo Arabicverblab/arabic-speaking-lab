@@ -47,8 +47,10 @@
     ['بِيت', 'বাড়ি (কথ্য উচ্চারণ)'], ['يُوم', 'দিন (কথ্য উচ্চারণ)'], ['كِلّ', 'প্রত্যেক, সব (কথ্য উচ্চারণ)'], ['خِير', 'কল্যাণ, ভালো (কথ্য উচ্চারণ)'], ['شَيّ', 'কিছু (কথ্য)'], ['وِيَّاك', 'তোমাকেও (কথ্য)'], ['وِيَّاكِ', 'তোমাকেও (নারীকে, কথ্য)']
   ];
   const PM = {}; P.forEach(e => (PM[NH(e[0])] = PM[NH(e[0])] || []).push(e));
-  let DICT = null, loading = null;
-  const load = () => DICT ? Promise.resolve(DICT) : (loading = loading || fetch('data/dict.json').then(r => r.json()).then(d => (DICT = d)).catch(() => (DICT = {})));
+  let DICT = null, loading = null, GT = null;
+  /* হরকতসহ শব্দরূপের তালিকা: আগে এখানে খোঁজা হয়, তাই «ثَمَانِينَ» আর «ثُمَّ» গুলিয়ে যায় না */
+  const SFX = t => String(t || '').replace(/\u0640(?=[\u0621-\u064A])/g, '').replace(/ٱ/g, 'ا');
+  const load = () => DICT ? Promise.resolve(DICT) : (loading = loading || fetch('data/gloss.json').then(r => r.json()).then(d => (GT = d)).catch(() => {}).then(() => fetch('data/dict.json')).then(r => r.json()).then(d => (DICT = d)).catch(() => (DICT = {})));
   const PRE = ['وال', 'فال', 'بال', 'كال', 'ال', 'لل', 'و', 'ف', 'ب', 'ل', 'ك', 'س'];
   const SUF = ['كما', 'هما', 'كم', 'هم', 'هن', 'نا', 'ها', 'ه', 'ك', 'ي', 'ون', 'ين', 'ان', 'وا', 'ات', 'تم', 'تن', 'ت', 'ا'];
   function cands(n) {
@@ -74,6 +76,7 @@
   const fits = (raw, e) => { if (e[2] && e[2] !== 'অতীত' && e[2] !== 'আদেশ' && e[2] !== 'মাসদার') return true; const r = ST(raw), w = ST(e[0]).replace(/^ال/, ''); const r2 = r.replace(/ّ/g, ''), w2 = w.replace(/ّ/g, ''); return r2.includes(w2) || (w2.length > 3 && /^[يأتن]/.test(w2) && r2.includes(w2.slice(1))); };
   function lookup(raw) {
     const n = NH(raw); if (!n) return null;
+    if (GT) { const h = GT.W[raw] !== undefined ? GT.W[raw] : GT.W[SFX(raw)]; if (h === -1) return null; if (h !== undefined) return { key: n, exact: true, list: [].concat(h).map(i => [GT.L[i][0], GT.L[i][1], GT.L[i][2] || '']) }; }
     for (const c of cands(n)) {
       const L = (PM[c] || []).concat((DICT && DICT[c]) || []).filter(e => fits(raw, e));
       if (L.length) {

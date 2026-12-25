@@ -10,8 +10,10 @@
   const norm = t => t.replace(/\s+/g, ' ').trim();
   function tr1(n) {
     if (T[n] !== undefined) return T[n];
+    if (T['{n}. ' + n] !== undefined) return T['{n}. ' + n].replace(/^\{n\}\.\s*/, '');   // তালিকার নম্বর আলাদা দেখানো হলে
     const nums = []; const k = n.replace(DIG, m => { nums.push(asc(m)); return '{n}'; });
     if (nums.length && T[k] !== undefined) { let i = 0; return T[k].replace(/\{n\}/g, () => nums[i++] ?? ''); }
+    if (nums.length && T['{n}. ' + k] !== undefined) { let i = 0; return T['{n}. ' + k].replace(/^\{n\}\.\s*/, '').replace(/\{n\}/g, () => nums[i++] ?? ''); }
     return null;
   }
   function tr(text, deep) {
@@ -42,6 +44,7 @@
     if (hasBn && el.querySelector('.ar,[lang=ar]') && !el.dataset.i18n) {
       const v = tr(el.textContent);
       if (v !== null) { el.dataset.i18n = 1; el.innerHTML = typeof window.mixHTML === 'function' ? window.mixHTML(v) : v; return; }
+      if (el.classList.contains('fb')) { kids.forEach(c => { if (c.nodeType === 3 && BNL.test(c.nodeValue)) doText(c, el); }); return; }   // ফলাফলের বার্তা: বাংলা অংশ + আরবি বাক্য
       miss(el.textContent, el, 1); return;
     }
     kids.forEach(c => { if (c.nodeType === 3) doText(c, el); });
@@ -54,7 +57,14 @@
     if (r !== null) { const lead = v.match(/^\s*/)[0], tail = v.match(/\s*$/)[0]; t.nodeValue = lead + r + tail; }
     else miss(v, el);
   }
+  // আরবি ঘরের ভেতরের বাংলা টীকা, যেমন (জাতি: …)
+  function arNotes(root) {
+    const L = root.matches && root.matches('.ar,[lang=ar]') ? [root] : [];
+    if (root.querySelectorAll) L.push(...root.querySelectorAll('.ar,[lang=ar]'));
+    L.forEach(e => { if (e.children.length || !BNL.test(e.textContent) || e.closest('script,style,textarea,[data-noi18n]')) return; const v = tr(e.textContent); if (v !== null && v !== e.textContent) e.textContent = v; });
+  }
   function walk(root) {
+    if (root.nodeType === 1) arNotes(root);
     if (root.nodeType === 3) { if (root.parentNode && !root.parentNode.closest(SKIP)) doText(root, root.parentNode); return; }
     if (root.nodeType !== 1) return;
     if (root.closest(SKIP)) return;
