@@ -1,7 +1,7 @@
 {
  "name": "Arabic Speaking Lab",
  "short_name": "Speaking Lab",
- "description": "চারপাশের আরবি — বলার অনুশীলন",
+ "description": "চারপাশের আরবি, খণ্ড ১: ছবি দেখে আরবি বলা",
  "id": "./",
  "lang": "bn",
  "dir": "ltr",
@@ -9,8 +9,8 @@
  "scope": "./",
  "display": "standalone",
  "orientation": "portrait",
- "background_color": "#f5f1e8",
- "theme_color": "#2E6B5E",
+ "background_color": "#fffdf7",
+ "theme_color": "#174a40",
  "icons": [
   {
    "src": "icon-192.png",

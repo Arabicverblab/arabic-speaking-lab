@@ -225,7 +225,3 @@ input[type=range]{width:100%;height:44px;accent-color:var(--or)}
 .wrap:not([data-l="0"]) .pgc{display:none}.two .pgc{max-width:440px}
 .ab.en .alt{flex:0 1 32%;padding:5px 8px}
 .wrap:not([data-l="0"]):not([data-l="1"]) .rp{display:none}
-/* মূল অ্যাপে ফেরার কার্ড */
-.bkc{display:flex;align-items:center;gap:13px;background:var(--sf);border:2px solid var(--line);border-radius:22px;padding:12px 14px;color:var(--ink);text-decoration:none}main.hm .bkc{margin-top:14px}
-.bkc .lg{width:44px;height:44px;flex:none;border-radius:13px;background:#1f5c4f;color:#fff;display:grid;place-items:center;font-size:25px;line-height:1;padding-bottom:9px}.bkc>span:not(.lg){flex:1}.bkc b{display:block;font-size:18px;line-height:1.3}.bkc small{display:block;font-size:15px;line-height:1.35;color:var(--mut)}.bkc>svg{width:24px;height:24px;flex:none;color:var(--teal)}
-.hero a.ic{color:inherit}.bkc:active{transform:scale(.98)}a:focus-visible{outline:3px solid var(--or);outline-offset:3px}

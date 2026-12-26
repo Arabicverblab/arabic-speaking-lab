@@ -28,16 +28,11 @@ try {
   }
 } catch (e) {}
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
-/* মূল অ্যাপের ভেতরে চললে (pic/index.html-এ window.MAIN) ভাষা ও আরবির ধরন দুই জায়গায় এক থাকে */
-const MAIN = window.MAIN || '';
-const getM = () => { try { return JSON.parse(localStorage.getItem('asl-v2')); } catch (e) { return null; } };
-if (MAIN) { const o = getM(); if (o) { S.lang = o.lang || 'bn'; S.ar = o.armode === 'sa' ? 'sa' : 'fusha'; } window.addEventListener('pageshow', e => { if (e.persisted) location.reload(); }); }
-const putM = (k, v) => { if (!MAIN || !['lang', 'ar'].includes(k)) return; const o = getM() || { it: {} }; o[k === 'ar' ? 'armode' : 'lang'] = v; try { localStorage.setItem('asl-v2', JSON.stringify(o)); } catch (e) {} };
 
 /* ---------- ভাষা ---------- */
 const li = () => ({ bn: 0, en: 1, nl: 2 })[S.lang] || 0;
 const X = {
-  app: ['ছবি দেখে বলি', 'See it, say it', 'Kijk en zeg'], bkt: ['বইয়ের পূর্ণ পাঠ', 'The full book lessons', 'De volledige lessen'], bku: ['বইয়ে এই ইউনিট', 'This unit in the book', 'Dit deel in het boek'], bkp: ['নিয়ম, অনুশীলনী, পরীক্ষা ও শব্দকোষ', 'Rules, exercises, tests and glossary', 'Regels, oefeningen, toetsen en woordenlijst'], bkm: ['মূল পাতায় ফিরুন', 'Back to the main page', 'Terug naar de hoofdpagina'], book: ['চারপাশের আরবি · খণ্ড ১', 'The Arabic Around Me · Volume 1', 'Arabisch om me heen · Deel 1'], by: ['শরীফুল ইসলাম সজীব', 'Shariful Islam Sajib', 'Shariful Islam Sajib'], unit: ['ইউনিট', 'Unit', 'Deel'], less: ['পাঠ', 'Lesson', 'Les'], load: ['ছবি আসছে…', 'Loading…', 'Laden…'], fail: ['পাঠটা আনা গেল না। ইন্টারনেট দেখে আবার চেষ্টা করুন।', 'Could not load the lesson. Check the internet and try again.', 'De les kon niet laden. Controleer het internet en probeer het opnieuw.'], retry: ['আবার চেষ্টা', 'Try again', 'Opnieuw'],
+  app: ['ছবি দেখে বলি', 'See it, say it', 'Kijk en zeg'], book: ['চারপাশের আরবি · খণ্ড ১', 'The Arabic Around Me · Volume 1', 'Arabisch om me heen · Deel 1'], by: ['শরীফুল ইসলাম সজীব', 'Shariful Islam Sajib', 'Shariful Islam Sajib'], unit: ['ইউনিট', 'Unit', 'Deel'], less: ['পাঠ', 'Lesson', 'Les'], load: ['ছবি আসছে…', 'Loading…', 'Laden…'], fail: ['পাঠটা আনা গেল না। ইন্টারনেট দেখে আবার চেষ্টা করুন।', 'Could not load the lesson. Check the internet and try again.', 'De les kon niet laden. Controleer het internet en probeer het opnieuw.'], retry: ['আবার চেষ্টা', 'Try again', 'Opnieuw'],
   whoq: ['পাঠ কার জন্য?', 'Who is this lesson for?', 'Voor wie is deze les?'], whoc: ['ক্লাসে কারা?', 'Who is in the class?', 'Wie zitten er in de klas?'], whop: ['আরবি লাইন আর ছবি সেই অনুযায়ী আসবে। পরে বদলানো যায়।', 'The Arabic lines and pictures will match. You can change it later.', 'De Arabische zinnen en platen passen zich aan. Je kunt het later wijzigen.'],
   boy: ['ছেলে', 'Boy', 'Jongen'], girl: ['মেয়ে', 'Girl', 'Meisje'], boys: ['ছেলেরা', 'Boys', 'Jongens'], girls: ['মেয়েরা', 'Girls', 'Meisjes'], me: ['কার জন্য', 'For whom', 'Voor wie'],
   start: ['শুরু করি', 'Start', 'Begin'], nexts: ['এরপর', 'Next', 'Hierna'], redo: ['আবার করি', 'Again', 'Nog eens'], cont: ['যেখানে ছিলাম', 'Where I was', 'Waar ik was'],
@@ -81,7 +76,7 @@ function load(n) {
   return WAIT[n] = new Promise((res, rej) => {
     const e = document.createElement('script'), box = document.getElementById('L' + nn(n));
     if (box) { e.textContent = box.textContent; document.head.append(e); return LD[n] ? res() : rej(); }
-    e.src = `l/${nn(n)}.js`; e.onload = () => LD[n] ? res() : rej(); e.onerror = () => { WAIT[n] = null; e.remove(); rej(); }; document.head.append(e);
+    e.src = `${window.DIR || ''}l/${nn(n)}.js`; e.onload = () => LD[n] ? res() : rej(); e.onerror = () => { WAIT[n] = null; e.remove(); rej(); }; document.head.append(e);
   });
 }
 let MD = {};
@@ -125,7 +120,7 @@ function say(text, el, btn, slow) {
 
 /* ---------- ছোট অংশ ---------- */
 const sv = (p, f) => `<svg viewBox="0 0 24 24" fill="${f || 'none'}" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;
-const I = { spk: sv('<path d="M4 9.500v5h3.500l4.500 4v-13l-4.500 4z" fill="currentColor"/><path d="M15.500 9a4 4 0 0 1 0 6M18 6.500a7.500 7.500 0 0 1 0 11"/>'), slow: sv('<circle cx="12" cy="13" r="7.500"/><path d="M12 9v4l2.500 2M9 2.500h6"/>'), x: sv('<path d="M6 6l12 12M18 6L6 18"/>'), bk: sv('<path d="M14.500 5.500L8 12l6.500 6.500"/>'), ok: sv('<path d="M5 12.500l4.500 4.500L19 7.500"/>'), fw: sv('<path d="M9.500 5.500L16 12l-6.500 6.500"/>'), play: sv('<path d="M7 5l12 7-12 7z"/>', 'currentColor'), gear: sv('<path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2.200"/><circle cx="9" cy="17" r="2.200"/>'), cup: sv('<path d="M7 4h10v5a5 5 0 0 1-10 0zM7 6H4c0 3 1 4.500 3.500 5M17 6h3c0 3-1 4.500-3.500 5M12 14v4M8 20h8"/>') };
+const I = { spk: sv('<path d="M4 9.500v5h3.500l4.500 4v-13l-4.500 4z" fill="currentColor"/><path d="M15.500 9a4 4 0 0 1 0 6M18 6.500a7.500 7.500 0 0 1 0 11"/>'), slow: sv('<circle cx="12" cy="13" r="7.500"/><path d="M12 9v4l2.500 2M9 2.500h6"/>'), x: sv('<path d="M6 6l12 12M18 6L6 18"/>'), bk: sv('<path d="M14.500 5.500L8 12l6.500 6.500"/>'), ok: sv('<path d="M5 12.500l4.500 4.500L19 7.500"/>'), play: sv('<path d="M7 5l12 7-12 7z"/>', 'currentColor'), gear: sv('<path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2.200"/><circle cx="9" cy="17" r="2.200"/>'), cup: sv('<path d="M7 4h10v5a5 5 0 0 1-10 0zM7 6H4c0 3 1 4.500 3.500 5M17 6h3c0 3-1 4.500-3.500 5M12 14v4M8 20h8"/>') };
 const wds = (t, base) => { const B = base ? base.split(' ') : null; return t.split(' ').map((w, k) => `<span class="w${B && B[k] !== w ? ' nw' : ''}">${w}</span>`).join(' '); };
 const saOn = x => S.ar === 'sa' && x.sa, ar1 = x => saOn(x) ? x.sa : x.ar;
 const lnA = (x, base) => `<div class="ar ln" lang="ar">${wds(ar1(x), base)}</div>${saOn(x) ? `<div class="ar fu" lang="ar">${x.ar}</div>` : ''}`;
@@ -160,7 +155,7 @@ function word(w) {
 let last; function sheet(h, end) { last = document.activeElement; SH.innerHTML = `<div class="sh"><div role="dialog" aria-modal="true">${h}</div></div>`; const off = () => { SH.innerHTML = ''; if (last && last.isConnected) last.focus({ preventScroll: true }); if (end) end(); }; $('.sh').onclick = e => { if (e.target === e.currentTarget || e.target.closest('[data-x]')) off(); }; const f = $('.sh button'); if (f) f.focus({ preventScroll: true }); }
 function look() { const R = document.documentElement; R.lang = S.lang; R.style.setProperty('--as', S.as + 'px'); document.body.className = (S.bn ? '' : 'nobn ') + (isC() ? 'cls' : ''); PIC.me = S.me || 'b'; }
 const seg = (k, o) => `<div class="sg2" data-k="${k}">${o.map(([v, t]) => { const on = (k === 'snd' ? sndOn() : S[k]) === v; return `<button data-v='${JSON.stringify(v)}' class="${on ? 'on' : ''}" aria-pressed="${on}">${t}</button>`; }).join('')}</div>`;
-const setv = (k, v) => { if (k === 'snd') S.snd[S.mode] = v; else S[k] = v; putM(k, v); if (k === 'me') MD = {}; look(); save(); };
+const setv = (k, v) => { if (k === 'snd') S.snd[S.mode] = v; else S[k] = v; if (k === 'me') MD = {}; look(); save(); };
 function wireSeg(r, f) { $$('.sg2 button', r).forEach(b => b.onclick = () => { const k = b.parentNode.dataset.k; setv(k, JSON.parse(b.dataset.v)); $$('button', b.parentNode).forEach(z => { z.classList.toggle('on', z === b); z.setAttribute('aria-pressed', z === b); }); if (k === 'snd' && !sndOn()) hush(); if (f) f(k); }); }
 function setg() {
   const inP = !!P, lb = (k, h) => `<div><span class="lb">${T(k)}</span>${h}</div>`, m0 = S.me, l0 = S.lang; let re = 0;
@@ -211,22 +206,21 @@ const live = () => { if (IO) IO.disconnect(); const e = $$('.anm').filter(z => !
 const un = u => COURSE.filter(c => c.u === u), pct = u => { let d = 0, a = 0; un(u).forEach(c => { d += dnn(c.n); a += steps(c.n).length; }); return 100 * d / a; };
 const rng = u => { const q = un(u); return `${T('less')} ${D(q[0].n)}–${D(q[q.length - 1].n)}`; };
 const opts = () => `<div class="opt2">${chip()}${seg('mode', [['solo', T('solo')], ['cls', T('cls')]])}</div>`;
-const book = (h, k) => MAIN ? `<a class="bkc" href="${MAIN}#${h}"><span class="lg ar" aria-hidden="true">ع</span><span><b>${T(k)}</b><small>${T('bkp')}</small></span>${I.fw}</a>` : '';
-const brand = () => `<nav class="bd0">${MAIN ? `<a class="ic" id="mn" href="${MAIN}#home" aria-label="${T('bkm')}">${I.bk}</a>` : '<span class="lg ar" aria-hidden="true">ع</span>'}<span class="bt"><b>${MAIN ? T('app') : 'Arabic Speaking Lab'}</b><small>${MAIN ? 'Arabic Speaking Lab' : T('book')}</small></span><button class="ic" id="gr" aria-label="${T('sett')}">${I.gear}</button></nav>`;
+const brand = () => `<nav class="bd0"><span class="lg ar" aria-hidden="true">ع</span><span class="bt"><b>Arabic Speaking Lab</b><small>${T('book')}</small></span><button class="ic" id="gr" aria-label="${T('sett')}">${I.gear}</button></nav>`;
 function home() {
   const n = S.last && crs(S.last) ? (dnn(S.last) >= steps(S.last).length && crs(S.last + 1) ? S.last + 1 : S.last) : 1, z = nxt(n), du = isC() ? [] : due(), wd = new Date().getDay(), sat = day() - (wd + 1) % 7, c = crs(n);
   A.innerHTML = `<div class="hero hm">${brand()}<div class="in"><button class="cta" id="go">${anm(c)}<span><small>${T('less')} ${D(n)}: ${ttl(n)}</small><b>${dnn(n) ? T('nexts') : T('start')}: ${st1(n, z)}</b></span>${I.play}</button>${opts()}${isC() ? `<button class="lnk" id="how">${T('how')}</button>` : ''}</div></div>
 <main class="hm">${du.length ? `<button class="due" id="du"><span><b>${T('due')}</b><span class="sub">${T('duen', { n: D(Math.min(du.length, 8)) })}</span></span>${I.play}</button>` : ''}
 <div class="ubs">${UNITS.map(u => `<button class="ub${c.u === u.u ? ' nw' : ''}" data-u="${u.u}">${anm(u)}<small>${T('unit')} ${D(u.u)}</small><span class="t"><b>${mean(u.ut)}</b><span class="pr" role="img" aria-label="${D(Math.round(pct(u.u)))}%"><i style="width:${pct(u.u)}%"></i></span></span></button>`).join('')}</div>
 ${isC() ? '' : `<section class="wkb"><h2>${T('week')}</h2><div class="week">${T('dn').map((d, i) => { const y = S.days.includes(sat + i), t = sat + i === day(); return `<div class="${t ? 't' : ''}${y ? ' y' : ''}"${t ? ' aria-current="date"' : ''}><span class="wp">${anm({ an: WEEK[i] })}${y ? `<i role="img" aria-label="${T('studied')}">${I.ok}</i>` : ''}</span>${d}</div>`; }).join('')}</div><p class="sub">${T('weekp')}</p></section>`}
-${book('home', 'bkt')}<p class="foot"><b>Arabic Speaking Lab · ${T('by')}</b>${T('foot')}</p></main>`;
+<p class="foot"><b>Arabic Speaking Lab · ${T('by')}</b>${T('foot')}</p></main>`;
   $('#gr').onclick = setg; $('#go').onclick = () => { HY = window.scrollY || 0; begin(`${n}-${z.id}`); }; $$('.ub').forEach(b => b.onclick = () => { HY = window.scrollY || 0; go('u' + b.dataset.u); }); if ($('#du')) $('#du').onclick = review; wireSeg($('.opt2'), () => home()); if ($('#how')) $('#how').onclick = tips; live(); window.scrollTo(0, HY);
 }
 function unit(u) {
   const U = UNITS.find(z => z.u === u), L = un(u), nx = L.find(c => dnn(c.n) < steps(c.n).length);
   A.innerHTML = `<div class="hero un">${top(`${T('unit')} ${D(u)} · ${rng(u)}`, 1)}<h1>${mean(U.ut)}</h1></div>
 <main class="hm"><div class="les">${L.map(c => { const d = dnn(c.n), a = steps(c.n).length; return `<button class="lc${c === nx ? ' nw' : ''}" data-n="${c.n}"><span class="t"><small>${T('less')} ${D(c.n)}</small><b>${ttl(c.n)}</b><span class="ar">${c.ar}</span><span class="pr" role="img" aria-label="${D(d)}/${D(a)}"><i style="width:${100 * d / a}%"></i></span></span>${anm(c)}</button>`; }).join('')}</div>
-<div class="nb">${UNITS.some(z => z.u === u - 1) ? `<button class="alt" data-u="${u - 1}">${T('unit')} ${D(u - 1)}</button>` : ''}${UNITS.some(z => z.u === u + 1) ? `<button class="alt" data-u="${u + 1}">${T('unit')} ${D(u + 1)}</button>` : ''}</div>${book('unit-' + (u - 1), 'bku')}</main>`;
+<div class="nb">${UNITS.some(z => z.u === u - 1) ? `<button class="alt" data-u="${u - 1}">${T('unit')} ${D(u - 1)}</button>` : ''}${UNITS.some(z => z.u === u + 1) ? `<button class="alt" data-u="${u + 1}">${T('unit')} ${D(u + 1)}</button>` : ''}</div></main>`;
   $('#gr').onclick = setg; $('#bk').onclick = () => go(''); $$('.lc').forEach(b => b.onclick = () => go(b.dataset.n)); $$('.nb button').forEach(b => b.onclick = () => go('u' + b.dataset.u)); live(); window.scrollTo(0, 0);
 }
 const tips = () => sheet(`<h2>${T('how')}</h2><ol>${T('tips').map(t => `<li>${t}</li>`).join('')}</ol><button class="go" data-x>${T('ok')}</button>`);
@@ -241,7 +235,7 @@ function lesson(n) {
   const can = isC() ? [] : M.I.filter(x => S.box[bk(x)] && S.box[bk(x)].n > 0).slice(0, 24), own = girl() && M.I.some(x => x.st === 'story' && x.m);
   A.innerHTML = `<div class="hero">${top(`${T('less')} ${D(n)}`, 1)}<div class="in"><div class="sc">${anm(c)}</div><div><div class="ar">${c.ar}</div><h1>${ttl(n)}</h1><p>${T('goal')}${mean(c.tt.g)}</p><button class="cta" id="go"><span><b>${nx ? (nx === a[0] ? T('start') : T('nexts')) : T('redo')}: ${st1(n, z)}</b><small>${cnt(z)}</small></span>${I.play}</button>${opts()}</div></div></div>
 <main><section><h2>${T('path')}</h2><p class="sub">${T('pathp')}</p><div class="path">${a.map(z => { const d = S.done[n + ':' + z.id]; return `<button class="nd ${d ? 'dn' : z === nx ? 'nw' : ''}" data-i="${z.id}"><span class="th">${th(z)}</span>${d || z === nx ? `<span class="bd">${d ? I.ok : I.play}</span>` : ''}<span><b>${st1(n, z)}</b>${z.s === 'story' && own ? `<span class="sub">${T('ah')}</span>` : z.r ? arl(z) : `<span class="sub">${cnt(z)}</span>`}</span></button>`; }).join('')}</div></section>
-${can.length ? `<section><h2>${T('can', { n: D(can.length) })}</h2><div class="can">${can.map(x => `<button data-say data-t="${full(x).ar}"><span class="p">${pic(x.p[x.p.length - 1], x)}</span><span class="ar">${full(x).ar}</span></button>`).join('')}</div></section>` : ''}${book('unit-' + (c.u - 1), 'bku')}<p class="foot"><b>Arabic Speaking Lab · ${T('by')}</b>${T('foot')}</p></main>`;
+${can.length ? `<section><h2>${T('can', { n: D(can.length) })}</h2><div class="can">${can.map(x => `<button data-say data-t="${full(x).ar}"><span class="p">${pic(x.p[x.p.length - 1], x)}</span><span class="ar">${full(x).ar}</span></button>`).join('')}</div></section>` : ''}<p class="foot"><b>Arabic Speaking Lab · ${T('by')}</b>${T('foot')}</p></main>`;
   wire(A); $('#gr').onclick = setg; live(); $('#bk').onclick = () => go('u' + c.u); $('#go').onclick = () => begin(`${n}-${z.id}`); $$('.nd').forEach(b => b.onclick = () => begin(`${n}-${b.dataset.i}`)); wireSeg($('.opt2'), () => lesson(n)); window.scrollTo(0, 0);
 }
 
