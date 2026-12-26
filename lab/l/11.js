@@ -148,7 +148,7 @@ return S;
 });
 PIC.fem(11,{"keep":["p0","p1","p2","p3","p4","p5","p6","p7","p8","p9","p10","p11","p12","p13","p14","p15","p16"],"cast":{},"no":[],"st":"A"});
 LESSON(11,{"n":11,"ar":"الضَّيْفُ","t":["পাঠ ১১ : অতিথি","Lesson 11: The guest","Les 11: De gast"],"rt":"عَمَّتِي فِي بَيْتِنَا","cast":[["أَحْمَدُ",["আহমাদ","Ahmad","Ahmad"]],["الْأُمُّ",["মা","Mother","Moeder"]],["خَالِدٌ",["খালিদ","Khalid","Khalid"]]],"items":[
-{"st":"know","id":"k0","g":"m","a":{"ar":"ضَيْفٌ","t":["ইনি একজন অতিথি","guest","gast"]},"b":{"ar":"هَذَا ضَيْفٌ.","t":["ইনি একজন অতিথি।","This is a guest.","Dit is een gast."]},"pl":["ضَيْفٌ","ضُيُوفٌ",["ইনি একজন অতিথি","guest","gast"]],"p":["k0"]},
+{"st":"know","id":"k0","g":"m","a":{"ar":"ضَيْفٌ","t":["ইনি একজন অতিথি","guest","gast"]},"b":{"ar":"هَذَا ضَيْفٌ.","t":["ইনি একজন অতিথি।","This is a guest.","Dit is een gast."]},"pl":["ضَيْفٌ","ضُيُوفٌ",["অতিথি","guest","gast"]],"p":["k0"]},
 {"st":"know","id":"k1","a":{"ar":"هَذَا عَمِّي، وَهَذِهِ عَمَّتِي.","t":["ইনি আমার চাচা, আর ইনি আমার ফুফু।","This is my paternal uncle, and this is my paternal aunt.","Dit is mijn oom van vaderskant, en dit is mijn tante van vaderskant."]},"p":["k1"]},
 {"st":"know","id":"k2","a":{"ar":"هَذَا خَالِي، وَهَذِهِ خَالَتِي.","t":["ইনি আমার মামা, আর ইনি আমার খালা।","This is my maternal uncle, and this is my maternal aunt.","Dit is mijn oom van moederskant, en dit is mijn tante van moederskant."]},"p":["k2"]},
 {"st":"know","id":"k3","g":"m","a":{"ar":"جَارُنَا","t":["ইনি আমাদের প্রতিবেশী","our neighbour","onze buurman"]},"b":{"ar":"هَذَا جَارُنَا.","t":["ইনি আমাদের প্রতিবেশী।","This is our neighbour.","Dit is onze buurman."]},"pl":["جَارٌ","جِيرَانٌ",["প্রতিবেশী","neighbour","buurman, buur"]],"p":["k3"]},

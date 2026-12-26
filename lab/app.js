@@ -2,7 +2,7 @@
 {
 const $ = (q, r = document) => r.querySelector(q), $$ = (q, r = document) => [...r.querySelectorAll(q)];
 const COURSE = window.COURSE, LD = {}, KEY = 'asl-pic-v2', A = $('#a'), SH = $('#s');
-let S = { me: null, mode: 'solo', lvl: 'adult', lang: 'bn', ar: 'fusha', bn: true, as: 32, sec: 5, rate: .8, snd: { solo: true, cls: false }, n: 20, done: {}, box: {}, days: [], last: 0 };
+let S = { me: null, mode: 'solo', lvl: 'adult', lang: 'bn', ar: 'fusha', bn: true, as: 32, sec: 5, rate: .8, snd: { solo: true, cls: false }, n: 20, done: {}, box: {}, days: [], last: 0, rd: {} };
 const crs = n => COURSE.find(c => c.n === n);
 
 /* ---------- পাঠের ধাপ ---------- */
@@ -27,6 +27,7 @@ try {
     }
   }
 } catch (e) {}
+if (!S.rd) S.rd = {};
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
 
 /* ---------- ভাষা ---------- */
@@ -46,8 +47,9 @@ const X = {
   tNew: ['নতুন ছবি, জোরে পড়ুন', 'New picture: read aloud', 'Nieuw: lees hardop'], tQ: ['প্রশ্নটা জোরে পড়ুন', 'Read the question aloud', 'Lees de vraag hardop'], tA: ['উত্তরটা জোরে পড়ুন', 'Read the answer aloud', 'Lees het antwoord hardop'], tDo: ['এটা করতে বলা', 'Telling to do it', 'Zeggen: doe het'], tNo: ['এটা নিষেধ', "Telling not to", 'Zeggen: doe het niet'], tR: ['একজন বললেন', 'Someone says', 'Iemand zegt'], tC: ['শিক্ষক পড়বেন, সবাই বলবে', 'Teacher reads, all repeat', 'Leraar leest, allen herhalen'],
   sAsk: ['ছবি দেখে আরবিতে বলুন', 'Say it in Arabic', 'Zeg het in het Arabisch'], sAns: ['উত্তরটা আরবিতে বলুন', 'Say the answer in Arabic', 'Zeg het antwoord'], sNo: ['এবার নিষেধ করে বলুন', "Now say the don't", 'Zeg nu het verbod'], sSw: ['শব্দ বদলে বলুন', 'Swap the word and say it', 'Verander het woord'], sCls: ['সবাই একসাথে, লেখা ছাড়া', 'All together, no text', 'Samen, zonder tekst'], sTurn: ['আপনার পালা', 'Your turn', 'Jouw beurt'],
   read: ['পড়েছি, এগোই', 'Read it, go on', 'Gelezen, verder'], know: ['এগুলো জানি', 'I know these', 'Ken ik al'], show: ['উত্তর দেখি', 'Show the answer', 'Toon het antwoord'], again: ['আবার চাই', 'Once more', 'Nog eens'], got: ['পেরেছি', 'Got it', 'Gelukt'], go: ['এগিয়ে যাই', 'Go on', 'Verder'], back: ['আগেরটা', 'Back', 'Vorige'], page: ['পরের পাতা', 'Next page', 'Volgende'], over: ['গল্প শেষ', 'The end', 'Einde'], close: ['বন্ধ করি', 'Close', 'Sluiten'], ok: ['ঠিক আছে', 'OK', 'Oké'], saya: ['আবার বলি', 'Say again', 'Nog eens zeggen'],
-  more: ['আরও জানি', 'More', 'Meer'], verb: ['ফেয়েলের রূপগুলো', 'Verb forms', 'Werkwoordsvormen'], mean: ['অর্থ দেখি', 'Show the meaning', 'Toon de betekenis'], vf: [['মাজি', 'মুজারি', 'আমর', 'মাসদার'], ['past', 'present', 'command', 'masdar'], ['verleden', 'heden', 'gebod', 'masdar']], sg: ['একবচন', 'Singular', 'Enkelvoud'], pl: ['বহুবচন', 'Plural', 'Meervoud'], fem: ['নারীকে বললে', 'To a woman', 'Tegen een vrouw'], one1: ['একজনকে বললে', 'To one person', 'Tegen één persoon'], girlsx: ['মেয়েদের দলকে বললে', 'To a group of girls', 'Tegen een groep meisjes'], own: ['নিজের উত্তর: প্রশ্নটা পাশের জনকে করুন, সে নিজের কথা দিয়ে উত্তর দেবে। তারপর বদল।', 'Your own answer: ask your neighbour, they answer about themselves. Then swap.', 'Eigen antwoord: vraag het je buur, die antwoordt over zichzelf. Daarna wisselen.'], san: ['সৌদি রূপ খসড়া, যাচাই করুন', 'Saudi forms are a draft; please check', 'Saoedische vormen zijn een concept'],
-  hear: ['শুনে ছবি বাছুন', 'Listen, pick the picture', 'Luister en kies'], rp: ['পড়ে ছবি বাছুন', 'Read, pick the picture', 'Lees en kies'], pick: ['ছবির লাইন কোনটা?', 'Which line fits?', 'Welke zin past?'], order: ['শব্দ সাজিয়ে লাইন বানান', 'Build the line', 'Maak de zin'], tf: ['ছবির সঙ্গে মিলেছে?', 'Does it match?', 'Klopt het?'], gen: ['هَذَا না هَذِهِ?', 'هَذَا or هَذِهِ?', 'هَذَا of هَذِهِ?'], fill: ['ফাঁকা ঘরে কোনটা?', 'Fill the gap', 'Vul in'], answer: ['ঠিক উত্তর কোনটা?', 'Which answer fits?', 'Welk antwoord past?'], reply: ['এর পরের কথা কোনটা?', 'What comes next?', 'Wat komt hierna?'], swap: ['নতুন ছবির লাইন কোনটা?', 'Line for the new picture?', 'Zin bij de nieuwe plaat?'], plural: ['বহুবচন কোনটা?', 'Which is the plural?', 'Wat is het meervoud?'], amr: ['আদেশের রূপ কোনটা?', 'Which is the command?', 'Wat is de gebiedende wijs?'], masdar: ['মাসদার কোনটা?', 'Which is the masdar?', 'Wat is de masdar?'], match: ['ছবি আর শব্দ মেলান', 'Match', 'Zoek bij elkaar'], dto: ['কাকে বলা হচ্ছে?', 'Who is being spoken to?', 'Tegen wie is dit?'], dsay: ['এখানে কোনটা বলবে?', 'Which one is right here?', 'Welke hoort hier?'],
+  fpl: ['এবার বহুবচনটা জোরে পড়ুন', 'Now read the plural aloud', 'Lees nu het meervoud hardop'], bigq: ['বড় খেলায় শুধু পড়া লাইন থেকে প্রশ্ন আসে। এই পাঠের লাইন এখনো তেমন পড়া হয়নি।', 'The big game only asks what you have read. You have not read enough of this lesson yet.', 'Het grote spel vraagt alleen wat je hebt gelezen. Je hebt nog te weinig van deze les gelezen.'], bigk: ['এগুলো আমার জানা, খেলি', 'I know these, let me play', 'Ik ken ze al, spelen'],
+  more: ['আরও জানি', 'More', 'Meer'], verb: ['ফেয়েলের রূপগুলো জোরে পড়ুন', 'Read the verb forms aloud', 'Lees de werkwoordsvormen hardop'], mean: ['অর্থ দেখি', 'Show the meaning', 'Toon de betekenis'], vf: [['মাজি (অতীত)', 'মুজারি (বর্তমান)', 'আমর (আদেশ)', 'মাসদার (কাজের নাম)'], ['past', 'present', 'command', 'masdar (name of the act)'], ['verleden', 'heden', 'gebod', 'masdar (naam van de handeling)']], sg: ['একবচন', 'Singular', 'Enkelvoud'], pl: ['বহুবচন', 'Plural', 'Meervoud'], fem: ['নারীকে বললে', 'To a woman', 'Tegen een vrouw'], one1: ['একজনকে বললে', 'To one person', 'Tegen één persoon'], girlsx: ['মেয়েদের দলকে বললে', 'To a group of girls', 'Tegen een groep meisjes'], own: ['নিজের উত্তর: প্রশ্নটা পাশের জনকে করুন, সে নিজের কথা দিয়ে উত্তর দেবে। তারপর বদল।', 'Your own answer: ask your neighbour, they answer about themselves. Then swap.', 'Eigen antwoord: vraag het je buur, die antwoordt over zichzelf. Daarna wisselen.'], san: ['সৌদি রূপ খসড়া, যাচাই করুন', 'Saudi forms are a draft; please check', 'Saoedische vormen zijn een concept'],
+  hear: ['শুনে ছবি বাছুন', 'Listen, pick the picture', 'Luister en kies'], rp: ['পড়ে ছবি বাছুন', 'Read, pick the picture', 'Lees en kies'], pick: ['ছবির লাইন কোনটা?', 'Which line fits?', 'Welke zin past?'], order: ['শব্দ সাজিয়ে লাইন বানান', 'Build the line', 'Maak de zin'], tf: ['ছবির সঙ্গে মিলেছে?', 'Does it match?', 'Klopt het?'], gen: ['هَذَا না هَذِهِ?', 'هَذَا or هَذِهِ?', 'هَذَا of هَذِهِ?'], fill: ['ফাঁকা ঘরে কোনটা?', 'Fill the gap', 'Vul in'], answer: ['ঠিক উত্তর কোনটা?', 'Which answer fits?', 'Welk antwoord past?'], reply: ['এর পরের কথা কোনটা?', 'What comes next?', 'Wat komt hierna?'], swap: ['নতুন ছবির লাইন কোনটা?', 'Line for the new picture?', 'Zin bij de nieuwe plaat?'], plural: ['বহুবচন কোনটা?', 'Which is the plural?', 'Wat is het meervoud?'], amr: ['আমর (আদেশ) কোনটা?', 'Which is the command?', 'Wat is de gebiedende wijs?'], masdar: ['মাসদার (কাজের নাম) কোনটা?', 'Which is the masdar?', 'Wat is de masdar?'], match: ['ছবি আর শব্দ মেলান', 'Match', 'Zoek bij elkaar'], dto: ['কাকে বলা হচ্ছে?', 'Who is being spoken to?', 'Tegen wie is dit?'], dsay: ['এখানে কোনটা বলবে?', 'Which one is right here?', 'Welke hoort hier?'],
   yes: ['হ্যাঁ, মিলেছে', 'Yes', 'Ja'], no: ['না, মেলেনি', 'No', 'Nee'], peek: ['আওয়াজ আসছে না? লেখা দেখি', 'No sound? Show the text', 'Geen geluid? Toon de tekst'], tap: ['একটা বেছে নিন', 'Pick one', 'Kies er een'], tapo: ['শব্দে চাপুন', 'Tap the words', 'Tik op de woorden'], tapm: ['একটা ছবি, তারপর তার শব্দ', 'A picture, then its word', 'Een plaat, dan het woord'], fing: ['আঙুল তুলে নম্বর দেখাও', 'Hold up fingers', 'Steek vingers op'], good: [['মাশাআল্লাহ, ঠিক!', 'একদম ঠিক!', 'দারুণ!'], ['MashaAllah, right!', 'Exactly!', 'Great!'], ['MashaAllah, goed!', 'Precies!', 'Knap!']], bad: ['ঠিকটা সবুজ ঘরে', 'The right one is green', 'De goede is groen'], badl: ['ঠিকটা এই', 'This is right', 'Dit is goed'],
   role: ['এবার আপনি কে?', 'Now, who are you?', 'Wie ben jij nu?'], rolen: ['{n}টি কথা', '{n} lines', '{n} zinnen'], skip: ['এখন থাক, শেষ করি', 'Not now, finish', 'Nu niet, klaar'], you: ['আপনি', 'You', 'Jij'], first: ['আগে পুরোটা শুনি ও পড়ি', 'First listen and read it all', 'Luister en lees eerst alles'],
   pair: ['জোড়ায়: একজন ছবি ধরবে, একজন বলবে', 'Pairs: one points, one says', 'Tweetallen: wijzen en zeggen'], pairq: ['জোড়ায়: একজন প্রশ্ন, একজন উত্তর', 'Pairs: ask and answer', 'Tweetallen: vraag en antwoord'], paird: ['জোড়ায়: প্রত্যেকে একজনের কথা বলবে', 'Pairs: each takes a person', 'Tweetallen: ieder een persoon'], tapsee: ['ছবিতে চাপলে লেখা', 'Tap a picture for the text', 'Tik op een plaat voor de tekst'], min1: ['১ মিনিট', '1 minute', '1 minuut'], num: ['এবার কে বলবে?', 'Who is next?', 'Wie is aan de beurt?'], roll: ['নাম্বার তুলি', 'Pick a number', 'Kies een nummer'], numis: ['নাম্বার {n} বলবে', 'Number {n} speaks', 'Nummer {n} zegt het'], toPlay: ['এবার খেলি', "Let's play", 'Nu spelen'], tm: ['দল', 'Team', 'Team'], clsn: ['ক্লাসে কতজন', 'How many in class', 'Hoeveel in de klas'], how: ['শিক্ষক কীভাবে পড়াবেন', 'How to teach this', 'Zo geef je deze les'],
@@ -127,12 +129,16 @@ const lnA = (x, base) => `<div class="ar ln" lang="ar">${wds(ar1(x), base)}</div
 const bnA = x => `<div class="bn">${mean(x.t)}</div><button class="mn">${T('mean')}</button>`;
 const line = (x, base) => `<div class="tx">${lnA(x, base)}${bnA(x)}</div>`;
 const bub = (x, me, who, sp) => `<div class="bs ${me ? 'me' : ''}">${sp ? `<button class="rd sm" data-say aria-label="${T('lsn')}">${I.spk}</button>` : ''}<div>${who ? `<div class="nm">${who}</div>` : ''}${lnA(x)}${bnA(x)}</div></div>`;
-const vt = x => x.v && adult() ? `<div class="vb">${T('vf').map((n, k) => `<div><div class="ar">${x.v[k]}</div><small>${n}</small></div>`).join('')}</div>` : '';
+const vt = x => x.v && adult() ? `<div class="vb fx">${T('vf').map((n, k) => `<div><div class="ar">${x.v[k]}</div><small>${n}</small></div>`).join('')}</div>` : '';
+const pv = x => x.pl && adult() ? `<div class="vb fx">${[0, 1].map(k => `<div><div class="ar">${x.pl[k]}</div><small>${T(k ? 'pl' : 'sg')}</small></div>`).join('')}</div>` : '';
+const plT = x => x.pl[2].map((t, i) => t ? `${t} (${X.pl[i].toLowerCase()})` : t);
+/* যা এখনো দেখানো হয়নি, তা কখনো জিজ্ঞেস করা হয় না। ১ = লাইন পড়া হয়েছে, ২ = বহুবচন বা ফেয়েলের রূপও দেখা হয়েছে */
+const mark = (x, v = 1, n = x.n) => { if (!n) return; const r = S.rd[n] = S.rd[n] || {}; if ((r[x.id] || 0) < v) { r[x.id] = v; save(); } };
+const readIn = M => { const r = S.rd[M.n] || {}, s = new Set(M.I.filter(x => r[x.id])); steps(M.n).forEach(z => { if (z.r && S.done[M.n + ':' + z.id]) its(M, z).forEach(x => s.add(x)); }); return s; };
+const formIn = M => { const r = S.rd[M.n] || {}; return new Set(M.I.filter(x => r[x.id] === 2)); };
 /* বড়দের বাড়তি কথা: আলাদা পাতায় খোলে, মূল পর্দা লম্বা হয় না */
 function extra(x) {
   if (!adult()) return ''; const L = LD[x.n]; let h = '';
-  if (x.pl) h += `<div class="vb v2"><div><div class="ar">${x.pl[0]}</div><small>${T('sg')}</small></div><div><div class="ar">${x.pl[1]}</div><small>${T('pl')}</small></div></div>`;
-  if (x.v) h += vt(x);
   if (x.sg1) h += `<div><span class="lb">${T('one1')}</span><div class="ar md">${x.sg1}</div></div>`;
   if (x.pf) h += `<div><span class="lb">${T('girlsx')}</span>${x.pf.map(a => `<div class="ar md">${a}</div>`).join('')}</div>`;
   if (x.f) h += `<div><span class="lb">${T('fem')}</span>${x.f.map(a => `<div class="ar md">${a}</div>`).join('')}</div>`;
@@ -140,7 +146,7 @@ function extra(x) {
   if (x.st === 'qa') h += `<p>${T('own')}</p>`;
   return h;
 }
-const moreB = x => { const h = extra(x); return h ? `<button class="lnk more${x.v && !x.pl ? ' v' : ''}">${T(x.v && !x.pl ? 'verb' : 'more')}</button>` : ''; };
+const moreB = x => extra(x) ? `<button class="lnk more">${T('more')}</button>` : '';
 function wire(r, x) {
   $$('[data-say]', r).forEach(b => b.onclick = e => { e.stopPropagation(); const c = b.closest('.bs') || $('.sg'), l = $('.ln', c); say(b.dataset.t || (l ? l.textContent : ''), b.dataset.t ? null : c, b, b.dataset.say === 's'); });
   $$('.w', r).forEach(w => w.onclick = e => { e.stopPropagation(); word(w.textContent); });
@@ -163,7 +169,7 @@ function setg() {
   ${lb('sec', seg('sec', [3, 5, 9, 0].map((v, i) => [v, T('secv')[i]])))}${lb('snd', seg('snd', [[true, T('on')], [false, T('off')]]))}${lb('spd', seg('rate', [.6, .8, 1].map((v, i) => [v, T('spv')[i]])))}${lb('bnl', seg('bn', [[true, T('see')], [false, T('hide')]]))}${lb('arm', seg('ar', [['fusha', T('fus')], ['sa', T('sau')]]))}
   ${inP ? '' : lb('me', seg('me', [['b', T('boy')], ['g', T('girl')]])) + lb('lvl', seg('lvl', [['kid', T('kid')], ['adult', T('adult')]])) + lb('lang', seg('lang', [['bn', 'বাংলা'], ['en', 'English'], ['nl', 'Nederlands']])) + `<button class="lnk" id="rst">${T('reset')}</button>`}<button class="go" data-x>${T('ok')}</button>`, () => { if (!inP) route(); else if (re) step(1); });
   $('#sz').oninput = e => { S.as = +e.target.value; re = 1; look(); save(); }; wireSeg($('.sh'), () => { re = 1; });
-  const z = $('#rst'); if (z) z.onclick = () => { if (!z.dataset.y) { z.dataset.y = 1; z.textContent = T('sure'); return; } S.done = {}; S.box = {}; S.days = []; S.last = 0; save(); SH.innerHTML = ''; go(''); };
+  const z = $('#rst'); if (z) z.onclick = () => { if (!z.dataset.y) { z.dataset.y = 1; z.textContent = T('sure'); return; } S.done = {}; S.box = {}; S.days = []; S.last = 0; S.rd = {}; save(); SH.innerHTML = ''; go(''); };
 }
 
 /* ঝালাই: যেটা পেরেছেন সেটা ১, ৩, ৭, ১৬, ৩০ দিন পরে ফেরে; যেটা পারেননি সেটা আজই */
@@ -243,15 +249,22 @@ ${can.length ? `<section><h2>${T('can', { n: D(can.length) })}</h2><div class="c
 const nw = x => ({ x, k: 'meet' }), rc = x => ({ x, k: 'rec' });
 /* নতুনের ফাঁকে ফাঁকে আগেরটা ফেরে */
 function plan(I) { const q = []; I.forEach((x, i) => { q.push(nw(x)); if (i > 0) q.push(rc(I[i - 1])); if (i > 2) q.push(rc(I[i - 3])); }); const n = I.length; q.push(rc(I[n - 1])); for (let i = Math.max(0, n - 3); i < n - 1; i++) q.push(rc(I[i])); return q; }
-function open(n, z) {
-  const M = model(n); P = { n, z, M, t: st1(n, z), I: z.r ? its(M, z) : [], q: [], at: 0, no: new Set(), ok: 0, tot: 0, tm: [0, 0] }; const I = P.I, c = isC();
+/* না পড়ে বড় খেলা খুললে আগে পড়ার ধাপে যেতে বলে */
+function gate(n, z) {
+  const f = steps(n).find(y => y.r && !S.done[n + ':' + y.id]) || steps(n)[0]; P = null; lesson(n);
+  sheet(`<p class="big c">${T('bigq')}</p><button class="go" id="g1">${T('start')}: ${st1(n, f)}</button><button class="alt" id="g2">${T('bigk')}</button>`);
+  $('#g1').onclick = () => { SH.innerHTML = ''; go(`${n}-${f.id}`); }; $('#g2').onclick = () => { SH.innerHTML = ''; open(n, z, 1); };
+}
+function open(n, z, all) {
+  const M = model(n), R0 = readIn(M); M.R = M.F = null; if (z.s === 'big' && !all) { if (R0.size < 10) return gate(n, z); M.R = R0; M.F = formIn(M); }
+  P = { n, z, M, t: st1(n, z), I: z.r ? its(M, z) : [], q: [], at: 0, no: new Set(), ok: 0, tot: 0, tm: [0, 0] }; const I = P.I, c = isC(); if (z.r) { I.forEach(x => R0.add(x)); M.R = R0; M.F = formIn(M); I.forEach(x => M.F.add(x)); }
   if (S.last !== n) { S.last = n; save(); }
   if (z.s === 'big') P.q = games(M, null);
   else if (z.s === 'duo') P.q = duoQ(M);
   else if (z.s === 'story') P.q = [...I.map(x => ({ x, k: 'read' })), ...(c ? games(M, I) : [])];
   else if (z.s === 'dlg') P.q = [...I.map(x => ({ x, k: 'hear' })), ...(c ? [{ k: 'pair' }, { k: 'num' }] : [{ k: 'role' }]), ...games(M, I)];
-  else if (c) P.q = [...(z.s === 'sw' ? [] : I.map(nw)), ...I.map(rc), { k: 'pair' }, { k: 'num' }, ...games(M, I)];
-  else P.q = [...(z.s === 'sw' ? I.map(rc) : plan(I)), ...games(M, I)];
+  else if (c) P.q = [...I.filter(x => z.s !== 'sw' || x.nv).map(nw), ...I.map(rc), { k: 'pair' }, { k: 'num' }, ...games(M, I)];
+  else P.q = [...(z.s === 'sw' ? I.flatMap(x => x.nv ? [nw(x), rc(x)] : [rc(x)]) : plan(I)), ...games(M, I)];
   shell(); step();
 }
 function review() {
@@ -297,11 +310,13 @@ let nv = 0; const warn = () => { if (nv || !sndOn()) return; nv = 1; setTimeout(
 
 /* প্রথম দেখা */
 function meet({ x }) {
-  const two = TWO(x), m = x.st === 'cmd'; let part = 0;
+  const two = TWO(x), m = x.st === 'cmd', fm = adult() && (x.pl || x.v); let part = 0;
+  /* বহুবচন আর ফেয়েলের রূপ নিজের পাতায়, একই ছবির পাশে বড় করে পড়া হয়; না পড়িয়ে জিজ্ঞেস করা হয় না */
+  const forms = () => { hush(); mark(x, 2); scr(T(x.pl ? 'fpl' : 'verb'), pic(x.p[0], x), x.pl ? pv(x) + `<div class="tx">${lnA({ ar: x.pl[1] })}${bnA({ t: plT(x) })}</div>` : vt(x) + `<div class="tx">${bnA({ t: x.v[4] })}</div>`, x); fit(); act(1, [T('read'), 'go', next]); if (x.v) $$('.ab [data-say]').forEach(b => b.dataset.t = x.v.filter(z => z !== '—').join('، ')); sp(); };
   const show = () => {
     const l = two && !part ? x.a : full(x), p = x.p[two ? part : 0];
-    scr(isC() ? T('tC') : two ? T(part ? (m ? 'tNo' : 'tA') : m ? 'tDo' : x.st === 'req' ? 'tR' : 'tQ') : T('tNew'), pic(p, x), `${line(l)}${part || !two ? vt(x) + moreB(x) : ''}`, x); fit();
-    act(1, ...(P.at === 0 && !part && !isC() && P.I.length > 2 ? [[T('know'), 'alt', () => { const g = P.q.findIndex(z => z.k === 'game'), I = P.I.map(rc); P.q = [...I, ...(g < 0 ? [] : P.q.slice(g))]; P.at = 0; step(); }]] : []), [T('read'), 'go', () => { if (two && !part) { part = 1; hush(); show(); } else next(); }]);
+    scr(isC() ? T('tC') : two ? T(part ? (m ? 'tNo' : 'tA') : m ? 'tDo' : x.st === 'req' ? 'tR' : 'tQ') : T('tNew'), pic(p, x), `${line(l, x.st === 'sw' ? x.base.ar : 0)}${part || !two ? moreB(x) : ''}`, x); fit(); if (part || !two) mark(x);
+    act(1, ...(P.at === 0 && !part && !isC() && P.I.length > 2 ? [[T('know'), 'alt', () => { const g = P.q.findIndex(z => z.k === 'game'), I = P.I.map(rc); P.M.F = formIn(P.M); P.q = [...I, ...(g < 0 ? [] : games(P.M, P.I))]; P.at = 0; step(); }]] : []), [T('read'), 'go', () => { if (two && !part) { part = 1; hush(); show(); } else if (fm) forms(); else next(); }]);
     sp(); warn();
   }; show();
 }
@@ -319,7 +334,7 @@ function rec(c) {
   const ask = x.st === 'cmd' ? T('sNo') : sw ? T('sSw') : q ? T('sAns') : T('sAsk');
   scr(cl ? T('sCls') : P.n ? ask : `${T('less')} ${D(x.n)}: ${ttl(x.n)}`, pic(p, x), `${two ? bub(x.a, 0, 0, sndOn()) : sw ? bub(x.base, 0, 0, sndOn()) : ''}${slot(ask, two || sw ? bubA(ans, sw ? x.base.ar : 0) : line(ans))}`, x); fit();
   const rev = () => {
-    openS(); act(1, ...(cl ? [[T('go'), 'go', next]] : [[T('again'), 'alt', () => { P.no.add(bk(x)); rate(x, false); c.r = (c.r || 0) + 1; if (c.r < 3) P.q.splice(Math.min(P.q.length, P.at + 3), 0, { x, k: 'rec', r: c.r }); next(); }], [T('got'), 'go g', () => { if (!P.no.has(bk(x)) && !P.q.slice(P.at + 1).some(z => z.k === 'rec' && z.x === x)) rate(x, true); next(); }]]));
+    openS(); mark(x); act(1, ...(cl ? [[T('go'), 'go', next]] : [[T('again'), 'alt', () => { P.no.add(bk(x)); rate(x, false); c.r = (c.r || 0) + 1; if (c.r < 3) P.q.splice(Math.min(P.q.length, P.at + 3), 0, { x, k: 'rec', r: c.r }); next(); }], [T('got'), 'go g', () => { if (!P.no.has(bk(x)) && !P.q.slice(P.at + 1).some(z => z.k === 'rec' && z.x === x)) rate(x, true); next(); }]]));
     const l = $('#an .ln'), b = $('.ab [data-say]'); if (b) b.onclick = () => { b.dataset.k = b.dataset.k ? '' : 1; say(l.textContent, $('#an'), b, !b.dataset.k && b.dataset.j); b.dataset.j = 1; }; if (b) b.click();
   };
   act(0, [T('show'), 'go', rev]); const go1 = () => ring(rev), b = $('.bs [data-say]');
@@ -328,8 +343,10 @@ function rec(c) {
 const bubA = (x, base) => `<div class="bs me"><div>${lnA(x, base)}${bnA(x)}</div></div>`;
 
 /* ---------- ছোট খেলা: প্রতিটিতে ঠিক একটি উত্তর ---------- */
+/* rdy: লাইনটা পড়া হয়েছে; fdy: বহুবচন বা ফেয়েলের রূপটা দেখা হয়েছে */
+const rdy = (M, x) => !M.R || M.R.has(x), fdy = (M, x) => !M.F || M.F.has(x);
 function others(M, l, n, near) {
-  const Z = M.LN.filter(z => z.x.st === l.x.st && z.k === l.k && !clash(M, z.p, l.p) && z.l.ar !== l.l.ar && mean(z.l.t) !== mean(l.l.t) && !(z.k === 'a' && TWO(z.x) && z.l.ar === l.l.ar)), a = [...shuf(Z.filter(z => near && near.includes(z.x))), ...shuf(Z.filter(z => !near || !near.includes(z.x)))], o = [];
+  const Z = M.LN.filter(z => rdy(M, z.x) && z.x.st === l.x.st && z.k === l.k && !clash(M, z.p, l.p) && z.l.ar !== l.l.ar && mean(z.l.t) !== mean(l.l.t) && !(z.k === 'a' && TWO(z.x) && z.l.ar === l.l.ar)), a = [...shuf(Z.filter(z => near && near.includes(z.x))), ...shuf(Z.filter(z => !near || !near.includes(z.x)))], o = [];
   for (const y of a) if (o.length < n && !o.some(z => clash(M, z.p, y.p) || z.l.ar === y.l.ar)) o.push(y);
   for (const y of a) if (o.length < n && !o.some(z => z.p === y.p || z.l.ar === y.l.ar)) o.push(y); return o;
 }
@@ -339,21 +356,23 @@ function mk(M, t, x, near) {
   if (t === 'hear' && l.l.ar.length > 80) return null;
   if (t === 'tf') { const v = Math.random() < .5; q.sh = v ? l : others(M, l, 1, near)[0]; if (!q.sh) return null; q.r = v ? 0 : 1; }
   if (t === 'gen') { if (!x.g) return null; q.o = ['هَذَا', 'هَذِهِ']; q.r = x.g === 'm' ? 0 : 1; }
-  if (t === 'swap') { const z = shuf(M.I.filter(y => y.st === 'sw' && y !== x && y.a.ar !== x.a.ar && y.a.ar !== x.base.ar)), a = z.find(y => y.base.p === x.base.p) || z[0]; q.o = shuf([x.a, x.base, a.a]); q.r = q.o.indexOf(x.a); }
+  if (t === 'swap') { const z = shuf(M.I.filter(y => y.st === 'sw' && rdy(M, y) && y !== x && y.a.ar !== x.a.ar && y.a.ar !== x.base.ar)), a = z.find(y => y.base.p === x.base.p) || z[0]; if (!a) return null; q.o = shuf([x.a, x.base, a.a]); q.r = q.o.indexOf(x.a); }
   if (t === 'order') { q.l = ls.find(z => M.ORD.has(z.p)); if (!q.l) return null; q.w = q.l.l.ar.split(' '); let b = shuf(q.w.slice(1).map((v, i) => ({ v, i }))); if (b.every((z, i) => z.i === i)) b.reverse(); q.bag = b; }
-  if (t === 'fill') { if (!x.b) return null; const v = x.a.ar, u = new Set([v]), rs = ls[0].l.ar.split(' ').slice(1).join(' '), al = new Set(M.LN.map(z => z.l.ar)); q.o = shuf([v, ...shuf(M.I.filter(z => z.st === 'do' && z.b && !z.m === !x.m && !al.has(z.a.ar + ' ' + rs))).filter(z => !u.has(z.a.ar) && u.add(z.a.ar)).slice(0, 2).map(z => z.a.ar)]); if (q.o.length < 3) return null; q.r = q.o.indexOf(v); }
-  if (t === 'answer') { const w = [...x.na.map(M.by).filter(z => z.a.ar !== x.a.ar).map(z => z.b), ...(x.nx || [])].filter((z, i, a) => z.ar !== x.b.ar && a.findIndex(y => y.ar === z.ar) === i); if (w.length < 2) return null; q.o = shuf([x.b, ...shuf(w).slice(0, 2)]); q.r = q.o.indexOf(x.b); }
-  if (t === 'reply') { if (!x.nx) return null; const z = M.by(x.nx).a, w = shuf(x.na.map(i => M.by(i).a)).filter((y, i, a) => y.ar !== z.ar && a.findIndex(v => v.ar === y.ar) === i); if (w.length < 2) return null; q.o = shuf([z, ...w.slice(0, 2)]); q.r = q.o.indexOf(z); }
-  if (t === 'plural') { if (!x.pl) return null; const w = [...new Set(M.L.px || M.I.filter(z => z.pl && z !== x).map(z => z.pl[1]))].filter(z => z !== x.pl[1]); if (w.length < 2) return null; q.o = shuf([x.pl[1], ...shuf(w).slice(0, 2)]); q.r = q.o.indexOf(x.pl[1]); }
-  if (t === 'amr' || t === 'masdar') { const i = t === 'amr' ? 2 : 3; if (!x.v || x.v[i] === '—') return null; const v = x.v[i], u = new Set([v]); q.o = shuf([v, ...shuf(M.I.filter(z => z.v && z.v[i] !== '—')).filter(z => !u.has(z.v[i]) && u.add(z.v[i])).slice(0, 2).map(z => z.v[i])]); if (q.o.length < 3) return null; q.r = q.o.indexOf(v); }
-  if (t === 'match') { const Z = [], sh = y => y.a.ar.replace(/[\u064B-\u0670]/g, '').length <= 30; if (!sh(x)) return null; for (const y of [x, ...shuf(near || []), ...shuf(M.I.filter(z => z.st === 'know'))]) if (Z.length < 4 && y.st === 'know' && sh(y) && !Z.some(z => clash(M, z.p[0], y.p[0]) || z.a.ar === y.a.ar)) Z.push(y); if (Z.length < 3) return null; q.L = shuf(Z); q.R = shuf(Z); }
+  if (t === 'fill') { if (!x.b) return null; const v = x.a.ar, u = new Set([v]), rs = ls[0].l.ar.split(' ').slice(1).join(' '), al = new Set(M.LN.map(z => z.l.ar)); q.o = shuf([v, ...shuf(M.I.filter(z => z.st === 'do' && z.b && rdy(M, z) && !z.m === !x.m && !al.has(z.a.ar + ' ' + rs))).filter(z => !u.has(z.a.ar) && u.add(z.a.ar)).slice(0, 2).map(z => z.a.ar)]); if (q.o.length < 3) return null; q.r = q.o.indexOf(v); }
+  if (t === 'answer') { const w = [...shuf(x.na.map(M.by).filter(z => rdy(M, z) && z.a.ar !== x.a.ar).map(z => z.b)), ...shuf(x.nx || [])].filter((z, i, a) => z.ar !== x.b.ar && a.findIndex(y => y.ar === z.ar) === i); if (w.length < 2) return null; q.o = shuf([x.b, ...w.slice(0, 2)]); q.r = q.o.indexOf(x.b); }
+  if (t === 'reply') { if (!x.nx || !rdy(M, M.by(x.nx))) return null; const z = M.by(x.nx).a, w = shuf(x.na.map(M.by).filter(y => rdy(M, y)).map(y => y.a)).filter((y, i, a) => y.ar !== z.ar && a.findIndex(v => v.ar === y.ar) === i); if (w.length < 2) return null; q.o = shuf([z, ...w.slice(0, 2)]); q.r = q.o.indexOf(z); }
+  if (t === 'plural') { if (!x.pl || !fdy(M, x)) return null; const w = [...new Set(M.I.filter(z => z.pl && z !== x && fdy(M, z)).map(z => z.pl[1]))].filter(z => z !== x.pl[1]); if (w.length < 2) return null; q.o = shuf([x.pl[1], ...shuf(w).slice(0, 2)]); q.r = q.o.indexOf(x.pl[1]); }
+  if (t === 'amr' || t === 'masdar') { const i = t === 'amr' ? 2 : 3; if (!x.v || x.v[i] === '—' || !fdy(M, x)) return null; const v = x.v[i], u = new Set([v]); q.o = shuf([v, ...shuf(M.I.filter(z => z.v && z.v[i] !== '—' && fdy(M, z))).filter(z => !u.has(z.v[i]) && u.add(z.v[i])).slice(0, 2).map(z => z.v[i])]); if (q.o.length < 3) return null; q.r = q.o.indexOf(v); }
+  if (t === 'match') { const Z = [], sh = y => y.a.ar.replace(/[\u064B-\u0670]/g, '').length <= 30; if (!sh(x)) return null; for (const y of [x, ...shuf(near || []), ...shuf(M.I.filter(z => z.st === 'know' && rdy(M, z)))]) if (Z.length < 4 && y.st === 'know' && sh(y) && !Z.some(z => clash(M, z.p[0], y.p[0]) || z.a.ar === y.a.ar)) Z.push(y); if (Z.length < 3) return null; q.L = shuf(Z); q.R = shuf(Z); }
   return q;
 }
 const PLAN = { know: ['hear', 'pick', 'gen', 'match', 'hear'], do: ['pick', 'hear', 'fill', 'order', 'tf'], qa: ['answer', 'pick', 'answer', 'order'], cmd: ['pick', 'hear', 'pick', 'order'], req: ['answer', 'pick', 'answer'], dlg: ['reply', 'pick', 'reply', 'hear'], sw: ['swap', 'swap', 'swap'], story: ['pick', 'hear', 'tf'] }, PLUS = { know: 'plural', do: 'amr' };
 function games(M, I) {
   const out = [], add = (t, src) => { for (const x of shuf(src)) { if (out.some(q => q.t === t && q.x === x)) continue; const q = mk(M, t, x, I); if (q) return out.push(q); } }, fresh = s => { const u = s.filter(x => !out.some(q => q.x === x)); return u.length ? u : s; };
   if (I) { const s = I[0].st; for (const t of PLAN[s]) { add(t, t === 'reply' ? I.filter(x => x.nx) : fresh(I)); if (t === 'order' && !out.some(q => q.t === t)) add(t, I); } if (adult() && PLUS[s]) add(PLUS[s], I); if (out.length < 3 && s !== 'sw') for (const t of ['pick', 'hear', 'tf']) if (out.length < 3) add(t, fresh(I)); }
-  else for (const [s, t] of [['know', 'hear'], ['know', 'pick'], ['know', 'gen'], ['do', 'pick'], ['do', 'fill'], ['know', 'match'], ['do', 'order'], ['qa', 'answer'], ['cmd', 'pick'], ['do', 'tf'], ['req', 'answer'], ['dlg', 'reply'], ['sw', 'swap'], ...(adult() ? [['know', 'plural'], ['do', 'amr'], ['do', 'masdar'], ['story', 'pick']] : [])]) { const src = M.I.filter(x => x.st === s); add(t, t === 'reply' ? src.filter(x => x.nx) : fresh(src)); }
+  else for (const [s, t] of [['know', 'hear'], ['know', 'pick'], ['know', 'gen'], ['do', 'pick'], ['do', 'fill'], ['know', 'match'], ['do', 'order'], ['qa', 'answer'], ['cmd', 'pick'], ['do', 'tf'], ['req', 'answer'], ['dlg', 'reply'], ['sw', 'swap'], ...(adult() ? [['know', 'plural'], ['do', 'amr'], ['do', 'masdar'], ['story', 'pick']] : [])]) { const src = M.I.filter(x => x.st === s && rdy(M, x)); add(t, t === 'reply' ? src.filter(x => x.nx) : fresh(src)); }
+  /* পাঠের কিছু অংশ পড়া থাকলে সেই অংশ থেকেই বাকি প্রশ্ন */
+  if (!I) for (let k = 0; k < 9 && out.length < 9; k++) add(['pick', 'hear', 'order', 'tf'][k % 4], fresh(M.I.filter(x => rdy(M, x) && (adult() || x.st !== 'story'))));
   return out;
 }
 const cno = i => isC() ? `<span class="no">${D(i + 1)}</span>` : '';
@@ -374,14 +393,14 @@ function game(c, tr = 0) {
   if (t === 'answer') { pc = pic(x.p[0], x); ans = x.b; sq = ans.ar; h = qln(x.a.ar) + optT(c.o); }
   if (t === 'reply') { pc = pic(x.p[0], x); ans = c.o[c.r]; sq = ans.ar; h = qln(x.a.ar) + optT(c.o); }
   if (t === 'swap') { pc = pic(x.p[0], x); ans = x.a; sq = ans.ar; h = optT(c.o); }
-  if (t === 'plural') { pc = pic(x.p[0], x); ans = { ar: x.pl[1], t: x.pl[2] }; sq = ans.ar; h = qln(x.pl[0]) + optT(c.o); }
+  if (t === 'plural') { pc = pic(x.p[0], x); ans = { ar: x.pl[1], t: plT(x) }; sq = ans.ar; h = qln(x.pl[0]) + optT(c.o); }
   if (t === 'amr' || t === 'masdar') { pc = pic(x.p[0], x); ans = { ar: c.o[c.r], t: x.v[4] }; sq = ans.ar; h = qln(x.v[1]) + optT(c.o); }
   if (t === 'match') return matchG(c);
   if (t === 'order') return orderG(c);
   if (t === 'dto' || t === 'dsay') return duoG(c);
   gbar(T(isC() ? 'fing' : 'tap')); scr(T(t === 'rp' ? 'rp' : t), pc, h, x); if (t === 'rp') $('.pq').classList.add('op1');
   /* লম্বা লাইনে সব এক পর্দায় না ধরলে একই রকমের অন্য প্রশ্ন আসে */
-  if (fit() > 1 && tr < 14 && !c.keep) { const s = shuf(M.I.filter(z => z.st === x.st && z !== x)), nr = c.near && tr < 9 ? s.filter(z => c.near.includes(z)) : s; let q = null; for (const z of nr.length ? nr : s) if ((q = mk(M, c.t, z, c.near))) break; if (q) { const o = c.best && c.best.lv <= +$('.sg').dataset.l ? c.best : { lv: +$('.sg').dataset.l, q: Object.assign({}, c, { best: null }) }; Object.assign(c, q, { best: tr === 13 ? null : o }); if (tr === 13) Object.assign(c, o.q, { keep: 1 }); return game(c, tr + 1); } }
+  if (fit() > 1 && tr < 14 && !c.keep) { const s = shuf(M.I.filter(z => z.st === x.st && z !== x && rdy(M, z))), nr = c.near && tr < 9 ? s.filter(z => c.near.includes(z)) : s; let q = null; for (const z of nr.length ? nr : s) if ((q = mk(M, c.t, z, c.near))) break; if (q) { const o = c.best && c.best.lv <= +$('.sg').dataset.l ? c.best : { lv: +$('.sg').dataset.l, q: Object.assign({}, c, { best: null }) }; Object.assign(c, q, { best: tr === 13 ? null : o }); if (tr === 13) Object.assign(c, o.q, { keep: 1 }); return game(c, tr + 1); } }
   /* তবুও ছবি ছোট হয়ে গেলে একটা ভুল বিকল্প কমে, লেখা আর ছবি ছোট হয় না */
   if (+$('.sg').dataset.l > 2 && $('.op.t') && t !== 'tf' && c.o.length > 2) { const w = c.o.map((z, i) => i).filter(i => i !== c.r), d = w[Math.floor(Math.random() * w.length)]; c.o = c.o.filter((z, i) => i !== d); if (d < c.r) c.r--; c.keep = 1; return game(c, tr); }
   const b = $('.hearb'); if (b) { b.click(); $('#pk').onclick = () => { hush(); c.txt = 1; c.keep = 1; game(c); }; }
@@ -406,7 +425,7 @@ function matchG(c) {
 
 /* ---------- সংলাপ ---------- */
 const dlgT = () => girl() && P.I.some(x => x.m) ? T('ah') : T('first');
-function hear({ x }) { scr(isC() ? T('tC') : P.at ? P.t : T('first'), pic(x.p[0], x), bub(x.a, 0, nm(P.M, x.who)), x); fit(); act(1, [T('go'), 'go', next]); sp(); warn(); }
+function hear({ x }) { mark(x); scr(isC() ? T('tC') : P.at ? P.t : T('first'), pic(x.p[0], x), bub(x.a, 0, nm(P.M, x.who)), x); fit(); act(1, [T('go'), 'go', next]); sp(); warn(); }
 function role() {
   const M = P.M, W = [...new Set(P.I.map(x => x.who))].map(w => ({ w, l: P.I.filter(x => x.who === w) })).filter(z => z.l.length > 1 || P.I.length < 6).sort((a, b) => b.l.length - a.l.length).slice(0, 4), mine = girl() ? /فَاطِمَة|مَرْيَم/ : /أَحْمَد/; W.sort((a, b) => mine.test(b.w) - mine.test(a.w));
   scr(T('role'), '', `<p class="big c rp">${T("rolep")}</p><div class="rl${W.length > 4 ? " r5" : W.length > 3 ? " r4" : ""}">${W.map((z, i) => `<button data-i="${i}"><span class="p">${pic(z.l[0].p[0], z.l[0])}</span><span class="t"><b>${nm(M, z.w)}</b><span class="sub">${T('rolen', { n: D(z.l.length) })}</span></span></button>`).join('')}</div>`); fit();
@@ -417,7 +436,7 @@ function turn(c) {
   scr(T('sTurn'), pic(x.p[0], x), slot(mean(x.a.t), bub(x.a, 1, T('you'))), x); fit(); const rev = () => { openS(); act(1, [T('saya'), 'alt', () => turn(c)], [T('go'), 'go g', next]); sp(); };
   act(0, [T('show'), 'go', rev]); ring(rev);
 }
-function read({ x }) { const i = P.at, n = P.I.length; scr(x.m ? T('ah') : `${P.t}: ${D(i + 1)}/${D(n)}`, pic(x.p[0], x), line(x.a), x); fit(); act(1, ...(i ? [[T('back'), 'alt', () => { P.at--; step(); }]] : []), [i === n - 1 ? T('over') : T('page'), 'go', next]); sp(); warn(); }
+function read({ x }) { mark(x); const i = P.at, n = P.I.length; scr(x.m ? T('ah') : `${P.t}: ${D(i + 1)}/${D(n)}`, pic(x.p[0], x), line(x.a), x); fit(); act(1, ...(i ? [[T('back'), 'alt', () => { P.at--; step(); }]] : []), [i === n - 1 ? T('over') : T('page'), 'go', next]); sp(); warn(); }
 
 /* ---------- ক্লাসে ---------- */
 const tiles = () => P.I.flatMap(x => x.st === 'cmd' ? [{ p: x.p[0], l: [x.a], x }, { p: x.p[1], l: [x.b], x }] : [{ p: x.p[0], l: TWO(x) ? [x.a, x.b] : [full(x)], x }]);
@@ -457,7 +476,7 @@ const whoB = c => c.both ? `<div class="wt both"><i>${PIC.face(0)}</i><i>${PIC.f
 const dPic = c => c.both ? `<div class="hf">${PIC.draw(c.p, { m: {}, me: 'b' })}${PIC.draw(c.p, { m: {}, me: 'g' })}</div>` : PIC.draw(c.p, c.d);
 function dIn() { scr(T('duo'), PIC.two(), `<div class="end"><h1>${T('dInh')}</h1><p class="big">${T('dIn')}</p></div>${prog()}`); fit(); act(0, [T('start'), 'go', next]); }
 const nxW = () => { const z = P.q[P.at + 1]; return z && z.k === 'dTurn' ? (z.both ? T('dBoth') : T('dNext', { w: W2(z.g) })) : T('go'); };
-function dTurn(c) { if (!c.both) tint(c.g); scr(c.both ? T('dSame') : c.cm ? T('cmd') : P.t, dPic(c), whoB(c) + line(c.l), c.x); if (c.both) $('.fr').classList.add('w2f'); fit(); act(1, [nxW(), 'go', next]); sp(); warn(); }
+function dTurn(c) { mark(c.x, 1, P.n); if (!c.both) tint(c.g); scr(c.both ? T('dSame') : c.cm ? T('cmd') : P.t, dPic(c), whoB(c) + line(c.l), c.x); if (c.both) $('.fr').classList.add('w2f'); fit(); act(1, [nxW(), 'go', next]); sp(); warn(); }
 function dWait({ g }) { tint(g); scr(T('duo'), PIC.who(!!g), `<div class="end"><h1>${T('dAl', { w: W2(g) })}</h1><p class="big">${T('dAlp')}</p></div>`); fit(); act(0, [T('start'), 'go', next]); }
 function dMe(c) { tint(c.g); scr(c.pre ? T('sAns') : T('sAsk'), dPic(c), whoB(c) + (c.pre ? bub(c.pre, 0, 0, sndOn()) : '') + slot(mean(c.l.t), c.pre ? bubA(c.l) : line(c.l)), c.x); fit(); const rev = () => { openS(); act(1, [T('go'), 'go g', next]); const l = $('#an .ln'), b = $('.ab [data-say]'); if (b) { $$('.ab [data-say]').forEach(z => z.onclick = () => say(l.textContent, $('#an'), z, z.dataset.say === 's')); b.click(); } }; act(0, [T('show'), 'go', rev]); ring(rev); }
 function duoG(c) {
