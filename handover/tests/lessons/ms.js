@@ -1,0 +1,9 @@
+/* ছেলের রূপে বদলানো সব ছবি এক পাতায়: node ms.js out.png cols w */
+const fs=require('fs');const {createRequire}=require('module');const rq=createRequire('/home/user/tools/x.js');const {Resvg}=rq('@resvg/resvg-js');const sharp=rq('sharp');
+globalThis.window=undefined;new Function(fs.readFileSync('/home/user/w/out/core.js','utf8')).call(globalThis);const PIC=globalThis.PIC;const M=require('/home/user/w/mal.js').L;const L={};const its=[];
+for(const n of Object.keys(M)){const nn=String(n).padStart(2,'0');new Function('PIC','LESSON',fs.readFileSync(`/home/user/w/out/l/${nn}.js`,'utf8'))(PIC,(k,d)=>L[k]=d);PIC.me='b';for(const p of Object.keys(M[n].pc)){const it=L[n].items.find(o=>o.p.includes(p)),k=it.p[1]===p||(!it.p[1]&&it.b)?'b':'a';const r=(L[n].mal||{})[it.id];its.push([n+' '+p,(r&&r[k]||it[k]).ar,PIC.draw(n+'/'+p)])}}
+const [,,out,cols,W]=process.argv;const w=+W,h=w*.75|0,K=+cols,t=30;
+(async()=>{const comp=[];its.forEach(([p,ar,s],i)=>{const x=(i%K)*w+2,y=Math.floor(i/K)*(h+t);comp.push({input:new Resvg(s,{fitTo:{mode:'width',value:w-4},font:{fontFiles:['/home/user/fonts/Amiri-Bold.ttf'],loadSystemFonts:false,defaultFontFamily:'Amiri'}}).render().asPng(),left:x,top:y});
+comp.push({input:Buffer.from(`<svg width="${w}" height="${t}"><text x="4" y="13" font-size="12" font-family="sans-serif" fill="#c00">${p}</text></svg>`),left:x,top:y+h});
+comp.push({input:new Resvg(`<svg xmlns="http://www.w3.org/2000/svg" width="${w-44}" height="${t}"><text x="${w-46}" y="${t-12}" font-size="12" font-family="Amiri" text-anchor="end">${ar.replace(/[&<>=+…/]/g,' ')}</text></svg>`,{font:{fontFiles:['/home/user/fonts/Amiri-Bold.ttf'],loadSystemFonts:false,defaultFontFamily:'Amiri'}}).render().asPng(),left:x+42,top:y+h})});
+await sharp({create:{width:K*w,height:Math.ceil(its.length/K)*(h+t),channels:3,background:'#fff'}}).composite(comp).png().toFile(out);console.log(its.length)})()

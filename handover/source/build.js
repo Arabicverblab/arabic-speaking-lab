@@ -18,7 +18,7 @@ if(require.main===module){
  const min=s=>s.replace(/^\s*\/\*.*?\*\/\s*$/gm,'').replace(/^[ \t]+/gm,'').replace(/\n{2,}/g,'\n');
  fs.writeFileSync(D+'out/core.js',min(fs.readFileSync(D+'src/core.js','utf8')));
  const gen=require(D+'gen.js');const idx=[];
- all.forEach((l,i)=>{const n=Ls[i],data=gen(n,l.ids);idx.push(data.idx);
+ all.forEach((l,i)=>{const n=Ls[i],data=gen(n,l.ids.filter(x=>!(/B$/.test(x)&&l.ids.includes(x.slice(0,-1)))));idx.push(data.idx);
   const ob=l.obj.sort().map(x=>`${x}:${OB[x]}`).join(',\n');const code=`const O_={\n${ob}};for(const k in O_)K.O[k]=K.O[k]||O_[k];\n`;
   const body=code+min(l.src);const s=`PIC.add(${n},K=>{const {${used(body+' ').filter(x=>x!=='O').join(',')}}=K;const O=K.O;\n${body}});\nPIC.fem(${n},${JSON.stringify(data.femDef)});\nLESSON(${n},${data.json});\n`;
   fs.writeFileSync(D+`out/l/${l.nn}.js`,s);const z=require('zlib').gzipSync(s).length;console.log(l.nn,'pics',l.ids.length,'obj',l.obj.length,(s.length/1024).toFixed(0)+'KB',(z/1024).toFixed(1)+'KB gz')});

@@ -1,0 +1,5 @@
+/* ছেলে বাছলে কোন ছবিতে মেয়ে আছে: node wf.js b|g ; প্রতি পাঠের প্রতি ছবি */
+const {boot,init}=require('./boot.js');(async()=>{await init();const me=process.argv[2]||'b';const b=boot({me,mode:'solo',lvl:'adult',lang:'bn',as:32,ar:'fusha',bn:true,sec:0,rate:.8,snd:{solo:true},n:20,done:{},box:{},days:[]},'',360,706);
+const P=b.w.PIC,C=P.K.CAST;let log=null;for(const k of Object.keys(C)){const d=Object.getOwnPropertyDescriptor(C,k);Object.defineProperty(C,k,{enumerable:true,configurable:true,get(){const v=d.get.call(C);if(log)log.add(k+(v&&v.girl?'♀':'♂'));return v}})}
+for(let n=1;n<=30;n++){await b.UI.load(n);const M=b.UI.model(n);const seen=new Set();for(const x of M.I)for(const k of ['a','b'])if(x[k]){const p=x.p[k==='b'&&x.p[1]?1:0];if(seen.has(p))continue;seen.add(p);log=new Set();try{P.draw(p)}catch(e){}const L=[...log];log=null;const f=L.filter(z=>me==='b'?/♀/.test(z):/♂/.test(z));if(f.length)console.log(n,x.id+(x.p[1]?k:''),L.join(' '),'|',(x.who||''),'|',(x.p[1]?x[k]:(x.b||x.a)).ar)}}
+process.exit()})()

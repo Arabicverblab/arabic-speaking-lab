@@ -677,7 +677,8 @@
   /* মেয়ে শিক্ষার্থীর ছবি: আহমাদ ও বন্ধুদের জায়গায় ফাতিমা ও বান্ধবীরা। কোন ছবি বইয়ের মতোই থাকবে, তা পাঠের FEM থেকে আসে */
   const GC = { fatima: { shirt: '#80CBC4', girl: '#00796B' }, zaynab: { shirt: '#C5E1A5', girl: '#689F38' }, aisha: { shirt: '#FFCC80', girl: '#F57C00', glasses: 1 }, salma: { shirt: '#B39DDB', girl: '#5E35B1' }, zamila: { shirt: '#E6EE9C', girl: '#9E9D24' }, shaykha: { girl: '#455A64', dress: '#78909C', glasses: 1, k: 1.12 }, doctora: { girl: '#0288D1', shirt: '#4FC3F7', coat: 1, glasses: 1, k: 1.1 } };
   const FM0 = { ahmad: 'fatima', yusuf: 'zaynab', umar: 'aisha', cousin: 'salma' };
-  for (const k of Object.keys(CAST)) { const v = CAST[k]; Object.defineProperty(CAST, k, { enumerable: true, configurable: true, get() { const m = FM && FM[k]; return m ? (m === k ? v : GC[m] || CAST[m]) : v; } }); }
+  const C0 = Object.assign({}, CAST);
+  for (const k of Object.keys(CAST)) { const v = CAST[k]; Object.defineProperty(CAST, k, { enumerable: true, configurable: true, get() { const m = FM && FM[k]; return m ? (m === k ? v : GC[m] || C0[m]) : v; } }); }
   const FD = {}, G1 = '#CE93D8', G2 = '#AB47BD';
   G.PIC = { me: 'b', K, L: LS, add: (n, fn) => { LS[n] = fn(K); }, fem: (n, d) => { d.k = new Set(d.keep); d.n = new Set(d.no || []); FD[n] = d; }, has: n => !!LS[n],
     /* duo: দুজন একসাথে; 'g' = উত্তর দিচ্ছে বোন, পাশে ভাই; 'b' = উত্তর দিচ্ছে ভাই, পাশে বোন */
@@ -688,7 +689,9 @@
       const st = p[0] === 'p', mine = d.st === 'F' || YOU.has(id), who = duo === 'a' ? 'g' : duo || m0, g = who === 'g' && duo !== 'a' && !(d.k.has(p) && !duo), nar = st && (g ? d.st === 'F' : true) && !YOU.has(id);
       P.me = g ? 'g' : 'b'; FM = g ? Object.assign({}, FM0, d.n.has(p) ? {} : d.cast && d.cast[p] || (d.cast && typeof Object.values(d.cast)[0] === 'string' ? d.cast : {})) : null;
       if (duo === 'g') { FM = Object.assign({}, FM, { yusuf: 'ahmad0', umar: 'ahmad0', maryam: 'ahmad0' }); } if (duo === 'b') FM = { yusuf: 'fatima', umar: 'fatima', maryam: 'fatima' };
-      let s; try { s = l[p](); } finally { P.me = m0; FM = null; }
+      /* ছেলে শিক্ষার্থী: উত্তরদাতার জায়গায় ছেলে */
+      const bm = !g && !duo && m0 === 'b' && d.mc && d.mc[p]; if (bm) FM = bm;
+      let s; try { s = (bm && l[p + 'B'] || l[p])(); } finally { P.me = m0; FM = null; }
       if (g && (nar || duo)) return s.split(G1).join('#80CBC4').split(G2).join('#00796B'); if ((nar && !g) || duo === 'b' || (who === 'g' && !g)) return s.split(BLUE).join(TEAL); return s;
     } };
   GC.ahmad0 = { shirt: TEAL }; GC.duoB = { shirt: '#42A5F5' }; GC.duoG = { shirt: '#CE93D8', girl: '#AB47BC' };

@@ -45,6 +45,8 @@ const S = {
   q0a: () => duo('blue', { w: 'yusuf', say: ['thawb:.34', 'palette:.34', '?'], R: [98, 116] }, { w: 'ahmad', thobe: WH, sleeve: '#ECEFF1' }),
   q0b: () => duo('blue', { w: 'yusuf' }, { w: 'ahmad', thobe: WH, sleeve: '#ECEFF1', say: ['thawb:.34', '<g>=</g>'.replace('=', W('M-8 -4H8M-8 5H8', '#546E7A', 4)), 'white:.34'], L: [172, 118] }),
   q1a: () => duo('pch', { w: 'mom', say: ['abaya:.36', 's', '?'], R: [98, 110] }, { w: 'maryam', dress: '#263238' }),
+  q1aB: () => duo('pch', { w: 'mom', say: ['thawb:.34', 's', '?'], R: [98, 110] }, { w: 'ahmad', thobe: WH, sleeve: '#ECEFF1' }),
+  q1bB: () => duo('pch', { w: 'mom' }, { w: 'ahmad', thobe: WH, sleeve: '#ECEFF1', f: 'laugh', say: ['y', 'thawb:.34', 's'], L: [150, 104], R: [222, 104] }),
   q1b: () => duo('pch', { w: 'mom' }, { w: 'maryam', dress: '#263238', f: 'laugh', say: ['y', 'abaya:.36', 's'], L: [150, 104], R: [222, 104] }),
   q2a: () => duo('mint', { w: 'yusuf', say: ['palette:.36', 'h', '?'], R: [98, 116] }, { w: 'ahmad' }),
   q2b: () => duo('mint', { w: 'yusuf' }, { w: 'ahmad', f: 'laugh', say: ['blue:.36', 'h'], hold: 'blue', hk: .44 }),

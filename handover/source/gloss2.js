@@ -15,3 +15,6 @@ module.exports.VERB={
 '27d5':[0,0,0,0,['ছবি তোলা; ফটোকপি করা','to photograph; to copy','fotograferen; kopiëren']],
 '25d5':[0,0,0,0,['জড়ো করা, একসঙ্গে করা','to gather, to put together','verzamelen, bij elkaar doen']],
 '27d2':[0,0,0,0,['যুক্ত হওয়া, যোগাযোগ করা; ফোন করা','to connect; to call','verbinding maken; bellen']]};
+/* ছেলের রূপে নতুন আসা শব্দ */
+module.exports.MG={
+'يُوسُفُ':['ইউসুফ (নাম)','Yusuf (name)','Yusuf (naam)'],'تَرْسُمُ':['আঁকো (তুমি)','you draw','je tekent'],'تُصَحِّحُ':['শুদ্ধ করো (তুমি)','you correct','je verbetert'],'تَبْحَثُ':['খুঁজছ (তুমি)','you look for','je zoekt'],'تَحْمِلُ':['বহন করো (তুমি)','you carry','je draagt'],'كَتِفِكَ':['তোমার কাঁধ','your shoulder','je schouder'],'تَفْتَحُ':['খোলো (তুমি)','you open','je opent'],'تُحِبُّ':['ভালোবাসো (তুমি)','you love, like','je houdt van'],'غُرْفَتِكَ':['তোমার ঘর','your room','je kamer'],'حَالُكَ':['তোমার অবস্থা','your state','hoe het met je gaat']};

@@ -40,6 +40,7 @@ const S = {
   q0a: () => duo('blue', { w: 'yusuf', say: ['<g>' + R(-20, -12, 40, 24, 5, '#fff', 'stroke="#FB8C00" stroke-width="2.6"') + W('M-11 1h22', '#C62828', 4, 'stroke-dasharray="3 6"') + '</g>', '?'], point: [104, 104] }, { w: 'ahmad' }),
   q0b: () => duo('blue', { w: 'yusuf' }, { w: 'ahmad', say: [[R(-34, -14, 68, 28, 6, '#fff', 'stroke="#FB8C00" stroke-width="2.6"') + T(NM(), 0, 8, 20, '#C62828'), 68]], L: [176, 118] }, { over: '' }),
   q1a: () => duo('pch', { w: 'sister', say: ['<g>' + R(-20, -12, 40, 24, 5, '#fff', 'stroke="#FB8C00" stroke-width="2.6"') + W('M-11 1h22', '#C62828', 4, 'stroke-dasharray="3 6"') + '</g>', '?'], point: [104, 104] }, { w: 'maryam' }),
+  q1bB: () => duo('pch', { w: 'umar' }, { w: 'yusuf', say: [[R(-32, -14, 64, 28, 6, '#fff', 'stroke="#FB8C00" stroke-width="2.6"') + T('يُوسُفُ', 0, 7, 20, '#C62828'), 64]], L: [176, 118] }),
   q1b: () => duo('pch', { w: 'sister' }, { w: 'maryam', say: [[R(-32, -14, 64, 28, 6, '#fff', 'stroke="#FB8C00" stroke-width="2.6"') + T('مَرْيَمُ', 0, 7, 20, '#C62828'), 64]], L: [176, 118] }),
   q2a: () => duo('mint', { w: 'yusuf', say: ['pencil', '?'], point: [98, 116] }, { w: 'ahmad', L: [160, 126], R: [196, 126] }, { mid: table(128, 134, 108, 40) + flat(178, 134, 60) }),
   q2b: () => duo('mint', { w: 'yusuf' }, { w: 'ahmad', say: ['notebook'], L: [160, 118], R: [204, 126] }, { mid: table(128, 134, 108, 40) + flat(178, 134, 64, '#fff', W('M200 116h-38M196 124h-38', '#1565C0', 3)) + o('pencil', 158, 122, .4, 24) }),
