@@ -1,0 +1,14 @@
+module.exports={
+ w:{'مِصْبَاحِي':['আমার বাতি','my lamp','mijn lamp']},
+ cf:'k3 k4;k5 k6;k0 k1 k2;d0 d1 d2;d3 d2;d4 d5;d5 d1 d6;d7 d8;d9 d10;q0b q3b;q1b q2b;c0a c2a;c0b c1b;c3a c3b;g1 g3;g5 g11;g9 g7;p2 p3 p6;p4 p3;p5 p7;p10 p11 p14;p9 p11;p8 p13',
+ ord:'d5 q1b q0b g7',
+ na:{q0:'q2 q3 q4',q1:'q2 q3 q4',q2:'q3 q4 q0',q3:'q2 q0 q4',q4:'q0 q1 q2',r3:'r0 r1 r2',g8:'g1 g3 g5'},nonx:'g0 g1 g3',
+ sen:['In the evening I read a short story, then I put the book and the glasses on the shelf.','I charge the phone, switch off the lamp and sleep early.','At dawn the alarm rings.','I yawn and stretch in bed, and I look at the clock.','I am sleepy!','But this is prayer time.','I get out of bed and wake my brother: “Get up, brother, don\'t be late!”','Then I pray Fajr.','After the prayer I fold the blanket, tidy the pillow and drink water.','I move the curtain aside and open the window.','How beautiful the sun is!','The morning light is beautiful.','I sit on the chair, read a page of my book and finish the homework quickly.','Then I sharpen my pencil, put the notebook and the ruler in the bag, and take the phone from the charger.','I love the morning.','And you, when do you wake up?'],
+ snl:['’s Avonds lees ik een kort verhaal, daarna leg ik het boek en de bril op de plank.','Ik laad de telefoon op, doe de lamp uit en ga vroeg slapen.','Bij het ochtendgloren gaat de wekker.','Ik gaap en rek me uit in bed, en ik kijk op de klok.','Ik heb slaap!','Maar dit is de tijd voor het gebed.','Ik sta op uit bed en maak mijn broer wakker: “Sta op, broer, kom niet te laat!”','Daarna bid ik Fadjr.','Na het gebed vouw ik de deken op, leg het kussen goed en drink water.','Ik schuif het gordijn opzij en open het raam.','Wat is de zon mooi!','Het ochtendlicht is mooi.','Ik ga op de stoel zitten, lees een bladzijde uit mijn boek en maak snel mijn huiswerk af.','Dan slijp ik mijn potlood, stop het schrift en de liniaal in de tas en haal de telefoon van de lader.','Ik houd van de ochtend.','En jij, wanneer word jij wakker?'],
+ sw:[
+  {b:'k0',x:[['x0','هَذِهِ وِسَادَتِي.','এটি আমার বালিশ।','This is my pillow.','Dit is mijn kussen.'],['x1','هَذَا مِصْبَاحِي.','এটি আমার বাতি।','This is my lamp.','Dit is mijn lamp.']]},
+  {b:'d2',x:[['x2','أُطْفِئُ الْمِصْبَاحَ.','আমি বাতি নেভাই।','I switch off the lamp.','Ik doe de lamp uit.'],['x3','أُطْفِئُ الْهَاتِفَ.','আমি ফোন বন্ধ করি।','I switch off the phone.','Ik zet de telefoon uit.']]},
+  {b:'d3',x:[['x4','أَنْظُرُ إِلَى النَّافِذَةِ.','আমি জানালার দিকে তাকাই।','I look at the window.','Ik kijk naar het raam.'],['x5','أَنْظُرُ إِلَى الْمُنَبِّهِ.','আমি অ্যালার্ম ঘড়ির দিকে তাকাই।','I look at the alarm clock.','Ik kijk naar de wekker.']]},
+  {b:'q4b',x:[['x6','أُحِبُّ الْمَسَاءَ.','আমি সন্ধ্যা ভালোবাসি।','I love the evening.','Ik houd van de avond.']]},
+  {b:'d10',x:[['x7','أُرَتِّبُ الْكُتُبَ وَالدَّفَاتِرَ.','আমি বই ও খাতা গোছাই।','I tidy the books and notebooks.','Ik ruim de boeken en schriften op.']]}]
+};

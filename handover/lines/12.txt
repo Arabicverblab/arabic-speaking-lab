@@ -1,0 +1,124 @@
+### 12 الْهَاتِفُ rt:مُكَالَمَةٌ مِنْ خَالَتِي
+-- know
+k0 هَذَا هَاتِفِي. = এটি আমার ফোন। | This is my phone. | Dit is mijn telefoon.
+k1 هَذَا رَقْمُ هَاتِفِي. = এটি আমার ফোন নম্বর। | This is my phone number. | Dit is mijn telefoonnummer.
+k2 هَذِهِ مُكَالَمَةٌ مِنْ خَالِي. = এটি মামার কাছ থেকে আসা একটি কল। | This is a call from my uncle. | Dit is een telefoontje van mijn oom.
+k3 هَذِهِ رِسَالَةٌ مِنْ أَبِي. = এটি বাবার কাছ থেকে আসা একটি মেসেজ। | This is a message from Dad. | Dit is een bericht van papa.
+k4 هَذِهِ الْبَطَّارِيَّةُ فَارِغَةٌ. = এই ব্যাটারিতে চার্জ নেই। | This battery has no charge. | Deze batterij is leeg.
+k5 الشَّبَكَةُ جَيِّدَةٌ هُنَا. = এখানে নেটওয়ার্ক ভালো। | The signal is good here. | Het bereik is hier goed.
+k6 هَذَا صَوْتُ أُمِّي. = এটি আমার মায়ের কণ্ঠ। | This is my mother's voice. | Dit is de stem van mijn moeder.
+k7 هَذَا خَبَرٌ جَمِيلٌ. = এটি একটি সুন্দর খবর। | This is good news. | Dit is goed nieuws.
+k8 هَذَا مَوْعِدُ الدَّرْسِ. = এটি পাঠের নির্ধারিত সময়। | This is the lesson's set time. | Dit is de vaste tijd van de les.
+-- do
+d0 آخُذُ الْهَاتِفَ مِنَ الطَّاوِلَةِ. = আমি টেবিল থেকে ফোনটি নিই। | I take the phone from the table. | Ik pak de telefoon van tafel.
+d1 أَبْحَثُ عَنْ رَقْمِ يُوسُفَ. = আমি ইউসুফের নম্বর খুঁজি। | I look for Yusuf's number. | Ik zoek het nummer van Yusuf. ♀ أَبْحَثُ عَنْ رَقْمِ زَيْنَبَ. ♀T আমি যায়নাবের নম্বর খুঁজি। | I look for Zaynab's number. | Ik zoek het nummer van Zaynab.
+d2 أَطْلُبُ الرَّقْمَ. = আমি নম্বরটিতে ডায়াল করি। | I dial the number. | Ik toets het nummer in.
+d3 أَنْتَظِرُ قَلِيلًا… الْخَطُّ مَشْغُولٌ. = আমি একটু অপেক্ষা করি… লাইন ব্যস্ত। | I wait a little… the line is busy. | Ik wacht even… de lijn is bezet.
+d4 أَتَّصِلُ بِيُوسُفَ بَعْدَ قَلِيلٍ. = একটু পরে আমি আবার ইউসুফকে ফোন করি। | A little later I call Yusuf again. | Even later bel ik Yusuf opnieuw. ♀ أَتَّصِلُ بِزَيْنَبَ بَعْدَ قَلِيلٍ. ♀T একটু পরে আমি আবার যায়নাবকে ফোন করি। | A little later I call Zaynab again. | Even later bel ik Zaynab opnieuw.
+d5 يَرُدُّ يُوسُفُ، وَأَقُولُ: «أَلُو، السَّلَامُ عَلَيْكُمْ». = ইউসুফ ফোন ধরে, আর আমি বলি: "হ্যালো, আসসালামু আলাইকুম।" | Yusuf answers the phone, and I say: "Hello, assalamu alaikum." | Yusuf neemt op en ik zeg: "Hallo, assalamu alaikum." ♀ تَرُدُّ زَيْنَبُ، وَأَقُولُ: «أَلُو، السَّلَامُ عَلَيْكُمْ». ♀T যায়নাব ফোন ধরে, আর আমি বলি: "হ্যালো, আসসালামু আলাইকুম।" | Zaynab answers the phone, and I say: "Hello, assalamu alaikum." | Zaynab neemt op en ik zeg: "Hallo, assalamu alaikum."
+d6 أَتَكَلَّمُ مَعَ يُوسُفَ وَأَسْأَلُ عَنْ أَخْبَارِهِ. = আমি ইউসুফের সঙ্গে কথা বলি এবং তার খবর জিজ্ঞেস করি। | I talk with Yusuf and ask how he is. | Ik praat met Yusuf en vraag hoe het met hem gaat. ♀ أَتَكَلَّمُ مَعَ زَيْنَبَ وَأَسْأَلُ عَنْ أَخْبَارِهَا. ♀T আমি যায়নাবের সঙ্গে কথা বলি এবং তার খবর জিজ্ঞেস করি। | I talk with Zaynab and ask how she is. | Ik praat met Zaynab en vraag hoe het met haar gaat.
+d7 أَقُولُ: «الصَّوْتُ غَيْرُ وَاضِحٍ». = আমি বলি: "আওয়াজ স্পষ্ট নয়।" | I say: "The sound isn't clear." | Ik zeg: "Ik versta het niet goed."
+d8 أَفْهَمُ الْمَوْعِدَ وَأَكْتُبُهُ فِي الدَّفْتَرِ. = আমি সময়টা বুঝি এবং খাতায় লিখে রাখি। | I understand the time and write it in my notebook. | Ik begrijp de tijd en schrijf die in mijn schrift.
+d9 أَضْحَكُ مَعَ صَدِيقِي. = আমি বন্ধুর সঙ্গে হাসি। | I laugh with my friend. | Ik lach met mijn vriend. ♀ أَضْحَكُ مَعَ صَدِيقَتِي. ♀T আমি আমার বান্ধবীর সঙ্গে হাসি। | I laugh with my friend. | Ik lach met mijn vriendin.
+d10 أُخْبِرُ يُوسُفَ بِخَبَرٍ جَمِيلٍ. = আমি ইউসুফকে একটি সুন্দর খবর জানাই। | I tell Yusuf some good news. | Ik vertel Yusuf goed nieuws. ♀ أُخْبِرُ زَيْنَبَ بِخَبَرٍ جَمِيلٍ. ♀T আমি যায়নাবকে একটি সুন্দর খবর জানাই। | I tell Zaynab some good news. | Ik vertel Zaynab goed nieuws.
+d11 أَحْفَظُ رَقْمَ يُوسُفَ الْجَدِيدَ. = আমি ইউসুফের নতুন নম্বরটি সেভ করি। | I save Yusuf's new number. | Ik sla het nieuwe nummer van Yusuf op. ♀ أَحْفَظُ رَقْمَ زَيْنَبَ الْجَدِيدَ. ♀T আমি যায়নাবের নতুন নম্বরটি সেভ করি। | I save Zaynab's new number. | Ik sla het nieuwe nummer van Zaynab op.
+d12 أُرْسِلُ رِسَالَةً قَصِيرَةً إِلَى أُمِّي. = আমি মাকে একটি ছোট মেসেজ পাঠাই। | I send Mum a short message. | Ik stuur mama een kort bericht.
+d13 أَشْحَنُ الْهَاتِفَ. = আমি ফোন চার্জ দিই। | I charge my phone. | Ik laad mijn telefoon op.
+-- qa
+q0a هَلْ تَسْمَعُنِي؟ = তুমি কি আমার কথা শুনতে পাচ্ছ? | Can you hear me? | Kun je me horen? ♀ هَلْ تَسْمَعِينَنِي؟
+q0b نَعَمْ، أَسْمَعُكَ جَيِّدًا. = হ্যাঁ, ভালোভাবে শুনছি। | Yes, I can hear you well. | Ja, ik hoor je goed. ♀ نَعَمْ، أَسْمَعُكِ جَيِّدًا.
+q1a مَنْ يَتَّصِلُ؟ = কে ফোন করছে? | Who's calling? | Wie belt er?
+q1b خَالِي يَتَّصِلُ. = মামা ফোন করছেন। | My uncle is calling. | Mijn oom belt.
+q2a مَاذَا تَفْعَلُ الْآنَ؟ = এখন কী করছ? | What are you doing now? | Wat doe je nu? ♀ مَاذَا تَفْعَلِينَ الْآنَ؟
+q2b أَتَكَلَّمُ مَعَ صَدِيقِي. = বন্ধুর সঙ্গে কথা বলছি। | I'm talking with a friend. | Ik praat met een vriend. ♀ أَتَكَلَّمُ مَعَ صَدِيقَتِي. ♀T আমি আমার বান্ধবীর সঙ্গে কথা বলছি। | I'm talking to my friend. | Ik praat met mijn vriendin.
+q3a مِنْ أَيْنَ تَتَّصِلُ؟ = কোথা থেকে ফোন করছ? | Where are you calling from? | Waar bel je vandaan? ♀ مِنْ أَيْنَ تَتَّصِلِينَ؟
+q3b أَتَّصِلُ مِنَ الْبَيْتِ. = বাড়ি থেকে। | From home. | Van thuis.
+q4a مَتَى الْمَوْعِدُ؟ = সময় কখন? | When is the appointment? | Wanneer is de afspraak?
+q4b الْمَوْعِدُ غَدًا فِي الصَّبَاحِ. = আগামীকাল সকালে। | Tomorrow morning. | Morgenochtend.
+q5a كَيْفَ الشَّبَكَةُ هُنَا؟ = এখানে নেটওয়ার্ক কেমন? | How is the signal here? | Hoe is het bereik hier?
+q5b ضَعِيفَةٌ، الْمُكَالَمَةُ تَنْقَطِعُ كَثِيرًا. = দুর্বল, কল বারবার কেটে যায়। | Weak, the call keeps dropping. | Slecht, het gesprek valt steeds weg.
+q6a كَمْ رِسَالَةً عِنْدَكَ؟ = তোমার কয়টি মেসেজ? | How many messages do you have? | Hoeveel berichten heb je? ♀ كَمْ رِسَالَةً عِنْدَكِ؟
+q6b عِنْدِي رَسَائِلُ كَثِيرَةٌ. = অনেক মেসেজ। | Lots of messages. | Heel veel.
+q7a لِمَاذَا لَا تَرُدُّ؟ = ফোন ধরছ না কেন? | Why aren't you answering the phone? | Waarom neem je niet op? ♀ لِمَاذَا لَا تَرُدِّينَ؟
+q7b آسِفٌ، الْبَطَّارِيَّةُ فَارِغَةٌ. = দুঃখিত, ব্যাটারিতে চার্জ নেই। | Sorry, the battery is flat. | Sorry, mijn batterij is leeg. ♀ آسِفَةٌ، الْبَطَّارِيَّةُ فَارِغَةٌ.
+q8a أَيَّ رَقْمٍ تَطْلُبُ؟ = কোন নম্বরে ডায়াল করছ? | What number are you dialling? | Welk nummer bel je? ♀ أَيَّ رَقْمٍ تَطْلُبِينَ؟
+q8b أَطْلُبُ رَقْمَ أَبِي. = বাবার নম্বরে। | Dad's number. | Het nummer van papa.
+q9a مَتَى تَنْتَهِي الْعُطْلَةُ؟ = ছুটি কবে শেষ হবে? | When does the holiday end? | Wanneer is de vakantie afgelopen?
+q9b تَنْتَهِي يَوْمَ السَّبْتِ. = শনিবারে শেষ হবে। | It ends on Saturday. | Op zaterdag.
+-- cmd
+c0a اِتَّصِلْ بِأُمِّكَ. = মাকে ফোন করো | Call Mum | Bel mama ♀ اِتَّصِلِي بِأُمِّكِ.
+c0b لَا تَتَّصِلْ فِي وَقْتِ الصَّلَاةِ. = নামাজের সময় ফোন কোরো না | don't call during prayer time | bel niet tijdens de gebedstijd ♀ لَا تَتَّصِلِي فِي وَقْتِ الصَّلَاةِ.
+c1a رُدَّ عَلَى الْهَاتِفِ. = ফোন ধরো | Answer the phone | Neem de telefoon op ♀ رُدِّي عَلَى الْهَاتِفِ.
+c1b لَا تَرُدَّ عَلَى كُلِّ رَقْمٍ. = সব নম্বরের ফোন ধোরো না | don't answer calls from every number | neem niet op bij elk nummer ♀ لَا تَرُدِّي عَلَى كُلِّ رَقْمٍ.
+c2a اِحْفَظْ رَقْمِي. = আমার নম্বর সেভ করো | Save my number | Sla mijn nummer op ♀ اِحْفَظِي رَقْمِي.
+c2b لَا تَنْسَ رَقْمِي. = আমার নম্বর ভুলো না | don't forget my number | vergeet mijn nummer niet ♀ لَا تَنْسَيْ رَقْمِي.
+c3a كَرِّرِ الْكَلِمَةَ. = শব্দটি আবার বলো | Say the word again | Zeg het woord nog eens ♀ كَرِّرِي الْكَلِمَةَ.
+c3b لَا تَتَكَلَّمْ بِسُرْعَةٍ. = দ্রুত কথা বোলো না | don't speak fast | praat niet snel ♀ لَا تَتَكَلَّمِي بِسُرْعَةٍ.
+c4a أَرْسِلْ لِي رِسَالَةً. = আমাকে একটি মেসেজ পাঠাও | Send me a message | Stuur me een bericht ♀ أَرْسِلِي لِي رِسَالَةً.
+c4b لَا تُرْسِلْ رَسَائِلَ فِي اللَّيْلِ. = রাতে মেসেজ পাঠিয়ো না | don't send messages at night | stuur 's nachts geen berichten ♀ لَا تُرْسِلِي رَسَائِلَ فِي اللَّيْلِ.
+-- req
+r0a هَلْ أَتَكَلَّمُ مَعَ يُوسُفَ، لَوْ سَمَحْتَ؟ = দয়া করে ইউসুফের সঙ্গে কথা বলতে পারি? | May I speak to Yusuf, please? | Mag ik Yusuf even spreken? ♀ هَلْ أَتَكَلَّمُ مَعَ زَيْنَبَ، لَوْ سَمَحْتَ؟ ♀T দয়া করে যায়নাবের সঙ্গে কথা বলতে পারি? | May I speak to Zaynab, please? | Mag ik Zaynab even spreken?
+r0b لَحْظَةً، مِنْ فَضْلِكَ. = এক মুহূর্ত, অনুগ্রহ করে। | Just a moment, please. | Een momentje, alstublieft. ♀ لَحْظَةً، مِنْ فَضْلِكِ.
+r1a كَرِّرْ، مِنْ فَضْلِكَ؛ الصَّوْتُ غَيْرُ وَاضِحٍ. = অনুগ্রহ করে আবার বলো, আওয়াজ স্পষ্ট নয়। | Please say it again, the sound isn't clear. | Zeg het nog eens, alsjeblieft, ik versta het niet goed. ♀ كَرِّرِي، مِنْ فَضْلِكِ؛ الصَّوْتُ غَيْرُ وَاضِحٍ.
+r1b حَسَنًا، الْمَوْعِدُ غَدًا فِي الْمَسَاءِ. = আচ্ছা, সময় আগামীকাল সন্ধ্যায়। | All right, the time is tomorrow evening. | Goed, de tijd is morgenavond.
+r2a أَعْطِنِي رَقْمَ هَاتِفِكَ. = তোমার ফোন নম্বরটা দাও। | Give me your phone number. | Geef me je telefoonnummer. ♀ أَعْطِينِي رَقْمَ هَاتِفِكِ.
+r2b بِكُلِّ سُرُورٍ، أُرْسِلُهُ لَكَ فِي رِسَالَةٍ. = সানন্দে, মেসেজে পাঠিয়ে দিচ্ছি। | With pleasure, I'll send it in a message. | Graag, ik stuur het in een bericht. ♀ بِكُلِّ سُرُورٍ، أُرْسِلُهُ لَكِ فِي رِسَالَةٍ.
+r3a اِتَّصِلْ بِي بَعْدَ قَلِيلٍ. = একটু পরে আমাকে ফোন কোরো। | Call me in a little while. | Bel me zo meteen. ♀ اِتَّصِلِي بِي بَعْدَ قَلِيلٍ.
+r3b إِنْ شَاءَ اللَّهُ. = ইনশাআল্লাহ। | InshaAllah. | InshaAllah.
+-- dlg
+g0(عُمَرُ) أَلُو، السَّلَامُ عَلَيْكُمْ. = হ্যালো, আসসালামু আলাইকুম। | Hello, assalamu alaikum. | Hallo, assalamu alaikum.
+g1(أَحْمَدُ) وَعَلَيْكُمُ السَّلَامُ. مَعَكَ أَحْمَدُ. كَيْفَ حَالُكَ يَا عُمَرُ؟ = ওয়া আলাইকুমুস সালাম। আমি আহমাদ বলছি। কেমন আছ উমার? | Wa alaikum assalam. It's Ahmad. How are you, Umar? | Wa alaikum assalam. Met Ahmad. Hoe gaat het, Umar? SA وَعَلَيْكُمُ السَّلَام. مَعَكْ أَحْمَد. كَيْفْ حَالَكْ يَا عُمَر؟ ♀ وَعَلَيْكُمُ السَّلَامُ. مَعَكِ فَاطِمَةُ. كَيْفَ حَالُكِ يَا عَائِشَةُ؟ ♀SA وَعَلَيْكُمُ السَّلَام. مَعِكْ فَاطْمَة. كَيْفْ حَالِكْ يَا عَايْشَة؟ ♀T ওয়া আলাইকুমুস সালাম। আমি ফাতিমা বলছি। কেমন আছ আয়েশা? | Wa alaikum assalam. It's Fatima. How are you, Aisha? | Wa alaikum assalam. Met Fatima. Hoe gaat het, Aisha?
+g2(عُمَرُ) بِخَيْرٍ، وَالْحَمْدُ لِلَّهِ. مَا الْأَخْبَارُ؟ = ভালো, আলহামদুলিল্লাহ। কী খবর? | Fine, alhamdulillah. What's the news? | Goed, alhamdulillah. Wat is het nieuws? SA بِخِير، الْحَمْدُ لِلَّه. وِشْ الْأَخْبَار؟
+g3(أَحْمَدُ) كُلُّ شَيْءٍ بِخَيْرٍ. مَتَى نَدْرُسُ الدَّرْسَ الْجَدِيدَ؟ = সব ভালো। নতুন পাঠটা আমরা কখন পড়ব? | Everything is fine. When shall we study the new lesson? | Alles is goed. Wanneer leren we de nieuwe les? SA كِلّْ شَيّْ تَمَام. مَتَى نِدْرِسْ الدَّرْسْ الْجَدِيد؟
+g4(عُمَرُ) غَدًا، بَعْدَ صَلَاةِ الْعَصْرِ. = আগামীকাল, আসরের নামাজের পরে। | Tomorrow, after the Asr prayer. | Morgen, na het Asr-gebed. SA بُكْرَة، بَعْدْ صَلَاةْ الْعَصِر.
+g5(أَحْمَدُ) أَيْنَ؟ فِي بَيْتِكُمْ أَمْ فِي بَيْتِنَا؟ = কোথায়? তোমাদের বাড়িতে, না আমাদের বাড়িতে? | Where? At your house or at ours? | Waar? Bij jullie thuis of bij ons? SA وِين؟ فِي بِيتْكُمْ وَلَّا فِي بِيتْنَا؟
+g6(عُمَرُ) آسِفٌ، الصَّوْتُ غَيْرُ وَاضِحٍ. كَرِّرْ، مِنْ فَضْلِكَ. = দুঃখিত, আওয়াজ স্পষ্ট নয়। আবার বলো, অনুগ্রহ করে। | Sorry, the line isn't clear. Say it again, please. | Sorry, ik versta je niet goed. Zeg het nog eens, alsjeblieft. SA آسِف، الصُّوتْ مُو وَاضِح. عِيدْ، الله يِخَلِّيك. ♀ آسِفَةٌ، الصَّوْتُ غَيْرُ وَاضِحٍ. كَرِّرِي، مِنْ فَضْلِكِ. ♀SA آسْفَة، الصُّوتْ مُو وَاضِح. عِيدِي، الله يِخَلِّيكِ.
+g7(أَحْمَدُ) أَيْنَ نَدْرُسُ؟ فِي بَيْتِكُمْ أَمْ فِي بَيْتِنَا؟ = কোথায় পড়ব? তোমাদের বাড়িতে, না আমাদের বাড়িতে? | Where shall we study? At your house or at ours? | Waar gaan we leren? Bij jullie thuis of bij ons? SA وِينْ نِدْرِس؟ فِي بِيتْكُمْ وَلَّا فِي بِيتْنَا؟
+g8(عُمَرُ) فِي بَيْتِنَا. أُمِّي تُعِدُّ لَنَا الشَّايَ! = আমাদের বাড়িতে। মা আমাদের জন্য চা বানাবেন! | At our house. My mother will make tea for us! | Bij ons thuis. Mijn moeder zet thee voor ons! SA فِي بِيتْنَا. أُمِّي بِتْسَوِّي لَنَا شَاهِي!
+g9(أَحْمَدُ) جَمِيلٌ! هَلْ آخُذُ الْكِتَابَ وَالدَّفْتَرَ؟ = চমৎকার! আমি কি বই আর খাতা নিয়ে আসব? | Great! Shall I bring the book and the notebook? | Mooi! Zal ik het boek en het schrift meenemen? SA زِين! أَجِيبْ الْكِتَابْ وِالدَّفْتَر؟
+g10(عُمَرُ) نَعَمْ، وَلَا تَنْسَ الْقَامُوسَ. = হ্যাঁ, আর অভিধানটা ভুলো না। | Yes, and don't forget the dictionary. | Ja, en vergeet het woordenboek niet. SA إِيه، وْلَا تِنْسَى الْقَامُوس. ♀ نَعَمْ، وَلَا تَنْسَيِ الْقَامُوسَ. ♀SA إِيه، وْلَا تِنْسِينْ الْقَامُوس.
+g11(أَحْمَدُ) حَسَنًا. أُرْسِلُ لَكَ رِسَالَةً بِالْمَوْعِدِ. = আচ্ছা। সময়টা তোমাকে মেসেজে পাঠিয়ে দিচ্ছি। | All right. I'll send you a message with the time. | Goed. Ik stuur je een bericht met de tijd. SA طَيِّب. أَرْسِلْ لَكْ رِسَالَة بِالْمَوْعِد. ♀ حَسَنًا. أُرْسِلُ لَكِ رِسَالَةً بِالْمَوْعِدِ. ♀SA طَيِّب. أَرْسِلْ لِكْ رِسَالَة بِالْمَوْعِد.
+g12(عُمَرُ) جَزَاكَ اللَّهُ خَيْرًا. إِلَى اللِّقَاءِ. = আল্লাহ তোমাকে উত্তম প্রতিদান দিন। আবার দেখা হবে। | May Allah reward you with good. See you. | Moge Allah je met het goede belonen. Tot ziens. SA الله يِجْزَاكْ خِير. نْشُوفَكْ عَلَى خِير. ♀ جَزَاكِ اللَّهُ خَيْرًا. إِلَى اللِّقَاءِ. ♀SA الله يِجْزَاكِ خِير. نْشُوفِكْ عَلَى خِير.
+g13(أَحْمَدُ) وَإِيَّاكَ. فِي أَمَانِ اللَّهِ. = তোমাকেও। আল্লাহর হেফাজতে থেকো। | And you too. Stay in Allah's protection. | Jij ook. Moge Allah je beschermen. SA وْإِيَّاك. فِي أَمَانْ الله. ♀ وَإِيَّاكِ. فِي أَمَانِ اللَّهِ. ♀SA وْإِيَّاكِ. فِي أَمَانْ الله.
+-- story
+p0 أَجْلِسُ عَلَى الْأَرِيكَةِ وَأَقْرَأُ مَجَلَّةً. = সোফায় বসে ম্যাগাজিন পড়ছি। | I sit on the sofa and read a magazine. | Ik zit op de bank en lees een tijdschrift.
+p1 يَرِنُّ الْهَاتِفُ. = ফোন বাজে। | The phone rings. | De telefoon gaat.
+p2 مَنْ يَتَّصِلُ؟ = কে ফোন করছে? | Who is calling? | Wie belt er?
+p3 أَنْظُرُ إِلَى الرَّقْمِ: هَذِهِ خَالَتِي! = নম্বরের দিকে তাকাই: এ তো খালা! | I look at the number: this is my aunt! | Ik kijk naar het nummer: dit is mijn tante!
+p4 هِيَ تَسْكُنُ فِي بَلَدٍ بَعِيدٍ، وَتَتَّصِلُ بِنَا كُلَّ أُسْبُوعٍ. = তিনি দূর দেশে থাকেন এবং প্রতি সপ্তাহে আমাদের ফোন করেন। | She lives in a faraway country and calls us every week. | Zij woont in een ver land en belt ons elke week.
+p5 أَرُدُّ بِسُرْعَةٍ: «أَلُو، السَّلَامُ عَلَيْكُمْ يَا خَالَتِي! = তাড়াতাড়ি ধরি: "হ্যালো, আসসালামু আলাইকুম খালা! | I answer quickly: “Hello, peace be upon you, aunt! | Ik neem snel op: “Hallo, vrede zij met u, tante!
+p6 كَيْفَ حَالُكِ؟» = কেমন আছেন?" | How are you?” | Hoe gaat het met u?”
+p7 تَقُولُ: «وَعَلَيْكُمُ السَّلَامُ يَا أَحْمَدُ. = তিনি বলেন: "ওয়া আলাইকুমুস সালাম আহমাদ। | She says: “And peace be upon you, Ahmad. | Ze zegt: “En vrede zij met jou, Ahmad. ♀ تَقُولُ: «وَعَلَيْكُمُ السَّلَامُ يَا فَاطِمَةُ. ♀T তিনি বলেন: "ওয়া আলাইকুমুস সালাম ফাতিমা। | She says: “And peace be upon you, Fatima. | Ze zegt: “En vrede zij met jou, Fatima.
+p8 أَنَا بِخَيْرٍ، وَالْحَمْدُ لِلَّهِ. = আমি ভালো আছি, আলহামদুলিল্লাহ। | I am well, praise be to Allah. | Het gaat goed met mij, alle lof aan Allah.
+p9 عِنْدِي خَبَرٌ جَمِيلٌ!» = একটা সুন্দর খবর আছে!" | I have beautiful news!” | Ik heb mooi nieuws!”
+p10 لَكِنَّ الصَّوْتَ غَيْرُ وَاضِحٍ، وَالْمُكَالَمَةُ تَنْقَطِعُ. = কিন্তু আওয়াজ স্পষ্ট নয়, কল কেটে যাচ্ছে। | But the sound is not clear, and the call keeps cutting off. | Maar het geluid is niet duidelijk en de verbinding valt weg.
+p11 لِمَاذَا؟ = কেন? | Why? | Waarom?
+p12 الشَّبَكَةُ ضَعِيفَةٌ فِي هَذِهِ الْغُرْفَةِ. = এই ঘরে নেটওয়ার্ক দুর্বল। | The network is weak in this room. | Het netwerk is zwak in deze kamer.
+p13 أَقُومُ وَأَفْتَحُ النَّافِذَةَ، وَأَنْتَظِرُ قَلِيلًا، ثُمَّ أَطْلُبُ الرَّقْمَ. = উঠে জানালা খুলি, একটু অপেক্ষা করি, তারপর নম্বরে ডায়াল করি। | I get up and open the window, wait a little, then dial the number. | Ik sta op en open het raam, wacht even en kies dan het nummer.
+p14 الْخَطُّ مَشْغُولٌ! = লাইন ব্যস্ত! | The line is busy! | De lijn is bezet!
+p15 أَنْظُرُ إِلَى الْبَطَّارِيَّةِ: هِيَ فَارِغَةٌ أَيْضًا. = ব্যাটারির দিকে তাকাই: তাতেও চার্জ নেই। | I look at the battery: it is empty too. | Ik kijk naar de batterij: die is ook leeg.
+p16 أَيْنَ الشَّاحِنُ؟ = চার্জার কোথায়? | Where is the charger? | Waar is de oplader?
+p17 أَبْحَثُ عَنِ الشَّاحِنِ تَحْتَ الْوِسَادَةِ وَخَلْفَ الْمِصْبَاحِ وَفِي الدُّرْجِ. = বালিশের নিচে, বাতির পেছনে ও ড্রয়ারে চার্জার খুঁজি। | I look for the charger under the pillow, behind the lamp and in the drawer. | Ik zoek de oplader onder het kussen, achter de lamp en in de la.
+p18 الْحَمْدُ لِلَّهِ، هُوَ بِجَانِبِ الثَّلَّاجَةِ! = আলহামদুলিল্লাহ, সেটি ফ্রিজের পাশে! | Praise be to Allah, it is beside the fridge! | Alle lof aan Allah, hij ligt naast de koelkast!
+p19 أَشْحَنُ الْهَاتِفَ، وَأَقْرَأُ رِسَالَةً جَدِيدَةً مِنْ خَالَتِي: «يَا أَحْمَدُ، نَحْنُ نَزُورُكُمْ يَوْمَ الْجُمُعَةِ. = ফোন চার্জ দিই এবং খালার নতুন মেসেজ পড়ি: "আহমাদ, আমরা শুক্রবার তোমাদের বাড়ি আসছি। | I charge the phone and read a new message from my aunt: “Ahmad, we are visiting you on Friday. | Ik laad de telefoon op en lees een nieuw bericht van mijn tante: “Ahmad, wij bezoeken jullie op vrijdag. ♀ أَشْحَنُ الْهَاتِفَ، وَأَقْرَأُ رِسَالَةً جَدِيدَةً مِنْ خَالَتِي: «يَا فَاطِمَةُ، نَحْنُ نَزُورُكُمْ يَوْمَ الْجُمُعَةِ. ♀T ফোন চার্জ দিই এবং খালার নতুন মেসেজ পড়ি: "ফাতিমা, আমরা শুক্রবার তোমাদের বাড়ি আসছি। | I charge the phone and read a new message from my aunt: “Fatima, we are visiting you on Friday. | Ik laad de telefoon op en lees een nieuw bericht van mijn tante: “Fatima, wij bezoeken jullie op vrijdag.
+p20 كَمْ شَخْصًا فِي الْبَيْتِ؟ = বাড়িতে কতজন আছ? | How many people are in the house? | Hoeveel mensen zijn er in huis?
+p21 وَمَاذَا تُحِبُّ أُمُّكَ: الْحَلْوَى أَمِ التَّمْرَ؟» = তোমার মা কী পছন্দ করেন: মিষ্টি না খেজুর?" | And what does your mother like: sweets or dates?” | En waar houdt je moeder van: zoetigheid of dadels?” ♀ وَمَاذَا تُحِبُّ أُمُّكِ: الْحَلْوَى أَمِ التَّمْرَ؟»
+p22 أَضْحَكُ وَأَكْتُبُ لَهَا: «أَهْلًا وَسَهْلًا! = হেসে লিখি: "স্বাগতম! | I laugh and write to her: “Welcome! | Ik lach en schrijf haar: “Welkom!
+p23 أُمِّي تُحِبُّ التَّمْرَ، وَأَنَا أُحِبُّ الْحَلْوَى!» = মা খেজুর পছন্দ করেন, আর আমি মিষ্টি!" | My mother likes dates, and I like sweets!” | Mijn moeder houdt van dadels, en ik houd van zoetigheid!”
+p24 ثُمَّ أَذْهَبُ إِلَى الْمَطْبَخِ وَأُخْبِرُ أُمِّي بِالْخَبَرِ. = তারপর রান্নাঘরে গিয়ে মাকে খবরটি জানাই। | Then I go to the kitchen and tell my mother the news. | Dan ga ik naar de keuken en vertel mijn moeder het nieuws.
+p25 هِيَ تَبْتَسِمُ وَتَقُولُ: «مَا أَجْمَلَ هَذَا الْخَبَرَ! = তিনি হেসে বলেন: "কী সুন্দর খবর! | She smiles and says: “How beautiful this news is! | Ze glimlacht en zegt: “Wat een mooi nieuws!
+p26 مَتَى تَنْتَهِي الْعُطْلَةُ؟ = ছুটি কবে শেষ হবে? | When does the holiday end? | Wanneer eindigt de vakantie?
+p27 وَأَيْنَ نُجْلِسُ الْجَمِيعَ؟» = আর সবাইকে বসাব কোথায়?" | And where shall we seat everyone?” | En waar laten we iedereen zitten?”
+p28 أَقُولُ: «لَا بَأْسَ يَا أُمِّي، بَيْتُنَا صَغِيرٌ، لَكِنَّ الْقَلْبَ وَاسِعٌ». = বলি: "অসুবিধা নেই মা, আমাদের বাড়ি ছোট, কিন্তু মন বড়।" | I say: “Never mind, mother, our house is small, but the heart is wide”. | Ik zeg: “Geeft niets, mama, ons huis is klein, maar het hart is ruim”.
+-- sw
+x0 أَبِي يَتَّصِلُ. = আমার বাবা ফোন করছেন। | My father is calling. | Mijn vader belt.
+x1 أَتَّصِلُ مِنَ الْغُرْفَةِ. = আমি ঘর থেকে ফোন করছি। | I am calling from the room. | Ik bel vanuit de kamer.
+x2 أَطْلُبُ رَقْمَ أُمِّي. = আমি মায়ের নম্বরে ডায়াল করছি। | I am dialling my mother's number. | Ik kies het nummer van mijn moeder.
+x3 تَنْتَهِي يَوْمَ الْجُمُعَةِ. = শুক্রবারে শেষ হবে। | It ends on Friday. | Die eindigt op vrijdag.
+x4 آخُذُ الْقَلَمَ مِنَ الطَّاوِلَةِ. = আমি টেবিল থেকে কলমটি নিই। | I take the pen from the table. | Ik pak de pen van de tafel.
+x5 أُرْسِلُ رِسَالَةً قَصِيرَةً إِلَى أَبِي. = আমি বাবাকে একটি ছোট মেসেজ পাঠাই। | I send a short message to my father. | Ik stuur een kort bericht naar mijn vader.
+x6 اِتَّصِلْ بِأَبِيكَ. = তোমার বাবাকে ফোন করো। | Call your father. | Bel je vader. ♀ اِتَّصِلِي بِأَبِيكِ.
+x7 هَذِهِ رِسَالَةٌ مِنْ خَالِي. = এটি মামার কাছ থেকে আসা একটি মেসেজ। | This is a message from my uncle. | Dit is een bericht van mijn oom.
+cn নারীকে বললে: اِتَّصِلِي — رُدِّي — اِحْفَظِي — كَرِّرِي — أَرْسِلِي — لَا تَتَكَلَّمِي — لَا تَنْسَيْ লক্ষ্য করুন: رُدَّ / لَا تَرُدَّ — মুদা'আফ ক্রিয়ায় শেষে যবর (قُصَّ، صُبَّ-এর মতো)। | To a woman: اِتَّصِلِي — رُدِّي — اِحْفَظِي — كَرِّرِي — أَرْسِلِي — لَا تَتَكَلَّمِي — لَا تَنْسَيْ Notice: رُدَّ / لَا تَرُدَّ — a muda'af verb ends in a fatha (like قُصَّ، صُبَّ). | Tegen een vrouw: اِتَّصِلِي — رُدِّي — اِحْفَظِي — كَرِّرِي — أَرْسِلِي — لَا تَتَكَلَّمِي — لَا تَنْسَيْ Let op: رُدَّ / لَا تَرُدَّ — een muda'af-werkwoord eindigt op een fatha (zoals قُصَّ، صُبَّ).
+duo {"q":[["q0","yusuf","ahmad",{"w":1}],["q7","yusuf","ahmad",{"w":1,"b":"s"}],["r2","yusuf","ahmad",{"w":1}]],"c":["c0","c1"],"t":["d2","d13"]}
+img أ ب ت	g10

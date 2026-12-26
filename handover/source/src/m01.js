@@ -1,0 +1,13 @@
+module.exports={
+ pl:{k5:'مُؤَلِّفٌ'},
+ cf:'k0 k1;k0 k2;k0 k3;k0 k4;k0 k5;k0 k6;k0 k9;k0 k10;k0 k11;k0 k12;k0 k13;k1 k2;k1 k5;k1 k6;k1 k12;k1 k13;k3 k4;k3 k9;k3 k11;k4 k9;k4 k10;k4 k11;k4 k13;k9 k10 k11 k12;k11 k13 k12;k2 k10;k2 k13;k5 k10;k6 k10;d1 d0 d2 d12;d2 d4;d2 d5;d2 d10;d6 d11;d8 d10;q0a q1a;q0b q2b;q3b q4b;q3b q5b;r2b r4b;r2b r1b;r2b r0b;r4b r1b r0b;r2a r1a;g0 g1;g2 g3 g8;g4 g5;g5 g6;g6 g7;g8 g9;g9 g10;g11 g12;g12 g13;p0 p1 p2 p11;p3 p12 p14;p6 p7 p8;p9 p10;p10 p11;p13 p14 p15',
+ ord:'k5 d0 d3 d7 d8 d10 q1a q2b q4b q5a q5b c2a c2b g7',
+ na:{q0:'q2 q3 q4 q5 q6',q1:'q3 q4 q5 q6',q2:'q1 q3 q4 q5 q6',q3:'q0 q1 q2 q6',q4:'q0 q1 q2 q5 q6',q5:'q0 q1 q2 q4',q6:'q0 q1 q2 q3 q4',r0:'r1 r2 r3 r4',r1:'r0 r3',r2:'r0 r4',r3:'r0 r4',r4:'r0 r1 r3',g0:'g3 g5 g7 g9 g11',g2:'g1 g5 g11',g4:'g1 g3 g7 g11',g6:'g1 g3 g9 g11',g8:'g1 g5 g11'},
+ t:{'সালাম — সালামের উত্তর':[['আসসালামু আলাইকুম','Peace be upon you','Vrede zij met u'],['ওয়া আলাইকুমুস সালাম','And upon you be peace','En met u zij vrede']],'k5.a':['লেখকের নাম',"the author's name",'de naam van de schrijver'],
+ 'c0.b':['বইটি বন্ধ কোরো না',"Don't close the book",'Sluit het boek niet'],'c1.b':['পৃষ্ঠাটি ছিঁড়ো না',"Don't tear the page",'Scheur de bladzijde niet'],'c2.b':['টেবিলে বোসো না',"Don't sit on the table",'Ga niet op de tafel zitten'],'c3.b':['অভিধানটি চেয়ারে রেখো না',"Don't put the dictionary on the chair",'Leg het woordenboek niet op de stoel'],'c4.b':['ম্যাগাজিনটি নিয়ো না',"Don't take the magazine",'Pak het tijdschrift niet']},
+ sw:[
+  {b:'q2b',x:[['x0','الْكِتَابُ عَلَى الْكُرْسِيِّ.','বইটি চেয়ারের ওপর।','The book is on the chair.','Het boek ligt op de stoel.'],['x1','الْمَجَلَّةُ عَلَى الطَّاوِلَةِ.','ম্যাগাজিনটি টেবিলের ওপর।','The magazine is on the table.','Het tijdschrift ligt op de tafel.'],['x2','الْقَامُوسُ عَلَى الطَّاوِلَةِ.','অভিধানটি টেবিলের ওপর।','The dictionary is on the table.','Het woordenboek ligt op de tafel.']]},
+  {b:'d4',x:[['x3','أَضَعُ الْمَجَلَّةَ عَلَى الرَّفِّ.','আমি ম্যাগাজিনটি তাকে রাখি।','I put the magazine on the shelf.','Ik leg het tijdschrift op de plank.'],['x4','أَضَعُ الْقَامُوسَ عَلَى الْكُرْسِيِّ.','আমি অভিধানটি চেয়ারে রাখি।','I put the dictionary on the chair.','Ik leg het woordenboek op de stoel.']]},
+  {b:'q6b',x:[['x5','الْقِصَّةُ جَمِيلَةٌ وَمُفِيدَةٌ.','গল্পটি সুন্দর ও উপকারী।','The story is beautiful and useful.','Het verhaal is mooi en nuttig.'],['x6','الْمَجَلَّةُ جَمِيلَةٌ.','ম্যাগাজিনটি সুন্দর।','The magazine is beautiful.','Het tijdschrift is mooi.']]},
+  {b:'d2',x:[['x7','أُمْسِكُ الْمَجَلَّةَ.','আমি ম্যাগাজিনটি ধরি।','I hold the magazine.','Ik houd het tijdschrift vast.']]}]
+};

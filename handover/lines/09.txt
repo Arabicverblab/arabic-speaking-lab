@@ -1,0 +1,111 @@
+### 9 عَلَى الْمَائِدَةِ rt:مَا طَعَامُكَ الْمُفَضَّلُ؟
+-- know
+k0 هَذِهِ مَائِدَةُ الطَّعَامِ. = এটি খাবারের টেবিল। | This is the dining table. | Dit is de eettafel.
+k1 هَذَا صَحْنٌ، وَهَذِهِ مِلْعَقَةٌ. = এটি একটি প্লেট, আর এটি একটি চামচ। | This is a plate, and this is a spoon. | Dit is een bord, en dit is een lepel.
+k2 هَذِهِ شَوْكَةٌ، وَهَذَا سِكِّينٌ. = এটি একটি কাঁটাচামচ, আর এটি একটি ছুরি। | This is a fork, and this is a knife. | Dit is een vork, en dit is een mes.
+k3 هَذَا كُوبُ مَاءٍ، وَهَذَا كُوبُ عَصِيرٍ. = এটি এক গ্লাস পানি, আর এটি এক গ্লাস জুস। | This is a glass of water, and this is a glass of juice. | Dit is een glas water, en dit is een glas sap.
+k4 هَذَا خُبْزٌ، وَهَذَا حَلِيبٌ. = এটি রুটি, আর এটি দুধ। | This is bread, and this is milk. | Dit is brood, en dit is melk.
+k5 هَذَا لَحْمٌ، وَهَذَا دَجَاجٌ. = এটি মাংস, আর এটি মুরগি। | This is meat, and this is chicken. | Dit is vlees, en dit is kip.
+k6 هَذَا سَمَكٌ، وَهَذَا عَدَسٌ. = এটি মাছ, আর এটি ডাল। | This is fish, and these are lentils. | Dit is vis, en dit zijn linzen.
+k7 الْفَطُورُ فِي الصَّبَاحِ. = সকালের নাশতা সকালে। | Breakfast is in the morning. | Het ontbijt is 's ochtends.
+k8 الْغَدَاءُ فِي الظُّهْرِ. = দুপুরের খাবার দুপুরে। | Lunch is at midday. | De lunch is 's middags.
+k9 الْعَشَاءُ فِي اللَّيْلِ. = রাতের খাবার রাতে। | Dinner is at night. | Het avondeten is 's avonds.
+-- do
+d0 أُنَظِّفُ الْمَائِدَةَ. = আমি টেবিলটি পরিষ্কার করি। | I clean the table. | Ik maak de tafel schoon.
+d1 أَضَعُ الصُّحُونَ وَالْأَكْوَابَ عَلَى الْمَائِدَةِ. = আমি টেবিলে প্লেট ও গ্লাস রাখি। | I put plates and glasses on the table. | Ik zet borden en glazen op tafel.
+d2 أَضَعُ مِلْعَقَةً بِجَانِبِ كُلِّ صَحْنٍ. = আমি প্রতিটি প্লেটের পাশে একটি চামচ রাখি। | I put a spoon next to each plate. | Ik leg een lepel naast elk bord.
+d3 أَغْرِفُ الْأَرُزَّ وَالْعَدَسَ مِنَ الْقِدْرِ. = আমি হাঁড়ি থেকে ভাত ও ডাল বেড়ে নিই। | I serve rice and lentils from the pot. | Ik schep rijst en linzen uit de pan.
+d4 أُقَدِّمُ السَّمَكَ وَالدَّجَاجَ. = আমি মাছ ও মুরগি পরিবেশন করি। | I serve fish and chicken. | Ik serveer vis en kip.
+d5 أَصُبُّ الْمَاءَ فِي الْأَكْوَابِ. = আমি গ্লাসগুলোতে পানি ঢালি। | I pour water into the glasses. | Ik schenk water in de glazen.
+d6 الطَّعَامُ جَاهِزٌ! هَيَّا إِلَى الْمَائِدَةِ! = খাবার তৈরি! সবাই টেবিলে চলো! | The food is ready! Everyone to the table! | Het eten is klaar! Allemaal aan tafel!
+d7 أَغْسِلُ يَدَيَّ وَأَجْلِسُ. = আমি দুই হাত ধুয়ে বসি। | I wash both hands and sit down. | Ik was beide handen en ga zitten.
+d8 أُسَمِّي: بِسْمِ اللَّهِ. = আমি বিসমিল্লাহ বলি। | I say Bismillah. | Ik zeg Bismillah.
+d9 آكُلُ بِيَدِي الْيُمْنَى. = আমি ডান হাতে খাই। | I eat with my right hand. | Ik eet met mijn rechterhand.
+d10 أَقْسِمُ الْخُبْزَ. = আমি রুটি ভাগ করি। | I share out the bread. | Ik verdeel het brood.
+d11 أَمْضَغُ الطَّعَامَ جَيِّدًا. = আমি খাবার ভালো করে চিবাই। | I chew my food well. | Ik kauw mijn eten goed.
+d12 أُنَاوِلُ أَخِي الْمِلْحَ. = আমি ভাইয়ের হাতে লবণ তুলে দিই। | I hand the salt to my brother. | Ik geef het zout aan mijn broer.
+d13 أَلْعَقُ أَصَابِعِي، ثُمَّ أَحْمَدُ اللَّهَ. = আমি আঙুল চেটে খাই, তারপর আলহামদুলিল্লাহ বলি। | I lick my fingers, then say alhamdulillah. | Ik lik mijn vingers af en zeg dan alhamdulillah.
+-- qa
+q0a مَاذَا تُرِيدُ؟ = তুমি কী চাও? | What would you like? | Wat wil je? ♀ مَاذَا تُرِيدِينَ؟
+q0b أُرِيدُ كُوبَ مَاءٍ. = এক গ্লাস পানি। | A glass of water. | Een glas water.
+q1a هَلْ تُرِيدِينَ عَصِيرًا؟ = (নারীকে) জুস চাও? | (To a woman) Would you like juice? | (Tegen een vrouw) Wil je sap?
+q1b لَا، أُرِيدُ حَلِيبًا. = না, দুধ চাই। | No, I'd like milk. | Nee, ik wil melk.
+q2a هَلْ أَنْتَ جَائِعٌ؟ = তোমার কি ক্ষুধা লেগেছে? | Are you hungry? | Heb je honger? ♀ هَلْ أَنْتِ جَائِعَةٌ؟
+q2b نَعَمْ، أَنَا جَائِعٌ جِدًّا. = হ্যাঁ, খুব। | Yes, very. | Ja, heel erg. ♀ نَعَمْ، أَنَا جَائِعَةٌ جِدًّا.
+q3a مَاذَا تَأْكُلُ فِي الْفَطُورِ؟ = নাশতায় কী খাও? | What do you have for breakfast? | Wat eet je als ontbijt? ♀ مَاذَا تَأْكُلِينَ فِي الْفَطُورِ؟
+q3b آكُلُ خُبْزًا وَبَيْضًا. = রুটি ও ডিম। | Bread and eggs. | Brood en eieren.
+q4a مَا طَعَامُكَ الْمُفَضَّلُ؟ = তোমার প্রিয় খাবার কী? | What's your favourite food? | Wat is je lievelingseten? ♀ مَا طَعَامُكِ الْمُفَضَّلُ؟
+q4b أُحِبُّ السَّمَكَ وَالْأَرُزَّ. = মাছ-ভাত। | Fish and rice. | Vis met rijst.
+q5a مَتَى تَتَنَاوَلُ الْغَدَاءَ؟ = দুপুরের খাবার কখন খাও? | When do you have lunch? | Wanneer lunch je? ♀ مَتَى تَتَنَاوَلِينَ الْغَدَاءَ؟
+q5b بَعْدَ صَلَاةِ الظُّهْرِ. = যোহরের পরে। | After Dhuhr. | Na Dhuhr.
+q6a كَيْفَ الطَّعَامُ؟ = খাবার কেমন? | How is the food? | Hoe is het eten?
+q6b لَذِيذٌ، مَا شَاءَ اللَّهُ! = সুস্বাদু, মাশাআল্লাহ! | Delicious, mashaAllah! | Heerlijk, mashaAllah!
+q7a هَلْ تُرِيدُ شَيْئًا آخَرَ؟ = আর কিছু লাগবে? | Anything else? | Verder nog iets? ♀ هَلْ تُرِيدِينَ شَيْئًا آخَرَ؟
+q7b لَا، كَفَى، شُكْرًا. أَنَا شَبْعَانُ. = না, যথেষ্ট, ধন্যবাদ। পেট ভরে গেছে। | No, that's enough, thanks. I'm full. | Nee, genoeg, dank je. Ik zit vol. ♀ لَا، كَفَى، شُكْرًا. أَنَا شَبْعَى.
+-- cmd
+c0a سَمِّ اللَّهَ. = বিসমিল্লাহ বলো | Say Bismillah | Zeg Bismillah ♀ سَمِّي اللَّهَ.
+c0b لَا تَنْسَ التَّسْمِيَةَ. = বিসমিল্লাহ ভুলো না | don't forget Bismillah | vergeet Bismillah niet ♀ لَا تَنْسَيِ التَّسْمِيَةَ.
+c1a كُلْ بِيَمِينِكَ. = ডান হাতে খাও | Eat with your right hand | Eet met je rechterhand ♀ كُلِي بِيَمِينِكِ.
+c1b لَا تَأْكُلْ بِيَدِكَ الْيُسْرَى. = বাঁ হাতে খেয়ো না | don't eat with your left hand | eet niet met je linkerhand ♀ لَا تَأْكُلِي بِيَدِكِ الْيُسْرَى.
+c2a اِغْرِفْ قَلِيلًا مِنَ الْأَرُزِّ. = অল্প ভাত নাও | Take a little rice | Neem een beetje rijst ♀ اِغْرِفِي قَلِيلًا مِنَ الْأَرُزِّ.
+c2b لَا تَغْرِفْ كَثِيرًا. = বেশি নিয়ো না | don't take too much | neem niet te veel ♀ لَا تَغْرِفِي كَثِيرًا.
+c3a اِمْضَغِ الطَّعَامَ جَيِّدًا. = খাবার ভালো করে চিবাও | Chew your food well | Kauw je eten goed ♀ اِمْضَغِي الطَّعَامَ جَيِّدًا.
+c3b لَا تَأْكُلْ بِسُرْعَةٍ. = তাড়াহুড়া করে খেয়ো না | don't eat in a hurry | eet niet gehaast ♀ لَا تَأْكُلِي بِسُرْعَةٍ.
+c4a نَاوِلْنِي الْخُبْزَ. = রুটিটা দাও | Pass the bread | Geef het brood even ♀ نَاوِلِينِي الْخُبْزَ.
+c4b لَا تَتْرُكِ الطَّعَامَ فِي الصَّحْنِ. = প্লেটে খাবার ফেলে রেখো না | don't leave food on your plate | laat geen eten op je bord liggen ♀ لَا تَتْرُكِي الطَّعَامَ فِي الصَّحْنِ.
+-- req
+r0a نَاوِلْنِي الْمِلْحَ، مِنْ فَضْلِكَ. = অনুগ্রহ করে লবণটা দিন। | Please pass the salt. | Geeft u het zout even door, alstublieft. ♀ نَاوِلِينِي الْمِلْحَ، مِنْ فَضْلِكِ.
+r0b تَفَضَّلْ. = এই নিন। | Here you are. | Alstublieft. ♀ تَفَضَّلِي.
+r1a أُرِيدُ قَلِيلًا مِنَ الْعَدَسِ، لَوْ سَمَحْتِ. = (নারীকে) দয়া করে একটু ডাল দেবেন। | (To a woman) Please give me some lentils. | (Tegen een vrouw) Geef me wat linzen, alsjeblieft.
+r1b بِكُلِّ سُرُورٍ. = সানন্দে। | With pleasure. | Graag.
+r2a هَلْ تُرِيدُ دَجَاجًا؟ = মুরগি নেবেন? | Would you like some chicken? | Wilt u kip? ♀ هَلْ تُرِيدِينَ دَجَاجًا؟
+r2b كَفَى، شُكْرًا. أَنَا شَبْعَانُ. = যথেষ্ট, ধন্যবাদ। পেট ভরে গেছে। | That's enough, thanks. I'm full. | Genoeg, dank u. Ik zit vol. ♀ كَفَى، شُكْرًا. أَنَا شَبْعَى.
+r3a بِالْهَنَاءِ وَالشِّفَاءِ. = তৃপ্তির সঙ্গে খান। | Enjoy your meal. | Eet smakelijk.
+r3b شُكْرًا. = ধন্যবাদ। | Thank you. | Dank je.
+-- dlg
+g0(الْأُمُّ) الْعَشَاءُ جَاهِزٌ! = (রান্নাঘর থেকে) রাতের খাবার তৈরি! | (From the kitchen) Dinner is ready! | (Vanuit de keuken) Het avondeten is klaar! SA (مِنْ الْمَطْبَخ) الْعَشَا جَاهِز!
+g1(أَحْمَدُ) هَيَّا إِلَى الْمَائِدَةِ! تَفَضَّلْ يَا يُوسُفُ، اِجْلِسْ هُنَا. = টেবিলে চলো সবাই! এসো ইউসুফ, এখানে বসো। | Come to the table, everyone! Come, Yusuf, sit here. | Allemaal aan tafel! Kom, Yusuf, ga hier zitten. SA يَلَّا عَلَى السُّفْرَة! تَفَضَّلْ يَا يُوسُف، اقْعِدْ هِنَا. ♀ هَيَّا إِلَى الْمَائِدَةِ! تَفَضَّلِي يَا مَرْيَمُ، اِجْلِسِي هُنَا. ♀SA يَلَّا عَلَى السُّفْرَة! تَفَضَّلِي يَا مَرْيَم، اقْعِدِي هِنَا. ♀T টেবিলে চলো সবাই! এসো মারইয়াম, এখানে বসো। | Come to the table, everyone! Come, Maryam, sit here. | Allemaal aan tafel! Kom, Maryam, ga hier zitten.
+g2(يُوسُفُ) شُكْرًا. بِسْمِ اللَّهِ. = ধন্যবাদ। বিসমিল্লাহ। | Thank you. Bismillah. | Dank je. Bismillah. SA مَشْكُور. بِسْمِ الله. ♀SA مَشْكُورَة. بِسْمِ الله.
+g3(الْأَبُ) مَاذَا تُرِيدُ يَا يُوسُفُ: سَمَكًا أَمْ دَجَاجًا؟ = ইউসুফ, কী নেবে: মাছ না মুরগি? | What would you like, Yusuf: fish or chicken? | Wat wil je, Yusuf: vis of kip? SA وِشْ تِبْغَى يَا يُوسُف: سَمَكْ وَلَّا دِجَاج؟ ♀ مَاذَا تُرِيدِينَ يَا مَرْيَمُ: سَمَكًا أَمْ دَجَاجًا؟ ♀SA وِشْ تِبْغِينْ يَا مَرْيَم: سَمَكْ وَلَّا دِجَاج؟ ♀T মারইয়াম, কী নেবে: মাছ না মুরগি? | What would you like, Maryam: fish or chicken? | Wat wil je, Maryam: vis of kip?
+g4(يُوسُفُ) أُرِيدُ سَمَكًا، مِنْ فَضْلِكَ. = মাছ দিন, অনুগ্রহ করে। | I'd like fish, please. | Ik wil graag vis. SA أَبْغَى سَمَك، الله يِخَلِّيك.
+g5(الْأَبُ) تَفَضَّلْ. بِالْهَنَاءِ وَالشِّفَاءِ. = এই নাও। তৃপ্তির সঙ্গে খাও। | Here you are. Enjoy your meal. | Alsjeblieft. Eet smakelijk. SA تَفَضَّلْ. بِالْعَافِيَة. ♀ تَفَضَّلِي. بِالْهَنَاءِ وَالشِّفَاءِ. ♀SA تَفَضَّلِي. بِالْعَافِيَة.
+g6(يُوسُفُ) شُكْرًا. مَا شَاءَ اللَّهُ! السَّمَكُ لَذِيذٌ جِدًّا. = ধন্যবাদ। মাশাআল্লাহ! মাছটা খুব সুস্বাদু। | Thank you. MashaAllah! The fish is very tasty. | Dank u. MashaAllah! De vis is heel lekker. SA مَشْكُور. مَا شَاءَ الله! السَّمَكْ لَذِيذْ مَرَّة.
+g7(الْأَبُ) نَاوِلْنِي الْخُبْزَ يَا أَحْمَدُ. = আহমাদ, রুটিটা দাও তো। | Pass me the bread, Ahmad. | Geef me het brood even aan, Ahmad. SA عَطْنِي الْخُبْزْ يَا أَحْمَد. ♀ نَاوِلِينِي الْخُبْزَ يَا فَاطِمَةُ. ♀SA عَطِينِي الْخُبْزْ يَا فَاطْمَة. ♀T ফাতিমা, রুটিটা দাও তো। | Pass me the bread, Fatima. | Geef me het brood even aan, Fatima.
+g8(أَحْمَدُ) تَفَضَّلْ يَا أَبِي. هَلْ تُرِيدُ عَدَسًا؟ = এই নিন বাবা। ডাল নেবেন? | Here you are, Dad. Would you like some lentils? | Alstublieft, papa. Wilt u linzen? SA تَفَضَّلْ يُبَه. تِبْغَى عَدَس؟
+g9(الْأَبُ) لَا، شُكْرًا. أُرِيدُ كُوبَ مَاءٍ فَقَطْ. = না, ধন্যবাদ। শুধু এক গ্লাস পানি চাই। | No, thank you. I only want a glass of water. | Nee, dank je. Ik wil alleen een glas water. SA لَا، مَشْكُور. أَبْغَى كَاسَةْ مُويَة بَسّ.
+g10(الْأَبُ) هَلْ تُرِيدُ شَيْئًا آخَرَ يَا يُوسُفُ؟ = ইউসুফ, আর কিছু লাগবে? | Would you like anything else, Yusuf? | Wil je nog iets anders, Yusuf? SA تِبْغَى شَيّْ ثَانِي يَا يُوسُف؟ ♀ هَلْ تُرِيدِينَ شَيْئًا آخَرَ يَا مَرْيَمُ؟ ♀SA تِبْغِينْ شَيّْ ثَانِي يَا مَرْيَم؟ ♀T মারইয়াম, আর কিছু লাগবে? | Would you like anything else, Maryam? | Wil je nog iets anders, Maryam?
+g11(يُوسُفُ) لَا، كَفَى، شُكْرًا. أَنَا شَبْعَانُ، الْحَمْدُ لِلَّهِ. = না, যথেষ্ট, ধন্যবাদ। পেট ভরে গেছে, আলহামদুলিল্লাহ। | No, that's enough, thank you. I'm full, alhamdulillah. | Nee, het is genoeg, dank u. Ik zit vol, alhamdulillah. SA لَا، بَسّ، شُكْرًا. أَنَا شَبْعَان، الْحَمْدُ لِلَّه. ♀ لَا، كَفَى، شُكْرًا. أَنَا شَبْعَى، الْحَمْدُ لِلَّهِ. ♀SA لَا، بَسّ، شُكْرًا. أَنَا شَبْعَانَة، الْحَمْدُ لِلَّه.
+g12(أَحْمَدُ) وَالشَّايُ؟ أُمِّي تُعِدُّ شَايًا لَذِيذًا! = আর চা? মা খুব মজার চা বানান! | And tea? Mum makes delicious tea! | En thee? Mama zet heerlijke thee! SA وِالشَّاهِي؟ أُمِّي تْسَوِّي شَاهِي لَذِيذ!
+g13(يُوسُفُ) الشَّايُ؟ نَعَمْ، أُرِيدُ كُوبَ شَايٍ! = চা? হ্যাঁ, এক কাপ চা চাই! | Tea? Yes, I'd like a cup of tea! | Thee? Ja, ik wil graag een kopje thee! SA شَاهِي؟ إِيه، أَبْغَى كُوبْ شَاهِي!
+-- story
+p0 أَنَا أُحِبُّ الطَّعَامَ فِي الْبَيْتِ. = আমি বাড়ির খাবার ভালোবাসি। | I love food at home. | Ik houd van het eten thuis.
+p1 فِي الصَّبَاحِ أَتَنَاوَلُ الْفَطُورَ: خُبْزًا وَبَيْضَةً وَكُوبَ حَلِيبٍ. = সকালে নাশতা করি: রুটি, একটি ডিম ও এক গ্লাস দুধ। | In the morning I have breakfast: bread, an egg and a glass of milk. | ’s Ochtends ontbijt ik: brood, een ei en een glas melk.
+p2 لَا أُرِيدُ سُكَّرًا فِي الْحَلِيبِ. = দুধে চিনি চাই না। | I do not want sugar in the milk. | Ik wil geen suiker in de melk.
+p3 فِي الظُّهْرِ أَتَنَاوَلُ الْغَدَاءَ: أَرُزًّا وَعَدَسًا وَسَمَكًا. = দুপুরে খাই: ভাত, ডাল ও মাছ। | At noon I have lunch: rice, lentils and fish. | ’s Middags lunch ik: rijst, linzen en vis.
+p4 وَفِي اللَّيْلِ أُرِيدُ عَشَاءً خَفِيفًا. = আর রাতে হালকা খাবার চাই। | And at night I want a light dinner. | En ’s avonds wil ik een licht avondeten.
+p5 الْآنَ وَقْتُ الْغَدَاءِ، وَأَنَا جَائِعٌ جِدًّا! = এখন দুপুরের খাবারের সময়, আর আমার খুব ক্ষুধা লেগেছে! | Now it is lunchtime, and I am very hungry! | Nu is het lunchtijd, en ik heb erge honger! ♀ الْآنَ وَقْتُ الْغَدَاءِ، وَأَنَا جَائِعَةٌ جِدًّا!
+p6 أُسَاعِدُ أُمِّي فِي الْمَطْبَخِ: أَفْتَحُ الثَّلَّاجَةَ، وَأُخْرِجُ الْعَصِيرَ، وَأَنْقُلُ الْمِقْلَاةَ إِلَى الْمَائِدَةِ. = রান্নাঘরে মাকে সাহায্য করি: ফ্রিজ খুলে জুস বের করি এবং কড়াই টেবিলে নিয়ে যাই। | I help my mother in the kitchen: I open the fridge, take out the juice and carry the pan to the table. | Ik help mijn moeder in de keuken: ik open de koelkast, haal het sap eruit en breng de koekenpan naar de tafel.
+p7 أَضَعُ الصُّحُونَ وَالْمَلَاعِقَ وَالْأَكْوَابَ، وَأَبِي يَجْلِسُ عَلَى الْكُرْسِيِّ الْكَبِيرِ. = প্লেট, চামচ ও গ্লাস রাখি, আর বাবা বড় চেয়ারে বসেন। | I put out the plates, spoons and glasses, and my father sits on the big chair. | Ik zet de borden, lepels en glazen neer, en mijn vader zit op de grote stoel.
+p8 نَقُولُ: «بِسْمِ اللَّهِ». = আমরা বলি: "বিসমিল্লাহ।" | We say: “In the name of Allah”. | We zeggen: “In de naam van Allah”.
+p9 آكُلُ بِيَدِي الْيُمْنَى، وَأَمْضَغُ الطَّعَامَ جَيِّدًا. = আমি ডান হাতে খাই এবং ভালো করে চিবাই। | I eat with my right hand and chew the food well. | Ik eet met mijn rechterhand en kauw het eten goed.
+p10 أَبِي يَقْسِمُ الدَّجَاجَةَ وَيَقُولُ: «خُذْ يَا بُنَيَّ». = বাবা মুরগি ভাগ করে বলেন: "নাও বাবা।" | My father divides the chicken and says: “Take it, my son”. | Mijn vader verdeelt de kip en zegt: “Neem, mijn zoon”. ♀ أَبِي يَقْسِمُ الدَّجَاجَةَ وَيَقُولُ: «خُذِي يَا بُنَيَّتِي».
+p11 الدَّجَاجُ لَذِيذٌ، لَكِنَّ الْعَدَسَ يَحْتَاجُ إِلَى الْمِلْحِ. = মুরগি সুস্বাদু, কিন্তু ডালে লবণ দরকার। | The chicken is delicious, but the lentils need salt. | De kip is heerlijk, maar de linzen hebben zout nodig.
+p12 أَقُولُ لِأَخِي: «نَاوِلْنِي الْمِلْحَ، مِنْ فَضْلِكَ، وَلَا تَأْكُلْ بِسُرْعَةٍ!» = ভাইকে বলি: "লবণটা দাও তো, আর তাড়াহুড়া করে খেয়ো না!" | I say to my brother: “Pass me the salt, please, and don't eat fast!” | Ik zeg tegen mijn broer: “Geef me het zout, alsjeblieft, en eet niet zo snel!”
+p13 أَلْعَقُ أَصَابِعِي، وَلَا أَتْرُكُ الْأَرُزَّ فِي الصَّحْنِ. = আঙুল চেটে খাই, প্লেটে ভাত ফেলে রাখি না। | I lick my fingers and do not leave rice on the plate. | Ik lik mijn vingers af en laat geen rijst op het bord liggen.
+p14 الْآنَ أَنَا شَبْعَانُ، وَالْحَمْدُ لِلَّهِ. = এখন পেট ভরে গেছে, আলহামদুলিল্লাহ। | Now I am full, praise be to Allah. | Nu zit ik vol, alle lof aan Allah. ♀ الْآنَ أَنَا شَبْعَى، وَالْحَمْدُ لِلَّهِ.
+p15 أَجْمَعُ الصُّحُونَ وَأَغْسِلُهَا، ثُمَّ أَمْسَحُ الْمَائِدَةَ. = প্লেট জড়ো করে ধুই, তারপর টেবিল মুছি। | I gather the plates and wash them, then I wipe the table. | Ik verzamel de borden en was ze af, daarna veeg ik de tafel schoon.
+p16 طَعَامِي الْمُفَضَّلُ السَّمَكُ وَالْأَرُزُّ، وَلَا أُحِبُّ اللَّحْمَ كَثِيرًا. = আমার প্রিয় খাবার মাছ-ভাত, মাংস বেশি পছন্দ করি না। | My favourite food is fish and rice, and I do not like meat much. | Mijn lievelingseten is vis met rijst, en ik houd niet zo van vlees.
+p17 وَأَنْتَ، مَاذَا تُرِيدُ الْيَوْمَ: سَمَكًا أَمْ لَحْمًا؟ = আর তুমি আজ কী চাও: মাছ না মাংস? | And you, what do you want today: fish or meat? | En jij, wat wil jij vandaag: vis of vlees? ♀ وَأَنْتِ، مَاذَا تُرِيدِينَ الْيَوْمَ: سَمَكًا أَمْ لَحْمًا؟
+-- sw
+x0 أُرِيدُ كُوبَ عَصِيرٍ. = আমি এক গ্লাস জুস চাই। | I want a glass of juice. | Ik wil een glas sap.
+x1 أُرِيدُ كُوبَ حَلِيبٍ. = আমি এক গ্লাস দুধ চাই। | I want a glass of milk. | Ik wil een glas melk.
+x2 آكُلُ أَرُزًّا وَسَمَكًا. = আমি ভাত ও মাছ খাই। | I eat rice and fish. | Ik eet rijst en vis.
+x3 أُحِبُّ الدَّجَاجَ وَالْأَرُزَّ. = আমি মুরগি আর ভাত ভালোবাসি। | I love chicken and rice. | Ik houd van kip met rijst.
+x4 نَاوِلْنِي الْخُبْزَ، مِنْ فَضْلِكَ. = অনুগ্রহ করে রুটিটা দিন। | Pass me the bread, please. | Geef me het brood, alstublieft. ♀ نَاوِلِينِي الْخُبْزَ، مِنْ فَضْلِكِ.
+x5 أُرِيدُ قَلِيلًا مِنَ الْأَرُزِّ، لَوْ سَمَحْتِ. = (নারীকে) দয়া করে একটু ভাত দেবেন। | I would like a little rice, please. | Ik wil graag een beetje rijst, alstublieft.
+x6 هَلْ تُرِيدُ سَمَكًا؟ = মাছ নেবেন? | Would you like fish? | Wilt u vis? ♀ هَلْ تُرِيدِينَ سَمَكًا؟
+x7 أُقَدِّمُ الْخُبْزَ وَاللَّحْمَ. = আমি রুটি ও মাংস পরিবেশন করি। | I serve the bread and the meat. | Ik serveer het brood en het vlees.
+cn নারীকে বললে: سَمِّي — كُلِي — اِغْرِفِي — اِمْضَغِي — نَاوِلِينِي লক্ষ্য করুন: يَأْكُلُ থেকে আমর كُلْ (হামযা পড়ে যায়, পাঠ ১-এর خُذْ-এর মতো)। يُسَمِّي থেকে আমরে শেষের ي পড়ে যায়: سَمِّ; নারীর রূপে: سَمِّي। أَرَادَ (চাওয়া)-এর আমর দৈনন্দিন ব্যবহারে নেই। | To a woman: سَمِّي — كُلِي — اِغْرِفِي — اِمْضَغِي — نَاوِلِينِي Notice: from يَأْكُلُ the amr is كُلْ (the hamza drops, like خُذْ in lesson 1). From يُسَمِّي the final ي drops in the amr: سَمِّ; in the feminine: سَمِّي. The amr of أَرَادَ (to want) is not used in daily speech. | Tegen een vrouw: سَمِّي — كُلِي — اِغْرِفِي — اِمْضَغِي — نَاوِلِينِي Let op: van يَأْكُلُ is de amr كُلْ (de hamza valt weg, zoals خُذْ in les 1). Bij يُسَمِّي valt de laatste ي weg in de amr: سَمِّ; in het vrouwelijk: سَمِّي. De amr van أَرَادَ (willen) wordt in het dagelijks leven niet gebruikt.
+px مَوَائِدُ , صُحُونٌ , مَلَاعِقُ , شَوْكَاتٌ , أَكْوَابٌ , لُحُومٌ , دَجَاجٌ , سَمَكٌ / أَسْمَاكٌ
+duo {"q":[["q2","mom","ahmad",{"w":1,"b":"s"}],["q7","mom","yusuf",{"w":1,"b":"s"}],["r0","yusuf","ahmad",{"w":1}]],"c":["c0","c1"],"t":["d2","d8"]}
+img مِلْح	d12,r0a,r0b,p11,p12 ; سُكَّر	p2

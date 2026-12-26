@@ -1,0 +1,126 @@
+### 20 مَحَلُّ الْمَلَابِسِ rt:هَدِيَّةُ الشِّتَاءِ
+-- know
+k0 هَذَا مَحَلُّ مَلَابِسَ. = এটি একটি পোশাকের দোকান। | This is a clothes shop. | Dit is een kledingwinkel.
+k1 هَذَا زَبُونٌ، وَهَذَا الْبَائِعُ. = ইনি একজন ক্রেতা, আর ইনি বিক্রেতা। | This is a customer, and this is the seller. | Dit is een klant, en dit is de verkoper.
+k2 هَذِهِ مَلَابِسُ الصَّيْفِ، وَهَذِهِ مَلَابِسُ الشِّتَاءِ. = এগুলো গ্রীষ্মের পোশাক, আর এগুলো শীতের পোশাক। | These are summer clothes, and these are winter clothes. | Dit zijn zomerkleren, en dit zijn winterkleren.
+k3 هَذِهِ سُتْرَةٌ لِلشِّتَاءِ. = এটি শীতের একটি জ্যাকেট। | This is a winter jacket. | Dit is een winterjas.
+k4 هَذِهِ كَنْزَةٌ مِنَ الصُّوفِ. = এটি পশমের একটি সোয়েটার। | This is a woollen jumper. | Dit is een wollen trui.
+k5 هَذَا قَمِيصٌ مِنَ الْقُطْنِ. = এটি একটি সুতির শার্ট। | This is a cotton shirt. | Dit is een katoenen overhemd.
+k6 هَذَا قُمَاشٌ نَاعِمٌ. = এটি নরম কাপড়। | This is soft fabric. | Dit is zachte stof.
+k7 هَذِهِ جَوْدَةٌ مُمْتَازَةٌ. = এটি চমৎকার মান। | This is excellent quality. | Dit is uitstekende kwaliteit.
+k8 هَذَا وِشَاحٌ طَوِيلٌ. = এটি একটি লম্বা মাফলার। | This is a long scarf. | Dit is een lange sjaal.
+k9 هَذَا كُمُّ الْقَمِيصِ. = এটি শার্টের হাতা। | This is the shirt sleeve. | Dit is de mouw van het overhemd.
+k10 هَذَا الْمَقَاسُ صَغِيرٌ. = এই মাপটি ছোট। | This size is small. | Deze maat is klein.
+k11 هَذِهِ غُرْفَةُ الْقِيَاسِ. = এটি ট্রায়াল রুম। | This is the fitting room. | Dit is de paskamer.
+k12 هَذَا تَخْفِيضٌ كَبِيرٌ. = এটি বড় মূল্যছাড়। | This is a big discount. | Dit is een grote korting.
+-- do
+d0 أَدْخُلُ مَحَلَّ الْمَلَابِسِ مَعَ أَبِي. = বাবার সঙ্গে পোশাকের দোকানে ঢুকি। | I go into the clothes shop with Dad. | Ik ga met papa de kledingwinkel in.
+d1 أَتَجَوَّلُ فِي الْمَحَلِّ، وَأَنْظُرُ إِلَى مَلَابِسِ الشِّتَاءِ. = দোকানে ঘুরে ঘুরে দেখি এবং শীতের পোশাকের দিকে তাকাই। | I look around the shop and look at the winter clothes. | Ik kijk rond in de winkel en bekijk de winterkleding.
+d2 يَعْرِضُ الْبَائِعُ عَلَيْنَا سُتَرًا كَثِيرَةً. = বিক্রেতা আমাদের অনেকগুলো জ্যাকেট দেখান। | The seller shows us lots of jackets. | De verkoper laat ons veel jassen zien.
+d3 أَخْتَارُ سُتْرَتَيْنِ، وَأُقَارِنُ بَيْنَهُمَا. = দুটি জ্যাকেট বেছে নিই এবং দুটির মধ্যে তুলনা করি। | I choose two jackets and compare them. | Ik kies twee jassen en vergelijk ze.
+d4 أَلْمِسُ الْقُمَاشَ: السَّوْدَاءُ أَنْعَمُ مِنَ الزَّرْقَاءِ. = কাপড় ছুঁয়ে দেখি: কালোটি নীলটির চেয়ে নরম। | I feel the fabric: the black one is softer than the blue one. | Ik voel aan de stof: de zwarte is zachter dan de blauwe.
+d5 أَدْخُلُ غُرْفَةَ الْقِيَاسِ، وَأُجَرِّبُ السُّتْرَةَ السَّوْدَاءَ. = ট্রায়াল রুমে ঢুকি এবং কালো জ্যাকেটটি পরে দেখি। | I go into the fitting room and try on the black jacket. | Ik ga de paskamer in en pas de zwarte jas.
+d6 السُّتْرَةُ وَاسِعَةٌ؛ هِيَ أَكْبَرُ مِنْ مَقَاسِي. = জ্যাকেটটি ঢিলা; এটি আমার মাপের চেয়ে বড়। | The jacket is loose; it's bigger than my size. | De jas is ruim; hij is groter dan mijn maat.
+d7 أَطْلُبُ مَقَاسًا أَصْغَرَ. = আরও ছোট মাপ চাই। | I'd like a smaller size. | Ik wil een kleinere maat.
+d8 أُجَرِّبُ الْمَقَاسَ الْأَصْغَرَ؛ هُوَ يُنَاسِبُنِي. = ছোট মাপটি পরে দেখি; এটি আমার মাপমতো হয়। | I try on the smaller size; it fits me. | Ik pas de kleinere maat; die past me.
+d9 يَقِيسُ الْبَائِعُ الْكُمَّ؛ الْكُمُّ أَطْوَلُ مِنْ يَدِي. = বিক্রেতা হাতা মাপেন; হাতাটি আমার হাতের চেয়ে লম্বা। | The seller measures the sleeve; the sleeve is longer than my arm. | De verkoper meet de mouw; de mouw is langer dan mijn arm.
+d10 يُقَصِّرُ الْبَائِعُ الْكُمَّ قَلِيلًا. = বিক্রেতা হাতাটি একটু ছোট করেন। | The seller shortens the sleeve a little. | De verkoper maakt de mouw een beetje korter.
+d11 أَخْتَارُ لِجَدِّي كَنْزَةً مِنَ الصُّوفِ؛ الصُّوفُ أَدْفَأُ مِنَ الْقُطْنِ. = দাদার জন্য একটি পশমের সোয়েটার বাছি; পশম সুতির চেয়ে বেশি উষ্ণ। | I choose a woollen jumper for Grandpa; wool is warmer than cotton. | Ik kies een wollen trui voor opa; wol is warmer dan katoen.
+d12 يَلُفُّ الْبَائِعُ الْكَنْزَةَ فِي وَرَقٍ جَمِيلٍ؛ هِيَ هَدِيَّةٌ. = বিক্রেতা সোয়েটারটি সুন্দর কাগজে মুড়ে দেন; এটি উপহার। | The seller wraps the jumper in nice paper; it's a gift. | De verkoper pakt de trui in mooi papier in; het is een cadeau.
+d13 أَقُولُ لِأَبِي: هَذِهِ أَجْمَلُ مِنْ سُتْرَتِي الْقَدِيمَةِ! = বাবাকে বলি: এটা আমার পুরোনো জ্যাকেটের চেয়ে সুন্দর! | I tell Dad: this is nicer than my old jacket! | Ik zeg tegen papa: deze is mooier dan mijn oude jas!
+-- qa
+q0a أَيُّهُمَا أَكْبَرُ: الْقَمِيصُ الْأَبْيَضُ أَمِ الْأَزْرَقُ؟ = কোনটি বড়: সাদা শার্ট না নীলটি? | Which is bigger: the white shirt or the blue one? | Welke is groter: het witte overhemd of het blauwe?
+q0b الْأَبْيَضُ أَكْبَرُ. = সাদাটি বড়। | The white one is bigger. | Het witte is groter.
+q1a أَيُّهُمَا أَدْفَأُ: الصُّوفُ أَمِ الْقُطْنُ؟ = কোনটি বেশি উষ্ণ: পশম না সুতি? | Which is warmer: wool or cotton? | Wat is warmer: wol of katoen?
+q1b الصُّوفُ أَدْفَأُ. = পশম। | Wool. | Wol.
+q2a هَلْ أَعْجَبَتْكَ السُّتْرَةُ؟ = জ্যাকেটটি কি তোমার ভালো লেগেছে? | Did you like the jacket? | Vond je de jas mooi? ♀ هَلْ أَعْجَبَتْكِ السُّتْرَةُ؟
+q2b نَعَمْ، أَعْجَبَتْنِي كَثِيرًا. = হ্যাঁ, খুব ভালো লেগেছে। | Yes, I liked it a lot. | Ja, heel mooi.
+q3a مَا مَقَاسُكَ؟ = তোমার মাপ কত? | What's your size? | Wat is je maat? ♀ مَا مَقَاسُكِ؟
+q3b مَقَاسِي مُتَوَسِّطٌ. = আমার মাপ মাঝারি। | My size is medium. | Medium.
+q4a لِمَاذَا لَمْ تَشْتَرِ الْقَمِيصَ الْأَحْمَرَ؟ = লাল শার্টটি কেন কিনলে না? | Why didn't you buy the red shirt? | Waarom heb je het rode overhemd niet gekocht? ♀ لِمَاذَا لَمْ تَشْتَرِي الْقَمِيصَ الْأَحْمَرَ؟
+q4b هُوَ أَغْلَى مِنَ الْأَبْيَضِ. = ওটা সাদাটির চেয়ে দামি। | It's more expensive than the white one. | Het is duurder dan het witte.
+q5a هَلْ تَلْبَسُ الْقُطْنَ فِي الصَّيْفِ؟ = গ্রীষ্মে কি সুতি পরো? | Do you wear cotton in summer? | Draag je katoen in de zomer? ♀ هَلْ تَلْبَسِينَ الْقُطْنَ فِي الصَّيْفِ؟
+q5b نَعَمْ، الْقُطْنُ أَخَفُّ مِنَ الصُّوفِ. = হ্যাঁ, সুতি পশমের চেয়ে হালকা। | Yes, cotton is lighter than wool. | Ja, katoen is lichter dan wol.
+q6a مَنْ أَطْوَلُ: أَنْتَ أَمْ عُمَرُ؟ = কে বেশি লম্বা: তুমি না উমার? | Who is taller: you or Umar? | Wie is langer: jij of Umar? ♀ مَنْ أَطْوَلُ: أَنْتِ أَمْ عَائِشَةُ؟ ♀T কে বেশি লম্বা: তুমি না আয়েশা? | Who is taller: you or Aisha? | Wie is langer: jij of Aisha?
+q6b عُمَرُ أَطْوَلُ مِنِّي قَلِيلًا. = উমার আমার চেয়ে একটু লম্বা। | Umar is a little taller than me. | Umar is iets langer dan ik. ♀ عَائِشَةُ أَطْوَلُ مِنِّي قَلِيلًا. ♀T আয়েশা আমার চেয়ে একটু লম্বা। | Aisha is a little taller than me. | Aisha is iets langer dan ik.
+q7a هَلْ هَذِهِ الْكَنْزَةُ رَخِيصَةٌ؟ = এই সোয়েটারটি কি সস্তা? | Is this jumper cheap? | Is deze trui goedkoop?
+q7b نَعَمْ، وَعَلَيْهَا تَخْفِيضٌ أَيْضًا. = হ্যাঁ, আর এতে মূল্যছাড়ও আছে। | Yes, and there's a discount on it too. | Ja, en er zit ook korting op.
+q8a هَلْ يَلِيقُ بِي هَذَا اللَّوْنُ؟ = এই রংটা কি আমাকে মানায়? | Does this colour suit me? | Staat deze kleur me?
+q8b نَعَمْ، يَلِيقُ بِكَ. = হ্যাঁ, তোমাকে মানায়। | Yes, it suits you. | Ja, hij staat je goed. ♀ نَعَمْ، يَلِيقُ بِكِ.
+q9a هَلْ نَسْتَبْدِلُ الْقَمِيصَ؟ = শার্টটি কি বদলে নেব? | Shall I exchange the shirt? | Zal ik het overhemd ruilen?
+q9b نَعَمْ، هُوَ أَضْيَقُ مِنَ اللَّازِمِ. = হ্যাঁ, এটা প্রয়োজনের চেয়ে বেশি আঁটসাঁট। | Yes, it's tighter than it should be. | Ja, het zit te krap.
+-- cmd
+c0a جَرِّبِ السُّتْرَةَ قَبْلَ الشِّرَاءِ. = কেনার আগে জ্যাকেটটি পরে দেখো | Try the jacket on before buying | Pas de jas voor je hem koopt ♀ جَرِّبِي السُّتْرَةَ قَبْلَ الشِّرَاءِ.
+c0b لَا تَشْتَرِ بِدُونِ تَجْرِبَةٍ. = পরে না দেখে কিনো না | don't buy without trying it on | koop niet zonder te passen ♀ لَا تَشْتَرِي بِدُونِ تَجْرِبَةٍ.
+c1a قَارِنْ بَيْنَ الْقُمَاشَيْنِ. = দুটি কাপড়ের মধ্যে তুলনা করো | Compare the two fabrics | Vergelijk de twee stoffen ♀ قَارِنِي بَيْنَ الْقُمَاشَيْنِ.
+c1b لَا تَتَرَدَّدْ كَثِيرًا. = বেশি দ্বিধা কোরো না | don't hesitate too long | twijfel niet te lang ♀ لَا تَتَرَدَّدِي كَثِيرًا.
+c2a اِخْتَرِ الْمَقَاسَ الْمُنَاسِبَ. = উপযুক্ত মাপ বেছে নাও | Choose the right size | Kies de juiste maat ♀ اِخْتَارِي الْمَقَاسَ الْمُنَاسِبَ.
+c2b لَا تَخْتَرْ مَقَاسًا أَصْغَرَ مِنْ مَقَاسِكَ. = নিজের মাপের চেয়ে ছোট মাপ বেছো না | don't pick a size smaller than yours | kies geen kleinere maat dan de jouwe ♀ لَا تَخْتَارِي مَقَاسًا أَصْغَرَ مِنْ مَقَاسِكِ.
+c3a قِسِ الْكُمَّ، مِنْ فَضْلِكَ. = অনুগ্রহ করে হাতাটি মাপুন | Please measure the sleeve | Meet de mouw op, alstublieft ♀ قِيسِي الْكُمَّ، مِنْ فَضْلِكِ.
+c3b لَا تُقَصِّرْهُ كَثِيرًا. = বেশি ছোট করবেন না | don't make it too short | maak hem niet te kort ♀ لَا تُقَصِّرِيهِ كَثِيرًا.
+c4a أَرْجِعِ الْقَمِيصَ إِلَى مَكَانِهِ. = শার্টটি তার জায়গায় ফিরিয়ে রাখো | Put the shirt back in its place | Leg het overhemd terug op zijn plek ♀ أَرْجِعِي الْقَمِيصَ إِلَى مَكَانِهِ.
+c4b لَا تَتْرُكِ الْمَلَابِسَ عَلَى الْأَرْضِ. = কাপড় মেঝেতে ফেলে রেখো না | don't leave clothes on the floor | laat geen kleren op de vloer liggen ♀ لَا تَتْرُكِي الْمَلَابِسَ عَلَى الْأَرْضِ.
+-- req
+r0a أَرِنِي السُّتْرَةَ السَّوْدَاءَ، مِنْ فَضْلِكَ. = অনুগ্রহ করে কালো জ্যাকেটটি দেখান। | Please show me the black jacket. | Laat me de zwarte jas zien, alstublieft.
+r0b تَفَضَّلْ، هَذِهِ هِيَ. = এই নিন, এটাই। | Here you are, this one. | Alstublieft, deze. ♀ تَفَضَّلِي، هَذِهِ هِيَ.
+r1a هَلْ عِنْدَكُمْ مَقَاسٌ أَكْبَرُ؟ = আরও বড় মাপ আছে? | Is there a bigger size? | Is er een grotere maat?
+r1b لَحْظَةً، أُحْضِرُهُ لَكَ. = এক মুহূর্ত, এনে দিচ্ছি। | Just a moment, I'll get it. | Momentje, ik haal hem. ♀ لَحْظَةً، أُحْضِرُهُ لَكِ.
+r2a هَلْ أُجَرِّبُ هَذَا الْقَمِيصَ؟ = এই শার্টটা কি পরে দেখব? | Shall I try this shirt on? | Zal ik dit overhemd passen?
+r2b بِالطَّبْعِ، غُرْفَةُ الْقِيَاسِ هُنَاكَ. = অবশ্যই, ট্রায়াল রুম ওখানে। | Of course, the fitting room is over there. | Natuurlijk, de paskamer is daar.
+r3a أُرِيدُ قَمِيصًا مِثْلَ هَذَا، وَلَكِنْ بِلَوْنٍ آخَرَ. = এর মতো একটা শার্ট চাই, তবে অন্য রঙের। | I'd like a shirt like this, but in a different colour. | Ik wil een overhemd zoals dit, maar in een andere kleur.
+r3b عِنْدَنَا الْأَبْيَضُ وَالْأَخْضَرُ. = আমাদের কাছে সাদা ও সবুজ আছে। | We have white and green. | We hebben wit en groen.
+-- dlg
+g0(الْبَائِعُ) أَهْلًا وَسَهْلًا! أَيُّ خِدْمَةٍ؟ = স্বাগতম! কী লাগবে? | Welcome! How can I help? | Welkom! Waarmee kan ik u helpen? SA هَلَا وَالله! أَيّْ خِدْمَة؟
+g1(أَحْمَدُ) أُرِيدُ سُتْرَةً لِلشِّتَاءِ. = শীতের জন্য একটি জ্যাকেট চাই। | I'd like a jacket for the winter. | Ik wil graag een jas voor de winter. SA أَبْغَى جَاكِيتْ لِلشِّتَا.
+g2(الْبَائِعُ) عِنْدَنَا سُتَرٌ كَثِيرَةٌ. مَا مَقَاسُكَ؟ = আমাদের কাছে অনেক জ্যাকেট আছে। তোমার মাপ কত? | We have lots of jackets. What's your size? | We hebben veel jassen. Wat is je maat? SA عِنْدَنَا جَاكِيتَاتْ كَثِيرَة. كَمْ مَقَاسَك؟ ♀ عِنْدَنَا سُتَرٌ كَثِيرَةٌ. مَا مَقَاسُكِ؟ ♀SA عِنْدَنَا جَاكِيتَاتْ كَثِيرَة. كَمْ مَقَاسِك؟
+g3(أَحْمَدُ) مَقَاسِي مُتَوَسِّطٌ. أَرِنِي السَّوْدَاءَ وَالزَّرْقَاءَ، مِنْ فَضْلِكَ. = আমার মাপ মাঝারি। অনুগ্রহ করে কালো আর নীলটা দেখান। | My size is medium. Show me the black one and the blue one, please. | Mijn maat is medium. Laat me de zwarte en de blauwe zien, alstublieft. SA مَقَاسِي وَسَط. وَرِّنِي السُّودَا وِالزَّرْقَا، لَوْ سَمَحْت.
+g4(الْبَائِعُ) تَفَضَّلْ. السَّوْدَاءُ مِنَ الصُّوفِ، وَالزَّرْقَاءُ مِنَ الْقُطْنِ. = এই নাও। কালোটা পশমের, আর নীলটা সুতির। | Here you are. The black one is wool, and the blue one is cotton. | Alsjeblieft. De zwarte is van wol en de blauwe van katoen. SA تَفَضَّل. السُّودَا صُوف، وِالزَّرْقَا قُطْن. ♀ تَفَضَّلِي. السَّوْدَاءُ مِنَ الصُّوفِ، وَالزَّرْقَاءُ مِنَ الْقُطْنِ. ♀SA تَفَضَّلِي. السُّودَا صُوف، وِالزَّرْقَا قُطْن.
+g5(أَحْمَدُ) أَيُّهُمَا أَدْفَأُ؟ = কোনটা বেশি উষ্ণ? | Which one is warmer? | Welke is warmer? SA أَيّْ وَاحِدْ أَدْفَى؟
+g6(الْبَائِعُ) السَّوْدَاءُ أَدْفَأُ وَأَنْعَمُ، وَهِيَ أَغْلَى قَلِيلًا. = কালোটা বেশি উষ্ণ ও নরম, আর দামেও একটু বেশি। | The black one is warmer and softer, and it's a little more expensive. | De zwarte is warmer en zachter, en een beetje duurder. SA السُّودَا أَدْفَى وْأَنْعَم، وْأَغْلَى شْوَيّ.
+g7(أَحْمَدُ) أَتَرَدَّدُ بَيْنَهُمَا… هَلْ أُجَرِّبُ السَّوْدَاءَ؟ = দুটির মধ্যে দ্বিধায় আছি… কালোটা কি পরে দেখব? | I can't decide between them… shall I try the black one? | Ik twijfel tussen die twee… zal ik de zwarte passen? SA مِحْتَارْ بِينْهُم… أَجَرِّبْ السُّودَا؟ ♀SA مِحْتَارَة بِينْهُم… أَجَرِّبْ السُّودَا؟
+g8(الْبَائِعُ) بِالطَّبْعِ، غُرْفَةُ الْقِيَاسِ عَلَى الْيَمِينِ. = অবশ্যই, ট্রায়াল রুম ডানে। | Of course, the fitting room is on the right. | Natuurlijk, de paskamer is rechts. SA أَكِيد، غُرْفَةْ الْقِيَاسْ عَلَى الْيِمِين.
+g9(أَحْمَدُ) هِيَ أَكْبَرُ مِنَ اللَّازِمِ. هَلْ عِنْدَكُمْ مَقَاسٌ أَصْغَرُ؟ = (একটু পরে) এটা প্রয়োজনের চেয়ে বড়। আরও ছোট মাপ আছে? | (A little later) It's bigger than I need. Do you have a smaller size? | (Even later) Hij is te groot. Heeft u een kleinere maat? SA (بَعْدْ شْوَيّ) كَبِيرَة عَلَيّ. عِنْدْكُمْ مَقَاسْ أَصْغَر؟
+g10(الْبَائِعُ) نَعَمْ، لَحْظَةً… تَفَضَّلْ، جَرِّبْ هَذِهِ. = হ্যাঁ, এক মুহূর্ত… এই নাও, এটা পরে দেখো। | Yes, just a moment… here you are, try this one. | Ja, even wachten… alstublieft, pas deze. SA إِيه، لَحْظَة… تَفَضَّل، جَرِّبْ هَذِي. ♀ نَعَمْ، لَحْظَةً… تَفَضَّلِي، جَرِّبِي هَذِهِ. ♀SA إِيه، لَحْظَة… تَفَضَّلِي، جَرِّبِي هَذِي.
+g11(أَحْمَدُ) مُمْتَازَةٌ! هِيَ عَلَى مَقَاسِي. = চমৎকার! এটা আমার মাপমতো। | Excellent! It's my size. | Uitstekend! Hij past precies. SA مُمْتَازَة! عَلَى مَقَاسِي.
+g12(الْأَبُ) مَا شَاءَ اللَّهُ! تَلِيقُ بِكَ يَا أَحْمَدُ. = মাশাআল্লাহ! তোমাকে মানিয়েছে, আহমাদ। | MashaAllah! It suits you, Ahmad. | MashaAllah! Hij staat je goed, Ahmad. SA مَا شَاءَ الله! لَايْقَة عَلِيكْ يَا أَحْمَد. ♀ مَا شَاءَ اللَّهُ! تَلِيقُ بِكِ يَا فَاطِمَةُ. ♀SA مَا شَاءَ الله! لَايْقَة عَلِيكِ يَا فَاطْمَة. ♀T মাশাআল্লাহ! তোমাকে মানিয়েছে, ফাতিমা। | MashaAllah! It suits you, Fatima. | MashaAllah! Hij staat je goed, Fatima.
+g13(أَحْمَدُ) أَعْجَبَتْنِي كَثِيرًا. سَآخُذُهَا، إِنْ شَاءَ اللَّهُ. = আমার খুব ভালো লেগেছে। এটাই নেব, ইনশাআল্লাহ। | I really like it. I'll take it, inshaAllah. | Ik vind hem echt mooi. Ik neem hem, inshaAllah. SA عَجَبَتْنِي مَرَّة. بَاخُذْهَا، إِنْ شَاءَ الله.
+-- story
+p0 جَاءَ الشِّتَاءُ، وَالْجَوُّ أَبْرَدُ مِنَ السَّنَةِ الْمَاضِيَةِ. = শীত এসেছে, আর আবহাওয়া গত বছরের চেয়ে ঠান্ডা। | Winter has come, and the weather is colder than last year. | De winter is gekomen, en het weer is kouder dan vorig jaar.
+p1 فِي الصَّيْفِ نَلْبَسُ الْقُطْنَ؛ هُوَ أَخَفُّ وَأَرْخَصُ. = গ্রীষ্মে আমরা সুতি পরি; এটি বেশি হালকা ও সস্তা। | In summer we wear cotton; it is lighter and cheaper. | In de zomer dragen wij katoen; het is lichter en goedkoper.
+p2 أَمَّا فِي الشِّتَاءِ فَالصُّوفُ أَدْفَأُ. = আর শীতে পশম বেশি উষ্ণ। | But in winter wool is warmer. | Maar in de winter is wol warmer.
+p3 نَظَرْتُ إِلَى جَدِّي بَعْدَ صَلَاةِ الْفَجْرِ: يَدَاهُ بَارِدَتَانِ، وَوِشَاحُهُ قَدِيمٌ جِدًّا. = ফজরের নামাজের পরে দাদার দিকে তাকালাম: তাঁর হাত দুটি ঠান্ডা, আর মাফলারটি খুব পুরোনো। | I looked at my grandfather after the Fajr prayer: his hands were cold, and his scarf was very old. | Ik keek naar mijn opa na het Fajr-gebed: zijn handen waren koud en zijn sjaal was heel oud.
+p4 قُلْتُ لِعُمَرَ: «سَأَشْتَرِي لِجَدِّي وِشَاحًا، وَلَنْ أُخْبِرَهُ!» = উমারকে বললাম: “দাদার জন্য একটি মাফলার কিনব, আর তাঁকে জানাব না!” | I said to Umar: “I will buy a scarf for my grandfather, and I will not tell him!” | Ik zei tegen Umar: “Ik ga een sjaal voor mijn opa kopen, en ik vertel het hem niet!”
+p5 تَجَوَّلْنَا فِي سُوقِ الْمَلَابِسِ سَاعَةً كَامِلَةً. = আমরা কাপড়ের বাজারে পুরো এক ঘণ্টা ঘুরলাম। | We walked around the clothes market for a whole hour. | Wij liepen een heel uur rond op de kledingmarkt.
+p6 فِي الْمَحَلِّ الْأَوَّلِ عَرَضَ عَلَيْنَا الْبَائِعُ أَوْشِحَةً كَثِيرَةً. = প্রথম দোকানে বিক্রেতা আমাদের অনেক মাফলার দেখালেন। | In the first shop the seller showed us many scarves. | In de eerste winkel liet de verkoper ons veel sjaals zien.
+p7 لَمَسْتُ قُمَاشَهَا: الْوِشَاحُ الْأَزْرَقُ أَنْعَمُ مِنَ الْأَحْمَرِ، لَكِنَّهُ أَقْصَرُ مِنْهُ. = কাপড় ছুঁয়ে দেখলাম: নীল মাফলারটি লালটির চেয়ে নরম, কিন্তু তার চেয়ে খাটো। | I touched their fabric: the blue scarf is softer than the red one, but it is shorter than it. | Ik voelde de stof: de blauwe sjaal is zachter dan de rode, maar hij is korter.
+p8 وَالْأَسْوَدُ أَطْوَلُ، لَكِنَّ جَوْدَتَهُ أَقَلُّ. = আর কালোটি বেশি লম্বা, কিন্তু এর মান কম। | And the black one is longer, but its quality is lower. | En de zwarte is langer, maar de kwaliteit is minder.
+p9 قَارَنْتُ بَيْنَهَا وَتَرَدَّدْتُ. = সেগুলোর মধ্যে তুলনা করলাম আর দ্বিধায় পড়লাম। | I compared them and hesitated. | Ik vergeleek ze en twijfelde.
+p10 قَالَ عُمَرُ وَهُوَ يَضْحَكُ: «أَنْتَ أَصْعَبُ زَبُونٍ فِي السُّوقِ!» = উমার হেসে বলল: “তুমি বাজারের সবচেয়ে কঠিন ক্রেতা!” | Umar said, laughing: “You are the most difficult customer in the market!” | Umar zei lachend: “Jij bent de moeilijkste klant van de markt!”
+p11 فِي الْمَحَلِّ الثَّانِي تَخْفِيضَاتُ الشِّتَاءِ. = দ্বিতীয় দোকানে শীতের মূল্যছাড় চলছে। | In the second shop there are winter discounts. | In de tweede winkel zijn er winterkortingen.
+p12 وَجَدْتُ وِشَاحًا مِنَ الصُّوفِ، لَوْنُهُ أَخْضَرُ هَادِئٌ. = একটি পশমের মাফলার পেলাম, রং হালকা সবুজ। | I found a woollen scarf, its colour a calm green. | Ik vond een wollen sjaal, de kleur is rustig groen.
+p13 هُوَ أَطْوَلُ مِنَ الْأَوْشِحَةِ الْأُخْرَى، وَأَرْخَصُ مِنْهَا أَيْضًا. = এটি অন্য মাফলারগুলোর চেয়ে লম্বা, আবার সেগুলোর চেয়ে সস্তাও। | It is longer than the other scarves, and cheaper than them too. | Hij is langer dan de andere sjaals, en ook goedkoper.
+p14 سَأَلْتُ الْبَائِعَ: «هَلْ أَسْتَبْدِلُهُ إِذَا لَمْ يُنَاسِبْ جَدِّي؟» = বিক্রেতাকে জিজ্ঞেস করলাম: “দাদার মানানসই না হলে কি বদলে নিতে পারব?” | I asked the seller: “May I exchange it if it does not suit my grandfather?” | Ik vroeg de verkoper: “Mag ik hem ruilen als hij mijn opa niet past?”
+p15 قَالَ: «بِالطَّبْعِ، خِلَالَ أُسْبُوعٍ». = তিনি বললেন: “অবশ্যই, এক সপ্তাহের মধ্যে।” | He said: “Of course, within a week”. | Hij zei: “Natuurlijk, binnen een week”.
+p16 جَرَّبَ عُمَرُ الْوِشَاحَ أَمَامَ الْمِرْآةِ وَقَالَ: «مُرِيحٌ وَأَنِيقٌ! = উমার আয়নার সামনে মাফলারটি পরে দেখে বলল: “আরামদায়ক ও পরিপাটি! | Umar tried on the scarf in front of the mirror and said: “Comfortable and elegant! | Umar paste de sjaal voor de spiegel en zei: “Comfortabel en netjes!
+p17 أَعْجَبَنِي كَثِيرًا». = আমার খুব ভালো লেগেছে।” | I like it very much”. | Ik vind hem heel mooi”.
+p18 لَفَّ الْبَائِعُ الْهَدِيَّةَ فِي وَرَقَةٍ جَمِيلَةٍ. = বিক্রেতা উপহারটি একটি সুন্দর কাগজে মুড়ে দিলেন। | The seller wrapped the gift in beautiful paper. | De verkoper pakte het cadeau in mooi papier in.
+p19 فِي الْمَسَاءِ جَلَسَ جَدِّي عَلَى سَجَّادَتِهِ يَقْرَأُ الْقُرْآنَ. = সন্ধ্যায় দাদা তাঁর জায়নামাজে বসে কুরআন পড়ছিলেন। | In the evening my grandfather sat on his prayer mat reading the Quran. | In de avond zat mijn opa op zijn gebedskleed de Koran te lezen.
+p20 قَبَّلْتُ رَأْسَهُ وَوَضَعْتُ الْوِشَاحَ عَلَى كَتِفَيْهِ. = আমি তাঁর মাথায় চুমু দিয়ে মাফলারটি তাঁর কাঁধে জড়িয়ে দিলাম। | I kissed his head and put the scarf on his shoulders. | Ik kuste zijn hoofd en legde de sjaal om zijn schouders.
+p21 لَمَسَهُ وَابْتَسَمَ: «مَا أَنْعَمَهُ وَمَا أَدْفَأَهُ! = তিনি সেটি ছুঁয়ে মুচকি হাসলেন: “কী নরম আর কী উষ্ণ! | He touched it and smiled: “How soft and how warm it is! | Hij voelde eraan en glimlachte: “Wat zacht en wat warm!
+p22 هُوَ أَفْضَلُ مِنْ وِشَاحِي الْقَدِيمِ بِكَثِيرٍ. = এটি আমার পুরোনো মাফলারের চেয়ে অনেক ভালো। | It is much better than my old scarf. | Hij is veel beter dan mijn oude sjaal.
+p23 لَكِنْ يَا بُنَيَّ، هَلْ عِنْدَكَ أَنْتَ وِشَاحٌ؟» = কিন্তু দাদু, তোমার নিজের কি মাফলার আছে?” | But my son, do you yourself have a scarf?” | Maar mijn jongen, heb jij zelf een sjaal?”
+p24 سَكَتُّ. = আমি চুপ করে রইলাম। | I was silent. | Ik zweeg.
+p25 فَقَامَ جَدِّي، وَفَتَحَ خِزَانَتَهُ، وَأَخْرَجَ وِشَاحًا أَسْوَدَ جَدِيدًا وَقَالَ: «وَأَنَا اشْتَرَيْتُ لَكَ هَذَا أَمْسِ!» = তখন দাদা উঠে আলমারি খুললেন, একটি নতুন কালো মাফলার বের করে বললেন: “আর আমি তোমার জন্য গতকাল এটা কিনেছি!” | So my grandfather got up, opened his cupboard, took out a new black scarf and said: “And I bought this for you yesterday!” | Toen stond mijn opa op, opende zijn kast, haalde er een nieuwe zwarte sjaal uit en zei: “En ik heb deze gisteren voor jou gekocht!”
+p26 كَانَتْ هَدِيَّتُهُ أَجْمَلَ مِنْ هَدِيَّتِي. = তাঁর উপহার আমার উপহারের চেয়ে সুন্দর ছিল। | His gift was more beautiful than my gift. | Zijn cadeau was mooier dan mijn cadeau.
+-- sw
+x0 الْأَزْرَقُ أَكْبَرُ. = নীলটি বড়। | The blue one is bigger. | De blauwe is groter.
+x1 مَقَاسِي صَغِيرٌ. = আমার মাপ ছোট। | My size is small. | Mijn maat is klein.
+x2 يُوسُفُ أَطْوَلُ مِنِّي قَلِيلًا. = ইউসুফ আমার চেয়ে একটু লম্বা। | Yusuf is a little taller than me. | Yusuf is iets langer dan ik. ♀ زَيْنَبُ أَطْوَلُ مِنِّي قَلِيلًا. ♀T যায়নাব আমার চেয়ে একটু লম্বা। | Zaynab is a little taller than me. | Zaynab is iets langer dan ik.
+x3 أَرِنِي السُّتْرَةَ الزَّرْقَاءَ، مِنْ فَضْلِكَ. = অনুগ্রহ করে নীল জ্যাকেটটি দেখান। | Show me the blue jacket, please. | Laat mij de blauwe jas zien, alstublieft.
+x4 هَلْ عِنْدَكُمْ مَقَاسٌ أَصْغَرُ؟ = আরও ছোট মাপ আছে? | Do you have a smaller size? | Heeft u een kleinere maat?
+x5 أَطْلُبُ مَقَاسًا أَكْبَرَ. = আরও বড় মাপ চাই। | I ask for a bigger size. | Ik vraag om een grotere maat.
+x6 هَلْ أُجَرِّبُ هَذِهِ الْكَنْزَةَ؟ = এই সোয়েটারটা কি পরে দেখব? | May I try this sweater? | Mag ik deze trui passen?
+x7 أَيُّهُمَا أَغْلَى: الصُّوفُ أَمِ الْقُطْنُ؟ = কোনটি বেশি দামি: পশম না সুতি? | Which is more expensive: wool or cotton? | Wat is duurder: wol of katoen?
+cn নারীকে: جَرِّبِي — قَارِنِي — اِخْتَارِي — قِيسِي — لُفِّي — أَرْجِعِي — لَا تَتَرَدَّدِي — لَا تَشْتَرِي দলকে (পাঠ ১৬): جَرِّبُوا — قِيسُوا — لُفُّوا — لَا تَتَرَدَّدُوا — لَا تَشْتَرُوا লক্ষ্য করুন: قَاسَ (মাঝের হরফ ي): قِسْ / قِيسِي (سِرْ / سِيرِي-এর মতো)। لَفَّ মুদা'আফ: لُفَّ। لَا تَخْتَرْ — নিষেধে মাঝের আলিফ পড়ে যায় (اِخْتَرْ-এর মতো)। | To a woman: جَرِّبِي — قَارِنِي — اِخْتَارِي — قِيسِي — لُفِّي — أَرْجِعِي — لَا تَتَرَدَّدِي — لَا تَشْتَرِي To a group (lesson 16): جَرِّبُوا — قِيسُوا — لُفُّوا — لَا تَتَرَدَّدُوا — لَا تَشْتَرُوا Notice: قَاسَ (middle letter ي): قِسْ / قِيسِي (like سِرْ / سِيرِي). لَفَّ is muda'af: لُفَّ. لَا تَخْتَرْ — in the prohibition the middle alif drops (like اِخْتَرْ). | Tegen een vrouw: جَرِّبِي — قَارِنِي — اِخْتَارِي — قِيسِي — لُفِّي — أَرْجِعِي — لَا تَتَرَدَّدِي — لَا تَشْتَرِي Tegen een groep (les 16): جَرِّبُوا — قِيسُوا — لُفُّوا — لَا تَتَرَدَّدُوا — لَا تَشْتَرُوا Let op: قَاسَ (middelste letter ي): قِسْ / قِيسِي (zoals سِرْ / سِيرِي). لَفَّ is muda'af: لُفَّ. لَا تَخْتَرْ — in het verbod valt de middelste alif weg (zoals اِخْتَرْ).
+duo {"q":[["q2","dad","ahmad",{"w":1}],["q3","seller","ahmad",{"w":1}],["q4","mom","ahmad",{"w":1}]],"c":["c0","c1"],"t":["d7"]}
+img 

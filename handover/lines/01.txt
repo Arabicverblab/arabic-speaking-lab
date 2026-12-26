@@ -1,0 +1,117 @@
+### 1 الْكِتَابُ rt:كِتَابِي
+-- know
+k0 هَذَا كِتَابٌ. = এটি একটি বই। | This is a book. | Dit is een boek.
+k1 هَذَا غِلَافٌ. = এটি একটি মলাট। | This is a cover. | Dit is een kaft.
+k2 هَذَا عُنْوَانٌ. = এটি একটি শিরোনাম। | This is a title. | Dit is een titel.
+k3 هَذَا فَصْلٌ. = এটি একটি অধ্যায়। | This is a chapter. | Dit is een hoofdstuk.
+k4 هَذَا سَطْرٌ. = এটি একটি লাইন। | This is a line. | Dit is een regel.
+k5 هَذَا اسْمُ الْمُؤَلِّفِ. = এটি লেখকের নাম। | This is the author's name. | Dit is de naam van de schrijver.
+k6 هَذَا قَامُوسٌ. = এটি একটি অভিধান। | This is a dictionary. | Dit is een woordenboek.
+k7 هَذَا رَفٌّ. = এটি একটি তাক। | This is a shelf. | Dit is een plank.
+k8 هَذَا كُرْسِيٌّ. = এটি একটি চেয়ার। | This is a chair. | Dit is een stoel.
+k9 هَذِهِ صَفْحَةٌ. = এটি একটি পৃষ্ঠা। | This is a page. | Dit is een bladzijde.
+k10 هَذِهِ كَلِمَةٌ. = এটি একটি শব্দ। | This is a word. | Dit is een woord.
+k11 هَذِهِ صُورَةٌ. = এটি একটি ছবি। | This is a picture. | Dit is een afbeelding.
+k12 هَذِهِ قِصَّةٌ. = এটি একটি গল্প। | This is a story. | Dit is een verhaal.
+k13 هَذِهِ مَجَلَّةٌ. = এটি একটি ম্যাগাজিন। | This is a magazine. | Dit is een tijdschrift.
+k14 هَذِهِ طَاوِلَةٌ. = এটি একটি টেবিল। | This is a table. | Dit is een tafel.
+-- do
+d0 أَنْظُرُ إِلَى الرَّفِّ. = আমি তাকের দিকে তাকাই। | I look at the shelf. | Ik kijk naar de plank.
+d1 آخُذُ كِتَابًا مِنَ الرَّفِّ. = আমি তাক থেকে একটি বই নিই। | I take a book from the shelf. | Ik pak een boek van de plank.
+d2 أُمْسِكُ الْكِتَابَ. = আমি বইটি ধরি। | I hold the book. | Ik hou het boek vast.
+d3 أَجْلِسُ عَلَى الْكُرْسِيِّ. = আমি চেয়ারে বসি। | I sit on the chair. | Ik ga op de stoel zitten.
+d4 أَضَعُ الْكِتَابَ عَلَى الطَّاوِلَةِ. = আমি বইটি টেবিলে রাখি। | I put the book on the table. | Ik leg het boek op tafel.
+d5 أَقْرَأُ الْعُنْوَانَ. = আমি শিরোনামটি পড়ি। | I read the title. | Ik lees de titel.
+d6 أَفْتَحُ الْكِتَابَ. = আমি বইটি খুলি। | I open the book. | Ik sla het boek open.
+d7 أَقْرَأُ السَّطْرَ الْأَوَّلَ. = আমি প্রথম লাইনটি পড়ি। | I read the first line. | Ik lees de eerste regel.
+d8 أَنْظُرُ إِلَى الصُّورَةِ. = আমি ছবিটির দিকে তাকাই। | I look at the picture. | Ik kijk naar de afbeelding.
+d9 أَقْلِبُ الصَّفْحَةَ. = আমি পৃষ্ঠাটি উল্টাই। | I turn the page. | Ik sla de bladzijde om.
+d10 أُحِبُّ هَذِهِ الْقِصَّةَ! = এই গল্পটি আমার ভালো লাগে! | I like this story! | Ik vind dit verhaal leuk!
+d11 أُغْلِقُ الْكِتَابَ. = আমি বইটি বন্ধ করি। | I close the book. | Ik doe het boek dicht.
+d12 أُعِيدُ الْكِتَابَ إِلَى الرَّفِّ. = আমি বইটি তাকে ফিরিয়ে রাখি। | I put the book back on the shelf. | Ik zet het boek terug op de plank.
+-- qa
+q0a مَا هَذَا؟ = এটা কী? | What is this? | Wat is dit?
+q0b هَذَا قَامُوسٌ. = এটা একটি অভিধান। | It's a dictionary. | Dit is een woordenboek.
+q1a هَلْ هَذَا كِتَابٌ؟ = এটা কি বই? | Is this a book? | Is dit een boek?
+q1b لَا، هَذِهِ مَجَلَّةٌ. = না, এটা ম্যাগাজিন। | No, it's a magazine. | Nee, het is een tijdschrift.
+q2a أَيْنَ الْقَامُوسُ؟ = অভিধানটি কোথায়? | Where is the dictionary? | Waar is het woordenboek?
+q2b الْقَامُوسُ عَلَى الرَّفِّ. = তাকের ওপর। | On the shelf. | Op de plank.
+q3a مَاذَا تَقْرَأُ؟ = কী পড়ছ? | What are you reading? | Wat lees je? ♀ مَاذَا تَقْرَئِينَ؟
+q3b أَقْرَأُ قِصَّةً. = একটি গল্প পড়ছি। | I'm reading a story. | Ik lees een verhaal.
+q4a مَتَى تَقْرَأُ؟ = কখন পড়ো? | When do you read? | Wanneer lees je? ♀ مَتَى تَقْرَئِينَ؟
+q4b أَقْرَأُ كُلَّ يَوْمٍ. = প্রতিদিন পড়ি। | I read every day. | Ik lees elke dag.
+q5a مَا كِتَابُكَ الْمُفَضَّلُ؟ = তোমার প্রিয় বই কোনটি? | What's your favourite book? | Wat is je lievelingsboek? ♀ مَا كِتَابُكِ الْمُفَضَّلُ؟
+q5b أُحِبُّ كُتُبَ الْقِصَصِ. = গল্পের বই ভালোবাসি। | I love storybooks. | Ik hou van verhalenboeken.
+q6a كَيْفَ الْكِتَابُ؟ = বইটি কেমন? | What's the book like? | Hoe is het boek?
+q6b الْكِتَابُ جَمِيلٌ وَمُفِيدٌ. = সুন্দর ও উপকারী। | Nice and useful. | Mooi en nuttig.
+-- cmd
+c0a اِفْتَحِ الْكِتَابَ. = বইটি খোলো | Open the book | Sla het boek open ♀ اِفْتَحِي الْكِتَابَ.
+c0b لَا تُغْلِقِ الْكِتَابَ. = বইটি বন্ধ কোরো না | Don't close the book | Sluit het boek niet ♀ لَا تُغْلِقِي الْكِتَابَ.
+ f ["اِفْتَحِي الْكِتَابَ.","لَا تُغْلِقِي الْكِتَابَ."]
+c1a اِقْلِبِ الصَّفْحَةَ. = পৃষ্ঠাটি উল্টাও | Turn the page | Sla de bladzijde om ♀ اِقْلِبِي الصَّفْحَةَ.
+c1b لَا تُمَزِّقِ الصَّفْحَةَ. = পৃষ্ঠাটি ছিঁড়ো না | Don't tear the page | Scheur de bladzijde niet ♀ لَا تُمَزِّقِي الصَّفْحَةَ.
+ f ["اِقْلِبِي الصَّفْحَةَ.","لَا تُمَزِّقِي الصَّفْحَةَ."]
+c2a اِجْلِسْ عَلَى الْكُرْسِيِّ. = চেয়ারে বসো | Sit on the chair | Ga op de stoel zitten ♀ اِجْلِسِي عَلَى الْكُرْسِيِّ.
+c2b لَا تَجْلِسْ عَلَى الطَّاوِلَةِ. = টেবিলে বোসো না | Don't sit on the table | Ga niet op de tafel zitten ♀ لَا تَجْلِسِي عَلَى الطَّاوِلَةِ.
+ f ["اِجْلِسِي عَلَى الْكُرْسِيِّ.","لَا تَجْلِسِي عَلَى الطَّاوِلَةِ."]
+c3a خُذِ الْقَامُوسَ. = অভিধানটি নাও | Take the dictionary | Pak het woordenboek ♀ خُذِي الْقَامُوسَ.
+c3b لَا تَضَعِ الْقَامُوسَ عَلَى الْكُرْسِيِّ. = অভিধানটি চেয়ারে রেখো না | Don't put the dictionary on the chair | Leg het woordenboek niet op de stoel ♀ لَا تَضَعِي الْقَامُوسَ عَلَى الْكُرْسِيِّ.
+ f ["خُذِي الْقَامُوسَ.","لَا تَضَعِي الْقَامُوسَ عَلَى الْكُرْسِيِّ."]
+c4a أَعِدِ الْمَجَلَّةَ إِلَى الرَّفِّ. = ম্যাগাজিনটি তাকে রাখো | Put the magazine on the shelf | Leg het tijdschrift op de plank ♀ أَعِيدِي الْمَجَلَّةَ إِلَى الرَّفِّ.
+c4b لَا تَأْخُذِ الْمَجَلَّةَ. = ম্যাগাজিনটি নিয়ো না | Don't take the magazine | Pak het tijdschrift niet ♀ لَا تَأْخُذِي الْمَجَلَّةَ.
+ f ["أَعِيدِي الْمَجَلَّةَ إِلَى الرَّفِّ.","لَا تَأْخُذِي الْمَجَلَّةَ."]
+-- req
+r0a السَّلَامُ عَلَيْكُمْ. = আসসালামু আলাইকুম | Peace be upon you | Vrede zij met u
+r0b وَعَلَيْكُمُ السَّلَامُ. = ওয়া আলাইকুমুস সালাম | And upon you be peace | En met u zij vrede
+r1a الْقَامُوسَ، مِنْ فَضْلِكَ. = অভিধানটি দিন, অনুগ্রহ করে। | Give me the dictionary, please. | Geeft u me het woordenboek, alstublieft. ♀ الْقَامُوسَ، مِنْ فَضْلِكِ.
+r1b تَفَضَّلْ. = এই নিন। | Here you are. | Alstublieft. ♀ تَفَضَّلِي.
+r2a اِفْتَحِ الْكِتَابَ، لَوْ سَمَحْتَ. = দয়া করে বইটি খুলুন। | Please open the book. | Slaat u het boek open, alstublieft. ♀ اِفْتَحِي الْكِتَابَ، لَوْ سَمَحْتِ.
+r2b حَسَنًا. = আচ্ছা। | All right. | Goed.
+r3a اُنْظُرْ إِلَى الصُّورَةِ، مِنْ فَضْلِكَ. = ছবিটি দেখুন। | Look at the picture. | Kijk naar de foto. ♀ اُنْظُرِي إِلَى الصُّورَةِ، مِنْ فَضْلِكِ.
+r3b مَا أَجْمَلَ الصُّورَةَ! = কী সুন্দর ছবি! | What a beautiful picture! | Wat een mooie foto!
+r4a شُكْرًا. = ধন্যবাদ। | Thank you. | Dank je.
+r4b عَفْوًا. = স্বাগতম। | You're welcome. | Graag gedaan.
+-- dlg
+g0(أَحْمَدُ) السَّلَامُ عَلَيْكُمْ يَا يُوسُفُ. = আসসালামু আলাইকুম, ইউসুফ। | Assalamu alaikum, Yusuf. | Assalamu alaikum, Yusuf. SA السَّلَامُ عَلَيْكُمْ يَا يُوسُف. ♀ السَّلَامُ عَلَيْكُمْ يَا زَيْنَبُ. ♀SA السَّلَامُ عَلَيْكُمْ يَا زِينَب. ♀T আসসালামু আলাইকুম, যায়নাব। | Assalamu alaikum, Zaynab. | Assalamu alaikum, Zaynab.
+g1(يُوسُفُ) وَعَلَيْكُمُ السَّلَامُ. = ওয়া আলাইকুমুস সালাম। | Wa alaikum assalam. | Wa alaikum assalam. SA وَعَلَيْكُمُ السَّلَام.
+g2(أَحْمَدُ) مَاذَا تَقْرَأُ؟ = কী পড়ছ? | What are you reading? | Wat lees je? SA وِشْ تِقْرَا؟ ♀ مَاذَا تَقْرَئِينَ؟ ♀SA وِشْ تِقْرِين؟
+g3(يُوسُفُ) أَقْرَأُ قِصَّةً. = একটি গল্প পড়ছি। | I'm reading a story. | Ik lees een verhaal. SA أَقْرَا قِصَّة.
+g4(أَحْمَدُ) كَيْفَ الْقِصَّةُ؟ = গল্পটি কেমন? | How is the story? | Hoe is het verhaal? SA كَيْفْ الْقِصَّة؟
+g5(يُوسُفُ) جَمِيلَةٌ وَمُفِيدَةٌ. اُنْظُرْ إِلَى هَذِهِ الصُّورَةِ. = সুন্দর ও উপকারী। এই ছবিটা দেখো। | Nice and useful. Look at this picture. | Mooi en nuttig. Kijk naar dit plaatje. SA حِلْوَة وْمُفِيدَة. شُوفْ هَالصُّورَة. ♀ جَمِيلَةٌ وَمُفِيدَةٌ. اُنْظُرِي إِلَى هَذِهِ الصُّورَةِ. ♀SA حِلْوَة وْمُفِيدَة. شُوفِي هَالصُّورَة.
+g6(أَحْمَدُ) مَا أَجْمَلَ الصُّورَةَ! مَنِ الْمُؤَلِّفُ؟ = কী সুন্দর ছবি! লেখক কে? | What a beautiful picture! Who is the author? | Wat een mooi plaatje! Wie is de schrijver? SA مَا أَحْلَى الصُّورَة! مِينْ الْمُؤَلِّف؟
+g7(يُوسُفُ) اِسْمُ الْمُؤَلِّفِ عَلَى الْغِلَافِ. = লেখকের নাম মলাটে আছে। | The author's name is on the cover. | De naam van de schrijver staat op de kaft. SA اسْمْ الْمُؤَلِّفْ عَلَى الْغِلَاف.
+g8(أَحْمَدُ) هَلْ تَقْرَأُ كُلَّ يَوْمٍ؟ = তুমি কি প্রতিদিন পড়ো? | Do you read every day? | Lees je elke dag? SA تِقْرَا كِلْ يُوم؟ ♀ هَلْ تَقْرَئِينَ كُلَّ يَوْمٍ؟ ♀SA تِقْرِينْ كِلْ يُوم؟
+g9(يُوسُفُ) نَعَمْ، أَقْرَأُ كُلَّ يَوْمٍ. وَأَنْتَ؟ = হ্যাঁ, প্রতিদিন পড়ি। আর তুমি? | Yes, I read every day. And you? | Ja, ik lees elke dag. En jij? SA إِيه، أَقْرَا كِلْ يُوم. وِانْتَ؟ ♀ نَعَمْ، أَقْرَأُ كُلَّ يَوْمٍ. وَأَنْتِ؟ ♀SA إِيه، أَقْرَا كِلْ يُوم. وِانْتِ؟
+g10(أَحْمَدُ) لَا أَقْرَأُ كَثِيرًا. أُحِبُّ الْمَجَلَّاتِ. = বেশি পড়ি না। ম্যাগাজিন ভালো লাগে। | I don't read much. I like magazines. | Ik lees niet veel. Ik houd van tijdschriften. SA مَا أَقْرَا كَثِيرْ. أَحِبّْ الْمَجَلَّات.
+g11(يُوسُفُ) خُذِ الْكِتَابَ، وَلَا تُمَزِّقِ الصَّفَحَاتِ! = বইটা নাও, আর পাতা ছিঁড়ো না কিন্তু! | Take the book, and don't tear the pages! | Neem het boek, en scheur de bladzijden niet! SA خُذْ الْكِتَاب، وْلَا تْشَقِّقْ الصَّفَحَات! ♀ خُذِي الْكِتَابَ، وَلَا تُمَزِّقِي الصَّفَحَاتِ! ♀SA خُذِي الْكِتَاب، وْلَا تْشَقْقِينْ الصَّفَحَات!
+g12(أَحْمَدُ) شُكْرًا يَا يُوسُفُ. = ধন্যবাদ, ইউসুফ। | Thank you, Yusuf. | Dank je, Yusuf. SA مَشْكُورْ يَا يُوسُف. ♀ شُكْرًا يَا زَيْنَبُ. ♀SA مَشْكُورَة يَا زِينَب. ♀T ধন্যবাদ, যায়নাব। | Thank you, Zaynab. | Dank je, Zaynab.
+g13(يُوسُفُ) عَفْوًا. = স্বাগতম। | You're welcome. | Graag gedaan. SA الْعَفُو.
+-- story
+p0 هَذَا رَفٌّ. = এটি একটি তাক। | This is a shelf. | Dit is een boekenplank.
+p1 عَلَى الرَّفِّ كُتُبٌ وَمَجَلَّاتٌ وَقَامُوسٌ. = তাকে বই, ম্যাগাজিন ও একটি অভিধান আছে। | On the shelf there are books, magazines and a dictionary. | Op de plank staan boeken, tijdschriften en een woordenboek.
+p2 آخُذُ كِتَابًا مِنَ الرَّفِّ وَأَنْظُرُ إِلَى الْغِلَافِ. = তাক থেকে একটি বই নিয়ে মলাটের দিকে তাকাই। | I take a book from the shelf and look at the cover. | Ik pak een boek van de plank en kijk naar de kaft.
+p3 هَذَا كِتَابٌ جَمِيلٌ! = এটি একটি সুন্দর বই! | This is a beautiful book! | Dit is een mooi boek!
+p4 الْعُنْوَانُ وَاسْمُ الْمُؤَلِّفِ عَلَى الْغِلَافِ. = শিরোনাম ও লেখকের নাম মলাটে আছে। | The title and the author's name are on the cover. | De titel en de naam van de schrijver staan op de kaft.
+p5 أَجْلِسُ عَلَى الْكُرْسِيِّ، وَأَضَعُ الْكِتَابَ عَلَى الطَّاوِلَةِ. = আমি চেয়ারে বসি এবং বইটি টেবিলে রাখি। | I sit on the chair and put the book on the table. | Ik ga op de stoel zitten en leg het boek op de tafel.
+p6 أَفْتَحُ الْكِتَابَ وَأَقْرَأُ الْفَصْلَ الْأَوَّلَ. = বই খুলে প্রথম অধ্যায় পড়ি। | I open the book and read the first chapter. | Ik open het boek en lees het eerste hoofdstuk.
+p7 فِي هَذَا الْفَصْلِ قِصَّةٌ وَصُورَةٌ. = এই অধ্যায়ে একটি গল্প ও একটি ছবি আছে। | In this chapter there is a story and a picture. | In dit hoofdstuk staan een verhaal en een plaatje.
+p8 أَقْرَأُ السَّطْرَ الْأَوَّلَ، ثُمَّ أَقْلِبُ الصَّفْحَةَ. = প্রথম লাইন পড়ি, তারপর পৃষ্ঠা উল্টাই। | I read the first line, then turn the page. | Ik lees de eerste regel en sla dan de bladzijde om.
+p9 مَا هَذِهِ الْكَلِمَةُ؟ = এই শব্দটি কী? | What is this word? | Wat is dit woord?
+p10 آخُذُ الْقَامُوسَ، وَأَقْرَأُ مَعْنَى الْكَلِمَةِ. = অভিধান নিয়ে শব্দটির অর্থ পড়ি। | I take the dictionary and read the meaning of the word. | Ik pak het woordenboek en lees de betekenis van het woord.
+p11 ثُمَّ أُغْلِقُ الْقَامُوسَ وَأُعِيدُهُ إِلَى الرَّفِّ. = তারপর অভিধান বন্ধ করে তাকে ফিরিয়ে রাখি। | Then I close the dictionary and put it back on the shelf. | Daarna doe ik het woordenboek dicht en zet het terug op de plank.
+p12 الْقِصَّةُ جَمِيلَةٌ، وَالْقَامُوسُ مُفِيدٌ. = গল্পটি সুন্দর, আর অভিধানটি উপকারী। | The story is beautiful, and the dictionary is useful. | Het verhaal is mooi en het woordenboek is nuttig.
+p13 أَقْرَأُ كُلَّ يَوْمٍ، وَلَا أُمَزِّقُ الصَّفَحَاتِ. = আমি প্রতিদিন পড়ি, পাতা ছিঁড়ি না। | I read every day; I don't tear the pages. | Ik lees elke dag; ik scheur de bladzijden niet.
+p14 أُحِبُّ الْقِصَصَ، وَأُحِبُّ هَذَا الْكِتَابَ! = আমি গল্প ভালোবাসি, আর এই বইটি ভালোবাসি! | I love stories, and I love this book! | Ik houd van verhalen en ik houd van dit boek!
+p15 وَأَنْتَ، مَاذَا تَقْرَأُ؟ = আর তুমি কী পড়ো? | And what do you read? | En wat lees jij? ♀ وَأَنْتِ، مَاذَا تَقْرَئِينَ؟
+-- sw
+x0 الْكِتَابُ عَلَى الْكُرْسِيِّ. = বইটি চেয়ারের ওপর। | The book is on the chair. | Het boek ligt op de stoel.
+x1 الْمَجَلَّةُ عَلَى الطَّاوِلَةِ. = ম্যাগাজিনটি টেবিলের ওপর। | The magazine is on the table. | Het tijdschrift ligt op de tafel.
+x2 الْقَامُوسُ عَلَى الطَّاوِلَةِ. = অভিধানটি টেবিলের ওপর। | The dictionary is on the table. | Het woordenboek ligt op de tafel.
+x3 أَضَعُ الْمَجَلَّةَ عَلَى الرَّفِّ. = আমি ম্যাগাজিনটি তাকে রাখি। | I put the magazine on the shelf. | Ik leg het tijdschrift op de plank.
+x4 أَضَعُ الْقَامُوسَ عَلَى الْكُرْسِيِّ. = আমি অভিধানটি চেয়ারে রাখি। | I put the dictionary on the chair. | Ik leg het woordenboek op de stoel.
+x5 الْقِصَّةُ جَمِيلَةٌ وَمُفِيدَةٌ. = গল্পটি সুন্দর ও উপকারী। | The story is beautiful and useful. | Het verhaal is mooi en nuttig.
+x6 الْمَجَلَّةُ جَمِيلَةٌ. = ম্যাগাজিনটি সুন্দর। | The magazine is beautiful. | Het tijdschrift is mooi.
+x7 أُمْسِكُ الْمَجَلَّةَ. = আমি ম্যাগাজিনটি ধরি। | I hold the magazine. | Ik houd het tijdschrift vast.
+cn 
+duo {"q":[["q3","ahmad","yusuf",{"w":1}],["q4","ahmad","yusuf",{"w":1}],["q5","ahmad","yusuf",{"w":1}]],"c":["c0","c1"],"t":["d1","d6"]}
+img الْعَرَبِيَّةُ	k2,d5,p4 ; عُمَرُ	k5,p4,g7 ; أ ب ت	k6,q0a,q0b,q2a,q2b,c3a ; ب	k6 ; قَلَمٌ	k10

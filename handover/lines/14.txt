@@ -1,0 +1,119 @@
+### 14 الْمُوَاصَلَاتُ rt:خَالِي فِي الْقِطَارِ
+-- know
+k0 هَذِهِ حَافِلَةٌ. = এটি একটি বাস। | This is a bus. | Dit is een bus.
+k1 هَذِهِ سَيَّارَةُ أَبِي. = এটি বাবার গাড়ি। | This is Dad's car. | Dit is de auto van papa.
+k2 أَبِي يَقُودُ السَّيَّارَةَ. = বাবা গাড়ি চালান। | Dad drives the car. | Papa rijdt de auto.
+k3 هَذِهِ سَيَّارَةُ أُجْرَةٍ. = এটি একটি ট্যাক্সি। | This is a taxi. | Dit is een taxi.
+k4 هَذَا قِطَارٌ طَوِيلٌ. = এটি একটি লম্বা ট্রেন। | This is a long train. | Dit is een lange trein.
+k5 هَذِهِ مَحَطَّةُ الْقِطَارِ. = এটি রেলস্টেশন। | This is the railway station. | Dit is het treinstation.
+k6 هَذَا سَائِقُ الْحَافِلَةِ. = ইনি বাসের চালক। | This is the bus driver. | Dit is de buschauffeur.
+k7 هَذَا رَاكِبٌ. = ইনি একজন যাত্রী। | This is a passenger. | Dit is een passagier.
+k8 هَذِهِ تَذْكِرَةُ الْقِطَارِ. = এটি ট্রেনের টিকিট। | This is the train ticket. | Dit is het treinkaartje.
+k9 هَذَا مَقْعَدٌ فَارِغٌ. = এটি একটি খালি আসন। | This is an empty seat. | Dit is een lege plaats.
+k10 هَذِهِ دَرَّاجَةُ أَخِي. = এটি আমার ভাইয়ের সাইকেল। | This is my brother's bicycle. | Dit is de fiets van mijn broer.
+-- do
+d0 أَمْشِي إِلَى مَحَطَّةِ الْحَافِلَاتِ. = আমি বাসস্টপে হেঁটে যাই। | I walk to the bus stop. | Ik loop naar de bushalte.
+d1 أَشْتَرِي تَذْكِرَةً. = আমি একটি টিকিট কিনি। | I buy a ticket. | Ik koop een kaartje.
+d2 أَنْتَظِرُ الْحَافِلَةَ فِي الْمَحَطَّةِ. = আমি স্টপে বাসের জন্য অপেক্ষা করি। | I wait for the bus at the stop. | Ik wacht bij de halte op de bus.
+d3 تَصِلُ الْحَافِلَةُ وَتَقِفُ أَمَامَ الْمَحَطَّةِ. = বাস আসে এবং স্টপের সামনে থামে। | The bus comes and stops in front of the stop. | De bus komt en stopt bij de halte.
+d4 أَرْكُضُ قَلِيلًا وَأَلْحَقُ بِهَا. = আমি একটু দৌড়ে বাসটা ধরি। | I run a little and catch the bus. | Ik ren een stukje en haal de bus.
+d5 أَرْكَبُ الْحَافِلَةَ. = আমি বাসে উঠি। | I get on the bus. | Ik stap in de bus.
+d6 أَبْحَثُ عَنْ مَقْعَدٍ فَارِغٍ وَأَجْلِسُ بِجَانِبِ النَّافِذَةِ. = আমি খালি আসন খুঁজে জানালার পাশে বসি। | I find an empty seat and sit by the window. | Ik zoek een lege plaats en ga bij het raam zitten.
+d7 تَتَحَرَّكُ الْحَافِلَةُ. = বাস চলতে শুরু করে। | The bus sets off. | De bus vertrekt.
+d8 يَزْدَحِمُ الشَّارِعُ بِالسَّيَّارَاتِ. = রাস্তা গাড়িতে ভরে যায় (যানজট হয়)। | The road fills with cars (there's a traffic jam). | De weg loopt vol met auto's (er is file).
+d9 يَصْعَدُ رَجُلٌ كَبِيرٌ، فَأَتْرُكُ لَهُ مَقْعَدِي. = একজন বয়স্ক লোক ওঠেন, তাই আমি তাঁকে আমার আসন ছেড়ে দিই। | An elderly man gets on, so I give him my seat. | Er stapt een oudere man in, dus ik geef hem mijn plaats.
+d10 أَتَّصِلُ بِأُمِّي وَأَقُولُ: «أَنَا فِي الطَّرِيقِ». = আমি মাকে ফোন করে বলি: "আমি পথে আছি।" | I call Mum and say: "I'm on the way." | Ik bel mama en zeg: "Ik ben onderweg."
+d11 تَقِفُ الْحَافِلَةُ عِنْدَ الْجَامِعَةِ. = বাস বিশ্ববিদ্যালয়ের কাছে থামে। | The bus stops near the university. | De bus stopt bij de universiteit.
+d12 أَنْزِلُ مِنَ الْحَافِلَةِ وَأَقُولُ لِلسَّائِقِ: «شُكْرًا». = আমি বাস থেকে নেমে চালককে বলি: "ধন্যবাদ।" | I get off the bus and say to the driver: "Thank you." | Ik stap uit de bus en zeg tegen de chauffeur: "Dank u."
+-- qa
+q0a كَيْفَ ذَهَبَتْ مَرْيَمُ إِلَى بَيْتِ خَالَتِهَا؟ = মারইয়াম খালার বাড়ি কীভাবে গেল? | How did Maryam get to her aunt's house? | Hoe ging Maryam naar haar tante?
+q0b رَكِبَتِ الْحَافِلَةَ. = বাসে চড়ে। | By bus. | Met de bus.
+q1a لِمَاذَا تَأَخَّرَ عُمَرُ؟ = উমার দেরি করল কেন? | Why was Umar late? | Waarom was Umar te laat? ♀ لِمَاذَا تَأَخَّرَتْ عَائِشَةُ؟ ♀T আয়েশা দেরি করল কেন? | Why was Aisha late? | Waarom was Aisha te laat?
+q1b فَاتَتْهُ الْحَافِلَةُ. = তার বাস ছুটে গিয়েছিল। | He missed his bus. | Hij had zijn bus gemist. ♀ فَاتَتْهَا الْحَافِلَةُ. ♀T সে বাস ধরতে পারেনি। | She missed the bus. | Zij heeft de bus gemist.
+q2a مَنْ قَادَ السَّيَّارَةَ؟ = গাড়ি কে চালিয়েছিলেন? | Who drove the car? | Wie reed de auto?
+q2b قَادَهَا أَبِي. = বাবা চালিয়েছিলেন। | Dad drove. | Papa.
+q3a أَيْنَ وَقَفَتِ الْحَافِلَةُ؟ = বাস কোথায় থেমেছিল? | Where did the bus stop? | Waar stopte de bus?
+q3b وَقَفَتْ أَمَامَ الْجَامِعَةِ. = বিশ্ববিদ্যালয়ের সামনে। | In front of the university. | Voor de universiteit.
+q4a هَلْ لَحِقَ يُوسُفُ بِالْقِطَارِ؟ = ইউসুফ কি ট্রেন ধরতে পেরেছিল? | Did Yusuf catch the train? | Heeft Yusuf de trein gehaald? ♀ هَلْ لَحِقَتْ زَيْنَبُ بِالْقِطَارِ؟ ♀T যায়নাব কি ট্রেন ধরতে পেরেছিল? | Did Zaynab catch the train? | Heeft Zaynab de trein gehaald?
+q4b نَعَمْ، رَكَضَ وَلَحِقَ بِهِ. = হ্যাঁ, দৌড়ে ধরেছিল। | Yes, he ran and caught it. | Ja, hij rende en haalde hem. ♀ نَعَمْ، رَكَضَتْ وَلَحِقَتْ بِهِ. ♀T হ্যাঁ, সে দৌড়ে ট্রেন ধরেছে। | Yes, she ran and caught it. | Ja, ze rende en haalde hem.
+q5a مَاذَا اشْتَرَتْ أُخْتُكَ؟ = তোমার বোন কী কিনেছে? | What did your sister buy? | Wat heeft je zus gekocht? ♀ مَاذَا اشْتَرَتْ أُخْتُكِ؟
+q5b اِشْتَرَتْ تَذْكِرَةَ الْقِطَارِ. = ট্রেনের টিকিট কিনেছে। | She bought a train ticket. | Een treinkaartje.
+q6a إِلَى أَيْنَ سَافَرَ خَالُكَ؟ = তোমার মামা কোথায় গেছেন? | Where has your uncle gone? | Waar is je oom naartoe? ♀ إِلَى أَيْنَ سَافَرَ خَالُكِ؟
+q6b سَافَرَ إِلَى رَاجْشَاهِي بِالْقِطَارِ. = ট্রেনে রাজশাহী গেছেন। | He's gone to Rajshahi by train. | Met de trein naar Rajshahi.
+q7a هَلِ اسْتَغْرَقَتِ الرِّحْلَةُ وَقْتًا طَوِيلًا؟ = যাত্রায় কি অনেক সময় লেগেছে? | Did the trip take long? | Duurde de reis lang?
+q7b نَعَمْ، اِزْدَحَمَ الطَّرِيقُ كَثِيرًا. = হ্যাঁ, পথে খুব যানজট হয়েছিল। | Yes, there was a lot of traffic on the way. | Ja, er was veel file onderweg.
+q8a كَيْفَ يَذْهَبُ أَبُوكَ إِلَى الْعَمَلِ؟ = তোমার বাবা কীভাবে কাজে যান? | How does your father get to work? | Hoe gaat je vader naar zijn werk? ♀ كَيْفَ يَذْهَبُ أَبُوكِ إِلَى الْعَمَلِ؟
+q8b يَذْهَبُ بِالسَّيَّارَةِ. = গাড়িতে যান। | By car. | Met de auto.
+q9a أَيَّهُمَا تُحِبُّ: الدَّرَّاجَةَ أَمِ السَّيَّارَةَ؟ = কোনটি পছন্দ: সাইকেল না গাড়ি? | Which do you prefer: a bicycle or a car? | Wat heb je liever: een fiets of een auto? ♀ أَيَّهُمَا تُحِبِّينَ: الدَّرَّاجَةَ أَمِ السَّيَّارَةَ؟
+q9b أُحِبُّ الدَّرَّاجَةَ. = সাইকেল পছন্দ করি। | I prefer a bicycle. | Een fiets.
+-- cmd
+c0a اِشْتَرِ التَّذْكِرَةَ أَوَّلًا. = আগে টিকিট কেনো | Buy a ticket first | Koop eerst een kaartje ♀ اِشْتَرِي التَّذْكِرَةَ أَوَّلًا.
+c0b لَا تَرْكُضْ خَلْفَ الْحَافِلَةِ. = বাসের পেছনে দৌড়িয়ো না | don't run after the bus | ren niet achter de bus aan ♀ لَا تَرْكُضِي خَلْفَ الْحَافِلَةِ.
+c1a اِسْأَلْ عَنِ الْأُجْرَةِ قَبْلَ الرُّكُوبِ. = ওঠার আগে ভাড়া জেনে নাও | Find out the fare before you get on | Vraag de prijs voor je instapt ♀ اِسْأَلِي عَنِ الْأُجْرَةِ قَبْلَ الرُّكُوبِ.
+c1b لَا تَقِفْ عِنْدَ الْبَابِ. = দরজায় দাঁড়িয়ে থেকো না | don't stand in the doorway | blijf niet in de deuropening staan ♀ لَا تَقِفِي عِنْدَ الْبَابِ.
+c2a قِفْ فِي الْمَحَطَّةِ. = স্টপে দাঁড়াও | Stand at the stop | Wacht bij de halte ♀ قِفِي فِي الْمَحَطَّةِ.
+c2b لَا تَنْزِلْ قَبْلَ وُقُوفِ الْحَافِلَةِ. = বাস থামার আগে নেমো না | don't get off before the bus stops | stap niet uit voor de bus stilstaat ♀ لَا تَنْزِلِي قَبْلَ وُقُوفِ الْحَافِلَةِ.
+c3a قُدِ السَّيَّارَةَ عَلَى مَهْلِكَ. = ধীরে-সুস্থে গাড়ি চালাও | Drive calmly | Rijd rustig ♀ قُودِي السَّيَّارَةَ عَلَى مَهْلِكِ.
+c3b لَا تَقُدْ بِسُرْعَةٍ. = দ্রুত চালিয়ো না | don't drive fast | rijd niet hard ♀ لَا تَقُودِي بِسُرْعَةٍ.
+c4a اِرْبِطْ حِزَامَ الْأَمَانِ. = সিটবেল্ট বাঁধো | Fasten your seat belt | Doe je gordel om ♀ اِرْبِطِي حِزَامَ الْأَمَانِ.
+c4b لَا تَنْسَ تَذْكِرَتَكَ. = টিকিট ভুলো না | don't forget your ticket | vergeet je kaartje niet ♀ لَا تَنْسَيْ تَذْكِرَتَكِ.
+-- req
+r0a أَوْقِفِ السَّيَّارَةَ هُنَا، لَوْ سَمَحْتَ. = দয়া করে এখানে গাড়ি থামান। | Please stop the car here. | Wilt u hier stoppen?
+r0b حَسَنًا، تَفَضَّلْ. = আচ্ছা, নামুন। | All right, get out. | Goed, stapt u maar uit. ♀ حَسَنًا، تَفَضَّلِي.
+r1a هَلْ تَقِفُ هَذِهِ الْحَافِلَةُ عِنْدَ الْجَامِعَةِ؟ = এই বাস কি বিশ্ববিদ্যালয়ে থামে? | Does this bus stop at the university? | Stopt deze bus bij de universiteit?
+r1b نَعَمْ، تَقِفُ أَمَامَهَا. = হ্যাঁ, এর সামনেই থামে। | Yes, right in front of it. | Ja, er recht voor.
+r2a أَيْقِظْنِي عِنْدَ الْمَحَطَّةِ، مِنْ فَضْلِكَ. = স্টপে এলে আমাকে জাগিয়ে দিয়ো, অনুগ্রহ করে। | Please wake me when we reach the stop. | Maak me alsjeblieft wakker bij de halte. ♀ أَيْقِظِينِي عِنْدَ الْمَحَطَّةِ، مِنْ فَضْلِكِ.
+r2b حَسَنًا، إِنْ شَاءَ اللَّهُ. = আচ্ছা, ইনশাআল্লাহ। | All right, inshaAllah. | Goed, inshaAllah.
+r3a اِنْتَظِرْنِي فِي الْمَحَطَّةِ، مِنْ فَضْلِكَ. = স্টেশনে আমার জন্য অপেক্ষা কোরো, অনুগ্রহ করে। | Please wait for me at the station. | Wacht alsjeblieft op me bij het station. ♀ اِنْتَظِرِينِي فِي الْمَحَطَّةِ، مِنْ فَضْلِكِ.
+r3b بِكُلِّ سُرُورٍ. = সানন্দে। | With pleasure. | Graag.
+-- dlg
+g0(الْأَبُ) يَا أَحْمَدُ، هَلْ رَجَعَتْ مَرْيَمُ مِنْ بَيْتِ خَالَتِهَا؟ = আহমাদ, মারইয়াম কি খালার বাড়ি থেকে ফিরেছে? | Ahmad, has Maryam come back from her aunt's house? | Ahmad, is Maryam al terug van haar tante? SA يَا أَحْمَد، رِجْعَتْ مَرْيَمْ مِنْ بِيتْ خَالَتْهَا؟ ♀ يَا فَاطِمَةُ، هَلْ رَجَعَتْ مَرْيَمُ مِنْ بَيْتِ خَالَتِهَا؟ ♀SA يَا فَاطْمَة، رِجْعَتْ مَرْيَمْ مِنْ بِيتْ خَالَتْهَا؟ ♀T ফাতিমা, মারইয়াম কি খালার বাড়ি থেকে ফিরেছে? | Fatima, has Maryam come back from her aunt's house? | Fatima, is Maryam al terug van haar tante?
+g1(أَحْمَدُ) لَا يَا أَبِي، هِيَ فِي الطَّرِيقِ. = না বাবা, সে পথে আছে। | No, Dad, she's on her way. | Nee, papa, ze is onderweg. SA لَا يُبَه، هِي فِي الطَّرِيق.
+g2(الْأَبُ) مَتَى خَرَجَتْ؟ = সে কখন বের হয়েছে? | When did she leave? | Wanneer is ze vertrokken? SA مَتَى طِلْعَت؟
+g3(أَحْمَدُ) خَرَجَتْ بَعْدَ الْعَصْرِ، وَرَكِبَتِ الْحَافِلَةَ. = আসরের পরে বের হয়েছে, আর বাসে উঠেছে। | She left after Asr and took the bus. | Ze is na Asr vertrokken en nam de bus. SA طِلْعَتْ بَعْدْ الْعَصِر، وْرِكْبَتْ الْبَاص.
+g4(الْأَبُ) لِمَاذَا تَأَخَّرَتْ؟ = তাহলে দেরি হলো কেন? | Why is she late? | Waarom is ze laat? SA لِيشْ تَأَخَّرَت؟
+g5(أَحْمَدُ) اِتَّصَلَتْ بِي قَبْلَ قَلِيلٍ: فَاتَتْهَا الْحَافِلَةُ، وَانْتَظَرَتْ فِي الْمَحَطَّةِ. = একটু আগে আমাকে ফোন করেছিল: তার বাস ছুটে গিয়েছিল, তাই স্টপে অপেক্ষা করেছে। | She called me a little while ago: she missed the bus and waited at the stop. | Ze belde me net: ze had de bus gemist en wachtte bij de halte. SA اتَّصَلَتْ عَلَيّْ قَبْلْ شْوَيّ: فَاتْهَا الْبَاص، وِانْتَظَرَتْ فِي الْمَحَطَّة.
+g6(الْأَبُ) وَالطَّرِيقُ مُزْدَحِمٌ فِي الْمَسَاءِ. = আর সন্ধ্যায় তো পথে যানজট থাকে। | And the roads are busy in the evening. | En 's avonds is het druk op de weg. SA وِالطَّرِيقْ زَحْمَة فِي الْمَسَا.
+g7(مَرْيَمُ) السَّلَامُ عَلَيْكُمْ! = আসসালামু আলাইকুম! | Assalamu alaikum! | Assalamu alaikum!
+g8(الْأَبُ) وَعَلَيْكُمُ السَّلَامُ. الْحَمْدُ لِلَّهِ عَلَى السَّلَامَةِ يَا مَرْيَمُ. = ওয়া আলাইকুমুস সালাম। নিরাপদে ফিরেছ, আলহামদুলিল্লাহ। | Wa alaikum assalam. Alhamdulillah you're back safely, Maryam. | Wa alaikum assalam. Alhamdulillah, je bent veilig terug, Maryam. SA وَعَلَيْكُمُ السَّلَام. الْحَمْدُ لِلَّه عَلَى السَّلَامَة يَا مَرْيَم.
+g9(مَرْيَمُ) سَلَّمَكَ اللَّهُ يَا أَبِي. اِسْتَغْرَقَتِ الرِّحْلَةُ وَقْتًا طَوِيلًا! = আল্লাহ আপনাকে নিরাপদ রাখুন, বাবা। যাত্রায় অনেক সময় লাগল! | May Allah keep you safe, Dad. The journey took a long time! | Moge Allah je beschermen, papa. De reis duurde lang! SA الله يِسَلْمَكْ يُبَه. الْمِشْوَارْ أَخَذْ وَقْتْ طَوِيل!
+g10(أَحْمَدُ) هَلْ جَلَسْتِ فِي الْحَافِلَةِ؟ = বাসে বসতে পেরেছিলে? | Did you get a seat on the bus? | Had je een zitplaats in de bus? SA قِعَدْتِي فِي الْبَاص؟
+g11(مَرْيَمُ) لَا، وَقَفْتُ؛ الْحَافِلَةُ مُزْدَحِمَةٌ جِدًّا. = না, দাঁড়িয়ে ছিলাম; বাসে খুব ভিড়। | No, I stood; the bus was very crowded. | Nee, ik stond; de bus was heel vol. SA لَا، وِقَفْت؛ الْبَاصْ زَحْمَة مَرَّة.
+g12(الْأَبُ) غَدًا أَقُودُ السَّيَّارَةَ وَآخُذُكِ إِلَى الْجَامِعَةِ. = কাল আমি গাড়ি চালিয়ে তোমাকে বিশ্ববিদ্যালয়ে নিয়ে যাব। | Tomorrow I'll drive the car and take you to the university. | Morgen rijd ik de auto en breng ik je naar de universiteit. SA بُكْرَة أَسُوقْ السَّيَّارَة وْأَوَدِّيكْ الْجَامْعَة.
+g13(مَرْيَمُ) جَزَاكَ اللَّهُ خَيْرًا يَا أَبِي. = আল্লাহ আপনাকে উত্তম প্রতিদান দিন, বাবা। | May Allah reward you with good, Dad. | Moge Allah je met het goede belonen, papa. SA الله يِجْزَاكْ خِيرْ يُبَه.
+-- story
+p0 خَالِي يُحِبُّ السَّفَرَ بِالْقِطَارِ. = মামা ট্রেনে ভ্রমণ ভালোবাসেন। | My uncle loves travelling by train. | Mijn oom houdt van reizen met de trein.
+p1 الشَّهْرَ الْمَاضِيَ سَافَرَ إِلَى رَاجْشَاهِي مَعَ زَوْجَتِهِ وَابْنِهِ. = গত মাসে স্ত্রী ও ছেলেকে নিয়ে রাজশাহী গিয়েছিলেন। | Last month he travelled to Rajshahi with his wife and his son. | Vorige maand reisde hij naar Rajshahi met zijn vrouw en zijn zoon.
+p2 خَرَجُوا مِنَ الْبَيْتِ بَعْدَ الْفَجْرِ. = তাঁরা ফজরের পরে বাড়ি থেকে বের হলেন। | They left the house after the Fajr prayer. | Zij gingen het huis uit na het Fajr-gebed.
+p3 أَقْفَلَ خَالِي الْبَابَ، وَتَأَكَّدَ مِنَ الْقُفْلِ، ثُمَّ أَوْقَفَ سَيَّارَةَ أُجْرَةٍ عِنْدَ الْبَوَّابَةِ. = মামা দরজায় তালা দিলেন, তালা দেখে নিশ্চিত হলেন, তারপর গেটে একটি ট্যাক্সি থামালেন। | My uncle locked the door, made sure of the lock, then stopped a taxi at the gate. | Mijn oom deed de deur op slot, controleerde het slot en hield toen een taxi aan bij de poort.
+p4 قَالَ لِلسَّائِقِ: «إِلَى الْمَحَطَّةِ، مِنْ فَضْلِكَ». = চালককে বললেন: "স্টেশনে চলুন, অনুগ্রহ করে।" | He said to the driver: “To the station, please”. | Hij zei tegen de chauffeur: “Naar het station, alstublieft”.
+p5 لَكِنَّ الشَّارِعَ ازْدَحَمَ، وَوَقَفَتِ السَّيَّارَةُ وَقْتًا طَوِيلًا. = কিন্তু রাস্তায় ভিড় হয়ে গেল, গাড়ি অনেকক্ষণ দাঁড়িয়ে রইল। | But the street became crowded, and the car stood still for a long time. | Maar de straat werd druk en de auto stond lang stil.
+p6 وَصَلَتِ الْأُسْرَةُ إِلَى الْمَحَطَّةِ مُتَأَخِّرَةً. = পরিবারটি দেরিতে স্টেশনে পৌঁছাল। | The family arrived at the station late. | Het gezin kwam laat aan op het station.
+p7 رَكَضَ خَالِي إِلَى مَكَانِ التَّذَاكِرِ وَاشْتَرَى ثَلَاثَ تَذَاكِرَ. = মামা দৌড়ে টিকিটের জায়গায় গিয়ে তিনটি টিকিট কিনলেন। | My uncle ran to the ticket place and bought three tickets. | Mijn oom rende naar het loket en kocht drie kaartjes.
+p8 ثُمَّ حَمَلَ الْحَقَائِبَ، وَأَمْسَكَ يَدَ ابْنِهِ، وَلَحِقَ بِالْقِطَارِ. = তারপর ব্যাগ নিয়ে, ছেলের হাত ধরে ট্রেন ধরলেন। | Then he carried the bags, held his son's hand, and caught the train. | Daarna droeg hij de tassen, hield de hand van zijn zoon vast en haalde de trein.
+p9 تَحَرَّكَ الْقِطَارُ بَعْدَ دَقِيقَةٍ وَاحِدَةٍ! = এক মিনিট পরেই ট্রেন চলতে শুরু করল! | The train moved after one minute! | De trein vertrok na één minuut!
+p10 جَلَسَ الِابْنُ بِجَانِبِ النَّافِذَةِ، وَجَلَسَتْ أُمُّهُ بِجَانِبِهِ. = ছেলে জানালার পাশে বসল, মা বসলেন তার পাশে। | The son sat beside the window, and his mother sat beside him. | De zoon zat naast het raam en zijn moeder zat naast hem.
+p11 اِسْتَغْرَقَتِ الرِّحْلَةُ سِتَّ سَاعَاتٍ. = যাত্রায় ছয় ঘণ্টা লাগল। | The journey took six hours. | De reis duurde zes uur.
+p12 فَتَحَتِ الْأُمُّ عُلْبَةَ الطَّعَامِ، وَأَخْرَجَتْ خُبْزًا وَلَحْمًا وَعَصِيرًا. = মা খাবারের বাক্স খুলে রুটি, মাংস ও জুস বের করলেন। | The mother opened the food box and took out bread, meat and juice. | De moeder opende de lunchdoos en haalde er brood, vlees en sap uit.
+p13 فَجْأَةً دَخَلَ رَجُلٌ كَبِيرٌ، وَالْمَقَاعِدُ كُلُّهَا مَشْغُولَةٌ. = হঠাৎ একজন বয়স্ক লোক ঢুকলেন, আর সব আসন ভরা। | Suddenly an old man entered, and all the seats were taken. | Plotseling kwam er een oude man binnen, en alle plaatsen waren bezet.
+p14 قَامَ خَالِي وَقَالَ: «تَفَضَّلْ يَا عَمِّي، اِجْلِسْ هُنَا». = মামা উঠে বললেন: "আসুন চাচা, এখানে বসুন।" | My uncle stood up and said: “Please, uncle, sit here”. | Mijn oom stond op en zei: “Alstublieft, oom, ga hier zitten”.
+p15 شَكَرَهُ الرَّجُلُ، وَأَهْدَى إِلَى الِابْنِ قِطْعَةَ حَلْوَى. = লোকটি ধন্যবাদ দিলেন এবং ছেলেকে এক টুকরা মিষ্টি দিলেন। | The man thanked him and gave the son a piece of sweets. | De man bedankte hem en gaf de zoon een stuk snoep.
+p16 نَظَرَ الِابْنُ مِنَ النَّافِذَةِ وَسَأَلَ: «يَا أَبِي، مَا هَذَا؟ = ছেলে জানালা দিয়ে তাকিয়ে জিজ্ঞেস করল: "বাবা, এটা কী? | The son looked out of the window and asked: “Father, what is this? | De zoon keek uit het raam en vroeg: “Papa, wat is dit?
+p17 وَمَا اسْمُ هَذَا الْمَكَانِ؟» = এই জায়গার নাম কী?" | And what is the name of this place?” | En hoe heet deze plaats?”
+p18 أَجَابَ خَالِي عَنْ كُلِّ سُؤَالٍ، ثُمَّ تَعِبَ وَنَامَ! = মামা প্রতিটি প্রশ্নের উত্তর দিলেন, তারপর ক্লান্ত হয়ে ঘুমিয়ে পড়লেন! | My uncle answered every question, then he got tired and slept! | Mijn oom beantwoordde elke vraag, werd toen moe en viel in slaap!
+p19 وَصَلَ الْقِطَارُ بَعْدَ الظُّهْرِ، وَاسْتَقْبَلَتْهُمُ الْجَدَّةُ عِنْدَ الْبَابِ. = ট্রেন যোহরের পরে পৌঁছাল, দাদি দরজায় তাঁদের অভ্যর্থনা জানালেন। | The train arrived in the afternoon, and the grandmother received them at the door. | De trein kwam in de middag aan, en oma ontving hen bij de deur.
+p20 فِي الْمَسَاءِ اتَّصَلَ خَالِي بِأُمِّي وَقَالَ: «وَصَلْنَا، وَالْحَمْدُ لِلَّهِ! = সন্ধ্যায় মামা আমার মাকে ফোন করে বললেন: "আমরা পৌঁছেছি, আলহামদুলিল্লাহ! | In the evening my uncle called my mother and said: “We have arrived, praise be to Allah! | In de avond belde mijn oom mijn moeder en zei: “Wij zijn aangekomen, alle lof aan Allah!
+p21 أَكَلْنَا وَشَرِبْنَا وَضَحِكْنَا كَثِيرًا. = খেয়েছি, পান করেছি, অনেক হেসেছি। | We ate, drank and laughed a lot. | Wij hebben gegeten en gedronken en veel gelachen.
+p22 مَا أَجْمَلَ هَذِهِ الرِّحْلَةَ!» = কী সুন্দর সফর!" | How beautiful this journey is!” | Wat is deze reis mooi!”
+-- sw
+x0 رَكِبَتِ الْقِطَارَ. = সে ট্রেনে উঠেছে। | She took the train. | Zij nam de trein.
+x1 قَادَهَا خَالِي. = আমার মামা চালিয়েছিলেন। | My uncle drove it. | Mijn oom reed.
+x2 وَقَفَتْ أَمَامَ الْمَسْجِدِ. = মসজিদের সামনে থেমেছিল। | It stopped in front of the mosque. | Hij stopte voor de moskee.
+x3 يَذْهَبُ بِالْحَافِلَةِ. = বাসে যান। | He goes by bus. | Hij gaat met de bus.
+x4 أُحِبُّ السَّيَّارَةَ. = আমি গাড়ি পছন্দ করি। | I like the car. | Ik houd van de auto.
+x5 أَشْتَرِي قَلَمًا. = আমি একটি কলম কিনি। | I buy a pen. | Ik koop een pen.
+x6 أَرْكَبُ الْقِطَارَ. = আমি ট্রেনে উঠি। | I get on the train. | Ik stap in de trein.
+x7 اِنْتَظِرْنِي أَمَامَ الْجَامِعَةِ، مِنْ فَضْلِكَ. = বিশ্ববিদ্যালয়ের সামনে আমার জন্য অপেক্ষা কোরো, অনুগ্রহ করে। | Wait for me in front of the university, please. | Wacht op mij voor de universiteit, alsjeblieft. ♀ اِنْتَظِرِينِي أَمَامَ الْجَامِعَةِ، مِنْ فَضْلِكِ.
+cn নারীকে বললে: اِشْتَرِي — اِسْأَلِي — قِفِي — قُودِي — اِرْبِطِي — لَا تَرْكُضِي — لَا تَقِفِي — لَا تَنْزِلِي — لَا تَقُودِي লক্ষ্য করুন: وَقَفَ-এর আমর قِفْ — প্রথম و পড়ে যায় (وَضَعَ ← ضَعْ-এর মতো)। قَادَ-এর আমর قُدْ — মাঝের হরফ পড়ে যায়, নারীর রূপে ফেরে: قُودِي। اِشْتَرَى-র আমর اِشْتَرِ, নারীকে اِشْتَرِي। | To a woman: اِشْتَرِي — اِسْأَلِي — قِفِي — قُودِي — اِرْبِطِي — لَا تَرْكُضِي — لَا تَقِفِي — لَا تَنْزِلِي — لَا تَقُودِي Notice: the amr of وَقَفَ is قِفْ — the first و drops (like وَضَعَ ← ضَعْ). The amr of قَادَ is قُدْ — the middle letter drops and comes back in the feminine: قُودِي. The amr of اِشْتَرَى is اِشْتَرِ, to a woman اِشْتَرِي. | Tegen een vrouw: اِشْتَرِي — اِسْأَلِي — قِفِي — قُودِي — اِرْبِطِي — لَا تَرْكُضِي — لَا تَقِفِي — لَا تَنْزِلِي — لَا تَقُودِي Let op: de amr van وَقَفَ is قِفْ — de eerste و valt weg (zoals وَضَعَ ← ضَعْ). De amr van قَادَ is قُدْ — de middelste letter valt weg en komt in het vrouwelijk terug: قُودِي. De amr van اِشْتَرَى is اِشْتَرِ, tegen een vrouw اِشْتَرِي.
+duo {"q":[["q5","mom","ahmad",{"w":1}],["q6","yusuf","ahmad",{"w":1}],["q8","yusuf","ahmad",{"w":1}]],"c":["c0","c1"],"t":["d1","d5"]}
+img أجرة	k3,d8,q7b,c1a,r0a,r0b

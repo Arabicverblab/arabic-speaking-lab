@@ -1,0 +1,98 @@
+### 4 أَسْتَيْقِظُ rt:صَبَاحٌ جَدِيدٌ
+-- know
+k0 هَذَا سَرِيرِي. = এটি আমার খাট। | This is my bed. | Dit is mijn bed.
+k1 هَذِهِ وِسَادَةٌ. = এটি একটি বালিশ। | This is a pillow. | Dit is een kussen.
+k2 هَذِهِ بَطَّانِيَّةٌ. = এটি একটি কম্বল। | This is a blanket. | Dit is een deken.
+k3 هَذَا مُنَبِّهٌ. = এটি একটি অ্যালার্ম ঘড়ি। | This is an alarm clock. | Dit is een wekker.
+k4 هَذِهِ سَاعَةٌ. = এটি একটি ঘড়ি। | This is a clock. | Dit is een horloge.
+k5 هَذِهِ نَافِذَةٌ. = এটি একটি জানালা। | This is a window. | Dit is een raam.
+k6 هَذِهِ سِتَارَةٌ. = এটি একটি পর্দা। | This is a curtain. | Dit is een gordijn.
+k7 هَذَا مِصْبَاحٌ. = এটি একটি বাতি। | This is a lamp. | Dit is een lamp.
+-- do
+d0 يَرِنُّ الْمُنَبِّهُ فِي الْفَجْرِ. = ফজরে অ্যালার্ম বাজে। | The alarm rings at Fajr. | De wekker gaat bij Fajr.
+d1 أَسْتَيْقِظُ. = আমি জেগে উঠি। | I wake up. | Ik word wakker.
+d2 أُطْفِئُ الْمُنَبِّهَ. = আমি অ্যালার্ম বন্ধ করি। | I switch off the alarm. | Ik zet de wekker uit.
+d3 أَنْظُرُ إِلَى السَّاعَةِ. = আমি ঘড়ির দিকে তাকাই। | I look at the clock. | Ik kijk op de klok.
+d4 أَتَثَاءَبُ. = আমি হাই তুলি। | I yawn. | Ik gaap.
+d5 أَتَمَطَّى فِي السَّرِيرِ. = আমি বিছানায় আড়মোড়া ভাঙি। | I stretch in bed. | Ik rek me uit in bed.
+d6 أَقُومُ مِنَ السَّرِيرِ. = আমি বিছানা থেকে উঠি। | I get out of bed. | Ik kom uit bed.
+d7 أُزِيحُ السِّتَارَةَ. = আমি পর্দা সরাই। | I pull back the curtain. | Ik schuif het gordijn open.
+d8 أَفْتَحُ النَّافِذَةَ. = আমি জানালা খুলি। | I open the window. | Ik doe het raam open.
+d9 أَطْوِي الْبَطَّانِيَّةَ. = আমি কম্বল ভাঁজ করি। | I fold the blanket. | Ik vouw de deken.
+d10 أُرَتِّبُ السَّرِيرَ وَالْوِسَادَةَ. = আমি বিছানা ও বালিশ গোছাই। | I straighten the bed and pillow. | Ik leg het bed en het kussen recht.
+d11 أَشْرَبُ الْمَاءَ. = আমি পানি পান করি। | I drink water. | Ik drink water.
+d12 آخُذُ الْهَاتِفَ مِنَ الشَّاحِنِ. = আমি চার্জার থেকে ফোন নিই। | I take the phone off the charger. | Ik haal de telefoon van de oplader.
+d13 أُصَلِّي الْفَجْرَ. = আমি ফজরের নামাজ পড়ি। | I pray Fajr. | Ik bid Fajr.
+-- qa
+q0a مَتَى تَسْتَيْقِظُ؟ = কখন জাগো? | When do you wake up? | Wanneer word je wakker? ♀ مَتَى تَسْتَيْقِظِينَ؟
+q0b أَسْتَيْقِظُ فِي الْفَجْرِ. = ফজরে জাগি। | I wake up at Fajr. | Ik word wakker bij Fajr.
+q1a مَتَى تَنَامُ؟ = কখন ঘুমাও? | When do you sleep? | Wanneer ga je slapen? ♀ مَتَى تَنَامِينَ؟
+q1b أَنَامُ فِي اللَّيْلِ مُبَكِّرًا. = রাতে তাড়াতাড়ি ঘুমাই। | I go to sleep early at night. | Ik ga 's avonds vroeg slapen.
+q2a مَنْ يُوقِظُكَ؟ = কে তোমাকে জাগায়? | Who wakes you up? | Wie maakt je wakker? ♀ مَنْ يُوقِظُكِ؟
+q2b الْمُنَبِّهُ. = অ্যালার্ম। | The alarm. | De wekker.
+q3a هَلْ تَفْتَحِينَ النَّافِذَةَ فِي الصَّبَاحِ؟ = (নারীকে) সকালে জানালা খোলো? | (To a woman) Do you open the window in the morning? | (Tegen een vrouw) Doe je 's ochtends het raam open?
+q3b نَعَمْ، أَفْتَحُ النَّافِذَةَ. = হ্যাঁ। | Yes. | Ja.
+q4a أَيَّهُمَا تُحِبُّ: الصَّبَاحَ أَمِ الْمَسَاءَ؟ = সকাল না সন্ধ্যা, কোনটি পছন্দ? | Morning or evening, which do you prefer? | Ochtend of avond, wat heb je liever? ♀ أَيَّهُمَا تُحِبِّينَ: الصَّبَاحَ أَمِ الْمَسَاءَ؟
+q4b أُحِبُّ الصَّبَاحَ. = সকাল। | Morning. | De ochtend.
+-- cmd
+c0a اِسْتَيْقِظْ مُبَكِّرًا. = তাড়াতাড়ি জাগো | Wake up early | Word vroeg wakker ♀ اِسْتَيْقِظِي مُبَكِّرًا.
+c0b لَا تَسْتَيْقِظْ مُتَأَخِّرًا. = দেরিতে জেগো না | don't wake up late | word niet laat wakker ♀ لَا تَسْتَيْقِظِي مُتَأَخِّرَةً.
+c1a نَمْ مُبَكِّرًا. = তাড়াতাড়ি ঘুমাও | Go to sleep early | Ga vroeg slapen ♀ نَامِي مُبَكِّرًا.
+c1b لَا تَنَمْ مُتَأَخِّرًا. = দেরিতে ঘুমিয়ো না | don't go to sleep late | ga niet laat slapen ♀ لَا تَنَامِي مُتَأَخِّرَةً.
+c2a قُمْ مِنَ السَّرِيرِ. = বিছানা থেকে ওঠো | Get out of bed | Kom uit bed ♀ قُومِي مِنَ السَّرِيرِ.
+c2b لَا تَتَأَخَّرْ. = দেরি কোরো না | don't be late | wees niet te laat ♀ لَا تَتَأَخَّرِي.
+c3a أَزِحِ السِّتَارَةَ. = পর্দা সরাও | Pull back the curtain | Schuif het gordijn open ♀ أَزِيحِي السِّتَارَةَ.
+c3b لَا تُغْلِقِ النَّافِذَةَ. = জানালা বন্ধ কোরো না | don't close the window | doe het raam niet dicht ♀ لَا تُغْلِقِي النَّافِذَةَ.
+c4a أَطْفِئِ الْمِصْبَاحَ. = বাতি নেভাও | Switch off the light | Doe het licht uit ♀ أَطْفِئِي الْمِصْبَاحَ.
+c4b لَا تُطْفِئِ الْمُنَبِّهَ. = অ্যালার্ম বন্ধ কোরো না | don't switch off the alarm | zet de wekker niet uit ♀ لَا تُطْفِئِي الْمُنَبِّهَ.
+-- req
+r0a أَيْقِظْنِي فِي الْفَجْرِ، مِنْ فَضْلِكَ. = অনুগ্রহ করে আমাকে ফজরে জাগিয়ে দিন। | Please wake me at Fajr. | Maak me alstublieft wakker bij Fajr.
+r0b بِكُلِّ سُرُورٍ. = সানন্দে। | With pleasure. | Graag.
+r1a أَطْفِئِ الضَّوْءَ، لَوْ سَمَحْتَ. = দয়া করে আলোটা নিভিয়ে দিন। | Please switch off the light. | Doet u het licht uit, alstublieft? ♀ أَطْفِئِي الضَّوْءَ، لَوْ سَمَحْتِ.
+r1b حَسَنًا. = আচ্ছা। | All right. | Goed.
+r2a اِفْتَحِي النَّافِذَةَ، مِنْ فَضْلِكِ. = (নারীকে) অনুগ্রহ করে জানালাটা খোলো। | (To a woman) Please open the window. | (Tegen een vrouw) Doe het raam open, alsjeblieft.
+r2b بَعْدَ قَلِيلٍ. = একটু পরে। | In a moment. | Zo meteen.
+r3a تُصْبِحُ عَلَى خَيْرٍ. = শুভরাত্রি। | Good night. | Welterusten. ♀ تُصْبِحِينَ عَلَى خَيْرٍ.
+r3b وَأَنْتَ مِنْ أَهْلِهِ. = তোমার জন্যও। | Good night to you too. | Jij ook.
+-- dlg
+g0(الْأُمُّ) صَبَاحُ الْخَيْرِ يَا أَحْمَدُ! اِسْتَيْقِظْ! = সুপ্রভাত আহমাদ! জাগো! | Good morning, Ahmad! Wake up! | Goedemorgen, Ahmad! Word wakker! SA صَبَاحْ الْخِيرْ يَا أَحْمَد! اصْحَى! ♀ صَبَاحُ الْخَيْرِ يَا فَاطِمَةُ! اِسْتَيْقِظِي! ♀SA صَبَاحْ الْخِيرْ يَا فَاطْمَة! اصْحِي! ♀T সুপ্রভাত ফাতিমা! জাগো! | Good morning, Fatima! Wake up! | Goedemorgen, Fatima! Word wakker!
+g1(أَحْمَدُ) صَبَاحُ النُّورِ يَا أُمِّي… أَنَا نَعْسَانُ. = সুপ্রভাত মা… আমার ঘুম পাচ্ছে। | Good morning, Mum… I'm sleepy. | Goedemorgen, mama… Ik heb slaap. SA صَبَاحْ النُّورْ يَا يُمَّه… أَنَا نَعْسَان. ♀ صَبَاحُ النُّورِ يَا أُمِّي… أَنَا نَعْسَى. ♀SA صَبَاحْ النُّورْ يَا يُمَّه… أَنَا نَعْسَانَة.
+g2(الْأُمُّ) الْآنَ وَقْتُ الْفَجْرِ. قُمْ مِنَ السَّرِيرِ. = এখন ফজরের সময়। বিছানা থেকে ওঠো। | It's time for Fajr now. Get out of bed. | Het is nu tijd voor Fajr. Kom uit bed. SA الْحِينْ وَقْتْ الْفَجِر. قُومْ مِنْ السَّرِير. ♀ الْآنَ وَقْتُ الْفَجْرِ. قُومِي مِنَ السَّرِيرِ. ♀SA الْحِينْ وَقْتْ الْفَجِر. قُومِي مِنْ السَّرِير.
+g3(أَحْمَدُ) بَعْدَ قَلِيلٍ، مِنْ فَضْلِكِ. = একটু পরে, দয়া করে। | In a little while, please. | Zo meteen, alsjeblieft. SA بَعْدْ شْوَيّ، الله يِخَلِّيكِ.
+g4(الْأُمُّ) لَا، لَا تَتَأَخَّرْ! = না, দেরি কোরো না! | No, don't be late! | Nee, kom niet te laat! SA لَا، لَا تِتْأَخَّر! ♀ لَا، لَا تَتَأَخَّرِي! ♀SA لَا، لَا تِتْأَخَّرِين!
+g5(أَحْمَدُ) حَسَنًا، أَقُومُ الْآنَ. = আচ্ছা, এখনই উঠছি। | All right, I'm getting up now. | Goed, ik sta nu op. SA طَيِّب، الْحِينْ أَقُوم.
+g6(الْأُمُّ) أَزِحِ السِّتَارَةَ وَافْتَحِ النَّافِذَةَ. = পর্দা সরাও আর জানালা খোলো। | Pull back the curtain and open the window. | Doe het gordijn open en open het raam. SA افْتَحْ السِّتَارَة وِافْتَحْ الشِّبَّاك. ♀ أَزِيحِي السِّتَارَةَ وَافْتَحِي النَّافِذَةَ. ♀SA افْتَحِي السِّتَارَة وِافْتَحِي الشِّبَّاك.
+g7(أَحْمَدُ) مَا أَجْمَلَ الصَّبَاحَ! = সকালটা কী সুন্দর! | What a beautiful morning! | Wat een mooie ochtend! SA مَا أَحْلَى الصَّبَاح!
+g8(الْأُمُّ) هَلْ نِمْتَ جَيِّدًا؟ = ভালো ঘুম হয়েছে? | Did you sleep well? | Heb je goed geslapen? SA نِمْتْ زِين؟ ♀ هَلْ نِمْتِ جَيِّدًا؟ ♀SA نِمْتِي زِين؟
+g9(أَحْمَدُ) نَعَمْ، الْحَمْدُ لِلَّهِ. = হ্যাঁ, আলহামদুলিল্লাহ। | Yes, alhamdulillah. | Ja, alhamdulillah. SA إِيه، الْحَمْدُ لِلَّه.
+g10(الْأُمُّ) رَتِّبْ سَرِيرَكَ، ثُمَّ صَلِّ الْفَجْرَ. = বিছানা গোছাও, তারপর ফজর পড়ো। | Make your bed, then pray Fajr. | Maak je bed op en bid dan Fajr. SA رَتِّبْ سَرِيرَك، وْبَعْدِينْ صَلّْ الْفَجِر. ♀ رَتِّبِي سَرِيرَكِ، ثُمَّ صَلِّي الْفَجْرَ. ♀SA رَتِّبِي سَرِيرِك، وْبَعْدِينْ صَلِّي الْفَجِر.
+g11(أَحْمَدُ) حَسَنًا يَا أُمِّي. = আচ্ছা মা। | All right, Mum. | Goed, mama. SA طَيِّبْ يَا يُمَّه.
+-- story
+p0 فِي الْمَسَاءِ أَقْرَأُ قِصَّةً قَصِيرَةً، ثُمَّ أَضَعُ الْكِتَابَ وَالنَّظَّارَةَ عَلَى الرَّفِّ. = সন্ধ্যায় একটি ছোট গল্প পড়ি, তারপর বই ও চশমা তাকে রাখি। | In the evening I read a short story, then I put the book and the glasses on the shelf. | ’s Avonds lees ik een kort verhaal, daarna leg ik het boek en de bril op de plank.
+p1 أَشْحَنُ الْهَاتِفَ، وَأُطْفِئُ الْمِصْبَاحَ، وَأَنَامُ مُبَكِّرًا. = ফোন চার্জ দিই, বাতি নেভাই এবং তাড়াতাড়ি ঘুমাই। | I charge the phone, switch off the lamp and sleep early. | Ik laad de telefoon op, doe de lamp uit en ga vroeg slapen.
+p2 فِي الْفَجْرِ يَرِنُّ الْمُنَبِّهُ. = ফজরে অ্যালার্ম বাজে। | At dawn the alarm rings. | Bij het ochtendgloren gaat de wekker.
+p3 أَتَثَاءَبُ وَأَتَمَطَّى فِي السَّرِيرِ، وَأَنْظُرُ إِلَى السَّاعَةِ. = বিছানায় হাই তুলি, আড়মোড়া ভাঙি এবং ঘড়ির দিকে তাকাই। | I yawn and stretch in bed, and I look at the clock. | Ik gaap en rek me uit in bed, en ik kijk op de klok.
+p4 أَنَا نَعْسَانُ! = ঘুম পাচ্ছে! | I am sleepy! | Ik heb slaap! ♀ أَنَا نَعْسَى!
+p5 لَكِنَّ هَذَا وَقْتُ الصَّلَاةِ. = কিন্তু এটি নামাজের সময়। | But this is prayer time. | Maar dit is de tijd voor het gebed.
+p6 أَقُومُ مِنَ السَّرِيرِ، وَأُوقِظُ أَخِي: «قُمْ يَا أَخِي، لَا تَتَأَخَّرْ!» = বিছানা থেকে উঠি এবং ভাইকে জাগাই: "ওঠো ভাই, দেরি কোরো না!" | I get out of bed and wake my brother: “Get up, brother, don't be late!” | Ik sta op uit bed en maak mijn broer wakker: “Sta op, broer, kom niet te laat!”
+p7 ثُمَّ أُصَلِّي الْفَجْرَ. = তারপর ফজর পড়ি। | Then I pray Fajr. | Daarna bid ik Fadjr.
+p8 بَعْدَ الصَّلَاةِ أَطْوِي الْبَطَّانِيَّةَ، وَأُرَتِّبُ الْوِسَادَةَ، وَأَشْرَبُ الْمَاءَ. = নামাজের পরে কম্বল ভাঁজ করি, বালিশ গোছাই ও পানি পান করি। | After the prayer I fold the blanket, tidy the pillow and drink water. | Na het gebed vouw ik de deken op, leg het kussen goed en drink water.
+p9 أُزِيحُ السِّتَارَةَ وَأَفْتَحُ النَّافِذَةَ. = পর্দা সরিয়ে জানালা খুলি। | I move the curtain aside and open the window. | Ik schuif het gordijn opzij en open het raam.
+p10 مَا أَجْمَلَ الشَّمْسَ! = সূর্যটা কী সুন্দর! | How beautiful the sun is! | Wat is de zon mooi!
+p11 ضَوْءُ الصَّبَاحِ جَمِيلٌ. = সকালের আলো সুন্দর। | The morning light is beautiful. | Het ochtendlicht is mooi.
+p12 أَجْلِسُ عَلَى الْكُرْسِيِّ، وَأَقْرَأُ صَفْحَةً مِنْ كِتَابِي، وَأُنْهِي الْوَاجِبَ بِسُرْعَةٍ. = চেয়ারে বসে বই থেকে এক পৃষ্ঠা পড়ি এবং বাড়ির কাজ তাড়াতাড়ি শেষ করি। | I sit on the chair, read a page of my book and finish the homework quickly. | Ik ga op de stoel zitten, lees een bladzijde uit mijn boek en maak snel mijn huiswerk af.
+p13 ثُمَّ أَبْرِي قَلَمِي، وَأَضَعُ الدَّفْتَرَ وَالْمِسْطَرَةَ فِي الْحَقِيبَةِ، وَآخُذُ الْهَاتِفَ مِنَ الشَّاحِنِ. = তারপর পেনসিল চোখা করি, খাতা ও স্কেল ব্যাগে রাখি এবং চার্জার থেকে ফোন নিই। | Then I sharpen my pencil, put the notebook and the ruler in the bag, and take the phone from the charger. | Dan slijp ik mijn potlood, stop het schrift en de liniaal in de tas en haal de telefoon van de lader.
+p14 أَنَا أُحِبُّ الصَّبَاحَ. = আমি সকাল ভালোবাসি। | I love the morning. | Ik houd van de ochtend.
+p15 وَأَنْتَ، مَتَى تَسْتَيْقِظُ؟ = আর তুমি কখন জাগো? | And you, when do you wake up? | En jij, wanneer word jij wakker? ♀ وَأَنْتِ، مَتَى تَسْتَيْقِظِينَ؟
+-- sw
+x0 هَذِهِ وِسَادَتِي. = এটি আমার বালিশ। | This is my pillow. | Dit is mijn kussen.
+x1 هَذَا مِصْبَاحِي. = এটি আমার বাতি। | This is my lamp. | Dit is mijn lamp.
+x2 أُطْفِئُ الْمِصْبَاحَ. = আমি বাতি নেভাই। | I switch off the lamp. | Ik doe de lamp uit.
+x3 أُطْفِئُ الْهَاتِفَ. = আমি ফোন বন্ধ করি। | I switch off the phone. | Ik zet de telefoon uit.
+x4 أَنْظُرُ إِلَى النَّافِذَةِ. = আমি জানালার দিকে তাকাই। | I look at the window. | Ik kijk naar het raam.
+x5 أَنْظُرُ إِلَى الْمُنَبِّهِ. = আমি অ্যালার্ম ঘড়ির দিকে তাকাই। | I look at the alarm clock. | Ik kijk naar de wekker.
+x6 أُحِبُّ الْمَسَاءَ. = আমি সন্ধ্যা ভালোবাসি। | I love the evening. | Ik houd van de avond.
+x7 أُرَتِّبُ الْكُتُبَ وَالدَّفَاتِرَ. = আমি বই ও খাতা গোছাই। | I tidy the books and notebooks. | Ik ruim de boeken en schriften op.
+cn নারীকে বললে: اِسْتَيْقِظِي — نَامِي — قُومِي — لَا تَتَأَخَّرِي লক্ষ্য করুন: يَنَامُ ও يَقُومُ থেকে পুরুষের আমরে মাঝের হরফ পড়ে যায়, কিন্তু নারীর রূপে ফিরে আসে: نَمْ ← نَامِي      قُمْ ← قُومِي | To a woman: اِسْتَيْقِظِي — نَامِي — قُومِي — لَا تَتَأَخَّرِي Notice: from يَنَامُ and يَقُومُ the middle letter drops in the masculine amr but comes back in the feminine: نَمْ ← نَامِي قُمْ ← قُومِي | Tegen een vrouw: اِسْتَيْقِظِي — نَامِي — قُومِي — لَا تَتَأَخَّرِي Let op: bij يَنَامُ en يَقُومُ valt de middelste letter weg in de mannelijke amr, maar komt terug in het vrouwelijk: نَمْ ← نَامِي قُمْ ← قُومِي
+duo {"q":[["q0","yusuf","ahmad",{"w":1}],["q1","yusuf","ahmad",{"w":1}],["q2","yusuf","ahmad",{"w":1}]],"c":["c0","c1"],"t":["d3","d9"]}
+img آه	d4

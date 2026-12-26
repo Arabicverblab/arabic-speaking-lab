@@ -1,0 +1,123 @@
+### 13 أَخْرُجُ مِنَ الْبَيْتِ rt:يَوْمٌ مَطِيرٌ
+-- know
+k0 هَذِهِ بِنَايَتُنَا. = এটি আমাদের ভবন। | This is our building. | Dit is ons gebouw.
+k1 هَذَا قُفْلُ الْبَابِ. = এটি দরজার তালা। | This is the door lock. | Dit is het slot van de deur.
+k2 هَذَا الْمِصْعَدُ؛ أَصْعَدُ وَأَنْزِلُ بِهِ. = এটি লিফট; আমি এতে করে ওঠানামা করি। | This is the lift; I go up and down in it. | Dit is de lift; daarmee ga ik op en neer.
+k3 هَذَا السُّلَّمُ. = এটি সিঁড়ি। | These are the stairs. | Dit is de trap.
+k4 هَذِهِ الْبَوَّابَةُ، وَهَذَا الْحَارِسُ. = এটি গেট, আর ইনি দারোয়ান। | This is the gate, and this is the caretaker. | Dit is de poort, en dit is de conciërge.
+k5 هَذَا حَيُّنَا. = এটি আমাদের এলাকা (মহল্লা)। | This is our area (neighbourhood). | Dit is onze buurt (wijk).
+k6 هَذَا شَارِعٌ وَاسِعٌ. = এটি একটি প্রশস্ত রাস্তা। | This is a wide street. | Dit is een brede straat.
+k7 هَذَا رَصِيفُ الشَّارِعِ. = এটি রাস্তার ফুটপাত। | This is the pavement of the street. | Dit is de stoep van de straat.
+k8 هَذَا طَرِيقُ الْجَامِعَةِ. = এটি বিশ্ববিদ্যালয়ের পথ। | This is the way to the university. | Dit is de weg naar de universiteit.
+k9 فِي الشَّارِعِ زِحَامٌ. = রাস্তায় ভিড়। | The street is crowded. | Het is druk op straat.
+k10 هَذَا مَطَرٌ خَفِيفٌ. = এটি হালকা বৃষ্টি। | This is light rain. | Dit is lichte regen.
+-- do
+d0 أَسْتَعِدُّ لِلْخُرُوجِ. = আমি বের হওয়ার জন্য প্রস্তুত হই। | I get ready to go out. | Ik maak me klaar om weg te gaan.
+d1 أَنْتَعِلُ حِذَائِي. = আমি জুতা পরি। | I put on my shoes. | Ik trek mijn schoenen aan.
+d2 آخُذُ الْمِفْتَاحَ وَالْمِظَلَّةَ. = আমি চাবি আর ছাতা নিই। | I take the key and the umbrella. | Ik pak de sleutel en de paraplu.
+d3 أَقُولُ: «بِسْمِ اللَّهِ، تَوَكَّلْتُ عَلَى اللَّهِ». = আমি বলি: "বিসমিল্লাহ, আমি আল্লাহর ওপর ভরসা করলাম।" | I say: "Bismillah, I put my trust in Allah." | Ik zeg: "Bismillah, ik vertrouw op Allah."
+d4 أَخْرُجُ مِنَ الْبَيْتِ. = আমি ঘর থেকে বের হই। | I leave the house. | Ik ga de deur uit.
+d5 أُغْلِقُ الْبَابَ، ثُمَّ أُقْفِلُهُ بِالْمِفْتَاحِ. = আমি দরজা বন্ধ করি, তারপর চাবি দিয়ে তালা দিই। | I close the door, then lock it with the key. | Ik doe de deur dicht en sluit hem dan af met de sleutel.
+d6 أَتَأَكَّدُ مِنَ الْقُفْلِ. = আমি তালাটা ঠিকমতো লেগেছে কি না দেখে নিই। | I check that the lock is properly shut. | Ik controleer of het slot goed dicht is.
+d7 أَنْزِلُ؛ الْمِصْعَدُ مَشْغُولٌ، فَأَسْتَعْمِلُ السُّلَّمَ. = আমি নিচে নামি; লিফট ব্যস্ত, তাই সিঁড়ি ব্যবহার করি। | I go down; the lift is busy, so I use the stairs. | Ik ga naar beneden; de lift is bezet, dus ik neem de trap.
+d8 أُسَلِّمُ عَلَى الْحَارِسِ عِنْدَ الْبَوَّابَةِ. = গেটে দারোয়ানকে সালাম দিই। | I greet the caretaker at the gate with salam. | Ik groet de conciërge bij de poort met salam.
+d9 أَمْشِي عَلَى الرَّصِيفِ. = আমি ফুটপাত দিয়ে হাঁটি। | I walk on the pavement. | Ik loop over de stoep.
+d10 أُقَابِلُ جَارَنَا فِي الشَّارِعِ. = রাস্তায় আমাদের প্রতিবেশীর সঙ্গে দেখা হয়। | We meet our neighbour in the street. | We komen onze buurman tegen op straat.
+d11 أَمُرُّ بِبَيْتِ جَدَّتِي. = আমি দাদির বাড়ির পাশ দিয়ে যাই। | I go past Grandma's house. | Ik loop langs het huis van oma.
+d12 أُسْرِعُ قَلِيلًا؛ فِي الشَّارِعِ زِحَامٌ. = আমি একটু তাড়াতাড়ি করি; রাস্তায় ভিড়। | I hurry a little; the street is crowded. | Ik haast me een beetje; het is druk op straat.
+d13 أَصِلُ إِلَى الْجَامِعَةِ. = আমি বিশ্ববিদ্যালয়ে পৌঁছাই। | I arrive at the university. | Ik kom aan bij de universiteit.
+-- qa
+q0a مَتَى خَرَجْتَ مِنَ الْبَيْتِ؟ = কখন ঘর থেকে বের হয়েছ? | When did you leave the house? | Wanneer ging je de deur uit? ♀ مَتَى خَرَجْتِ مِنَ الْبَيْتِ؟
+q0b خَرَجْتُ بَعْدَ الْفَطُورِ. = নাশতার পরে বের হয়েছি। | I left after breakfast. | Na het ontbijt.
+q1a هَلْ أَقْفَلْتَ الْبَابَ؟ = দরজায় তালা দিয়েছ? | Did you lock the door? | Heb je de deur op slot gedaan? ♀ هَلْ أَقْفَلْتِ الْبَابَ؟
+q1b نَعَمْ، أَقْفَلْتُهُ وَتَأَكَّدْتُ مِنَ الْقُفْلِ. = হ্যাঁ, তালা দিয়েছি এবং দেখে নিয়েছি। | Yes, I locked it and checked it. | Ja, en ik heb het gecontroleerd.
+q2a هَلْ نَزَلْتَ بِالْمِصْعَدِ؟ = লিফটে নেমেছ? | Did you come down in the lift? | Ben je met de lift naar beneden gegaan? ♀ هَلْ نَزَلْتِ بِالْمِصْعَدِ؟
+q2b لَا، اِسْتَعْمَلْتُ السُّلَّمَ. = না, সিঁড়ি ব্যবহার করেছি। | No, I used the stairs. | Nee, met de trap.
+q3a مَنْ قَابَلْتَ فِي الطَّرِيقِ؟ = পথে কার সঙ্গে দেখা হয়েছে? | Whom did you meet on the way? | Wie kwam je onderweg tegen? ♀ مَنْ قَابَلْتِ فِي الطَّرِيقِ؟
+q3b قَابَلْتُ جَارَنَا. = আমাদের প্রতিবেশীর সঙ্গে। | Our neighbour. | Onze buurman.
+q4a إِلَى أَيْنَ ذَهَبْتَ؟ = কোথায় গিয়েছিলে? | Where did you go? | Waar ben je geweest? ♀ إِلَى أَيْنَ ذَهَبْتِ؟
+q4b ذَهَبْتُ إِلَى الْجَامِعَةِ. = বিশ্ববিদ্যালয়ে গিয়েছিলাম। | I went to the university. | Ik ben naar de universiteit geweest.
+q5a لِمَاذَا رَجَعْتَ إِلَى الْبَيْتِ؟ = বাড়িতে ফিরে এলে কেন? | Why did you come back home? | Waarom kwam je terug naar huis? ♀ لِمَاذَا رَجَعْتِ إِلَى الْبَيْتِ؟
+q5b نَسِيتُ الْمِظَلَّةَ. = ছাতা ভুলে গিয়েছিলাম। | I'd forgotten my umbrella. | Ik was mijn paraplu vergeten.
+q6a هَلْ مَشَيْتَ فِي الْمَطَرِ؟ = বৃষ্টিতে হেঁটেছ? | Did you walk in the rain? | Heb je in de regen gelopen? ♀ هَلْ مَشَيْتِ فِي الْمَطَرِ؟
+q6b نَعَمْ، مَشَيْتُ قَلِيلًا. = হ্যাঁ, একটু হেঁটেছি। | Yes, a little. | Ja, een stukje.
+q7a مَتَى وَصَلْتَ؟ = কখন পৌঁছেছ? | When did you arrive? | Wanneer kwam je aan? ♀ مَتَى وَصَلْتِ؟
+q7b وَصَلْتُ مُتَأَخِّرًا قَلِيلًا. = একটু দেরিতে পৌঁছেছি। | I arrived a little late. | Ik kwam een beetje laat. ♀ وَصَلْتُ مُتَأَخِّرَةً قَلِيلًا.
+q8a كَيْفَ الطَّرِيقُ الْيَوْمَ؟ = আজ পথের অবস্থা কেমন? | How are the roads today? | Hoe is het onderweg vandaag?
+q8b فِي الشَّارِعِ زِحَامٌ. = রাস্তায় ভিড়। | The streets are crowded. | Het is druk op straat.
+q9a هَلْ تَخْرُجُ مُبَكِّرًا كُلَّ يَوْمٍ؟ = তুমি কি প্রতিদিন তাড়াতাড়ি বের হও? | Do you leave early every day? | Ga je elke dag vroeg de deur uit? ♀ هَلْ تَخْرُجِينَ مُبَكِّرًا كُلَّ يَوْمٍ؟
+q9b نَعَمْ، أَخْرُجُ بَعْدَ صَلَاةِ الْفَجْرِ. = হ্যাঁ, ফজরের নামাজের পরে বের হই। | Yes, I leave after the Fajr prayer. | Ja, na het Fajr-gebed.
+-- cmd
+c0a اُخْرُجْ مُبَكِّرًا. = তাড়াতাড়ি বের হও | Leave early | Ga vroeg weg ♀ اُخْرُجِي مُبَكِّرًا.
+c0b لَا تَخْرُجْ بِدُونِ مِظَلَّةٍ. = ছাতা ছাড়া বের হয়ো না | don't go out without an umbrella | ga niet naar buiten zonder paraplu ♀ لَا تَخْرُجِي بِدُونِ مِظَلَّةٍ.
+c1a أَقْفِلِ الْبَابَ. = দরজায় তালা দাও | Lock the door | Doe de deur op slot ♀ أَقْفِلِي الْبَابَ.
+c1b لَا تَنْسَ الْمِفْتَاحَ. = চাবি ভুলো না | don't forget the key | vergeet de sleutel niet ♀ لَا تَنْسَيِ الْمِفْتَاحَ.
+c2a اِمْشِ عَلَى الرَّصِيفِ. = ফুটপাত দিয়ে হাঁটো | Walk on the pavement | Loop op de stoep ♀ اِمْشِي عَلَى الرَّصِيفِ.
+c2b لَا تَمْشِ بِسُرْعَةٍ فِي الْمَطَرِ. = বৃষ্টিতে দ্রুত হেঁটো না | don't walk fast in the rain | loop niet te snel in de regen ♀ لَا تَمْشِي بِسُرْعَةٍ فِي الْمَطَرِ.
+c3a اِنْزِلْ بِالْمِصْعَدِ. = লিফটে নামো | Go down in the lift | Ga met de lift naar beneden ♀ اِنْزِلِي بِالْمِصْعَدِ.
+c3b لَا تُسْرِعْ عَلَى السُّلَّمِ. = সিঁড়িতে তাড়াহুড়া কোরো না | don't rush on the stairs | haast je niet op de trap ♀ لَا تُسْرِعِي عَلَى السُّلَّمِ.
+c4a تَأَكَّدْ مِنَ الْقُفْلِ. = তালা দেখে নাও | Check the lock | Controleer het slot ♀ تَأَكَّدِي مِنَ الْقُفْلِ.
+c4b لَا تَتْرُكِ الْبَوَّابَةَ مَفْتُوحَةً. = গেট খোলা রেখো না | don't leave the gate open | laat de poort niet open ♀ لَا تَتْرُكِي الْبَوَّابَةَ مَفْتُوحَةً.
+c5a اِذْهَبْ إِلَى الْجَامِعَةِ. = বিশ্ববিদ্যালয়ে যাও | Go to the university | Ga naar de universiteit ♀ اِذْهَبِي إِلَى الْجَامِعَةِ.
+c5b لَا تَتَأَخَّرْ. = দেরি কোরো না | don't be late | wees niet te laat ♀ لَا تَتَأَخَّرِي.
+-- req
+r0a اِنْتَظِرْنِي عِنْدَ الْبَوَّابَةِ، لَوْ سَمَحْتَ. = দয়া করে গেটে আমার জন্য অপেক্ষা করো। | Please wait for me at the gate. | Wacht alsjeblieft op me bij de poort. ♀ اِنْتَظِرِينِي عِنْدَ الْبَوَّابَةِ، لَوْ سَمَحْتِ.
+r0b حَسَنًا، وَلَا تَتَأَخَّرْ. = আচ্ছা, আর দেরি কোরো না। | All right, and don't be late. | Goed, en wees niet te laat. ♀ حَسَنًا، وَلَا تَتَأَخَّرِي.
+r1a أَعْطِنِي الْمِظَلَّةَ، مِنْ فَضْلِكَ. = অনুগ্রহ করে ছাতাটা দাও। | Please give me the umbrella. | Geef me de paraplu, alsjeblieft. ♀ أَعْطِينِي الْمِظَلَّةَ، مِنْ فَضْلِكِ.
+r1b تَفَضَّلْ، وَانْتَبِهْ لِنَفْسِكَ. = এই নাও, নিজের খেয়াল রেখো। | Here you are, look after yourself. | Alsjeblieft, pas goed op jezelf. ♀ تَفَضَّلِي، وَانْتَبِهِي لِنَفْسِكِ.
+r2a هَلْ تَفْتَحُ الْبَوَّابَةَ، لَوْ سَمَحْتَ؟ = দয়া করে গেটটা খুলবেন? | Would you please open the gate? | Wilt u de poort openen, alstublieft?
+r2b بِكُلِّ سُرُورٍ. = সানন্দে। | With pleasure. | Graag.
+r3a أَسْرِعْ، مِنْ فَضْلِكَ! = তাড়াতাড়ি করো, অনুগ্রহ করে! | Hurry up, please! | Schiet op, alsjeblieft! ♀ أَسْرِعِي، مِنْ فَضْلِكِ!
+r3b لَحْظَةً، أَتَأَكَّدُ مِنَ الْقُفْلِ. = এক মুহূর্ত, তালাটা দেখে নিই। | Just a moment, I'll check the lock. | Momentje, ik controleer het slot.
+-- dlg
+g0(الْأُمُّ) أَهْلًا يَا أَحْمَدُ! كَيْفَ كَانَ يَوْمُكَ؟ = এসো আহমাদ! তোমার দিন কেমন কাটল? | Welcome home, Ahmad! How was your day? | Welkom thuis, Ahmad! Hoe was je dag? SA هَلَا يَا أَحْمَد! كَيْفْ كَانْ يُومَك؟ ♀ أَهْلًا يَا فَاطِمَةُ! كَيْفَ كَانَ يَوْمُكِ؟ ♀SA هَلَا يَا فَاطْمَة! كَيْفْ كَانْ يُومِك؟ ♀T এসো ফাতিমা! তোমার দিন কেমন কাটল? | Welcome home, Fatima! How was your day? | Welkom thuis, Fatima! Hoe was je dag?
+g1(أَحْمَدُ) الْحَمْدُ لِلَّهِ، يَوْمٌ جَمِيلٌ. = আলহামদুলিল্লাহ, সুন্দর একটা দিন। | Alhamdulillah, a lovely day. | Alhamdulillah, een mooie dag. SA الْحَمْدُ لِلَّه، يُومْ حِلُو.
+g2(الْأُمُّ) مَتَى خَرَجْتَ مِنَ الْبَيْتِ؟ = তুমি কখন ঘর থেকে বের হয়েছিলে? | When did you leave the house? | Wanneer ben je van huis gegaan? SA مَتَى طِلَعْتْ مِنْ الْبِيت؟ ♀ مَتَى خَرَجْتِ مِنَ الْبَيْتِ؟ ♀SA مَتَى طِلَعْتِي مِنْ الْبِيت؟
+g3(أَحْمَدُ) خَرَجْتُ مُبَكِّرًا، بَعْدَ الْفَطُورِ. = তাড়াতাড়ি বের হয়েছিলাম, নাশতার পরে। | I left early, after breakfast. | Ik ben vroeg gegaan, na het ontbijt. SA طِلَعْتْ بَدْرِي، بَعْدْ الْفَطُور.
+g4(الْأُمُّ) هَلْ أَقْفَلْتَ الْبَابَ؟ = দরজায় তালা দিয়েছিলে? | Did you lock the door? | Heb je de deur op slot gedaan? SA قَفَلْتْ الْبَاب؟ ♀ هَلْ أَقْفَلْتِ الْبَابَ؟ ♀SA قَفَلْتِي الْبَاب؟
+g5(أَحْمَدُ) نَعَمْ، أَقْفَلْتُهُ وَتَأَكَّدْتُ مِنَ الْقُفْلِ. = হ্যাঁ, তালা দিয়েছি এবং ঠিকমতো দেখে নিয়েছি। | Yes, I locked it and checked the lock. | Ja, ik heb hem op slot gedaan en het slot gecontroleerd. SA إِيه، قَفَّلْتَه وْتَأَكَّدْتْ مِنْ الْقِفِل.
+g6(الْأُمُّ) وَهَلْ أَخَذْتَ الْمِظَلَّةَ؟ = আর ছাতা নিয়েছিলে? | And did you take the umbrella? | En heb je de paraplu meegenomen? SA وْأَخَذْتْ الشَّمْسِيَّة؟ ♀ وَهَلْ أَخَذْتِ الْمِظَلَّةَ؟ ♀SA وْأَخَذْتِي الشَّمْسِيَّة؟
+g7(أَحْمَدُ) نَسِيتُهَا! ثُمَّ رَجَعْتُ وَأَخَذْتُهَا. = ভুলে গিয়েছিলাম! তারপর ফিরে এসে নিয়েছি। | I forgot it! Then I went back and took it. | Ik was hem vergeten! Toen ben ik teruggegaan en heb hem gepakt. SA نِسِيتْهَا! وْبَعْدِينْ رِجَعْتْ وْأَخَذْتْهَا.
+g8(الْأُمُّ) وَكَيْفَ كَانَ الطَّرِيقُ؟ = আর পথের অবস্থা কেমন ছিল? | And how was the road? | En hoe was de weg? SA وْكَيْفْ كَانْ الطَّرِيق؟
+g9(أَحْمَدُ) كَانَ فِي الشَّارِعِ زِحَامٌ، فَمَشَيْتُ عَلَى الرَّصِيفِ. = রাস্তায় ভিড় ছিল, তাই আমি ফুটপাত দিয়ে হেঁটেছি। | The street was crowded, so I walked on the pavement. | Het was druk op straat, dus ik liep op de stoep. SA كَانْ الشَّارِعْ زَحْمَة، فَمْشِيتْ عَلَى الرَّصِيف.
+g10(الْأُمُّ) مَنْ قَابَلْتَ فِي الطَّرِيقِ؟ = পথে কার সঙ্গে দেখা হলো? | Who did you meet on the way? | Wie kwam je onderweg tegen? SA مِينْ قَابَلْتْ فِي الطَّرِيق؟ ♀ مَنْ قَابَلْتِ فِي الطَّرِيقِ؟ ♀SA مِينْ قَابَلْتِي فِي الطَّرِيق؟
+g11(أَحْمَدُ) قَابَلْتُ جَارَنَا، وَسَلَّمْتُ عَلَيْهِ. = আমাদের প্রতিবেশীর সঙ্গে দেখা হলো, তাঁকে সালাম দিলাম। | I met our neighbour and greeted him. | Ik kwam onze buurman tegen en groette hem. SA قَابَلْتْ جَارْنَا، وْسَلَّمْتْ عَلِيه.
+g12(الْأُمُّ) هَلْ وَصَلْتَ قَبْلَ الدَّرْسِ؟ = ক্লাসের আগে পৌঁছেছিলে? | Did you arrive before the class? | Was je er vóór de les? SA وْصَلْتْ قَبْلْ الدَّرْس؟ ♀ هَلْ وَصَلْتِ قَبْلَ الدَّرْسِ؟ ♀SA وْصَلْتِي قَبْلْ الدَّرْس؟
+g13(أَحْمَدُ) نَعَمْ، أَسْرَعْتُ قَلِيلًا وَوَصَلْتُ قَبْلَ الدَّرْسِ. = হ্যাঁ, একটু তাড়াতাড়ি করে ক্লাসের আগেই পৌঁছেছি। | Yes, I hurried a little and arrived before the class. | Ja, ik haastte me een beetje en was er vóór de les. SA إِيه، اسْتَعْجَلْتْ شْوَيّ وْوِصَلْتْ قَبْلْ الدَّرْس.
+-- story
+p0 أَمْسِ اسْتَيْقَظْتُ مُتَأَخِّرًا؛ لَمْ يَرِنَّ الْمُنَبِّهُ! = গতকাল দেরিতে উঠেছি; অ্যালার্ম বাজেনি! | Yesterday I woke up late; the alarm did not ring! | Gisteren werd ik laat wakker; de wekker ging niet af!
+p1 غَسَلْتُ وَجْهِي بِسُرْعَةٍ، وَلَبِسْتُ مِعْطَفِي، وَنَسِيتُ الْفَطُورَ. = তাড়াতাড়ি মুখ ধুয়ে কোট পরলাম, নাশতা করতে ভুলে গেলাম। | I washed my face quickly, put on my coat, and forgot breakfast. | Ik waste snel mijn gezicht, trok mijn jas aan en vergat het ontbijt.
+p2 أَخَذْتُ حَقِيبَتِي وَمِظَلَّتِي، وَخَرَجْتُ مِنَ الْغُرْفَةِ. = ব্যাগ ও ছাতা নিয়ে ঘর থেকে বের হলাম। | I took my bag and my umbrella, and went out of the room. | Ik nam mijn tas en mijn paraplu en ging de kamer uit.
+p3 الْمِصْعَدُ مَشْغُولٌ، فَنَزَلْتُ بِالسُّلَّمِ. = লিফট ব্যস্ত, তাই সিঁড়ি দিয়ে নামলাম। | The lift was busy, so I went down the stairs. | De lift was bezet, dus ging ik met de trap naar beneden.
+p4 عِنْدَ الْبَوَّابَةِ سَلَّمْتُ عَلَى الْحَارِسِ وَقُلْتُ: «اُدْعُ لِي؛ أَنَا مُتَأَخِّرٌ جِدًّا!» = গেটে দারোয়ানকে সালাম দিয়ে বললাম: "আমার জন্য দোয়া করুন; খুব দেরি হয়ে গেছে!" | At the gate I greeted the guard and said: “Pray for me; I am very late!” | Bij de poort groette ik de bewaker en zei: “Doe een smeekbede voor mij; ik ben erg laat!”
+p5 مَشَيْتُ فِي الشَّارِعِ، وَمَرَرْتُ بِبِنَايَةٍ جَدِيدَةٍ. = রাস্তায় হাঁটলাম, একটি নতুন ভবনের পাশ দিয়ে গেলাম। | I walked in the street and passed a new building. | Ik liep op straat en kwam langs een nieuw gebouw.
+p6 فَجْأَةً نَزَلَ الْمَطَرُ. = হঠাৎ বৃষ্টি নামল। | Suddenly it rained. | Plotseling begon het te regenen.
+p7 فَتَحْتُ الْمِظَلَّةَ، لَكِنَّهَا قَدِيمَةٌ وَصَغِيرَةٌ! = ছাতা খুললাম, কিন্তু সেটি পুরোনো ও ছোট! | I opened the umbrella, but it is old and small! | Ik opende de paraplu, maar hij is oud en klein!
+p8 وَقَفْتُ قَلِيلًا تَحْتَ سَقْفِ مَحَلٍّ، وَمَسَحْتُ نَظَّارَتِي بِالْمِنْدِيلِ. = একটি দোকানের ছাদের নিচে একটু দাঁড়ালাম এবং রুমাল দিয়ে চশমা মুছলাম। | I stood a little under the roof of a shop and wiped my glasses with the handkerchief. | Ik stond even onder het dak van een winkel en veegde mijn bril af met de zakdoek.
+p9 هُنَاكَ قَابَلْتُ رَجُلًا كَبِيرًا، وَلَيْسَ مَعَهُ مِظَلَّةٌ. = সেখানে একজন বয়স্ক লোকের সঙ্গে দেখা হলো, তাঁর সঙ্গে ছাতা নেই। | There I met an old man, and he had no umbrella with him. | Daar ontmoette ik een oude man, en hij had geen paraplu bij zich.
+p10 قُلْتُ لَهُ: «تَفَضَّلْ يَا عَمِّي، نَمْشِي مَعًا». = বললাম: "আসুন চাচা, একসঙ্গে হাঁটি।" | I said to him: “Please, uncle, let us walk together”. | Ik zei tegen hem: “Alstublieft, oom, laten we samen lopen”.
+p11 أَوْصَلْتُهُ إِلَى بَيْتِهِ أَوَّلًا. = আগে তাঁকে বাড়ি পৌঁছে দিলাম। | I took him to his house first. | Ik bracht hem eerst naar zijn huis.
+p12 بَعْدَ ذَلِكَ ذَهَبْتُ إِلَى الْجَامِعَةِ. = এরপর বিশ্ববিদ্যালয়ে গেলাম। | After that I went to the university. | Daarna ging ik naar de universiteit.
+p13 فِي الطَّرِيقِ زِحَامٌ شَدِيدٌ، وَعَلَى الرَّصِيفِ مَاءٌ كَثِيرٌ. = পথে প্রচণ্ড ভিড়, ফুটপাতে অনেক পানি। | On the way there was heavy crowding, and on the pavement a lot of water. | Onderweg was het erg druk, en op de stoep lag veel water.
+p14 وَصَلْتُ بَعْدَ الدَّرْسِ! = পৌঁছালাম ক্লাসের পরে! | I arrived after the lesson! | Ik kwam aan na de les!
+p15 الْجَوْرَبُ وَسِخٌ، وَالْحِذَاءُ مَلِيءٌ بِالْمَاءِ. = মোজা ময়লা, জুতা পানিতে ভরা। | The sock was dirty, and the shoe was full of water. | De sok was vies en de schoen was vol water.
+p16 وَجَدْتُ عُمَرَ عِنْدَ الْبَابِ. = দরজায় উমারকে পেলাম। | I found Umar at the door. | Ik vond Umar bij de deur.
+p17 ضَحِكَ وَقَالَ: «أَيْنَ كُنْتَ يَا أَحْمَدُ؟» = সে হেসে বলল: "আহমাদ, কোথায় ছিলে?" | He laughed and said: “Where were you, Ahmad?” | Hij lachte en zei: “Waar was je, Ahmad?”
+p18 شَرَحْتُ لَهُ كُلَّ شَيْءٍ، فَأَعْطَانِي دَفْتَرَهُ، وَنَسَخْتُ الدَّرْسَ. = তাকে সব খুলে বললাম, সে আমাকে তার খাতা দিল, আর আমি পাঠটি লিখে নিলাম। | I explained everything to him, so he gave me his notebook, and I copied the lesson. | Ik legde hem alles uit, dus gaf hij mij zijn schrift, en ik schreef de les over.
+p19 فِي الْمَسَاءِ رَجَعْتُ إِلَى الْبَيْتِ، وَبَدَّلْتُ مَلَابِسِي، وَنَشَرْتُ الْمِعْطَفَ عَلَى الْمِشْجَبِ. = সন্ধ্যায় বাড়ি ফিরে পোশাক বদলালাম এবং কোটটি স্ট্যান্ডে মেলে দিলাম। | In the evening I returned home, changed my clothes, and spread the coat on the coat stand. | In de avond ging ik terug naar huis, trok andere kleren aan en hing de jas uit aan de kapstok.
+p20 شَرِبْتُ كُوبَ شَايٍ سَاخِنٍ عَلَى الْأَرِيكَةِ، وَأَخْبَرْتُ أُمِّي بِقِصَّةِ الرَّجُلِ. = সোফায় বসে গরম চা খেলাম এবং মাকে লোকটির গল্প বললাম। | I drank a cup of hot tea on the sofa and told my mother the story of the man. | Ik dronk een kop hete thee op de bank en vertelde mijn moeder het verhaal van de man.
+p21 قَالَتْ: «بَارَكَ اللَّهُ فِيكَ يَا بُنَيَّ. = তিনি বললেন: "আল্লাহ তোমাকে বরকত দিন বাবা। | She said: “May Allah bless you, my son. | Ze zei: “Moge Allah je zegenen, mijn zoon.
+p22 تَأَخَّرْتَ عَنِ الدَّرْسِ، لَكِنَّكَ سَاعَدْتَ مُحْتَاجًا». = ক্লাসে দেরি হয়েছে, কিন্তু একজন অভাবী মানুষকে সাহায্য করেছ।" | You were late for the lesson, but you helped someone in need”. | Je was te laat voor de les, maar je hebt iemand in nood geholpen”.
+p23 ثُمَّ أَصْلَحْتُ الْمُنَبِّهَ، وَنِمْتُ مُبَكِّرًا. = তারপর অ্যালার্ম ঠিক করে তাড়াতাড়ি ঘুমালাম। | Then I fixed the alarm clock and slept early. | Daarna maakte ik de wekker en ging ik vroeg slapen.
+-- sw
+x0 قَابَلْتُ الْحَارِسَ. = দারোয়ানের সঙ্গে দেখা হয়েছে। | I met the guard. | Ik ontmoette de bewaker.
+x1 ذَهَبْتُ إِلَى الْمَسْجِدِ. = মসজিদে গিয়েছিলাম। | I went to the mosque. | Ik ging naar de moskee.
+x2 نَسِيتُ الْهَاتِفَ. = ফোন ভুলে গিয়েছিলাম। | I forgot the phone. | Ik was de telefoon vergeten.
+x3 أَمُرُّ بِبَيْتِ خَالِي. = আমি মামার বাড়ির পাশ দিয়ে যাই। | I pass by my uncle's house. | Ik kom langs het huis van mijn oom.
+x4 أُسَلِّمُ عَلَى جَارِنَا عِنْدَ الْبَوَّابَةِ. = গেটে আমাদের প্রতিবেশীকে সালাম দিই। | I greet our neighbour at the gate. | Ik groet onze buurman bij de poort.
+x5 أُقَابِلُ صَدِيقِي فِي الشَّارِعِ. = রাস্তায় আমার বন্ধুর সঙ্গে দেখা হয়। | I meet my friend in the street. | Ik ontmoet mijn vriend op straat. ♀ أُقَابِلُ صَدِيقَتِي فِي الشَّارِعِ. ♀T রাস্তায় আমার বান্ধবীর সঙ্গে দেখা হয়। | I meet my friend in the street. | Ik kom mijn vriendin op straat tegen.
+x6 أَعْطِنِي الْمِفْتَاحَ، مِنْ فَضْلِكَ. = অনুগ্রহ করে চাবিটা দাও। | Give me the key, please. | Geef me de sleutel, alsjeblieft. ♀ أَعْطِينِي الْمِفْتَاحَ، مِنْ فَضْلِكِ.
+x7 خَرَجْتُ بَعْدَ صَلَاةِ الْفَجْرِ. = ফজরের নামাজের পরে বের হয়েছি। | I went out after the Fajr prayer. | Ik ging weg na het Fajr-gebed.
+cn নারীকে বললে: اُخْرُجِي — أَقْفِلِي — اِمْشِي — اِنْزِلِي — تَأَكَّدِي — اِذْهَبِي — لَا تَمْشِي — لَا تَنْسَيْ — لَا تَتَأَخَّرِي লক্ষ্য করুন: مَشَى-র আমর اِمْشِ, নিষেধ لَا تَمْشِ — শেষের ي পড়ে যায় (اِرْمِ، لَا تَرْمِ-এর মতো)। পরে «الْـ» এলে সাকিন হরফে যের হয়: أَقْفِلْ + الْبَابَ ← أَقْفِلِ الْبَابَ। | To a woman: اُخْرُجِي — أَقْفِلِي — اِمْشِي — اِنْزِلِي — تَأَكَّدِي — اِذْهَبِي — لَا تَمْشِي — لَا تَنْسَيْ — لَا تَتَأَخَّرِي Notice: the amr of مَشَى is اِمْشِ, the prohibition لَا تَمْشِ — the final ي drops (like اِرْمِ، لَا تَرْمِ). If «الْـ» follows, the sukun letter takes a kasra: أَقْفِلْ + الْبَابَ ← أَقْفِلِ الْبَابَ. | Tegen een vrouw: اُخْرُجِي — أَقْفِلِي — اِمْشِي — اِنْزِلِي — تَأَكَّدِي — اِذْهَبِي — لَا تَمْشِي — لَا تَنْسَيْ — لَا تَتَأَخَّرِي Let op: de amr van مَشَى is اِمْشِ, het verbod لَا تَمْشِ — de laatste ي valt weg (zoals bij اِرْمِ، لَا تَرْمِ). Volgt er «الْـ», dan krijgt de letter met sukun een kasra: أَقْفِلْ + الْبَابَ ← أَقْفِلِ الْبَابَ.
+duo {"q":[["q7","yusuf","ahmad",{"w":1,"b":"s"}],["r0","yusuf","ahmad",{"w":1}],["r1","yusuf","ahmad",{"w":1}]],"c":["c0","c1"],"t":["d1","d10"]}
+img أجرة	k9,q8b,g9,p13 ; أ ب ت	p14,p22

@@ -1,0 +1,122 @@
+### 18 الِامْتِحَانُ rt:مِنَ الرُّسُوبِ إِلَى النَّجَاحِ
+-- know
+k0 هَذَا جَدْوَلُ الِامْتِحَانَاتِ. = এটি পরীক্ষার রুটিন। | This is the exam timetable. | Dit is het examenrooster.
+k1 هَذَا امْتِحَانُ النَّحْوِ. = এটি নাহুর পরীক্ষা। | This is the nahw exam. | Dit is het examen nahw.
+k2 هَذَا اخْتِبَارٌ قَصِيرٌ. = এটি একটি ছোট টেস্ট। | This is a short test. | Dit is een korte toets.
+k3 هَذِهِ وَرَقَةُ الْأَسْئِلَةِ، وَهَذِهِ وَرَقَةُ الْإِجَابَةِ. = এটি প্রশ্নপত্র, আর এটি উত্তরপত্র। | This is the question paper, and this is the answer sheet. | Dit is het opgavenblad, en dit is het antwoordblad.
+k4 هَذَا الْمُرَاقِبُ. = ইনি পরিদর্শক (গার্ড)। | This is the supervisor (guard). | Dit is de toezichthouder (bewaker).
+k5 هَذَا نَمُوذَجُ امْتِحَانٍ قَدِيمٍ. = এটি পুরোনো পরীক্ষার একটি নমুনা। | This is a sample of an old exam. | Dit is een voorbeeld van een oud examen.
+k6 هَذِهِ خُطَّتِي لِلْمُذَاكَرَةِ. = এটি আমার পড়ার পরিকল্পনা। | This is my reading plan. | Dit is mijn leesplan.
+k7 هَذَا هَدَفٌ كَبِيرٌ. = এটি একটি বড় লক্ষ্য। | This is a big goal. | Dit is een groot doel.
+k8 هَذِهِ نَصِيحَةُ الْأُسْتَاذِ. = এটি শিক্ষকের উপদেশ। | This is the teacher's advice. | Dit is het advies van de leraar.
+k9 هَذِهِ النَّتِيجَةُ. = এটি ফলাফল। | This is the result. | Dit is de uitslag.
+k10 هَذِهِ دَرَجَتِي فِي الِامْتِحَانِ. = এটি পরীক্ষায় আমার নম্বর। | This is my mark in the exam. | Dit is mijn cijfer voor het examen.
+k11 هَذِهِ شَهَادَةُ النَّجَاحِ. = এটি পাসের সনদ। | This is the pass certificate. | Dit is het diploma.
+-- do
+d0 أَنْظُرُ إِلَى جَدْوَلِ الِامْتِحَانَاتِ. = পরীক্ষার রুটিন দেখি। | I look at the exam timetable. | Ik bekijk het examenrooster.
+d1 أَكْتُبُ خُطَّةً لِلْمُذَاكَرَةِ. = পড়ার একটি পরিকল্পনা লিখি। | I write a study plan. | Ik schrijf een studieplan.
+d2 أُذَاكِرُ كُلَّ يَوْمٍ فِي الْمَكْتَبَةِ. = প্রতিদিন লাইব্রেরিতে পরীক্ষার পড়া পড়ি। | Every day I study for the exam in the library. | Elke dag leer ik in de bibliotheek voor het examen.
+d3 أُرَاجِعُ الْمُلَاحَظَاتِ، وَأَحُلُّ نَمَاذِجَ قَدِيمَةً. = নোটগুলো রিভিশন দিই এবং পুরোনো নমুনা প্রশ্ন সমাধান করি। | I revise my notes and solve old sample questions. | Ik herhaal mijn aantekeningen en maak oude oefenvragen.
+d4 أَسْأَلُ الْأُسْتَاذَ عَنْ سُؤَالٍ صَعْبٍ. = একটি কঠিন প্রশ্ন নিয়ে শিক্ষককে জিজ্ঞেস করি। | I ask the teacher about a difficult question. | Ik stel de leraar een vraag over een moeilijke opgave.
+d5 لَا أَسْهَرُ لَيْلَةَ الِامْتِحَانِ. = পরীক্ষার আগের রাতে জাগি না। | I don't stay up the night before the exam. | De avond voor het examen blijf ik niet laat op.
+d6 أَنَامُ مُبَكِّرًا، وَأَسْأَلُ اللَّهَ التَّوْفِيقَ. = তাড়াতাড়ি ঘুমাই এবং আল্লাহর কাছে তাওফিক চাই। | I go to sleep early and ask Allah for success. | Ik ga vroeg slapen en vraag Allah om succes.
+d7 أَدْخُلُ الْقَاعَةَ، وَأَجْلِسُ فِي مَكَانِي. = হলে ঢুকি এবং নিজের জায়গায় বসি। | I enter the hall and sit in my place. | Ik ga de zaal in en ga op mijn plaats zitten.
+d8 يُوَزِّعُ الْمُرَاقِبُ وَرَقَةَ الْأَسْئِلَةِ. = পরিদর্শক প্রশ্নপত্র বিতরণ করেন। | The invigilator hands out the question papers. | De surveillant deelt de opgavenbladen uit.
+d9 أَكْتُبُ اسْمِي، ثُمَّ أَقْرَأُ الْأَسْئِلَةَ بِهُدُوءٍ. = নাম লিখি, তারপর শান্তভাবে প্রশ্নগুলো পড়ি। | I write my name, then calmly read the questions. | Ik schrijf mijn naam en lees dan rustig de vragen.
+d10 أُرَكِّزُ، وَأُجِيبُ عَنِ السُّؤَالِ السَّهْلِ أَوَّلًا. = মনোযোগ দিই এবং সহজ প্রশ্নের উত্তর আগে দিই। | I concentrate and answer the easy questions first. | Ik concentreer me en beantwoord eerst de makkelijke vragen.
+d11 لَا أَنْظُرُ إِلَى وَرَقَةِ زَمِيلِي. = সহপাঠীর খাতার দিকে তাকাই না। | I don't look at my classmate's paper. | Ik kijk niet op het blad van mijn klasgenoot. ♀ لَا أَنْظُرُ إِلَى وَرَقَةِ زَمِيلَتِي.
+d12 أُرَاجِعُ إِجَابَاتِي قَبْلَ نِهَايَةِ الْوَقْتِ. = সময় শেষ হওয়ার আগে উত্তরগুলো দেখে নিই। | I check my answers before time is up. | Ik kijk mijn antwoorden na voor de tijd om is.
+d13 أُسَلِّمُ الْوَرَقَةَ لِلْمُرَاقِبِ، وَأَقُولُ: الْحَمْدُ لِلَّهِ. = পরিদর্শকের কাছে খাতা জমা দিই এবং বলি: আলহামদুলিল্লাহ। | I hand my paper to the invigilator and say: alhamdulillah. | Ik geef mijn blad aan de surveillant en zeg: alhamdulillah.
+-- qa
+q0a هَلْ ذَاكَرْتَ أَمْسِ؟ = গতকাল পড়েছ? | Did you study yesterday? | Heb je gisteren gestudeerd? ♀ هَلْ ذَاكَرْتِ أَمْسِ؟
+q0b نَعَمْ، ذَاكَرْتُ فِي الْمَكْتَبَةِ. = হ্যাঁ, লাইব্রেরিতে পড়েছি। | Yes, I studied in the library. | Ja, in de bibliotheek.
+q1a هَلْ سَهِرْتَ لَيْلَةَ الِامْتِحَانِ؟ = পরীক্ষার আগের রাতে জেগেছিলে? | Did you stay up the night before the exam? | Bleef je de avond voor het examen laat op? ♀ هَلْ سَهِرْتِ لَيْلَةَ الِامْتِحَانِ؟
+q1b لَا، لَمْ أَسْهَرْ؛ نِمْتُ مُبَكِّرًا. = না, জাগিনি; তাড়াতাড়ি ঘুমিয়েছি। | No, I didn't; I slept early. | Nee; ik ging vroeg slapen.
+q2a هَلْ أَجَبْتَ عَنْ كُلِّ الْأَسْئِلَةِ؟ = সব প্রশ্নের উত্তর দিয়েছ? | Did you answer all the questions? | Heb je alle vragen beantwoord? ♀ هَلْ أَجَبْتِ عَنْ كُلِّ الْأَسْئِلَةِ؟
+q2b لَا، لَمْ أُجِبْ عَنْ سُؤَالٍ وَاحِدٍ. = না, একটির উত্তর দিইনি। | No, I didn't answer one. | Nee, één niet.
+q3a لِمَاذَا لَمْ تُجِبْ عَنْهُ؟ = কেন উত্তর দাওনি? | Why didn't you answer? | Waarom gaf je geen antwoord? ♀ لِمَاذَا لَمْ تُجِيبِي عَنْهُ؟
+q3b لَمْ أَعْرِفِ الْجَوَابَ. = উত্তরটা জানতাম না। | I didn't know the answer. | Ik wist het antwoord niet.
+q4a هَلْ حَضَرَ يُوسُفُ الِامْتِحَانَ؟ = ইউসুফ কি পরীক্ষায় এসেছিল? | Did Yusuf come to the exam? | Kwam Yusuf naar het examen? ♀ هَلْ حَضَرَتْ زَيْنَبُ الِامْتِحَانَ؟ ♀T যায়নাব কি পরীক্ষায় এসেছিল? | Did Zaynab come to the exam? | Kwam Zaynab naar het examen?
+q4b لَا، لَمْ يَحْضُرْ؛ هُوَ مَرِيضٌ. = না, আসেনি; সে অসুস্থ। | No, he didn't; he's ill. | Nee; hij is ziek. ♀ لَا، لَمْ تَحْضُرْ؛ هِيَ مَرِيضَةٌ. ♀T না, আসেনি; সে অসুস্থ। | No, she didn't come; she is ill. | Nee, zij kwam niet; zij is ziek.
+q5a هَلْ نَسِيتَ قَلَمَكَ؟ = কলম ভুলে গিয়েছিলে? | Did you forget your pen? | Was je je pen vergeten? ♀ هَلْ نَسِيتِ قَلَمَكِ؟
+q5b لَا، لَمْ أَنْسَهُ. = না, ভুলিনি। | No, I didn't. | Nee.
+q6a هَلْ قَلِقَتْ مَرْيَمُ؟ = মারইয়াম কি দুশ্চিন্তা করেছিল? | Was Maryam worried? | Maakte Maryam zich zorgen?
+q6b نَعَمْ، قَلِيلًا، وَلَكِنْ نَجَحَتْ، وَالْحَمْدُ لِلَّهِ. = হ্যাঁ, একটু; কিন্তু পাস করেছে, আলহামদুলিল্লাহ। | Yes, a little; but she passed, alhamdulillah. | Ja, een beetje; maar ze is geslaagd, alhamdulillah.
+q7a مَا دَرَجَتُكَ فِي النَّحْوِ؟ = নাহুতে তোমার নম্বর কেমন? | How are your marks in nahw? | Hoe zijn je cijfers voor nahw? ♀ مَا دَرَجَتُكِ فِي النَّحْوِ؟
+q7b دَرَجَتِي مُمْتَازَةٌ، الْحَمْدُ لِلَّهِ. = চমৎকার, আলহামদুলিল্লাহ। | Excellent, alhamdulillah. | Uitstekend, alhamdulillah.
+q8a هَلْ تَوَقَّعْتَ هَذِهِ النَّتِيجَةَ؟ = এই ফল কি আশা করেছিলে? | Did you expect this result? | Had je deze uitslag verwacht? ♀ هَلْ تَوَقَّعْتِ هَذِهِ النَّتِيجَةَ؟
+q8b لَا، لَمْ أَتَوَقَّعْهَا! = না, আশা করিনি! | No, I didn't! | Nee, helemaal niet!
+q9a مَتَى الِامْتِحَانُ الْقَادِمُ؟ = পরের পরীক্ষা কবে? | When is the next exam? | Wanneer is het volgende examen?
+q9b بَعْدَ أُسْبُوعٍ، إِنْ شَاءَ اللَّهُ. = এক সপ্তাহ পরে, ইনশাআল্লাহ। | In a week, inshaAllah. | Over een week, inshaAllah.
+-- cmd
+c0a ذَاكِرْ كُلَّ يَوْمٍ. = প্রতিদিন পড়ো | Study every day | Leer elke dag ♀ ذَاكِرِي كُلَّ يَوْمٍ.
+c0b لَا تَسْهَرْ كَثِيرًا. = বেশি রাত জেগো না | don't stay up too late | blijf niet te laat op ♀ لَا تَسْهَرِي كَثِيرًا.
+c1a رَكِّزْ عَلَى الْأَسْئِلَةِ. = প্রশ্নে মনোযোগ দাও | Concentrate on the question | Concentreer je op de vraag ♀ رَكِّزِي عَلَى الْأَسْئِلَةِ.
+c1b لَا تَنْظُرْ إِلَى وَرَقَةِ زَمِيلِكَ. = সহপাঠীর খাতার দিকে তাকিয়ো না | don't look at your classmate's paper | kijk niet op het blad van je klasgenoot ♀ لَا تَنْظُرِي إِلَى وَرَقَةِ زَمِيلَتِكِ.
+c2a اِقْرَأِ السُّؤَالَ جَيِّدًا. = প্রশ্নটা ভালো করে পড়ো | Read the question carefully | Lees de vraag goed ♀ اِقْرَئِي السُّؤَالَ جَيِّدًا.
+c2b لَا تَتْرُكْ سُؤَالًا بِدُونِ جَوَابٍ. = কোনো প্রশ্ন উত্তর ছাড়া রেখো না | don't leave any question unanswered | laat geen vraag onbeantwoord ♀ لَا تَتْرُكِي سُؤَالًا بِدُونِ جَوَابٍ.
+c3a اِجْتَهِدْ، وَتَوَكَّلْ عَلَى اللَّهِ. = পরিশ্রম করো এবং আল্লাহর ওপর ভরসা রাখো | Work hard and trust in Allah | Werk hard en vertrouw op Allah ♀ اِجْتَهِدِي، وَتَوَكَّلِي عَلَى اللَّهِ.
+c3b لَا تَقْلَقْ. = দুশ্চিন্তা কোরো না | don't worry | maak je geen zorgen ♀ لَا تَقْلَقِي.
+c4a حُلَّ السُّؤَالَ السَّهْلَ أَوَّلًا. = সহজ প্রশ্নটা আগে সমাধান করো | Solve the easy question first | Maak eerst de makkelijke vraag ♀ حُلِّي السُّؤَالَ السَّهْلَ أَوَّلًا.
+c4b لَا تَغُشَّ. = নকল কোরো না | don't cheat | spiek niet ♀ لَا تَغُشِّي.
+-- req
+r0a اِشْرَحْ لِي هَذَا السُّؤَالَ، لَوْ سَمَحْتَ. = দয়া করে এই প্রশ্নটা বুঝিয়ে দিন। | Please explain this question. | Wilt u deze vraag uitleggen?
+r0b حَسَنًا، اِنْتَبِهْ. = আচ্ছা, মনোযোগ দাও। | All right, pay attention. | Goed, let op. ♀ حَسَنًا، اِنْتَبِهِي.
+r1a أَعْطِنِي وَرَقَةً أُخْرَى، مِنْ فَضْلِكَ. = অনুগ্রহ করে আরেকটি কাগজ দিন। | Please give me another sheet of paper. | Geeft u me nog een blad papier, alstublieft?
+r1b تَفَضَّلْ. = এই নিন। | Here you are. | Alstublieft. ♀ تَفَضَّلِي.
+r2a هَلْ نُذَاكِرُ مَعًا؟ = আমরা কি একসঙ্গে পড়ব? | Shall we study together? | Zullen we samen studeren?
+r2b بِكُلِّ سُرُورٍ، تَعَالَ بَعْدَ الْعَصْرِ. = সানন্দে, আসরের পরে এসো। | With pleasure, come after Asr. | Graag, kom na Asr. ♀ بِكُلِّ سُرُورٍ، تَعَالَيْ بَعْدَ الْعَصْرِ.
+r3a اُدْعُ لِي بِالتَّوْفِيقِ. = আমার সাফল্যের জন্য দোয়া কোরো। | Pray for my success. | Bid voor mijn succes. ♀ اُدْعِي لِي بِالتَّوْفِيقِ.
+r3b وَفَّقَكَ اللَّهُ. = আল্লাহ তোমাকে তাওফিক দিন। | May Allah grant you success. | Moge Allah je succes geven. ♀ وَفَّقَكِ اللَّهُ.
+-- dlg
+g0(عُمَرُ) كَيْفَ كَانَ الِامْتِحَانُ يَا أَحْمَدُ؟ = আহমাদ, পরীক্ষা কেমন হলো? | How was the exam, Ahmad? | Hoe was het examen, Ahmad? SA كَيْفْ كَانْ الِاخْتِبَارْ يَا أَحْمَد؟ ♀ كَيْفَ كَانَ الِامْتِحَانُ يَا فَاطِمَةُ؟ ♀SA كَيْفْ كَانْ الِاخْتِبَارْ يَا فَاطْمَة؟ ♀T ফাতিমা, পরীক্ষা কেমন হলো? | How was the exam, Fatima? | Hoe was het examen, Fatima?
+g1(أَحْمَدُ) كَانَ سَهْلًا، وَالْحَمْدُ لِلَّهِ. وَلَكِنْ كَانَ فِيهِ سُؤَالٌ صَعْبٌ. = সহজ, আলহামদুলিল্লাহ। তবে একটা প্রশ্ন কঠিন ছিল। | It was easy, alhamdulillah. But there was one hard question. | Het was makkelijk, alhamdulillah. Maar er zat één moeilijke vraag in. SA كَانْ سَهْل، الْحَمْدُ لِلَّه. بَسّْ كَانْ فِيه سُؤَالْ صَعْب.
+g2(عُمَرُ) هَلْ أَجَبْتَ عَنْهُ؟ = ওটার উত্তর দিয়েছ? | Did you answer it? | Heb je die beantwoord? SA جَاوَبْتْ عَلِيه؟ ♀ هَلْ أَجَبْتِ عَنْهُ؟ ♀SA جَاوَبْتِي عَلِيه؟
+g3(أَحْمَدُ) لَا، لَمْ أُجِبْ عَنْهُ؛ لَمْ أَفْهَمِ السُّؤَالَ جَيِّدًا. = না, দিইনি; প্রশ্নটা ভালো বুঝিনি। | No, I didn't answer it; I didn't understand the question well. | Nee, die heb ik niet beantwoord; ik begreep de vraag niet goed. SA لَا، مَا جَاوَبْتْ عَلِيه؛ مَا فِهِمْتْ السُّؤَالْ زِين.
+g4(عُمَرُ) لَا تَقْلَقْ. هَلْ رَاجَعْتَ إِجَابَاتِكَ؟ = দুশ্চিন্তা কোরো না। উত্তরগুলো দেখে নিয়েছিলে? | Don't worry. Did you check your answers? | Maak je geen zorgen. Heb je je antwoorden nagekeken? SA لَا تِشِيلْ هَمّ. رَاجَعْتْ إِجَابَاتَك؟ ♀ لَا تَقْلَقِي. هَلْ رَاجَعْتِ إِجَابَاتِكِ؟ ♀SA لَا تِشِيلِينْ هَمّ. رَاجَعْتِي إِجَابَاتِك؟
+g5(أَحْمَدُ) نَعَمْ، رَاجَعْتُهَا قَبْلَ نِهَايَةِ الْوَقْتِ. وَأَنْتَ؟ = হ্যাঁ, সময় শেষ হওয়ার আগে দেখে নিয়েছি। আর তুমি? | Yes, I checked them before the time was up. And you? | Ja, ik heb ze nagekeken voordat de tijd om was. En jij? SA إِيه، رَاجَعْتْهَا قَبْلْ مَا يِخْلَصْ الْوَقْت. وِانْتْ؟ ♀ نَعَمْ، رَاجَعْتُهَا قَبْلَ نِهَايَةِ الْوَقْتِ. وَأَنْتِ؟ ♀SA إِيه، رَاجَعْتْهَا قَبْلْ مَا يِخْلَصْ الْوَقْت. وِانْتِ؟
+g6(عُمَرُ) أَنَا لَمْ أُرَاجِعْ شَيْئًا؛ وَصَلْتُ مُتَأَخِّرًا. = আমি কিছুই দেখতে পারিনি; দেরিতে পৌঁছেছিলাম। | I didn't check anything; I arrived late. | Ik heb niets nagekeken; ik kwam te laat. SA أَنَا مَا رَاجَعْتْ وَلَا شَيّ؛ وْصَلْتْ مِتْأَخِّر. ♀ أَنَا لَمْ أُرَاجِعْ شَيْئًا؛ وَصَلْتُ مُتَأَخِّرَةً. ♀SA أَنَا مَا رَاجَعْتْ وَلَا شَيّ؛ وْصَلْتْ مِتْأَخْرَة.
+g7(أَحْمَدُ) لِمَاذَا؟ هَلْ سَهِرْتَ أَمْسِ؟ = কেন? গতকাল রাত জেগেছিলে? | Why? Did you stay up late yesterday? | Waarom? Ben je gisteren laat opgebleven? SA لِيش؟ سِهِرْتْ أَمْس؟ ♀ لِمَاذَا؟ هَلْ سَهِرْتِ أَمْسِ؟ ♀SA لِيش؟ سِهِرْتِي أَمْس؟
+g8(عُمَرُ) لَا، لَمْ أَسْهَرْ، وَلَكِنْ لَمْ أَسْمَعِ الْمُنَبِّهَ، فَفَاتَتْنِي الْحَافِلَةُ! = না, জাগিনি; কিন্তু অ্যালার্ম শুনিনি, তাই বাস ছুটে গেল! | No, I didn't stay up, but I didn't hear the alarm, so I missed the bus! | Nee, ik ben niet laat opgebleven, maar ik hoorde de wekker niet, dus ik miste de bus! SA لَا، مَا سِهِرْت، بَسّْ مَا سِمِعْتْ الْمُنَبِّه، وْفَاتْنِي الْبَاص!
+g9(أَحْمَدُ) مَرَّةً أُخْرَى؟! وَمَتَى النَّتِيجَةُ؟ = (হাসে) আবারও?! আর ফল কবে? | (Laughing) Again?! And when are the results? | (Lacht) Alweer?! En wanneer komen de uitslagen? SA (يِضْحَك) مَرَّة ثَانْيَة؟! وْمَتَى النَّتِيجَة؟
+g10(عُمَرُ) بَعْدَ أُسْبُوعٍ، وَالِامْتِحَانُ الْقَادِمُ بَعْدَ غَدٍ. = এক সপ্তাহ পরে; আর পরের পরীক্ষা পরশু। | In a week, and the next exam is the day after tomorrow. | Over een week, en het volgende examen is overmorgen. SA بَعْدْ أُسْبُوع، وِالِاخْتِبَارْ الْجَايّْ بَعْدْ بُكْرَة.
+g11(أَحْمَدُ) هَيَّا بِنَا إِلَى الْمَكْتَبَةِ؛ سَنُذَاكِرُ مَعًا. = চলো লাইব্রেরিতে যাই; আমরা একসঙ্গে পড়ব। | Let's go to the library; we'll study together. | Kom, we gaan naar de bibliotheek; we gaan samen studeren. SA يَلَّا عَلَى الْمَكْتَبَة؛ نْذَاكِرْ مَعْ بَعْض.
+g12(عُمَرُ) فِكْرَةٌ جَيِّدَةٌ! وَفَّقَكَ اللَّهُ. = ভালো চিন্তা! আল্লাহ তোমাকে তাওফিক দিন। | Good idea! May Allah grant you success. | Goed idee! Moge Allah je succes geven. SA فِكْرَة زِينَة! الله يْوَفْقَك. ♀ فِكْرَةٌ جَيِّدَةٌ! وَفَّقَكِ اللَّهُ. ♀SA فِكْرَة زِينَة! الله يْوَفْقِك.
+g13(أَحْمَدُ) آمِينَ، وَإِيَّاكَ. = আমিন, তোমাকেও। | Ameen, and you too. | Amien, en jij ook. SA آمِين، وْإِيَّاك. ♀ آمِينَ، وَإِيَّاكِ. ♀SA آمِين، وْإِيَّاكِ.
+-- story
+p0 هَذِهِ قِصَّةُ زَمِيلِي نَبِيلٍ. = এটি আমার সহপাঠী নাবীলের গল্প। | This is the story of my classmate Nabil. | Dit is het verhaal van mijn klasgenoot Nabil.
+p1 السَّنَةَ الْمَاضِيَةَ رَسَبَ نَبِيلٌ فِي الِاخْتِبَارِ الْأَوَّلِ. = গত বছর নাবীল প্রথম পরীক্ষায় ফেল করেছিল। | Last year Nabil failed the first test. | Vorig jaar zakte Nabil voor de eerste toets.
+p2 لِمَاذَا؟ = কেন? | Why? | Waarom?
+p3 لَمْ يَحْضُرِ الدُّرُوسَ، وَلَمْ يُسَجِّلِ الْمُلَاحَظَاتِ، وَلَمْ يَفْتَحِ الْمَرَاجِعَ. = সে ক্লাসে আসেনি, নোট লেখেনি, আর রেফারেন্স বইও খোলেনি। | He did not attend the lessons, did not take notes, and did not open the reference books. | Hij woonde de lessen niet bij, maakte geen aantekeningen en opende de naslagwerken niet.
+p4 قَبْلَ الِاخْتِبَارِ سَهِرَ لَيْلَةً كَامِلَةً، فَنَامَ فِي الْقَاعَةِ! = পরীক্ষার আগে সে সারা রাত জেগেছিল, তাই হলেই ঘুমিয়ে পড়ল! | Before the test he stayed up a whole night, so he slept in the hall! | Voor de toets bleef hij een hele nacht op, dus viel hij in de zaal in slaap!
+p5 أَيْقَظَهُ الْمُرَاقِبُ وَقَالَ لَهُ: «اِنْتَهَى الْوَقْتُ». = পরিদর্শক তাকে জাগিয়ে বললেন: “সময় শেষ।” | The invigilator woke him and said to him: “Time is up”. | De surveillant maakte hem wakker en zei: “De tijd is om”.
+p6 نَظَرَ نَبِيلٌ إِلَى وَرَقَتِهِ: لَمْ يَكْتُبْ شَيْئًا إِلَّا اسْمَهُ. = নাবীল তার খাতার দিকে তাকাল: নাম ছাড়া কিছুই লেখেনি। | Nabil looked at his paper: he had written nothing except his name. | Nabil keek naar zijn blad: hij had niets geschreven behalve zijn naam.
+p7 حَزِنَ نَبِيلٌ كَثِيرًا، وَلَمْ يَخْرُجْ مِنْ غُرْفَتِهِ يَوْمَيْنِ. = নাবীল খুব দুঃখ পেল, দুদিন ঘর থেকে বের হলো না। | Nabil was very sad, and did not leave his room for two days. | Nabil was heel verdrietig en kwam twee dagen zijn kamer niet uit.
+p8 ثُمَّ زَارَهُ أَحْمَدُ وَعُمَرُ. = তারপর আহমাদ আর উমার তাকে দেখতে এল। | Then Ahmad and Umar visited him. | Daarna bezochten Ahmad en Umar hem.
+p9 لَمْ يَضْحَكَا مِنْهُ، بَلْ قَالَ لَهُ أَحْمَدُ: «أَنْتَ لَمْ تَجْتَهِدْ يَا نَبِيلُ، وَلَكِنَّكَ تَسْتَطِيعُ. = তারা তাকে নিয়ে হাসেনি, বরং আহমাদ তাকে বলল: “নাবীল, তুমি পরিশ্রম করোনি, কিন্তু তুমি পারবে। | They did not laugh at him; rather Ahmad said to him: “You did not work hard, Nabil, but you can. | Zij lachten hem niet uit; Ahmad zei juist tegen hem: “Je hebt je niet ingespannen, Nabil, maar je kunt het.
+p10 هَيَّا نُذَاكِرْ مَعًا». = চলো একসঙ্গে পড়ি।” | Come on, let us study together”. | Kom, laten wij samen studeren”.
+p11 وَضَعُوا خُطَّةً وَجَدْوَلًا، وَكَتَبُوا هَدَفًا وَاحِدًا: النَّجَاحُ بِدُونِ غِشٍّ. = তারা একটি পরিকল্পনা ও রুটিন বানাল, আর একটিই লক্ষ্য লিখল: নকল ছাড়া পাস। | They made a plan and a timetable, and wrote one goal: passing without cheating. | Zij maakten een plan en een rooster, en schreven één doel op: slagen zonder te spieken.
+p12 مِنْ ذَلِكَ الْيَوْمِ لَمْ يَغِبْ نَبِيلٌ عَنِ الْمُحَاضَرَاتِ. = সেদিন থেকে নাবীল লেকচারে অনুপস্থিত থাকেনি। | From that day Nabil was not absent from the lectures. | Vanaf die dag was Nabil niet meer afwezig bij de colleges.
+p13 رَكَّزَ عَلَى الْمَوْضُوعَاتِ الصَّعْبَةِ، وَحَلَّ نَمَاذِجَ كَثِيرَةً، وَاسْتَفَادَ مِنْ أَمِينِ الْمَكْتَبَةِ وَمِنَ الْفِهْرِسِ. = সে কঠিন বিষয়গুলোতে মনোযোগ দিল, অনেক নমুনা প্রশ্ন সমাধান করল, আর লাইব্রেরিয়ান ও ক্যাটালগ থেকে উপকৃত হলো। | He concentrated on the hard topics, solved many sample exams, and benefited from the librarian and the catalogue. | Hij concentreerde zich op de moeilijke onderwerpen, maakte veel voorbeeldexamens en had nut van de bibliothecaris en de catalogus.
+p14 لَمْ يَسْهَرْ، وَلَمْ يَنْسَ الصَّلَاةَ فِي وَقْتِهَا. = সে রাত জাগেনি, আর সময়মতো নামাজ পড়তেও ভোলেনি। | He did not stay up late, and did not forget the prayer at its time. | Hij bleef niet laat op en vergat het gebed op tijd niet.
+p15 وَكُلَّ مَسَاءٍ كَتَبَ عَلَى سَبُّورَةٍ صَغِيرَةٍ كَلِمَاتٍ جَدِيدَةً، ثُمَّ مَسَحَهَا وَكَتَبَهَا مِنْ ذَاكِرَتِهِ. = আর প্রতি সন্ধ্যায় একটি ছোট বোর্ডে নতুন শব্দ লিখত, তারপর মুছে স্মৃতি থেকে আবার লিখত। | And every evening he wrote new words on a small board, then wiped them off and wrote them from memory. | En elke avond schreef hij nieuwe woorden op een klein bord, veegde ze uit en schreef ze uit zijn geheugen op.
+p16 جَاءَ الِامْتِحَانُ الْكَبِيرُ. = বড় পরীক্ষা এল। | The big exam came. | Het grote examen kwam.
+p17 قَلِقَ نَبِيلٌ قَلِيلًا، لَكِنَّهُ لَمْ يَتْرُكْ سُؤَالًا بِدُونِ جَوَابٍ، وَرَاجَعَ إِجَابَاتِهِ قَبْلَ النِّهَايَةِ. = নাবীল একটু দুশ্চিন্তা করল, কিন্তু কোনো প্রশ্ন উত্তর ছাড়া রাখেনি, আর শেষ হওয়ার আগে উত্তরগুলো দেখে নিল। | Nabil worried a little, but he left no question without an answer, and he reviewed his answers before the end. | Nabil maakte zich een beetje zorgen, maar hij liet geen vraag onbeantwoord en keek zijn antwoorden na voor het einde.
+p18 بَعْدَ أُسْبُوعٍ ظَهَرَتِ النَّتَائِجُ. = এক সপ্তাহ পরে ফল বের হলো। | After a week the results came out. | Na een week kwamen de uitslagen.
+p19 تَوَقَّعَ نَبِيلٌ دَرَجَةً ضَعِيفَةً، وَلَكِنَّهُ حَصَلَ عَلَى دَرَجَةٍ مُمْتَازَةٍ! = নাবীল কম নম্বর আশা করেছিল, কিন্তু সে চমৎকার নম্বর পেল! | Nabil expected a weak grade, but he got an excellent grade! | Nabil verwachtte een zwak cijfer, maar hij kreeg een uitstekend cijfer!
+p20 قَالَ لِأَصْدِقَائِهِ: «لَمْ أَنْجَحْ وَحْدِي. = সে বন্ধুদের বলল: “আমি একা পাস করিনি। | He said to his friends: “I did not pass alone. | Hij zei tegen zijn vrienden: “Ik ben niet alleen geslaagd.
+p21 الشَّهَادَةُ لِي، وَالْجُهْدُ لَنَا جَمِيعًا، وَالتَّوْفِيقُ مِنَ اللَّهِ». = সনদ আমার, পরিশ্রম আমাদের সবার, আর তাওফিক আল্লাহর পক্ষ থেকে।” | The certificate is mine, the effort belongs to all of us, and success is from Allah”. | Het diploma is van mij, de inspanning is van ons allemaal, en het welslagen komt van Allah”.
+p22 هَلْ رَسَبْتَ مَرَّةً؟ = তুমি কি কখনো ফেল করেছ? | Have you ever failed? | Ben jij ooit gezakt? ♀ هَلْ رَسَبْتِ مَرَّةً؟
+p23 لَا تَحْزَنْ؛ اِبْدَأْ مِنْ جَدِيدٍ. = মন খারাপ কোরো না; নতুন করে শুরু করো। | Do not be sad; start again. | Wees niet verdrietig; begin opnieuw. ♀ لَا تَحْزَنِي؛ اِبْدَئِي مِنْ جَدِيدٍ.
+-- sw
+x0 نَعَمْ، ذَاكَرْتُ فِي الْبَيْتِ. = হ্যাঁ, বাড়িতে পড়েছি। | Yes, I studied at home. | Ja, ik heb thuis gestudeerd.
+x1 لَا، لَمْ يَحْضُرْ؛ فَاتَتْهُ الْحَافِلَةُ. = না, আসেনি; তার বাস ছুটে গেছে। | No, he did not come; he missed the bus. | Nee, hij kwam niet; hij heeft de bus gemist. ♀ لَا، لَمْ تَحْضُرْ؛ فَاتَتْهَا الْحَافِلَةُ. ♀T না, আসেনি; তার বাস ছুটে গেছে। | No, she did not come; she missed the bus. | Nee, zij kwam niet; zij heeft de bus gemist.
+x2 مَا دَرَجَتُكَ فِي التَّفْسِيرِ؟ = তাফসিরে তোমার নম্বর কেমন? | What is your grade in tafsir? | Wat is je cijfer voor tafsir? ♀ مَا دَرَجَتُكِ فِي التَّفْسِيرِ؟
+x3 بَعْدَ شَهْرٍ، إِنْ شَاءَ اللَّهُ. = এক মাস পরে, ইনশাআল্লাহ। | After a month, if Allah wills. | Na een maand, als Allah het wil.
+x4 أُذَاكِرُ كُلَّ يَوْمٍ فِي غُرْفَتِي. = প্রতিদিন আমার ঘরে পরীক্ষার পড়া পড়ি। | I study every day in my room. | Ik studeer elke dag in mijn kamer.
+x5 أَسْأَلُ زَمِيلِي عَنْ سُؤَالٍ صَعْبٍ. = একটি কঠিন প্রশ্ন নিয়ে সহপাঠীকে জিজ্ঞেস করি। | I ask my classmate about a hard question. | Ik vraag mijn klasgenoot naar een moeilijke vraag. ♀ أَسْأَلُ زَمِيلَتِي عَنْ سُؤَالٍ صَعْبٍ.
+x6 أَعْطِنِي قَلَمًا آخَرَ، مِنْ فَضْلِكَ. = অনুগ্রহ করে আরেকটি কলম দিন। | Give me another pen, please. | Geef mij een andere pen, alstublieft.
+x7 بِكُلِّ سُرُورٍ، تَعَالَ بَعْدَ الْمَغْرِبِ. = সানন্দে, মাগরিবের পরে এসো। | With pleasure, come after the Maghrib prayer. | Met plezier, kom na het Maghrib-gebed. ♀ بِكُلِّ سُرُورٍ، تَعَالَيْ بَعْدَ الْمَغْرِبِ.
+cn নারীকে: ذَاكِرِي — رَكِّزِي — اِجْتَهِدِي — حُلِّي — لَا تَسْهَرِي — لَا تَقْلَقِي — لَا تَغُشِّي দলকে (পাঠ ১৬): ذَاكِرُوا — اِجْتَهِدُوا — حُلُّوا — لَا تَقْلَقُوا — لَا تَغُشُّوا মুদা'আফ ক্রিয়া: حُلَّ، لَا تَغُشَّ — শেষে যবর (رَدَّ ও دَلَّ-এর মতো)। | To a woman: ذَاكِرِي — رَكِّزِي — اِجْتَهِدِي — حُلِّي — لَا تَسْهَرِي — لَا تَقْلَقِي — لَا تَغُشِّي To a group (lesson 16): ذَاكِرُوا — اِجْتَهِدُوا — حُلُّوا — لَا تَقْلَقُوا — لَا تَغُشُّوا Muda'af verb: حُلَّ، لَا تَغُشَّ — fatha at the end (like رَدَّ and دَلَّ). | Tegen een vrouw: ذَاكِرِي — رَكِّزِي — اِجْتَهِدِي — حُلِّي — لَا تَسْهَرِي — لَا تَقْلَقِي — لَا تَغُشِّي Tegen een groep (les 16): ذَاكِرُوا — اِجْتَهِدُوا — حُلُّوا — لَا تَقْلَقُوا — لَا تَغُشُّوا Muda'af-werkwoord: حُلَّ، لَا تَغُشَّ — fatha aan het eind (zoals رَدَّ en دَلَّ).
+duo {"q":[["r3","ahmad","umar",{"w":1}],["q0","umar","ahmad",{"w":1}],["q1","mom","ahmad",{"w":1}]],"c":["c0","c1"],"t":["d1","d7"]}
+img نحو	k1,q7a ; شَهَادَةٌ	k11,p21 ; قَاعَةٌ	g0,g1,g2,g3,g4,g5 ; نَبِيلٌ	p6 ; هَدَفٌ	p15 ; تفسير	x2

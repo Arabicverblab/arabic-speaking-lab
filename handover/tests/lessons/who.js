@@ -1,0 +1,7 @@
+/* ছবির মানুষ আর লাইনের মানুষ মেলানো: node who.js g|b [saudi] */
+const {boot,wait,init}=require('./boot.js');(async()=>{await init();const me=process.argv[2]||'g',ar=process.argv[3]||'fusha';const b=boot({me,mode:'solo',lvl:'adult',lang:'bn',as:32,ar,bn:true,sec:0,rate:.8,snd:{solo:true},n:20,done:{},box:{},days:[]},'',360,706);
+const strip=s=>s.replace(/[\u064B-\u0652\u0670\u0640]/g,'');
+const W=/(^|[ «،وفبلك])(ال)?(دكتور|طبيب|امام|إمام|شيخ|استاذ|أستاذ|معلم|مدرس|محاضر|صديق|زميل|زملا|اصدقا|أصدقا|طالب|طلاب|جار|عم |عمي|خال|ولد|بنت|رجل|امرأة|بائع|موظف|ممرض|صيدلي|سائق|مدير|مؤذن|قارئ|ابن|اخ|أخ|اب|أب|ام|أم|جد|أحمد|احمد|يوسف|عمر|حسن|سلمى|فاطمة|عائشة|زينب|مريم|نبيل|خالد|بكر|سالم|كريم|سعيد|محمد|علي |عبد|ضيف|مريض|طفل|سباك|كهربائي|خباز|زبون|شرطي|مهندس|حارس|عامل|أهل|ناس|شخص|هو |هي |مصل|سامي|ليلى|هند|ماهر|هشام|صالح|زكريا|إبراهيم|آدم|ياسر|طارق)/;
+const P=b.w.PIC,C=P.K.CAST;let log=null;for(const k of Object.keys(C)){const d=Object.getOwnPropertyDescriptor(C,k);Object.defineProperty(C,k,{enumerable:true,configurable:true,get(){const v=d.get.call(C);if(log)log.add(k+(v&&v.girl?'♀':'♂')+(v&&v.coat?'+':''));return v}})}
+for(let n=1;n<=30;n++){await b.UI.load(n);const M=b.UI.model(n);for(const x of M.I){const L=[];for(const k of ['a','b'])if(x[k]&&x[k].ar&&(W.test(strip(x[k].ar+' '))||W.test(strip((x[k].sa||'')+' ')))){log=new Set();const p=x.p[k==='b'&&x.p[1]?1:0];let t='';try{P.draw(p)}catch(e){t='?'+e.message}console.log(n,x.id+'.'+k,[...log].join(' ')+t,p.split('/')[1],'|',x[k].ar);log=null}}}
+process.exit()})()

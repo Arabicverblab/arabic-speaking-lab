@@ -1,0 +1,11 @@
+/* node gp.js n cols width out mode(g|G|B) [from] [count] [all] : মেয়ের রূপে বদলানো ছবি, নিচে লাইন */
+const fs=require('fs');const {createRequire}=require('module');const rq=createRequire('/home/user/tools/x.js');const {Resvg}=rq('@resvg/resvg-js');const sharp=rq('sharp');
+globalThis.window=undefined;new Function(fs.readFileSync('/home/user/w/out/core.js','utf8')).call(globalThis);const PIC=globalThis.PIC;const L={};
+const [,,n,cols,W,out,mode,from,count,all]=process.argv;const nn=String(n).padStart(2,'0');new Function('PIC','LESSON',fs.readFileSync(`/home/user/w/out/l/${nn}.js`,'utf8'))(PIC,(k,d)=>L[k]=d);
+const d=L[n],norm=s=>s.replace(/id="[^"]*"|url\(#[^)]*\)/g,'');const its=[];const ids=new Set(all&&all!=='all'?all.split(','):[]);
+for(const it of d.items){const r=d.fem[it.id]||{};it.p.forEach((p,i)=>{if(/\//.test(p))return;const x=it.p.length>1?(i?'b':'a'):it.b?'b':'a';const ar=(mode!=='B'&&r[x]&&r[x].ar)||it[x].ar;PIC.me='b';const s0=PIC.draw(n+'/'+p);PIC.me=mode==='g'?'g':'b';const s1=PIC.draw(n+'/'+p,mode==='G'?'g':mode==='B'?'b':undefined);if(!its.some(z=>z[0]===p)&&(ids.size?ids.has(p):all==='all'||norm(s0)!==norm(s1)))its.push([p,ar,s1])})}
+const sel=its.slice(+from||0,(+from||0)+(+count||999));const w=+W,h=w*.75|0,K=+cols,t=34;
+(async()=>{const comp=[];sel.forEach(([p,ar,s],i)=>{const b=new Resvg(s,{fitTo:{mode:'width',value:w-4},font:{fontFiles:['/home/user/fonts/Amiri-Bold.ttf'],loadSystemFonts:false,defaultFontFamily:'Amiri'}}).render().asPng();const x=(i%K)*w+2,y=Math.floor(i/K)*(h+t);comp.push({input:b,left:x,top:y});
+comp.push({input:Buffer.from(`<svg width="${w}" height="${t}"><text x="4" y="13" font-size="13" font-family="sans-serif" font-weight="bold" fill="#c00">${p}</text></svg>`),left:x,top:y+h});
+const fs2=ar.length>70?8.5:ar.length>45?10.5:13;comp.push({input:new Resvg(`<svg xmlns="http://www.w3.org/2000/svg" width="${w-34}" height="${t}"><text x="${w-36}" y="${t-16}" font-size="${fs2}" font-family="Amiri" text-anchor="end">${ar.replace(/[&<>=+…/]/g,' ').slice(0,95)}</text></svg>`,{font:{fontFiles:['/home/user/fonts/Amiri-Bold.ttf'],loadSystemFonts:false,defaultFontFamily:'Amiri'}}).render().asPng(),left:x+30,top:y+h})});
+await sharp({create:{width:K*w,height:Math.ceil(sel.length/K)*(h+t),channels:3,background:'#fff'}}).composite(comp).png().toFile(out);console.log(n,its.length,'shown',sel.length)})()

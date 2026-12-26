@@ -1,0 +1,108 @@
+### 11 الضَّيْفُ rt:عَمَّتِي فِي بَيْتِنَا
+-- know
+k0 هَذَا ضَيْفٌ. = ইনি একজন অতিথি। | This is a guest. | Dit is een gast.
+k1 هَذَا عَمِّي، وَهَذِهِ عَمَّتِي. = ইনি আমার চাচা, আর ইনি আমার ফুফু। | This is my paternal uncle, and this is my paternal aunt. | Dit is mijn oom van vaderskant, en dit is mijn tante van vaderskant.
+k2 هَذَا خَالِي، وَهَذِهِ خَالَتِي. = ইনি আমার মামা, আর ইনি আমার খালা। | This is my maternal uncle, and this is my maternal aunt. | Dit is mijn oom van moederskant, en dit is mijn tante van moederskant.
+k3 هَذَا جَارُنَا. = ইনি আমাদের প্রতিবেশী। | This is our neighbour. | Dit is onze buurman.
+k4 هَذَا بَيْتُنَا، وَهَذَا الْمَجْلِسُ. = এটি আমাদের বাড়ি, আর এটি বসার ঘর। | This is our house, and this is the sitting room. | Dit is ons huis, en dit is de woonkamer.
+k5 هَذِهِ أَرِيكَةٌ، وَهَذَا جَرَسُ الْبَابِ. = এটি সোফা, আর এটি দরজার কলিংবেল। | This is the sofa, and this is the doorbell. | Dit is de bank, en dit is de deurbel.
+k6 هَذِهِ هَدِيَّةٌ. = এটি একটি উপহার। | This is a gift. | Dit is een cadeau.
+k7 هَذَا تَمْرٌ، وَهَذِهِ قَهْوَةٌ، وَهَذِهِ حَلْوَى. = এগুলো খেজুর, এটি কফি, আর এটি মিষ্টি। | These are dates, this is coffee, and these are sweets. | Dit zijn dadels, dit is koffie, en dit is zoetigheid.
+-- do
+d0 نَسْمَعُ الْجَرَسَ. = আমরা কলিংবেলের শব্দ শুনি। | We hear the doorbell. | We horen de deurbel.
+d1 نَفْتَحُ الْبَابَ. = আমরা দরজা খুলি। | We open the door. | We doen de deur open.
+d2 نَسْتَقْبِلُ الضُّيُوفَ عِنْدَ الْبَابِ. = আমরা দরজায় অতিথিদের অভ্যর্থনা জানাই। | We receive the guests at the door. | We ontvangen de gasten bij de deur.
+d3 نُرَحِّبُ بِالضُّيُوفِ: «حَيَّاكُمُ اللَّهُ!» = আমরা অতিথিদের স্বাগত জানাই: "আল্লাহ আপনাদের সালামত রাখুন!" | We welcome the guests: "May Allah keep you safe!" | We verwelkomen de gasten: "Moge Allah jullie beschermen!"
+d4 نُدْخِلُ الضُّيُوفَ إِلَى الْمَجْلِسِ. = আমরা অতিথিদের বসার ঘরে নিয়ে যাই। | We take the guests into the sitting room. | We brengen de gasten naar de woonkamer.
+d5 نُجْلِسُ عَمِّي عَلَى الْأَرِيكَةِ. = আমরা চাচাকে সোফায় বসাই। | We seat the uncle on the sofa. | We laten oom op de bank zitten.
+d6 نَجْلِسُ مَعَ الضُّيُوفِ وَنَسْأَلُ عَنِ الْأُسْرَةِ. = আমরা অতিথিদের সঙ্গে বসি এবং পরিবারের খোঁজ নিই। | We sit with the guests and ask about their family. | We zitten bij de gasten en vragen naar hun familie.
+d7 آخُذُ الْهَدِيَّةَ وَأَقُولُ: «جَزَاكَ اللَّهُ خَيْرًا». = আমি উপহারটি নিই এবং বলি: "আল্লাহ আপনাকে উত্তম প্রতিদান দিন।" | I take the gift and say: "May Allah reward you with good." | Ik neem het cadeau aan en zeg: "Moge Allah u met het goede belonen."
+d8 أَصُبُّ الْقَهْوَةَ فِي الْكُوبِ. = আমি কাপে কফি ঢালি। | I pour coffee into the cup. | Ik schenk koffie in het kopje.
+d9 أُقَدِّمُ التَّمْرَ وَالْحَلْوَى لِلضُّيُوفِ. = আমি অতিথিদের খেজুর ও মিষ্টি পরিবেশন করি। | I serve the guests dates and sweets. | Ik bied de gasten dadels en zoetigheid aan.
+d10 أُكْرِمُ ابْنَ عَمِّي. = আমি চাচাতো ভাইকে আপ্যায়ন করি। | I entertain my cousin. | Ik ontvang mijn neef gastvrij.
+d11 أُوَدِّعُ الضُّيُوفَ عِنْدَ الْبَابِ. = আমি দরজায় অতিথিদের বিদায় জানাই। | I say goodbye to the guests at the door. | Ik neem bij de deur afscheid van de gasten.
+d12 أُغْلِقُ الْبَابَ بَعْدَ الزِّيَارَةِ. = সাক্ষাৎ শেষে আমি দরজা বন্ধ করি। | At the end of the visit I close the door. | Aan het eind van het bezoek doe ik de deur dicht.
+-- qa
+q0a مَنْ عَلَى الْبَابِ؟ = দরজায় কে? | Who's at the door? | Wie staat er aan de deur?
+q0b عَمِّي خَالِدٌ وَابْنُهُ. = চাচা খালিদ ও তাঁর ছেলে। | Uncle Khalid and his son. | Oom Khalid en zijn zoon.
+q1a مَنْ يَدُقُّ الْبَابَ؟ = কে দরজায় টোকা দিচ্ছে? | Who's knocking at the door? | Wie klopt er op de deur?
+q1b جَارُنَا. = আমাদের প্রতিবেশী। | Our neighbour. | Onze buurman.
+q2a مَاذَا نُقَدِّمُ لِلضُّيُوفِ؟ = অতিথিদের কী দেব? | What shall I offer the guests? | Wat zal ik de gasten aanbieden?
+q2b نُقَدِّمُ الشَّايَ وَالتَّمْرَ. = চা ও খেজুর দেব। | I'll offer tea and dates. | Ik bied thee en dadels aan.
+q3a مَاذَا تَشْرَبُ: قَهْوَةً أَمْ شَايًا؟ = কফি খাবেন, না চা? | Will you have coffee or tea? | Wilt u koffie of thee?
+q3b شَايًا، مِنْ فَضْلِكَ. = চা, অনুগ্রহ করে। | Tea, please. | Thee, alstublieft. ♀ شَايًا، مِنْ فَضْلِكِ.
+q4a مَتَى تَزُورُ خَالَكَ؟ = কখন মামার বাড়ি যাও? | When do you go to your uncle's house? | Wanneer ga je naar je oom? ♀ مَتَى تَزُورِينَ خَالَكِ؟
+q4b أَزُورُهُ يَوْمَ الْجُمُعَةِ. = শুক্রবারে যাই। | I go on Fridays. | Op vrijdag.
+q5a هَلْ نَزُورُ جَدَّتِي الْيَوْمَ؟ = আজ কি আমরা দাদির বাড়ি যাব? | Are we going to Grandma's house today? | Gaan we vandaag naar oma?
+q5b لَا، نَزُورُهَا يَوْمَ الْجُمُعَةِ. = না, শুক্রবারে যাব। | No, we'll go on Friday. | Nee, we gaan vrijdag.
+q6a كَيْفَ حَالُ الْأُسْرَةِ؟ = পরিবারের সবাই কেমন আছে? | How is everyone in the family? | Hoe gaat het met de familie?
+q6b بِخَيْرٍ، وَالْحَمْدُ لِلَّهِ. = ভালো, আলহামদুলিল্লাহ। | Fine, alhamdulillah. | Goed, alhamdulillah.
+q7a مَتَى يَرْجِعُ عَمُّكَ إِلَى بَيْتِهِ؟ = তোমার চাচা কখন বাড়ি ফেরেন? | When does your uncle come home? | Wanneer komt je oom thuis? ♀ مَتَى يَرْجِعُ عَمُّكِ إِلَى بَيْتِهِ؟
+q7b يَرْجِعُ فِي الْمَسَاءِ. = সন্ধ্যায় ফেরেন। | In the evening. | 's Avonds.
+q8a هَلْ تُحِبُّونَ الضُّيُوفَ؟ = তোমরা কি অতিথি পছন্দ করো? | Do you like guests? | Houden jullie van gasten?
+q8b نَعَمْ، نُحِبُّ الضُّيُوفَ كَثِيرًا. = হ্যাঁ, আমরা অতিথিদের খুব ভালোবাসি। | Yes, we love guests very much. | Ja, we houden heel erg van gasten.
+-- cmd
+c0a اِسْتَأْذِنْ ثُمَّ ادْخُلْ. = অনুমতি নাও, তারপর ঢোকো | Ask permission, then come in | Vraag toestemming en kom dan binnen ♀ اِسْتَأْذِنِي ثُمَّ ادْخُلِي.
+c0b لَا تَدْخُلْ بِدُونِ اسْتِئْذَانٍ. = অনুমতি ছাড়া ঢুকো না | don't come in without permission | kom niet binnen zonder toestemming ♀ لَا تَدْخُلِي بِدُونِ اسْتِئْذَانٍ.
+c1a دُقَّ الْبَابَ. = দরজায় টোকা দাও | Knock on the door | Klop op de deur ♀ دُقِّي الْبَابَ.
+c1b لَا تَدُقَّ الْجَرَسَ كَثِيرًا. = বারবার বেল বাজিয়ো না | don't keep ringing the bell | bel niet steeds aan ♀ لَا تَدُقِّي الْجَرَسَ كَثِيرًا.
+c2a رَحِّبْ بِالضَّيْفِ. = অতিথিকে স্বাগত জানাও | Welcome the guest | Heet de gast welkom ♀ رَحِّبِي بِالضَّيْفِ.
+c2b لَا تَتَأَخَّرْ فِي فَتْحِ الْبَابِ. = দরজা খুলতে দেরি কোরো না | don't be slow to open the door | wacht niet te lang met de deur opendoen ♀ لَا تَتَأَخَّرِي فِي فَتْحِ الْبَابِ.
+c3a زُرْ جَدَّتَكَ. = দাদির কাছে বেড়াতে যাও | Go and visit Grandma | Ga op bezoek bij oma ♀ زُورِي جَدَّتَكِ.
+c3b لَا تَنْسَ زِيَارَةَ جَدَّتِكَ. = দাদির কাছে যেতে ভুলো না | don't forget to visit Grandma | vergeet niet bij oma langs te gaan ♀ لَا تَنْسَيْ زِيَارَةَ جَدَّتِكِ.
+c4a تَعَالَ يَا أَحْمَدُ. = এসো আহমাদ | Come, Ahmad | Kom, Ahmad ♀ تَعَالَيْ يَا فَاطِمَةُ. ♀T এসো ফাতিমা | Come, Fatima | Kom, Fatima
+c4b لَا تَرْجِعْ مُتَأَخِّرًا. = দেরিতে ফিরো না | don't come back late | kom niet laat terug ♀ لَا تَرْجِعِي مُتَأَخِّرَةً.
+-- req
+r0a هَلْ أَدْخُلُ؟ = আসতে পারি? | May I come in? | Mag ik binnenkomen?
+r0b تَفَضَّلْ يَا عَمِّي، الْبَيْتُ بَيْتُكَ. = আসুন চাচা, নিজের বাড়ি মনে করুন। | Come in, uncle, make yourself at home. | Kom binnen, oom, voel u thuis.
+r1a اِشْرَبْ كُوبَ شَايٍ، مِنْ فَضْلِكَ. = অনুগ্রহ করে এক কাপ চা খান। | Please have a cup of tea. | Neemt u een kopje thee.
+r1b شُكْرًا، لَا تُتْعِبْ نَفْسَكَ. = ধন্যবাদ, কষ্ট করবেন না। | Thank you, don't go to any trouble. | Dank u, doe geen moeite. ♀ شُكْرًا، لَا تُتْعِبِي نَفْسَكِ.
+r2a أَعْطِنِي التَّمْرَ، لَوْ سَمَحْتَ. = দয়া করে খেজুরগুলো দাও। | Please give me the dates. | Geef me de dadels even, alsjeblieft. ♀ أَعْطِينِي التَّمْرَ، لَوْ سَمَحْتِ.
+r2b بِكُلِّ سُرُورٍ، تَفَضَّلْ. = সানন্দে, এই নাও। | With pleasure, here you are. | Graag, alsjeblieft.
+r3a سَلِّمْ لِي عَلَى خَالَتِي. = খালাকে আমার সালাম দিয়ো। | Give my salams to your aunt. | Doe je tante de groeten van me. ♀ سَلِّمِي لِي عَلَى خَالَتِي.
+r3b إِنْ شَاءَ اللَّهُ. فِي أَمَانِ اللَّهِ. = ইনশাআল্লাহ। আল্লাহর হেফাজতে থাকো। | InshaAllah. Stay in Allah's protection. | InshaAllah. Blijf in Allahs bescherming.
+-- dlg
+g0(أَحْمَدُ) يَا أُمِّي، الْجَرَسُ يَرِنُّ! = মা, কলিংবেল বাজছে! | Mum, the doorbell is ringing! | Mama, de bel gaat! SA يُمَّه، الْجَرَسْ يِدِقّ!
+g1(الْأُمُّ) اِفْتَحِ الْبَابَ يَا أَحْمَدُ. = দরজা খোলো, আহমাদ। | Open the door, Ahmad. | Doe de deur open, Ahmad. SA افْتَحْ الْبَابْ يَا أَحْمَد. ♀ اِفْتَحِي الْبَابَ يَا فَاطِمَةُ. ♀SA افْتَحِي الْبَابْ يَا فَاطْمَة. ♀T দরজা খোলো, ফাতিমা। | Open the door, Fatima. | Doe de deur open, Fatima.
+g2(أَحْمَدُ) مَنْ عَلَى الْبَابِ؟ = দরজায় কে? | Who's at the door? | Wie is er aan de deur? SA مِينْ عِنْدْ الْبَاب؟
+g3(خَالِدٌ) أَنَا عَمُّكَ خَالِدٌ. = আমি তোমার চাচা খালিদ। | It's me, your uncle Khalid. | Ik ben het, je oom Khalid. SA أَنَا عَمَّكْ خَالِد. ♀ أَنَا عَمُّكِ خَالِدٌ. ♀SA أَنَا عَمِّكْ خَالِد.
+g4(أَحْمَدُ) أَهْلًا وَسَهْلًا يَا عَمِّي! تَفَضَّلْ، الْبَيْتُ بَيْتُكَ. = স্বাগতম চাচা! আসুন, নিজের বাড়ি মনে করুন। | Welcome, Uncle! Come in, make yourself at home. | Welkom, oom! Kom binnen, voel je thuis. SA يَا هَلَا يَا عَمِّي! تَفَضَّلْ، الْبِيتْ بِيتَك.
+g5(خَالِدٌ) السَّلَامُ عَلَيْكُمْ. هَذِهِ هَدِيَّةٌ صَغِيرَةٌ لَكُمْ. = আসসালামু আলাইকুম। এটা তোমাদের জন্য ছোট্ট একটা উপহার। | Assalamu alaikum. This is a small gift for you all. | Assalamu alaikum. Dit is een klein cadeautje voor jullie. SA السَّلَامُ عَلَيْكُمْ. هَذِي هَدِيَّة بَسِيطَة لَكُمْ.
+g6(الْأُمُّ) وَعَلَيْكُمُ السَّلَامُ. حَيَّاكَ اللَّهُ! جَزَاكَ اللَّهُ خَيْرًا. = ওয়া আলাইকুমুস সালাম। স্বাগতম! আল্লাহ আপনাকে উত্তম প্রতিদান দিন। | Wa alaikum assalam. Welcome! May Allah reward you with good. | Wa alaikum assalam. Welkom! Moge Allah je met het goede belonen. SA وَعَلَيْكُمُ السَّلَام. حَيَّاكْ الله! الله يِجْزَاكْ خِير.
+g7(خَالِدٌ) وَإِيَّاكِ. = আপনাকেও। | And you. | U ook. SA وْإِيَّاكِ.
+g8(أَحْمَدُ) اِجْلِسْ هُنَا يَا عَمِّي. مَاذَا تَشْرَبُ: شَايًا أَمْ قَهْوَةً؟ = এখানে বসুন চাচা। চা খাবেন, না কফি? | Sit here, Uncle. What will you drink: tea or coffee? | Ga hier zitten, oom. Wat drink je: thee of koffie? SA اقْعِدْ هِنَا يَا عَمِّي. وِشْ تِشْرَبْ: شَاهِي وَلَّا قَهْوَة؟
+g9(خَالِدٌ) شَايًا، مِنْ فَضْلِكَ. وَلَا تُتْعِبْ نَفْسَكَ. = চা, অনুগ্রহ করে। আর কষ্ট কোরো না। | Tea, please. And don't go to any trouble. | Thee, alsjeblieft. En doe geen moeite. SA شَاهِي، الله يِخَلِّيك. وْلَا تِتْعِبْ نَفْسَك. ♀ شَايًا، مِنْ فَضْلِكِ. وَلَا تُتْعِبِي نَفْسَكِ. ♀SA شَاهِي، الله يِخَلِّيكِ. وْلَا تِتْعِبِينْ نَفْسِك.
+g10(الْأُمُّ) نَحْنُ نُحِبُّ الضُّيُوفَ. نُقَدِّمُ لَكَ الشَّايَ وَالتَّمْرَ وَالْحَلْوَى. = আমরা অতিথি ভালোবাসি। আপনার জন্য চা, খেজুর ও মিষ্টি দিচ্ছি। | We love guests. We'll serve you tea, dates and sweets. | Wij houden van gasten. We geven je thee, dadels en zoetigheid. SA إِحْنَا نِحِبّْ الضُّيُوف. نْقَدِّمْ لَكْ شَاهِي وْتَمِرْ وْحَلَا.
+g11(خَالِدٌ) مَا شَاءَ اللَّهُ! بَارَكَ اللَّهُ فِيكُمْ. = মাশাআল্লাহ! আল্লাহ তোমাদের বরকত দিন। | MashaAllah! May Allah bless you all. | MashaAllah! Moge Allah jullie zegenen. SA مَا شَاءَ الله! الله يْبَارِكْ فِيكُمْ.
+g12(خَالِدٌ) الْآنَ أَرْجِعُ إِلَى الْبَيْتِ. فِي أَمَانِ اللَّهِ. = (কিছুক্ষণ পরে) এখন বাড়ি ফিরছি। আল্লাহর হেফাজতে থেকো। | (A little later) I'm going back home now. Stay in Allah's protection. | (Even later) Ik ga nu naar huis. Moge Allah je beschermen. SA (بَعْدْ شْوَيّ) الْحِينْ أَرْجَعْ الْبِيت. فِي أَمَانْ الله.
+g13(أَحْمَدُ) مَعَ السَّلَامَةِ يَا عَمِّي. نَزُورُكَ يَوْمَ الْجُمُعَةِ، إِنْ شَاءَ اللَّهُ. = বিদায় চাচা। ইনশাআল্লাহ শুক্রবারে আমরা আপনার বাড়ি যাব। | Goodbye, Uncle. We'll visit you on Friday, inshaAllah. | Tot ziens, oom. We komen vrijdag bij je langs, inshaAllah. SA مَعَ السَّلَامَة يَا عَمِّي. نْزُورَكْ يُومْ الْجُمْعَة، إِنْ شَاءَ الله.
+-- story
+p0 الْيَوْمَ يَوْمُ الْجُمُعَةِ، وَنَحْنُ نَنْتَظِرُ عَمَّتِي وَزَوْجَهَا. = আজ শুক্রবার, আমরা ফুফু ও তাঁর স্বামীর অপেক্ষায় আছি। | Today is Friday, and we are waiting for my aunt and her husband. | Vandaag is het vrijdag, en we wachten op mijn tante en haar man.
+p1 نَسْتَيْقِظُ مُبَكِّرًا، وَنُرَتِّبُ الْمَجْلِسَ: أَبِي يَنْقُلُ الْأَرِيكَةَ إِلَى الزَّاوِيَةِ، وَأَنَا أَكْنُسُ الْأَرْضَ بِالْمِكْنَسَةِ وَأَفْرُشُ السَّجَّادَةَ. = ভোরে উঠে বসার ঘর গোছাই: বাবা সোফা কোণে সরান, আমি ঝাড়ু দিয়ে মেঝে ঝাড়ু দিই ও কার্পেট বিছাই। | We wake up early and tidy the sitting room: my father moves the sofa to the corner, and I sweep the floor and spread the red rug. | We worden vroeg wakker en ruimen de zitkamer op: mijn vader verplaatst de bank naar de hoek, en ik veeg de vloer en leg het rode tapijt neer.
+p2 أُمِّي وَمَرْيَمُ فِي الْمَطْبَخِ: أُمِّي تَطْبُخُ اللَّحْمَ وَالْعَدَسَ، وَمَرْيَمُ تَصْنَعُ الْحَلْوَى بِالْحَلِيبِ وَالسُّكَّرِ. = মা ও মারইয়াম রান্নাঘরে: মা মাংস ও ডাল রান্না করেন, আর মারইয়াম দুধ-চিনি দিয়ে মিষ্টি বানায়। | My mother and Maryam are in the kitchen: my mother cooks the meat and the lentils, and Maryam makes the sweets with milk and sugar. | Mijn moeder en Maryam zijn in de keuken: mijn moeder kookt het vlees en de linzen, en Maryam maakt de zoetigheid met melk en suiker.
+p3 بَعْدَ صَلَاةِ الْعَصْرِ يَرِنُّ الْجَرَسُ. = আসরের পরে কলিংবেল বাজে। | After the Asr prayer the bell rings. | Na het Asr-gebed gaat de bel.
+p4 نُسْرِعُ إِلَى الْبَابِ وَنُرَحِّبُ بِالضُّيُوفِ: «أَهْلًا وَسَهْلًا، حَيَّاكُمُ اللَّهُ!» = আমরা দ্রুত দরজায় গিয়ে অতিথিদের স্বাগত জানাই: "স্বাগতম, আল্লাহ আপনাদের সালামত রাখুন!" | We hurry to the door and welcome the guests: “Welcome, may Allah grant you life!” | We haasten ons naar de deur en verwelkomen de gasten: “Welkom, moge Allah jullie leven schenken!”
+p5 أَنَا أُصَافِحُ زَوْجَ عَمَّتِي وَأُجْلِسُهُ فِي الْمَجْلِسِ مَعَ أَبِي وَجَدِّي، وَأُمِّي تَسْتَقْبِلُ عَمَّتِي فِي الْغُرْفَةِ الثَّانِيَةِ. = আমি ফুফার সঙ্গে হাত মিলিয়ে তাঁকে বাবা ও দাদার সঙ্গে বসার ঘরে বসাই, আর মা ফুফুকে অন্য ঘরে অভ্যর্থনা জানান। | I shake hands with my aunt's husband and seat him in the sitting room with my father and my grandfather, and my mother receives my aunt in the other room. | Ik geef de man van mijn tante een hand en laat hem plaatsnemen in de zitkamer bij mijn vader en mijn opa, en mijn moeder ontvangt mijn tante in de andere kamer.
+p6 تُهْدِي عَمَّتِي إِلَى جَدِّي ثَوْبًا أَبْيَضَ، وَإِلَيَّ كِتَابًا جَدِيدًا. = ফুফু দাদাকে একটি সাদা জুব্বা আর আমাকে একটি নতুন বই উপহার দেন। | My aunt gives my grandfather a white robe, and me a new book. | Mijn tante geeft mijn opa een wit gewaad, en mij een nieuw boek.
+p7 نُقَدِّمُ التَّمْرَ وَالْقَهْوَةَ أَوَّلًا، ثُمَّ نَضَعُ الصُّحُونَ عَلَى الْمَائِدَةِ. = আগে খেজুর ও কফি দিই, তারপর টেবিলে প্লেট রাখি। | We offer dates and coffee first, then we put the plates on the table. | We bieden eerst dadels en koffie aan, daarna zetten we de borden op tafel.
+p8 نَأْكُلُ مَعًا وَنَسْأَلُ عَنِ الْأَهْلِ. = একসঙ্গে খাই এবং পরিজনের খোঁজ নিই। | We eat together and ask about the family. | We eten samen en vragen naar de familie.
+p9 زَوْجُ عَمَّتِي مُعَلِّمٌ فِي بَلَدٍ بَعِيدٍ، وَهُوَ يَعْرِفُ قِصَصًا جَمِيلَةً. = ফুফা দূর দেশে শিক্ষক, তিনি সুন্দর সুন্দর গল্প জানেন। | My aunt's husband is a teacher in a faraway country, and he knows beautiful stories. | De man van mijn tante is leraar in een ver land, en hij kent mooie verhalen.
+p10 أَقُولُ لَهُ: «خُذْ قِطْعَةً مِنَ الْحَلْوَى يَا عَمِّي». = তাঁকে বলি: "এক টুকরা মিষ্টি নিন চাচা।" | I say to him: “Take a piece of the sweets, uncle”. | Ik zeg tegen hem: “Neem een stukje van de zoetigheid, oom”.
+p11 يَقُولُ: «شُكْرًا يَا أَحْمَدُ، لَا تُتْعِبْ نَفْسَكَ! = তিনি বলেন: "ধন্যবাদ আহমাদ, কষ্ট কোরো না! | He says: “Thank you, Ahmad, don't trouble yourself! | Hij zegt: “Dank je, Ahmad, doe geen moeite!
+p12 أَنَا شَبْعَانُ». = আমার পেট ভরে গেছে।" | I am full”. | Ik zit vol”.
+p13 فِي الْمَسَاءِ نُوَدِّعُ الضُّيُوفَ عِنْدَ الْبَابِ وَنَقُولُ: «فِي أَمَانِ اللَّهِ!» = সন্ধ্যায় দরজায় অতিথিদের বিদায় জানিয়ে বলি: "আল্লাহর হেফাজতে থাকুন!" | In the evening we say goodbye to the guests at the door and say: “In Allah's protection!” | ’s Avonds nemen we bij de deur afscheid van de gasten en zeggen: “Onder de hoede van Allah!”
+p14 ثُمَّ نَرْجِعُ إِلَى الْمَطْبَخِ، وَنَغْسِلُ الْمَلَاعِقَ وَالْأَكْوَابَ، وَنُعِيدُ الْأَرِيكَةَ إِلَى مَكَانِهَا. = তারপর রান্নাঘরে ফিরে চামচ ও গ্লাস ধুই এবং সোফা জায়গায় ফিরিয়ে রাখি। | Then we go back to the kitchen, wash the spoons and glasses, and return the sofa to its place. | Dan gaan we terug naar de keuken, wassen de lepels en glazen en zetten de bank weer op zijn plaats.
+p15 نَحْنُ مُتْعَبُونَ، لَكِنَّنَا نُحِبُّ إِكْرَامَ الضَّيْفِ. = আমরা ক্লান্ত, তবু অতিথি আপ্যায়ন ভালোবাসি। | We are tired, but we love honouring the guest. | We zijn moe, maar we houden ervan de gast te eren.
+p16 وَأَنْتُمْ، مَنْ يَزُورُ بَيْتَكُمْ؟ = আর তোমাদের বাড়িতে কে বেড়াতে আসে? | And you, who visits your home? | En jullie, wie bezoekt jullie huis?
+-- sw
+x0 جَدِّي وَجَدَّتِي. = আমার দাদা ও দাদি। | My grandfather and my grandmother. | Mijn opa en mijn oma.
+x1 نُقَدِّمُ الْقَهْوَةَ وَالْحَلْوَى. = আমরা কফি ও মিষ্টি দেব। | We offer coffee and sweets. | We bieden koffie en zoetigheid aan.
+x2 قَهْوَةً، مِنْ فَضْلِكَ. = কফি, অনুগ্রহ করে। | Coffee, please. | Koffie, alstublieft. ♀ قَهْوَةً، مِنْ فَضْلِكِ.
+x3 أَصُبُّ الْعَصِيرَ فِي الْكُوبِ. = আমি গ্লাসে জুস ঢালি। | I pour the juice into the glass. | Ik schenk het sap in het glas.
+x4 أَعْطِنِي الْحَلْوَى، لَوْ سَمَحْتَ. = দয়া করে মিষ্টিটা দাও। | Give me the sweets, please. | Geef me de zoetigheid, alsjeblieft. ♀ أَعْطِينِي الْحَلْوَى، لَوْ سَمَحْتِ.
+x5 أَزُورُهُ فِي الْمَسَاءِ. = আমি সন্ধ্যায় তাঁর কাছে যাই। | I visit him in the evening. | Ik bezoek hem 's avonds.
+x6 سَلِّمْ لِي عَلَى عَمِّكَ. = তোমার চাচাকে আমার সালাম দিয়ো। | Give my greetings to your uncle. | Doe je oom de groeten van mij. ♀ سَلِّمِي لِي عَلَى عَمِّكِ.
+x7 نَفْتَحُ النَّافِذَةَ. = আমরা জানালা খুলি। | We open the window. | We openen het raam.
+cn নারীকে বললে: اِسْتَأْذِنِي — دُقِّي — رَحِّبِي — زُورِي — تَعَالَيْ — لَا تَرْجِعِي লক্ষ্য করুন: زُرْ-এ মাঝের و পড়ে যায়, নারীর রূপে ফিরে আসে: زُورِي (قُلْ — قُولِي-এর মতো)। جَاءَ-এর আমর হিসেবে ব্যবহৃত হয় ভিন্ন শব্দ: تَعَالَ (নারীকে: تَعَالَيْ)। | To a woman: اِسْتَأْذِنِي — دُقِّي — رَحِّبِي — زُورِي — تَعَالَيْ — لَا تَرْجِعِي Notice: in زُرْ the middle و drops and comes back in the feminine: زُورِي (قُلْ — like قُولِي). As the amr of جَاءَ a different word is used: تَعَالَ (to a woman: تَعَالَيْ). | Tegen een vrouw: اِسْتَأْذِنِي — دُقِّي — رَحِّبِي — زُورِي — تَعَالَيْ — لَا تَرْجِعِي Let op: in زُرْ valt de middelste و weg en komt in het vrouwelijk terug: زُورِي (قُلْ — zoals قُولِي). Als amr van جَاءَ gebruikt men een ander woord: تَعَالَ (tegen een vrouw: تَعَالَيْ).
+duo {"q":[["q4","yusuf","ahmad",{"w":1}],["q7","yusuf","ahmad",{"w":1}],["r2","amm","ahmad",{"w":1,"bf":"بِكُلِّ سُرُورٍ، تَفَضَّلِي."}]],"c":["c0","c1"],"t":["d1","d8"]}
+img سُكَّر	p2

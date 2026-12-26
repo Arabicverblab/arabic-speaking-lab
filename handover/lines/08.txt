@@ -1,0 +1,107 @@
+### 8 الْمَطْبَخُ rt:أَطْبُخُ لِأُمِّي
+-- know
+k0 هَذَا الْمَطْبَخُ. = এটি রান্নাঘর। | This is the kitchen. | Dit is de keuken.
+k1 هَذِهِ ثَلَّاجَةٌ كَبِيرَةٌ. = এটি একটি বড় ফ্রিজ। | This is a big fridge. | Dit is een grote koelkast.
+k2 هَذَا مَوْقِدُ غَازٍ. = এটি একটি গ্যাসের চুলা। | This is a gas cooker. | Dit is een gasfornuis.
+k3 هَذِهِ قِدْرٌ، وَهَذَا غِطَاءُ الْقِدْرِ. = এটি একটি হাঁড়ি, আর এটি হাঁড়ির ঢাকনা। | This is a pot, and this is the pot lid. | Dit is een pan, en dit is het deksel.
+k4 هَذِهِ مِقْلَاةٌ سَوْدَاءُ. = এটি একটি কালো কড়াই। | This is a black frying pan. | Dit is een zwarte koekenpan.
+k5 هَذَا سِكِّينٌ، وَهَذَا لَوْحُ تَقْطِيعٍ. = এটি একটি ছুরি, আর এটি কাটার বোর্ড। | This is a knife, and this is the chopping board. | Dit is een mes, en dit is de snijplank.
+k6 هَذِهِ عُلْبَةُ الْمِلْحِ، وَهَذِهِ عُلْبَةُ السُّكَّرِ. = এটি লবণের কৌটা, আর এটি চিনির কৌটা। | This is the salt pot, and this is the sugar pot. | Dit is het zoutpotje, en dit is het suikerpotje.
+k7 هَذِهِ زُجَاجَةُ زَيْتٍ. = এটি এক বোতল তেল। | This is a bottle of oil. | Dit is een fles olie.
+k8 هَذَا أَرُزٌّ، وَهَذَا شَايٌ. = এটি চাল, আর এটি চা। | This is rice, and this is tea. | Dit is rijst, en dit is thee.
+k9 هَذِهِ بَيْضَةٌ، وَهَذِهِ بَصَلَةٌ. = এটি একটি ডিম, আর এটি একটি পেঁয়াজ। | This is an egg, and this is an onion. | Dit is een ei, en dit is een ui.
+-- do
+d0 أَمْلَأُ الْقِدْرَ بِالْمَاءِ مِنَ الصُّنْبُورِ. = আমি কল থেকে হাঁড়িতে পানি ভরি। | I fill the pot with water from the tap. | Ik vul de pan met water uit de kraan.
+d1 أَضَعُ الْقِدْرَ عَلَى الْمَوْقِدِ. = আমি হাঁড়িটি চুলার ওপর রাখি। | I put the pot on the cooker. | Ik zet de pan op het fornuis.
+d2 أُشْعِلُ الْمَوْقِدَ. = আমি চুলা জ্বালাই। | I light the cooker. | Ik doe het fornuis aan.
+d3 يَغْلِي الْمَاءُ. = পানি ফুটছে। | The water is boiling. | Het water kookt.
+d4 أُضِيفُ الشَّايَ وَالسُّكَّرَ. = আমি চা-পাতা ও চিনি দিই। | I add tea leaves and sugar. | Ik doe theeblaadjes en suiker erbij.
+d5 أُحَرِّكُ الشَّايَ قَلِيلًا. = আমি চা একটু নাড়ি। | I stir the tea a little. | Ik roer de thee een beetje.
+d6 أَصُبُّ الشَّايَ فِي الْكُوبِ. = আমি কাপে চা ঢালি। | I pour tea into the cup. | Ik schenk thee in het kopje.
+d7 أُخْرِجُ الْبَيْضَ مِنَ الثَّلَّاجَةِ. = আমি ফ্রিজ থেকে ডিম বের করি। | I take the eggs out of the fridge. | Ik haal de eieren uit de koelkast.
+d8 أُقَشِّرُ الْبَصَلَةَ. = আমি পেঁয়াজের খোসা ছাড়াই। | I peel the onion. | Ik pel de ui.
+d9 أُقَطِّعُ الْبَصَلَةَ عَلَى لَوْحِ التَّقْطِيعِ. = আমি বোর্ডের ওপর পেঁয়াজটি কাটি। | I cut the onion on the board. | Ik snijd de ui op de plank.
+d10 أُسَخِّنُ الزَّيْتَ فِي الْمِقْلَاةِ. = আমি কড়াইয়ে তেল গরম করি। | I heat oil in the frying pan. | Ik verhit olie in de koekenpan.
+d11 أَقْلِي الْبَيْضَ وَالْبَصَلَ عَلَى نَارٍ هَادِئَةٍ. = আমি অল্প আঁচে ডিম ও পেঁয়াজ ভাজি। | I fry the eggs and onions on a low heat. | Ik bak de eieren en uien op laag vuur.
+d12 أَضَعُ قَلِيلًا مِنَ الْمِلْحِ. = আমি একটু লবণ দিই। | I add a little salt. | Ik doe er een beetje zout bij.
+d13 أَذُوقُ الطَّعَامَ، ثُمَّ أُطْفِئُ الْمَوْقِدَ. = আমি খাবারটি চেখে দেখি, তারপর চুলা নেভাই। | I taste the food, then turn off the cooker. | Ik proef het eten en zet dan het fornuis uit.
+-- qa
+q0a مَاذَا تَفْعَلُ فِي الْمَطْبَخِ؟ = রান্নাঘরে কী করছ? | What are you doing in the kitchen? | Wat doe je in de keuken? ♀ مَاذَا تَفْعَلِينَ فِي الْمَطْبَخِ؟
+q0b أُعِدُّ الشَّايَ. = চা বানাচ্ছি। | I'm making tea. | Ik zet thee.
+q1a مَاذَا فِي الثَّلَّاجَةِ؟ = ফ্রিজে কী আছে? | What's in the fridge? | Wat staat er in de koelkast?
+q1b فِي الثَّلَّاجَةِ بَيْضٌ وَمَاءٌ. = ডিম ও পানি। | Eggs and water. | Eieren en water.
+q2a أَيْنَ السِّكِّينُ؟ = ছুরিটি কোথায়? | Where is the knife? | Waar is het mes?
+q2b السِّكِّينُ فِي الدُّرْجِ. = ড্রয়ারে। | In the drawer. | In de la.
+q3a أَيْنَ عُلْبَةُ الْمِلْحِ؟ = লবণের কৌটা কোথায়? | Where is the salt pot? | Waar is het zoutpotje?
+q3b عَلَى الرَّفِّ، بِجَانِبِ عُلْبَةِ السُّكَّرِ. = তাকে, চিনির কৌটার পাশে। | On the shelf, next to the sugar pot. | Op de plank, naast het suikerpotje.
+q4a هَلْ تَطْبُخِينَ؟ = (নারীকে) তুমি কি রান্না করো? | (To a woman) Do you cook? | (Tegen een vrouw) Kook jij?
+q4b نَعَمْ، أَطْبُخُ كُلَّ يَوْمٍ. = হ্যাঁ, প্রতিদিন। | Yes, every day. | Ja, elke dag.
+q5a مَاذَا تَطْبُخُ الْيَوْمَ؟ = আজ কী রান্না করছ? | What are you cooking today? | Wat kook je vandaag? ♀ مَاذَا تَطْبُخِينَ الْيَوْمَ؟
+q5b أَطْبُخُ أَرُزًّا وَبَيْضًا. = ভাত আর ডিম। | Rice and eggs. | Rijst met eieren.
+q6a كَيْفَ تُحِبُّ الشَّايَ؟ = চা কীভাবে পছন্দ করো? | How do you like your tea? | Hoe drink je je thee? ♀ كَيْفَ تُحِبِّينَ الشَّايَ؟
+q6b أُحِبُّ الشَّايَ بِدُونِ سُكَّرٍ. = চিনি ছাড়া। | Without sugar. | Zonder suiker.
+q7a هَلِ الزَّيْتُ سَاخِنٌ؟ = তেল কি গরম হয়েছে? | Is the oil hot? | Is de olie heet?
+q7b لَا، بَعْدَ قَلِيلٍ. = না, একটু পরে। | No, in a moment. | Nee, zo meteen.
+-- cmd
+c0a أَشْعِلِ الْمَوْقِدَ. = চুলা জ্বালাও | Light the cooker | Doe het fornuis aan ♀ أَشْعِلِي الْمَوْقِدَ.
+c0b لَا تُشْعِلِ الْمَوْقِدَ الْآنَ. = এখন চুলা জ্বালিয়ো না | don't light the cooker now | doe het fornuis nu niet aan ♀ لَا تُشْعِلِي الْمَوْقِدَ الْآنَ.
+c1a قَطِّعِ الْبَصَلَ. = পেঁয়াজ কাটো | Cut the onion | Snijd de ui ♀ قَطِّعِي الْبَصَلَ.
+c1b لَا تُقَطِّعْ عَلَى الطَّاوِلَةِ. = টেবিলের ওপর কেটো না | don't cut it on the table | snijd hem niet op de tafel ♀ لَا تُقَطِّعِي عَلَى الطَّاوِلَةِ.
+c2a صُبَّ الشَّايَ فِي الْكُوبِ. = কাপে চা ঢালো | Pour tea into the cup | Schenk thee in het kopje ♀ صُبِّي الشَّايَ فِي الْكُوبِ.
+c2b لَا تَصُبَّ الْمَاءَ عَلَى الْأَرْضِ. = মেঝেতে পানি ফেলো না | don't spill water on the floor | mors geen water op de vloer ♀ لَا تَصُبِّي الْمَاءَ عَلَى الْأَرْضِ.
+c3a اِقْلِ الْبَيْضَ. = ডিম ভাজো | Fry the egg | Bak het ei ♀ اِقْلِي الْبَيْضَ.
+c3b لَا تَقْلِ الْبَيْضَ بِزَيْتٍ كَثِيرٍ. = বেশি তেলে ডিম ভেজো না | don't fry it in too much oil | bak het niet in te veel olie ♀ لَا تَقْلِي الْبَيْضَ بِزَيْتٍ كَثِيرٍ.
+c4a ذُقِ الطَّعَامَ. = খাবার চেখে দেখো | Taste the food | Proef het eten ♀ ذُوقِي الطَّعَامَ.
+c4b لَا تَذُقِ الشَّايَ الْآنَ؛ الشَّايُ سَاخِنٌ. = চা এখন চেখো না; গরম | don't taste the tea now; it's hot | proef de thee nu niet; die is heet ♀ لَا تَذُوقِي الشَّايَ الْآنَ؛ الشَّايُ سَاخِنٌ.
+-- req
+r0a أَعِدَّ الشَّايَ، لَوْ سَمَحْتَ. = দয়া করে চা বানাও। | Please make some tea. | Zet je thee, alsjeblieft? ♀ أَعِدِّي الشَّايَ، لَوْ سَمَحْتِ.
+r0b بِكُلِّ سُرُورٍ. = সানন্দে। | With pleasure. | Graag.
+r1a أَعْطِينِي السِّكِّينَ، مِنْ فَضْلِكِ. = (নারীকে) ছুরিটা দাও। | (To a woman) Give me the knife. | (Tegen een vrouw) Geef me het mes.
+r1b تَفَضَّلْ. اِحْذَرْ! = এই নাও। সাবধান! | Here you are. Careful! | Alsjeblieft. Pas op! ♀ تَفَضَّلِي. اِحْذَرِي!
+r2a أَغْلِقْ بَابَ الثَّلَّاجَةِ، مِنْ فَضْلِكَ. = অনুগ্রহ করে ফ্রিজের দরজা বন্ধ করো। | Please close the fridge door. | Doe de koelkastdeur dicht, alsjeblieft. ♀ أَغْلِقِي بَابَ الثَّلَّاجَةِ، مِنْ فَضْلِكِ.
+r2b حَسَنًا. = আচ্ছা। | All right. | Goed.
+r3a سَلِمَتْ يَدَاكِ! = (রাঁধুনিকে) তোমার হাত নিরাপদ থাকুক! | (To the cook) Bless your hands! | (Tegen de kok) Gezegend zijn je handen!
+r3b سَلَّمَكِ اللَّهُ. = আল্লাহ তোমাকেও নিরাপদ রাখুন। | May Allah keep you safe too. | Moge Allah jou ook beschermen.
+-- dlg
+g0(مَرْيَمُ) أُعِدُّ الشَّايَ. هَلْ تُحِبُّ الشَّايَ يَا أَحْمَدُ؟ = চা বানাচ্ছি। আহমাদ, চা পছন্দ করো? | I'm making tea. Do you like tea, Ahmad? | Ik zet thee. Houd je van thee, Ahmad? SA أَسَوِّي شَاهِي. تِحِبّْ الشَّاهِي يَا أَحْمَد؟ ♀ أُعِدُّ الشَّايَ. هَلْ تُحِبِّينَ الشَّايَ يَا فَاطِمَةُ؟ ♀SA أَسَوِّي شَاهِي. تِحِبِّينْ الشَّاهِي يَا فَاطْمَة؟ ♀T চা বানাচ্ছি। ফাতিমা, চা পছন্দ করো? | I'm making tea. Do you like tea, Fatima? | Ik zet thee. Houd je van thee, Fatima?
+g1(أَحْمَدُ) نَعَمْ، أُحِبُّ الشَّايَ كَثِيرًا. = হ্যাঁ, চা আমার খুব পছন্দ। | Yes, I like tea very much. | Ja, ik houd heel erg van thee. SA إِيه، أَحِبّْ الشَّاهِي مَرَّة.
+g2(مَرْيَمُ) اِمْلَأِ الْقِدْرَ بِالْمَاءِ، مِنْ فَضْلِكَ. = হাঁড়িতে পানি ভরো তো। | Fill the pot with water, please. | Vul de pan met water, alsjeblieft. SA عَبِّ الْقِدْرْ مُويَة، لَوْ سَمَحْت. ♀ اِمْلَئِي الْقِدْرَ بِالْمَاءِ، مِنْ فَضْلِكِ. ♀SA عَبِّي الْقِدْرْ مُويَة، لَوْ سَمَحْتِي.
+g3(أَحْمَدُ) حَسَنًا. وَأَيْنَ أَضَعُ الْقِدْرَ؟ = আচ্ছা। হাঁড়িটা কোথায় রাখব? | All right. And where shall I put the pot? | Goed. En waar zet ik de pan? SA طَيِّب. وِوِينْ أَحُطّْ الْقِدِر؟
+g4(مَرْيَمُ) عَلَى الْمَوْقِدِ. أَشْعِلِ الْمَوْقِدَ. = চুলার ওপর। চুলাটা জ্বালাও। | On the stove. Light the stove. | Op het fornuis. Steek het fornuis aan. SA عَلَى الْغَاز. وَلِّعْ الْغَاز. ♀ عَلَى الْمَوْقِدِ. أَشْعِلِي الْمَوْقِدَ. ♀SA عَلَى الْغَاز. وَلِّعِي الْغَاز.
+g5(أَحْمَدُ) الْمَاءُ يَغْلِي الْآنَ. = পানি এখন ফুটছে। | The water is boiling now. | Het water kookt nu. SA الْمُويَة تِغْلِي الْحِين.
+g6(مَرْيَمُ) أَعْطِنِي عُلْبَةَ الشَّايِ، لَوْ سَمَحْتَ. = চায়ের কৌটাটা দাও তো। | Give me the tea tin, please. | Geef me het theeblik, alsjeblieft. SA عَطْنِي عُلْبَةْ الشَّاهِي، لَوْ سَمَحْت. ♀ أَعْطِينِي عُلْبَةَ الشَّايِ، لَوْ سَمَحْتِ. ♀SA عَطِينِي عُلْبَةْ الشَّاهِي، لَوْ سَمَحْتِي.
+g7(أَحْمَدُ) تَفَضَّلِي. وَهَذِهِ عُلْبَةُ السُّكَّرِ. = এই নাও। আর এই চিনির কৌটা। | Here you are. And this is the sugar tin. | Alsjeblieft. En dit is het suikerblik. SA تَفَضَّلِي. وْهَذِي عُلْبَةْ السُّكَّر.
+g8(مَرْيَمُ) شُكْرًا. أُضِيفُ السُّكَّرَ قَلِيلًا قَلِيلًا. = ধন্যবাদ। একটু একটু করে চিনি দিচ্ছি। | Thanks. I'll add the sugar little by little. | Dank je. Ik doe de suiker er beetje bij beetje in. SA مَشْكُور. أَحُطّْ السُّكَّرْ شْوَيّ شْوَيّ. ♀SA مَشْكُورَة. أَحُطّْ السُّكَّرْ شْوَيّ شْوَيّ.
+g9(أَحْمَدُ) مَا أَطْيَبَ الرَّائِحَةَ! = কী সুন্দর ঘ্রাণ! | What a lovely smell! | Wat ruikt dat lekker! SA مَا أَطْيَبْ الرِّيحَة!
+g10(مَرْيَمُ) اِحْذَرْ! الْقِدْرُ سَاخِنَةٌ. = সাবধান! হাঁড়িটা গরম। | Careful! The pot is hot. | Pas op! De pan is heet. SA انْتِبِهْ! الْقِدْرْ حَارّ. ♀ اِحْذَرِي! الْقِدْرُ سَاخِنَةٌ. ♀SA انْتِبْهِي! الْقِدْرْ حَارّ.
+g11(أَحْمَدُ) أَصُبُّ الشَّايَ فِي الْكُوبِ لِأُمِّي. = মায়ের জন্য কাপে চা ঢালছি। | I'm pouring the tea into a cup for Mum. | Ik schenk thee in een kopje voor mama. SA أَصُبّْ الشَّاهِي فِي الْكُوبْ لِأُمِّي.
+g12(الْأُمُّ) مَا شَاءَ اللَّهُ! سَلِمَتْ يَدَاكِ يَا مَرْيَمُ. = (চা খেয়ে) মাশাআল্লাহ! মারইয়াম, তোমার হাত নিরাপদ থাকুক। | (After drinking the tea) MashaAllah! Bless your hands, Maryam. | (Na de thee) MashaAllah! Gezegend zijn je handen, Maryam. SA مَا شَاءَ الله! تِسْلَمْ يَدِّكْ يَا مَرْيَم.
+g13(مَرْيَمُ) سَلَّمَكِ اللَّهُ يَا أُمِّي. = আল্লাহ আপনাকেও নিরাপদ রাখুন, মা। | May Allah keep you safe too, Mum. | Moge Allah ook jou beschermen, mama. SA الله يِسَلْمِكْ يَا يُمَّه.
+-- story
+p0 أُمِّي مَرِيضَةٌ الْيَوْمَ، فَأَنَا أَدْخُلُ الْمَطْبَخَ وَأَطْبُخُ. = মা আজ অসুস্থ, তাই আমি রান্নাঘরে ঢুকে রান্না করি। | My mother is ill today, so I go into the kitchen and cook. | Mijn moeder is vandaag ziek, dus ga ik de keuken in en kook.
+p1 أَفْتَحُ النَّافِذَةَ، وَأُشَغِّلُ الْمِرْوَحَةَ، وَأَغْسِلُ يَدَيَّ عِنْدَ الْمِغْسَلَةِ. = জানালা খুলি, পাখা চালাই এবং বেসিনে হাত ধুই। | I open the window, switch on the fan and wash my hands at the washbasin. | Ik open het raam, zet de ventilator aan en was mijn handen bij de wasbak.
+p2 ثُمَّ أَبْحَثُ فِي الثَّلَّاجَةِ: هُنَا بَيْضٌ وَبَصَلٌ وَزُجَاجَةُ مَاءٍ بَارِدٍ. = তারপর ফ্রিজে খুঁজি: এখানে ডিম, পেঁয়াজ ও এক বোতল ঠান্ডা পানি। | Then I look in the fridge: here are eggs, onions and a bottle of cold water. | Dan zoek ik in de koelkast: hier zijn eieren, uien en een fles koud water.
+p3 وَفِي الْخِزَانَةِ أَرُزٌّ وَزَيْتٌ وَعُلْبَةُ مِلْحٍ. = আর আলমারিতে চাল, তেল ও লবণের কৌটা। | And in the cupboard there are rice, oil and a box of salt. | En in de kast staan rijst, olie en een doos zout.
+p4 أَوَّلًا أَغْسِلُ الْأَرُزَّ، وَأَمْلَأُ الْقِدْرَ بِالْمَاءِ، وَأُشْعِلُ الْمَوْقِدَ. = প্রথমে চাল ধুই, হাঁড়িতে পানি ভরি এবং চুলা জ্বালাই। | First I wash the rice, fill the pot with water and light the stove. | Eerst was ik de rijst, vul de pan met water en steek het fornuis aan.
+p5 يَغْلِي الْمَاءُ، فَأُضِيفُ الْأَرُزَّ وَقَلِيلًا مِنَ الْمِلْحِ، وَأَضَعُ الْغِطَاءَ عَلَى الْقِدْرِ. = পানি ফোটে, তখন চাল ও একটু লবণ দিই এবং হাঁড়িতে ঢাকনা দিই। | The water boils, so I add the rice and a little salt, and I put the lid on the pot. | Het water kookt, dus voeg ik de rijst en een beetje zout toe en doe het deksel op de pan.
+p6 ثُمَّ آخُذُ السِّكِّينَ وَلَوْحَ التَّقْطِيعِ، وَأُقَشِّرُ الْبَصَلَةَ وَأُقَطِّعُهَا. = তারপর ছুরি ও কাটার বোর্ড নিয়ে পেঁয়াজের খোসা ছাড়াই ও কাটি। | Then I take the knife and the chopping board, peel the onion and cut it. | Dan pak ik het mes en de snijplank, pel de ui en snijd hem.
+p7 عَيْنِي! = উহ্, আমার চোখ! | My eyes! | Mijn oog!
+p8 الْبَصَلُ قَوِيٌّ. = পেঁয়াজ খুব ঝাঁঝালো। | The onion is strong. | De ui is sterk.
+p9 أَمْسَحُ وَجْهِي بِالْمِنْدِيلِ، وَأُسَخِّنُ الزَّيْتَ فِي الْمِقْلَاةِ، وَأَقْلِي الْبَصَلَ وَالْبَيْضَ عَلَى نَارٍ هَادِئَةٍ. = রুমাল দিয়ে মুখ মুছি, কড়াইয়ে তেল গরম করি এবং অল্প আঁচে পেঁয়াজ ও ডিম ভাজি। | I wipe my face with the tissue, heat the oil in the pan and fry the onion and the eggs over a low flame. | Ik veeg mijn gezicht af met het zakdoekje, verhit de olie in de koekenpan en bak de ui en de eieren op laag vuur.
+p10 مَا أَطْيَبَ الرَّائِحَةَ! = কী সুন্দর ঘ্রাণ! | What a lovely smell! | Wat ruikt dat lekker!
+p11 أَذُوقُ الطَّعَامَ: الْمِلْحُ قَلِيلٌ، فَأُضِيفُ الْمِلْحَ وَأُحَرِّكُ الْأَرُزَّ. = খাবার চেখে দেখি: লবণ কম, তাই লবণ দিই এবং ভাত নাড়ি। | I taste the food: there is little salt, so I add salt and stir the rice. | Ik proef het eten: er zit weinig zout in, dus voeg ik zout toe en roer de rijst.
+p12 أُطْفِئُ الْمَوْقِدَ، وَأُنَظِّفُ الطَّاوِلَةَ، وَأَرْمِي الْقِشْرَ فِي سَلَّةِ الْمُهْمَلَاتِ. = চুলা নেভাই, টেবিল পরিষ্কার করি, খোসা ময়লার ঝুড়িতে ফেলি। | I switch off the stove, clean the table and throw the peel in the waste bin. | Ik zet het fornuis uit, maak de tafel schoon en gooi de schillen in de prullenbak.
+p13 ثُمَّ أُعِدُّ كُوبَ شَايٍ بِالسُّكَّرِ، وَأَحْمِلُ الطَّعَامَ إِلَى غُرْفَةِ أُمِّي. = তারপর চিনি দিয়ে এক কাপ চা বানিয়ে খাবার মায়ের ঘরে নিয়ে যাই। | Then I make a cup of tea with sugar and carry the food to my mother's room. | Dan maak ik een kop thee met suiker en breng het eten naar de kamer van mijn moeder.
+p14 أُمِّي تَبْتَسِمُ وَتَقُولُ: «سَلِمَتْ يَدَاكَ!» = মা মুচকি হেসে বলেন: "তোমার হাত নিরাপদ থাকুক!" | My mother smiles and says: “Bless your hands!” | Mijn moeder glimlacht en zegt: “Gezegend zijn je handen!” ♀ أُمِّي تَبْتَسِمُ وَتَقُولُ: «سَلِمَتْ يَدَاكِ!»
+-- sw
+x0 فِي الثَّلَّاجَةِ بَصَلٌ وَمَاءٌ. = ফ্রিজে পেঁয়াজ ও পানি আছে। | There are onions and water in the fridge. | In de koelkast liggen uien en water.
+x1 أُقَشِّرُ الْبَيْضَةَ. = আমি ডিমের খোসা ছাড়াই। | I peel the egg. | Ik pel het ei.
+x2 أَصُبُّ الْمَاءَ فِي الْكُوبِ. = আমি কাপে পানি ঢালি। | I pour the water into the cup. | Ik schenk het water in de beker.
+x3 الْقَلَمُ فِي الدُّرْجِ. = কলমটি ড্রয়ারে। | The pen is in the drawer. | De pen ligt in de la.
+x4 أُخْرِجُ الْمَاءَ مِنَ الثَّلَّاجَةِ. = আমি ফ্রিজ থেকে পানি বের করি। | I take the water out of the fridge. | Ik haal het water uit de koelkast.
+x5 أُضِيفُ الْأَرُزَّ وَالْمِلْحَ. = আমি চাল ও লবণ দিই। | I add the rice and the salt. | Ik voeg de rijst en het zout toe.
+x6 أَعْطِينِي الْمِقْلَاةَ، مِنْ فَضْلِكِ. = (নারীকে) কড়াইটা দাও। | Give me the pan, please. | Geef me de koekenpan, alsjeblieft.
+x7 أَضَعُ الْمِقْلَاةَ عَلَى الْمَوْقِدِ. = আমি কড়াইটি চুলার ওপর রাখি। | I put the pan on the stove. | Ik zet de koekenpan op het fornuis.
+cn নারীকে বললে: أَشْعِلِي — قَطِّعِي — صُبِّي — اِقْلِي / لَا تَقْلِي — ذُوقِي لَا تَصُبَّ: মুদা'আফ ক্রিয়ার নিষেধে শেষে যবর (পাঠ ৫-এর لَا تَقُصَّ-এর মতো)। يَذُوقُ থেকে আমরে মাঝের و পড়ে যায়: ذُقْ; নারীর রূপে ফিরে আসে: ذُوقِي ভুলবেন না: أَعِدَّ الشَّايَ = চা তৈরি করো (أَعَدَّ থেকে); أَعِدِ الْكِتَابَ = বইটি ফিরিয়ে রাখো (أَعَادَ থেকে)। | To a woman: أَشْعِلِي — قَطِّعِي — صُبِّي — اِقْلِي / لَا تَقْلِي — ذُوقِي لَا تَصُبَّ: in the prohibition of a muda'af verb the ending is a fatha (like لَا تَقُصَّ in lesson 5). From يَذُوقُ the middle و drops in the amr: ذُقْ; it comes back in the feminine form: ذُوقِي Don't forget: أَعِدَّ الشَّايَ = make tea (from أَعَدَّ); أَعِدِ الْكِتَابَ = put the book back (from أَعَادَ). | Tegen een vrouw: أَشْعِلِي — قَطِّعِي — صُبِّي — اِقْلِي / لَا تَقْلِي — ذُوقِي لَا تَصُبَّ: in het verbod van een muda'af-werkwoord is het einde een fatha (zoals لَا تَقُصَّ in les 5). Bij يَذُوقُ valt in de amr de middelste و weg: ذُقْ; in de vrouwelijke vorm komt hij terug: ذُوقِي Vergeet niet: أَعِدَّ الشَّايَ = zet thee (van أَعَدَّ); أَعِدِ الْكِتَابَ = zet het boek terug (van أَعَادَ).
+duo {"q":[["q0","yusuf","ahmad",{"w":1}],["q5","yusuf","ahmad",{"w":1}],["q6","yusuf","ahmad",{"w":1}]],"c":["c0","c1"],"t":["d2","d8"]}
+img مِلْح	k0,k6,d12,q3a,q3b,p3 ; سُكَّر	k0,k6,d4,q3b,q6b,g7 ; شَاي	d4,g6,g7

@@ -1,0 +1,2142 @@
+كِتَابٌ = বই = Book = Boek  # 1 1 1 1 1 1 1 1 2 2 3 3 3 4 4 4 7 7 7 11 12 16 16 16 16 17 17 17 17 17 17 17 17 21 21 23 24 24 24 24 26 27 30
+هَذَا = এটি, এই (পুংলিঙ্গ) = this (masculine) = dit, deze (mannelijk)  # 1 2 2 3 4 5 5 6 6 7 7 8 8 9 9 10 10 11 11 12 13 13 14 15 16 16 17 18 19 19 20 20 21 21 22 22 23 23 24 25 25 26 27 27 28 28 28 29 29 29 30 30
+غِلَافٌ = মলাট = Cover = Kaft  # 1 1
+عُنْوَانٌ = শিরোনাম; ঠিকানা (পাঠ ১৫) = title; address (lesson 15) = titel; adres (les 15)  # 1 1 1 15 17
+فَصْلٌ = অধ্যায় = Chapter = Hoofdstuk  # 1 1 1 2 17 17
+سَطْرٌ = লাইন = Line = Regel  # 1 1 2
+اِسْمٌ = নাম = Name = Naam  # 1 1 1 2 2 2 2 2 2 10 10 10 10 10 10 10 10 14 15 16 17 18 18 19 23 27 30
+مُؤَلِّفٌ = লেখক = Author = Auteur  # 1 1 17
+قَامُوسٌ = অভিধান = Dictionary = Woordenboek  # 1 1 1 1 1 2 3 7 12 21 21 21 21 21 30 30 30 30
+رَفٌّ = তাক = Shelf = Plank  # 1 1 2 3 4 5 8 17 21 23 24 25
+كُرْسِيٌّ = চেয়ার = Chair = Stoel  # 1 1 2 3 4 7 7 9 10 22 22
+صَفْحَةٌ = পৃষ্ঠা = Page = Bladzijde  # 1 1 1 4 17 17 17 26 26 26 26
+هَذِهِ = এটি, এই (স্ত্রীলিঙ্গ) = this (feminine) = dit, deze (vrouwelijk)  # 1 2 3 4 5 5 6 7 7 8 8 9 9 10 10 11 11 12 13 14 15 16 17 17 18 18 19 19 20 20 21 22 22 23 23 24 24 25 25 26 26 27 27 28 28 29 29 30
+كَلِمَةٌ = শব্দ = Word = Woord  # 1 1 1 2 2 12 16 18 24 26 26 27
+صُورَةٌ = ছবি = Picture = Plaatje  # 1 1 1 1 2 2 10 27 27 27 27
+قِصَّةٌ = গল্প = Story = Verhaal  # 1 1 1 1 1 1 3 4 10 10 11 13 17 18 25
+مَجَلَّةٌ = ম্যাগাজিন = magazine = tijdschrift  # 1 1 1 1 1 2 3 7 7 10 12 21
+طَاوِلَةٌ = টেবিল = Table = Tafel  # 1 1 2 3 8 8 12
+يَنْظُرُ = তাকানো = to look = kijken  # 1 1 2 3 4 4 5 5 6 7 12 15 15 15 16 16 16 18 18 18 19 20 24 24 28
+إِلَى = দিকে, পর্যন্ত = to, towards, up to = naar, tot  # 1 2 3 4 5 7 8 9 10 11 12 13 14 15 15 16 17 18 19 20 21 22 23 23 24 24 25 26 27 27 27 28 29 29 30 30 30 30 30 30 30
+يَأْخُذُ = নেওয়া = to take = nemen  # 1 1 1 2 3 4 4 5 7 8 11 12 13 14 17 17 20 21 25 29
+مِنْ = থেকে = from = van, uit  # 1 1 2 2 3 3 4 4 5 6 7 7 8 8 9 9 10 10 11 11 12 12 13 13 14 14 15 15 16 16 17 17 17 18 18 18 18 19 19 19 20 20 20 20 21 21 22 22 23 23 24 24 25 25 25 26 26 27 27 27 27 28 28 28 29 29 30 30 30 30
+يُمْسِكُ = ধরা = to hold = vasthouden  # 1 2
+يَجْلِسُ = বসা = to sit = zitten  # 1 1 1 4 9 9 10 10 10 11 12 14 16 16 16 17 18 23 23 24 26 26 26 26
+عَلَى = ওপরে; -এর ওপর = on; on top of = op; boven op  # 1 2 3 4 5 7 7 8 9 10 11 12 13 13 13 14 15 15 16 17 18 19 20 20 20 21 21 22 22 23 23 23 24 24 25 25 26 26 26 27 27 28 28 28 29 29 30 30 30
+يَضَعُ = রাখা = to put = leggen, zetten  # 1 1 1 1 2 3 3 3 4 4 7 7 7 7 8 8 9 11 19 19 19 23 26 26
+يَقْرَأُ = পড়া = to read = lezen  # 1 1 1 1 2 2 4 4 10 10 10 12 17 17 17 17 18 19 20 23 24 24 24 24 24 27 29
+يَفْتَحُ = খোলা = to open = openen  # 1 2 4 4 4 5 6 7 7 8 9 10 11 12 13 16 18 22 23 24 25 27 28
+الْأَوَّلُ = প্রথম = first = eerste  # 1 2 2 16 16 17 17 18 20 23 28 29 30
+يَقْلِبُ = (পৃষ্ঠা) উল্টানো = to turn (a page) = (een bladzijde) omslaan  # 1
+يُحِبُّ = ভালোবাসা, পছন্দ করা = to love, to like = houden van  # 1 1 4 4 4 5 5 8 8 8 9 10 10 11 11 12 12 14 14 14 14 16 17 23 24 24 24 24 25 25 26 26 26 28 29 29 30 30 30
+يُغْلِقُ = বন্ধ করা = to close, to switch off = sluiten, uitzetten  # 1 1 1 2 3 3 4 4 5 11 13 16 17 22 24
+يُعِيدُ = ফিরিয়ে রাখা = to put back = terugzetten  # 1 2 5 7 10 11 17 17 17 17 17 17 24 24 26
+مَا = কী; না (অতীতে) = what; not (in the past) = wat; niet (in het verleden)  # 1 2 3 4 5 6 7 8 9 10 11 12 14 14 15 16 17 18 19 20 20 21 22 23 24 26 27 27 28 29 30
+هَلْ = কি (প্রশ্নসূচক) = question particle (yes/no) = vraagpartikel (ja/nee)  # 1 2 3 4 5 5 6 6 7 8 8 9 10 11 12 13 13 14 14 15 15 16 17 17 18 19 19 19 20 21 22 23 24 25 26 27 28 28 29 30 30 30
+لَا = না = no, not = nee, niet  # 1 1 2 3 4 5 6 7 8 9 9 10 11 11 12 12 13 13 14 15 15 16 16 17 17 18 19 20 21 22 22 23 23 24 24 25 26 27 27 27 28 29 29 30 30
+أَيْنَ = কোথায় = Where = Waar  # 1 2 2 3 3 5 5 6 7 7 8 8 10 12 12 13 14 15 16 17 19 22 23 24 25 25 26 28
+مَاذَا = কী = what = wat  # 1 2 3 5 5 7 7 8 9 10 10 11 12 12 14 15 16 17 19 22 22 23 23 24 25 26 27 27 28 30
+مَتَى = কখন = When = Wanneer  # 1 3 4 5 6 9 11 12 13 14 17 18 18 23 24 25 26 28 29 30
+كُلُّ = প্রত্যেক, সব = each, all = elk, alle  # 1 3 3 4 5 6 7 8 8 9 9 10 10 10 11 12 12 12 12 13 13 14 14 15 16 16 16 17 17 18 18 18 18 19 19 21 21 21 21 21 22 22 22 23 24 24 24 25 26 26 26 27 27 27 28 29 29 29 30 30 30 30
+يَوْمٌ = দিন = Day = Dag  # 1 6 8 10 11 11 12 13 13 13 13 17 17 17 17 18 18 19 19 19 19 19 22 23 23 24 25 25 25 25 25 26 26 27 27 28 28 28 29 30 30 30
+مُفَضَّلٌ = প্রিয়, সবচেয়ে পছন্দের = favourite = favoriet  # 1 9 16 27
+كَيْفَ = কেমন, কীভাবে = how = hoe  # 1 7 8 9 10 11 12 13 13 14 15 16 18 21 23 26 27 27 27 28 29 30 30
+جَمِيلٌ = সুন্দর = beautiful, nice = mooi  # 1 2 4 6 6 10 12 12 13 20 23 30
+مُفِيدٌ = উপকারী = useful = nuttig  # 1 1 1 26 27 27
+اِفْتَحْ = খোলা = to open = openen  # 1 1 4 4 4 7 7 11 11 16 16 16 23 26 28
+اِقْلِبْ = (পৃষ্ঠা) উল্টানো = to turn (a page) = (een bladzijde) omslaan  # 1 1
+يُمَزِّقُ = ছেঁড়া = to tear = scheuren  # 1 1 1
+اِجْلِسْ = বসা = to sit = zitten  # 1 9 11 14 29
+خُذْ = নেওয়া = to take = nemen  # 1 1 2 9 11 15 21 21
+أَعِدْ = ফিরিয়ে রাখা = to put back = terugzetten  # 1 1 10 10 17 17 17 17 24 24 25 26
+السَّلَامُ = শান্তি, সালাম = peace, salam = vrede, salam  # 1 10 10 11 12 14 15 16 17 19 22 23 28 29 30
+عَلَيْكُمْ = তোমাদের ওপর = upon you (plural) = op jullie  # 1 1 10 10 11 11 12 12 14 14 15 15 16 16 17 17 19 19 22 23 23 28 28 29 29 30
+فَضْلِكَ = তোমার অনুগ্রহ (مِنْ فَضْلِكَ = দয়া করে) = your kindness (مِنْ فَضْلِكَ = please) = je goedheid (مِنْ فَضْلِكَ = alsjeblieft)  # 1 2 3 4 5 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30
+تَفَضَّلْ = এই নিন = here you are = alstublieft  # 1 1 2 2 3 3 5 5 6 6 7 7 8 8 9 9 11 13 13 14 14 15 15 16 16 17 17 18 18 19 19 20 20 21 21 22 22 24 24 25 26 26 27 27 28 28 29 29 30 30
+لَوْ = যদি = if = als  # 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 21 22 23 24 25 26 27 28 29
+سَمَحْتَ = অনুমতি দিলে (لَوْ سَمَحْتَ = অনুগ্রহ করে) = if you permit (لَوْ سَمَحْتَ = please) = als u toestaat (لَوْ سَمَحْتَ = alstublieft)  # 1 2 4 6 7 8 10 11 12 13 14 15 16 17 18 19 21 22 23 24 25 26 27 28 29
+حَسَنًا = আচ্ছা, ঠিক আছে = all right, OK = goed, oké  # 1 3 4 5 6 7 8 12 13 14 15 16 17 18 19 21 22 23 24 25 26 27 28 29
+اُنْظُرْ = দেখো = look = kijk  # 1 7 10 21 22 24 26
+أَجْمَلُ = আরও সুন্দর, সবচেয়ে সুন্দর = more beautiful, most beautiful = mooier, mooist  # 1 2 4 10 12 14 19 19 20 20 30
+شُكْرًا = ধন্যবাদ = thank you = dank je  # 1 2 3 5 6 8 9 10 11 14 19 21
+عَفْوًا = স্বাগতম; মাফ করবেন = you're welcome; excuse me = graag gedaan; pardon  # 1
+يَا = হে (ডাকার শব্দ) = O (vocative particle) = o (aanspreekpartikel)  # 1 2 3 4 5 7 8 9 10 11 12 13 14 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30
+يُوسُفُ = ইউসুফ (নাম) = Yusuf (name) = Yusuf (naam)  # 1 9 10 12 12 12 14 15 15 16 16 18 20 28 30 30 30
+جَمِيلَةٌ = সুন্দর = beautiful, nice = mooi  # 1 2 3 7 11 15 17 17 20 24 30
+مَنْ = কে = who = wie  # 1 2 3 4 7 10 10 11 12 13 14 15 16 16 20 22 23 23 24 25 26 27 28
+نَعَمْ = হ্যাঁ = yes = ja  # 1 2 3 4 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30
+أَنْتَ = তুমি (পুরুষ) = you (man) = jij (man)  # 1 1 2 3 3 4 4 6 6 7 9 9 9 10 15 15 18 18 18 19 19 20 21 22 23 25 26 26 27 28 29 30
+كَثِيرًا = অনেক, খুব = a lot, very = veel, erg  # 1 3 8 9 10 11 12 14 17 18 20 21 24 25 27 28 30
+فِي = -এ, ভেতরে = in, inside = in, binnenin  # 1 2 3 3 4 5 6 7 8 8 9 9 10 10 10 11 11 12 12 13 14 15 16 17 17 18 18 19 19 19 20 21 21 22 22 23 23 23 24 24 24 25 25 26 26 26 27 27 28 29 30 30
+ثُمَّ = তারপর = then = daarna  # 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 21 22 23 24 25 26 27 28 29 30
+مَعْنًى = অর্থ = Meaning = Betekenis  # 1 24
+أُعِيدُهُ = সেটি ফিরিয়ে রাখি = I put it back = ik leg het terug  # 1
+اِجْلِسِي = বসা = to sit = zitten  # 1 9
+فَضْلِكِ = তোমার অনুগ্রহ (مِنْ فَضْلِكَ = দয়া করে) = your kindness (مِنْ فَضْلِكَ = please) = je goedheid (مِنْ فَضْلِكَ = alsjeblieft)  # 1 3 7 9 10 11 12 13 14 15 17 19 20 22 23 24 26 27 30
+سَمَحْتِ = অনুমতি দিলে (لَوْ سَمَحْتَ = অনুগ্রহ করে) = if you permit (لَوْ سَمَحْتَ = please) = als u toestaat (لَوْ سَمَحْتَ = alstublieft)  # 1 4 6 7 8 10 11 13 15 16 22 23 24 26 27 28
+اُنْظُرِي = দেখো = look = kijk  # 1 7 10 22 24 26
+زَيْنَبُ = যায়নাব (নাম) = Zaynab (name) = Zaynab (naam)  # 1 10 12 14 18 20 30
+قَلَمٌ = কলম = Pen = Pen  # 2 2 2 2 2 2 2 2 3 3 3 4 7 8 12 14 16 16 17 17 17 18 18 18 21 21 21 21 26
+رَصَاصٌ = সিসা (قَلَمُ رَصَاصٍ = পেনসিল) = lead (قَلَمُ رَصَاصٍ = pencil) = lood (قَلَمُ رَصَاصٍ = potlood)  # 2 2
+دَفْتَرٌ = খাতা = Notebook = Schrift  # 2 2 2 2 3 3 3 3 4 4 12 12 13 16 16 16 16 16 17 17 17 17 21 21 21 21 21 21 26
+حَرْفٌ = বর্ণ, হরফ = letter = letter  # 2 24 24 25
+خَطٌّ = রেখা; হাতের লেখা = line; handwriting = lijn; handschrift  # 2 2 2 12 27
+خَطَأٌ = ভুল = Wrong = Fout  # 2 2 2 16 24 26 30
+تَارِيخٌ = তারিখ = Date = Datum  # 2 2 16 21
+الْيَوْمَ = আজ = today = vandaag  # 2 3 6 7 8 9 11 13 16 16 18 21 23 23 24 24 25 25 26 27 28 28 29 30
+وَاجِبٌ = বাড়ির কাজ = Homework = Huiswerk  # 2 2 2 3 4 16 16
+وَرَقَةٌ = কাগজ = Paper = Papier  # 2 2 3 5 6 7 7 7 7 16 16 17 18 18 18 18 18 18 20 25 25 25 25 25 26 26 27
+مِمْحَاةٌ = রাবার = Eraser = Gum  # 2 2 2 2 3 16
+مِسْطَرَةٌ = স্কেল = Ruler = Liniaal  # 2 2 2 2 3 4 7
+مِبْرَاةٌ = শার্পনার = Sharpener = Puntenslijper  # 2 2 2 3
+جُمْلَةٌ = বাক্য = Sentence = Zin  # 2 2 2 2 26 26
+يَبْرِي = (পেনসিল) চোখা করা = to sharpen (a pencil) = (een potlood) slijpen  # 2 4
+يَكْتُبُ = লেখা = to write = schrijven  # 2 2 2 2 12 12 16 16 16 17 17 17 18 18 19 25 26 26 30
+يَرْسُمُ = আঁকা = to draw = tekenen  # 2 2 2 2
+يَنْسَخُ = নকল করা = to copy = overschrijven  # 2 2 2 2 17 17 26
+هُنَا = এখানে = here = hier  # 2 3 5 6 7 8 9 11 12 14 15 17 19 23 23 26 27 28 29 30
+يَمْسَحُ = মোছা = to wipe = afvegen  # 2 8 9 22 22 22
+يُصَحِّحُ = শুদ্ধ করা = to correct = verbeteren  # 2 2 2 24 24 24
+يُنْهِي = শেষ করা = to finish = afmaken  # 2 2 4 17 25 25 25 25
+أَحْمَدُ = আহমাদ (নাম) = Ahmad (name) = Ahmad (naam)  # 2 3 4 7 8 9 10 11 12 13 14 16 18 20 21 22 23 24 26 26 27 28 28 29 30 30
+مَرْيَمُ = মারইয়াম (নাম) = Maryam (name) = Maryam (naam)  # 2 5 8 9 10 11 14 18 21 21 26
+يَفْعَلُ = করা = to do = doen  # 2 2 5 5 8 8 12 12 17 17 22 22 23 26 27 27 27 30 30
+عِنْدَ = কাছে = near = dichtbij  # 2 2 2 6 6 8 10 10 10 11 12 12 12 13 14 15 16 17 17 19 19 19 20 20 20 23 25 25 27 27 27 28 28 28 28 28 29 29 29 29 29 29 30 30 30
+آسِفٌ = দুঃখিত = sorry = sorry, het spijt me  # 2 5 7 12 15 16 21 22 23 24 25 29 30
+أَخِي = আমার ভাই = my brother = mijn broer  # 2 4 5 9 9 10 14 21 26 30
+كَمْ = কত = how many, how much = hoeveel  # 2 12 17 19 19 21 21 21 21 21 22 23 24 25 26 27 28 29 29 29
+كَثِيرَةٌ = অনেক = many, a lot = veel  # 2 3 10 12 16 18 20 20 24 26 27
+اُكْتُبْ = লেখা = to write = schrijven  # 2 2 15 16 16 16 26 29
+اِمْسَحْ = মোছা = to wipe = afvegen  # 2 2
+يَشْطُبُ = কেটে দেওয়া = to cut (for someone) = afsnijden (voor iemand)  # 2 2
+اُرْسُمْ = আঁকা = to draw = tekenen  # 2 2
+اِبْرِ = (পেনসিল) চোখা করা = to sharpen (a pencil) = (een potlood) slijpen  # 2
+يَطْوِي = ভাঁজ করা = to fold = vouwen  # 2 2 4 5 6
+صَحِّحْ = শুদ্ধ করা = to correct = verbeteren  # 2 2 2
+بِالطَّبْعِ = অবশ্যই = of course = natuurlijk  # 2 3 5 6 19 20 22
+أَعْطِنِي = আমাকে দাও = give me = geef me  # 2 5 6 7 8 11 12 13 16 18 19 21 22 27 29
+يَسْتَعِيرُ = ধার নেওয়া = to borrow = lenen  # 2 3 17 17 17 17 17
+بَأْسَ = অসুবিধা (لَا بَأْسَ = কোনো সমস্যা নেই) = harm (لَا بَأْسَ = no problem) = bezwaar (لَا بَأْسَ = geen probleem)  # 2 3 12 15 16 17 19 21 22 23 25 28 30
+أَحْسَنْتِ = শাবাশ! (নারীকে) = Well done! (to a woman) = Goed zo! (tegen een vrouw)  # 2
+اُنْظُرْ إِلَى = তাকানো = to look = kijken  # 2 27 27
+أَحْسَنْتَ = শাবাশ! (পুরুষকে) = Well done! (to a man) = Goed zo! (tegen een man)  # 2 16 22 23 24 27
+أَنَا = আমি = I = ik  # 2 4 5 5 6 6 7 8 9 9 10 11 11 12 12 13 14 15 17 18 20 22 23 23 24 25 25 27 28 30
+لَكِنْ = কিন্তু = but = maar  # 2 15 17 18 20 20 22 23 24 24 25 27 29
+أَنْتِ = তুমি (নারী) = you (woman) = jij (vrouw)  # 2
+فَضْلِكِ = তোমার অনুগ্রহ (مِنْ فَضْلِكِ = দয়া করে) = your kindness (مِنْ فَضْلِكِ = please) = je goedheid (مِنْ فَضْلِكِ = alsjeblieft)  # 2 4 5 6 8 28
+رَسْمٌ = আঁকা = to draw = tekenen  # 2
+ضَعْ = রাখা = to put = leggen, zetten  # 2 5 7 7 23 23 27 27 27 28 29
+الْآنَ = এখন = Now = Nu  # 2 3 4 5 7 8 9 10 11 12 15 16 19 21 22 23 23 24 25 26 27 28 30 30
+فَاطِمَةُ = ফাতিমা (নাম) = Fatima (name) = Fatima (naam)  # 2 3 4 7 8 9 10 11 12 13 14 18 20 24 26 27 28 29 30
+آسِفَةٌ = দুঃখিত = sorry = sorry, het spijt me  # 2 7 12 16 21 22 23 24 30
+اُرْسُمِي = আঁকা = to draw = tekenen  # 2
+اِبْرِي = (পেনসিল) চোখা করা = to sharpen (a pencil) = (een potlood) slijpen  # 2
+جَيْبٌ = পকেট = Pocket = Zak  # 3 3 3 3 10 29
+سَحَّابٌ = চেইন (জিপার) = zip = rits  # 3 3
+حَقِيبَةٌ = ব্যাগ = Bag = Tas  # 3 3 3 3 3 3 3 3 3 4 5 5 6 6 6 7 7 7 7 10 13 14 16 22 23
+مِفْتَاحٌ = চাবি = Key = Sleutel  # 3 3 3 3 3 13 13 26
+هَاتِفٌ = ফোন = The phone = De telefoon  # 3 3 3 3 4 10 10 12 12 12 12 12 12 13 15 15 15 16 16 16 23 23 23 27 27 27 27 27 27 27 27
+شَاحِنٌ = চার্জার = Charger = Oplader  # 3 3 3 4 12 12 26 27
+مِنْدِيلٌ = রুমাল, টিস্যু = handkerchief, tissue = zakdoek, tissue  # 3 3 8 13 22 22 28
+مَحْفَظَةٌ = মানিব্যাগ = Wallet = Portemonnee  # 3 3
+بِطَاقَةٌ = কার্ড = Card = Kaart  # 3 3 17 17 17 17
+نَظَّارَةٌ = চশমা = Glasses = Bril  # 3 3 3 3 3 4 10 13
+مِظَلَّةٌ = ছাতা = Umbrella = Paraplu  # 3 3 3 3 3 3 3 13 13 13 13 13
+زُجَاجَةٌ = বোতল = bottle = fles  # 3 3 7 8 8 19 21 29 29
+مَاءٌ = পানি = water = water  # 3 3 4 5 5 5 8 8 8 8 8 9 9 13 13 21 22 22 22 22 26 28 28 28 28 29 29 30
+عُلْبَةٌ = বাক্স, কৌটা = box, tin = doos, blik  # 3 3 3 5 8 8 8 8 14 21 27 29
+الطَّعَامُ = খাবার = food = eten  # 3 8 9 9 9 14 27 29
+يُفَرِّغُ = খালি করা = to empty = leegmaken  # 3 3 3
+يُرَتِّبُ = গোছানো = tidy = netjes  # 3 3 3 4 4 6 10 11 19 25
+يُدْخِلُ = ঢোকানো = to put in = erin stoppen  # 3 3 3 3 11 22
+يَمْلَأُ = ভরা = to fill = vullen  # 3 8 8
+يَشْحَنُ = চার্জ দেওয়া = to charge = opladen  # 3 3 4 12
+أَبْحَثُ = খুঁজি = I look for = ik zoek  # 3 5 6 8 12 14 15 17
+عَنْ = সম্পর্কে; থেকে = about; from = over; van  # 3 3 6 7 10 10 11 12 12 13 14 14 15 15 16 16 16 17 17 18 18 18 21 23 23 23 23 24 24 25 25 26 27 28 29 29 29 30
+يَتَذَكَّرُ = মনে করা = to think, to consider = denken, achten  # 3
+يُخْرِجُ = বের করা = to take out = eruit halen  # 3 3 8 9 10 16 27
+يَحْمِلُ = বহন করা = to carry = dragen  # 3 3 3 5 8 10 19 19 24
+كَتِفٌ = কাঁধ = Shoulder = Schouder  # 3 3 5 20 23 23
+يَنْسَى = ভুলে যাওয়া = To forget = Vergeten  # 3 3 3 15 18 18 22 24 25 29 30
+يَبْحَثُ = খোঁজা = to look for = zoeken  # 3 3 3 17 17
+ثَقِيلٌ = ভারী = heavy = zwaar  # 3 10 19
+جِدًّا = খুব = very = heel, erg  # 3 9 13 14 15 19 20 25 26 27
+أُخْتٌ = বোন = sister = zus  # 3 10 10 10 14 19 19 21 26 29
+لَيْلَةٌ = রাত = night = nacht  # 3 18 18
+اِحْمِلْ = বহন করা = to carry = dragen  # 3 3 22 24
+أَخْرِجْ = বের করা = to take out = eruit halen  # 3 3 16
+اِشْحَنْ = চার্জ দেওয়া = to charge = opladen  # 3 3 27
+تَنْسَ = ভুলো (لَا تَنْسَ = ভুলো না) = forget (لَا تَنْسَ = don't forget) = vergeet (لَا تَنْسَ = vergeet niet)  # 3 5 9 10 11 12 13 14 19 21 22 24 25 26 29 30
+رَتِّبْ = গোছানো = tidy = netjes  # 3 3 4 4 7 7
+عَلِّقْ = ঝুলিয়ে রাখা = to hang up = ophangen  # 3 3
+سُرُورٍ = আনন্দ (بِكُلِّ سُرُورٍ = সানন্দে) = joy (بِكُلِّ سُرُورٍ = with pleasure) = vreugde (بِكُلِّ سُرُورٍ = graag)  # 3 4 6 7 8 9 10 11 12 13 14 15 16 17 18 19 22 24 25 26 27 29 30
+أَعْطِ = দেওয়া = to give = geven  # 3 8 28
+سَمَحْتِ = অনুমতি দিলে (لَوْ سَمَحْتِ = অনুগ্রহ করে) = if you permit (لَوْ سَمَحْتِ = please) = als u toestaat (لَوْ سَمَحْتِ = alstublieft)  # 3 5 9
+لَحْظَةً = এক মুহূর্ত = just a moment = momentje  # 3 5 12 13 16 20 22 26 29 30 30 30
+مَعَ = সঙ্গে = with = met  # 3 10 11 12 13 14 15 15 16 17 19 19 20 21 22 22 23 24 24 24 24 25 25 25 26 27 28 28 29 29 29 30 30 30
+السَّلَامَةِ = নিরাপত্তা (مَعَ السَّلَامَةِ = বিদায়, নিরাপদে থাকো) = safety (مَعَ السَّلَامَةِ = goodbye, stay safe) = veiligheid (مَعَ السَّلَامَةِ = tot ziens, het ga je goed)  # 3 11 14 19 21
+هَيَّا = চলো = come on, let's = kom, laten we  # 3 6 9 18 22 23 28
+الْحَمْدُ = প্রশংসা = praise = lof  # 3 4 5 6 7 9 9 10 11 12 12 13 14 14 15 18 18 22 26 28 28 29 30 30
+لِلَّهِ = আল্লাহর জন্য = for Allah = voor Allah  # 3 4 5 6 7 9 10 11 12 13 14 15 18 22 26 28 29 30
+أَثْقَلُ = আরও ভারী, সবচেয়ে ভারী = heavier, heaviest = zwaarder, zwaarst  # 3
+يَدٌ = হাত = hand = hand  # 3 3 9 9 9 14 15 16 16 19 20 22 22 24 26 30
+صَحِيحٌ = ঠিক = Correct = Goed  # 3 6 15 22 23 27 27
+بِنَا = আমাদের নিয়ে = with us = met ons  # 3 6 12 18 22 23 28
+قَدِيمَةٌ = পুরোনো = old = oud  # 3 7 10 13 15 17 18 20 23 26 26
+لَكِنِّي = কিন্তু আমি = but I = maar ik  # 3 15 21 30
+تَنْسَيِ = ভুলো (لَا تَنْسَ = ভুলো না) = forget (لَا تَنْسَ = don't forget) = vergeet (لَا تَنْسَ = vergeet niet)  # 3 5 9 10 12 13 19 21 25 26
+سَرِيرٌ = খাট, বিছানা = bed = bed  # 4 4 4 4 4 7 7 28
+وِسَادَةٌ = বালিশ = pillow = kussen  # 4 4 4 4 7 12
+بَطَّانِيَّةٌ = কম্বল = blanket = deken  # 4 4 5 7 7 28
+مُنَبِّهٌ = অ্যালার্ম ঘড়ি = Alarm clock = Wekker  # 4 4 4 4 5 13 13 18
+سَاعَةٌ = ঘড়ি; ঘণ্টা = watch, clock; hour = horloge, klok; uur  # 4 4 14 19 19 20 21 22 25 25 26 26 26 27 27 27 28 28
+نَافِذَةٌ = জানালা = window = raam  # 4 4 4 7 7 7 8 11 12 14 16 24 30
+سِتَارَةٌ = পর্দা = Curtain = Gordijn  # 4 4 5 7
+مِصْبَاحٌ = বাতি = lamp = lamp  # 4 4 5 7 12 21
+يَرِنُّ = বাজা = To ring = Rinkelen  # 4 11 12 13 29
+فَجْرٌ = ভোর, ফজর = dawn, Fajr = dageraad, Fajr  # 4 4 5 10 13 14 20 23 23 24
+يَسْتَيْقِظُ = জাগা = to wake up = wakker worden  # 4 4 4 4 4 5 10 11 28
+يُطْفِئُ = বন্ধ করা, নেভানো = to switch off, to put out = uitzetten, doven  # 4 4 4 4 5 5 8 23 26
+يَتَثَاءَبُ = হাই তোলা = to yawn = gapen  # 4
+يَتَمَطَّى = আড়মোড়া ভাঙা = to stretch = zich uitrekken  # 4 4
+يَقُومُ = ওঠা, দাঁড়ানো = to get up, to stand = opstaan, staan  # 4 5 10 12 23
+يُزِيحُ = সরানো = to move, to shift = verplaatsen  # 4 5 7
+يَشْرَبُ = পান করা = to drink = drinken  # 4 4 5 11 28 28
+يُصَلِّي = নামাজ পড়া = to pray = bidden  # 4 10 22 23 23 23 23
+يَنَامُ = ঘুমানো = to sleep = slapen  # 4 4 4 4 4 4 7 7 10 10 18 30
+اللَّيْلُ = রাত = night = nacht  # 4 9 12 24 28
+مُبَكِّرًا = তাড়াতাড়ি = early, quickly = vroeg, snel  # 4 11 13 16 17 18 25
+يُوقِظُ = (কাউকে) জাগানো = to wake (someone) = (iemand) wekken  # 4 4 4
+صَبَاحٌ = সকাল = Morning = Ochtend  # 4 4 4 9 12 16 19 24 25 25 28 29
+أَيَّهُمَا = দুটির কোনটি = which of the two = welke van de twee  # 4 14 19
+أَمْ = নাকি (দুটির একটি) = or (one of two) = of (een van de twee)  # 4 6 9 11 12 12 14 16 19 20 20 21 23 26
+مَسَاءٌ = সন্ধ্যা = evening = avond  # 4 4 6 10 11 12 13 14 15 18 20 21 24 25 27 29 29
+اِسْتَيْقِظْ = জাগা = to wake up = wakker worden  # 4
+مُتَأَخِّرًا = দেরিতে = late = laat  # 4 4 10 10 11 11 13 13 18 18
+نَمْ = ঘুমানো = to sleep = slapen  # 4
+قُمْ = ওঠা, দাঁড়ানো = to get up, to stand = opstaan, staan  # 4
+يَتَأَخَّرُ = দেরি করা = to be late = laat zijn  # 4 4 5 5 11 11 13 13 17 17 25 25 25 25
+أَزِحْ = সরানো = to move, to shift = verplaatsen  # 4 4
+أَطْفِئْ = বন্ধ করা, নেভানো = to switch off, to put out = uitzetten, doven  # 4 4 23 23 26 26
+أَيْقِظْ = (কাউকে) জাগানো = to wake (someone) = (iemand) wekken  # 4 14 14
+ضَوْءٌ = আলো = Light = Licht  # 4 4 5 26
+بَعْدَ = পরে = after, later = na, later  # 4 6 7 8 9 10 11 12 13 14 15 16 17 17 18 20 21 22 22 23 24 24 25 26 28 29 30 30
+قَلِيلٌ = অল্প = a little = een beetje  # 4 7 8 8 12 14 22 23 25
+تُصْبِحُ = (تُصْبِحُ عَلَى خَيْرٍ = শুভরাত্রি) = (تُصْبِحُ عَلَى خَيْرٍ = good night) = (تُصْبِحُ عَلَى خَيْرٍ = welterusten)  # 4
+خَيْرٌ = ভালো, কল্যাণ = good, wellbeing = goed, welzijn  # 4 30
+أَهْلٌ = পরিবার, আপনজন = family, relatives = familie  # 4 30 30 30 30
+الْخَيْرِ = কল্যাণ, ভালো (صَبَاحُ الْخَيْرِ = সুপ্রভাত) = good (صَبَاحُ الْخَيْرِ = good morning) = goed (صَبَاحُ الْخَيْرِ = goedemorgen)  # 4 25 30
+النُّورِ = আলো (صَبَاحُ النُّورِ = সুপ্রভাত, উত্তরে) = light (صَبَاحُ النُّورِ = good morning, in reply) = licht (صَبَاحُ النُّورِ = goedemorgen, als antwoord)  # 4 25
+أُمٌّ = মা = Mother = Moeder  # 4 7 8 8 9 10 10 10 10 10 11 11 12 12 12 12 12 13 14 14 14 15 17 19 24 25 28 29 29 30 30 30 30
+نَعْسَانُ = ঘুম পাচ্ছে (এমন) = sleepy = slaperig  # 4 5
+وَقْتٌ = সময় = Time = Tijd  # 4 9 12 14 16 16 18 18 18 23 24 25 25 25 26 27 27 27 27 30
+نَامَ = ঘুমানো = to sleep = slapen  # 4 4 13 14 18 18
+جَيِّدًا = ভালোভাবে = well, properly = goed  # 4 9 10 12 16 18 19 21 22 24 25 28 29 30
+صَلِّ = নামাজ পড়া = to pray = bidden  # 4 4
+قَصِيرٌ = খাটো = Short = Kort  # 4 12 18 27
+لَكِنَّ = কিন্তু = but = maar  # 4 9 12 14 17 17 19 20 21 24 26 29
+صَلَاةٌ = নামাজ (صَلَّى-এর মাসদারও) = prayer (also masdar of صَلَّى) = gebed (ook masdar van صَلَّى)  # 4 6 9 10 11 12 12 13 17 17 18 20 22 22 23 23 23 23 23 23 23 23 23 23 24 27 27
+شَمْسٌ = সূর্য = Sun = Zon  # 4 6 29 29
+بِسُرْعَةٍ = তাড়াতাড়ি = early, quickly = vroeg, snel  # 4 5 9 10 12 13 14 26 30
+مِصْبَاحِي = আমার বাতি = my lamp = mijn lamp  # 4
+اِسْتَيْقِظِي = জাগা = to wake up = wakker worden  # 4
+نَامِي = ঘুমানো = to sleep = slapen  # 4
+قُومِي = ওঠা, দাঁড়ানো = to get up, to stand = opstaan, staan  # 4
+تُصْبِحِينَ = (تُصْبِحُ عَلَى خَيْرٍ = শুভরাত্রি) = (تُصْبِحُ عَلَى خَيْرٍ = good night) = (تُصْبِحُ عَلَى خَيْرٍ = welterusten)  # 4
+نَعْسَى = ঘুম পাচ্ছে (এমন) = sleepy = slaperig  # 4 5
+حَمَّامٌ = বাথরুম = bathroom = badkamer  # 5 5 5 5
+مِغْسَلَةٌ = বেসিন = washbasin = wastafel  # 5 5 8 22
+صُنْبُورٌ = কল = Tap = Kraan  # 5 5 8 22 22
+مِرْآةٌ = আয়না = mirror = spiegel  # 5 5 6 6 20
+صَابُونٌ = সাবান = soap = zeep  # 5 5 5 5 5 5 6 29
+فُرْشَاةٌ = ব্রাশ = brush = borstel  # 5 5 5 5 5
+سِنٌّ = দাঁত = tooth = tand  # 5 5 5 5 5
+مَعْجُونٌ = পেস্ট = toothpaste = tandpasta  # 5 5 5
+مِنْشَفَةٌ = তোয়ালে = towel = handdoek  # 5 5 5 5 5 5 6 22 22
+مُشْطٌ = চিরুনি = comb = kam  # 5 5 5 5 5 5
+مِقَصٌّ = কাঁচি = scissors = schaar  # 5 5
+وَجْهٌ = মুখমণ্ডল = face = gezicht  # 5 5 5 8 13 22 22 22 22 28 28 30 30
+عَيْنٌ = চোখ = Eye = Oog  # 5 5 5 8 24 29 29 29 29 30
+شَعْرٌ = চুল = hair = haar  # 5 5 5 6
+ظُفْرٌ = নখ = nail = nagel  # 5 5 5 5 6
+يَدْخُلُ = প্রবেশ করা = to enter = binnengaan  # 5 7 7 8 11 11 11 15 15 15 16 17 18 20 21 22 23 29
+يَغْسِلُ = ধোয়া = to wash = wassen  # 5 5 6 6 8 8 9 9 11 19 22 22 22 22 22 22 29
+بَارِدٌ = ঠান্ডা = cold = koud  # 5 5 8 19 20 28 29 29
+يَفْرُكُ = ঘষা, কচলানো = to rub = wrijven  # 5 5 5 5
+يَدَيَّ = আমার দুই হাত = my two hands = mijn twee handen  # 5 8 9 22
+يَعْصِرُ = চিপে বের করা = to squeeze out = uitknijpen  # 5
+يُنَظِّفُ = পরিষ্কার করা; (দাঁত) মাজা = to clean; to brush (teeth) = schoonmaken; (tanden) poetsen  # 5 5 8 9
+يَشْطُفُ = পানিতে ধুয়ে ফেলা = to rinse with water = afspoelen  # 5
+يُجَفِّفُ = শুকানো, মোছা = to dry = drogen, afdrogen  # 5 5 5 5 22 22 22
+يُعَلِّقُ = ঝুলিয়ে রাখা = to hang up = ophangen  # 5 6 7 7
+يُمَشِّطُ = চুল আঁচড়ানো = to comb (hair) = (haar) kammen  # 5 5 6
+يَبْتَسِمُ = মুচকি হাসা = to smile = glimlachen  # 5 5 8 10 10 12 16 30 30
+يَخْرُجُ = বের হওয়া = To go out = Naar buiten gaan  # 5 13 13 13 13 13 16 17 18 29
+سَاخِنٌ = গরম = hot = heet, warm  # 5 8 8 13
+يَقُصُّ = কাটা = To cut = Snijden  # 5 5 5 6
+أُسْبُوعٌ = সপ্তাহ = Week = Week  # 5 12 17 17 17 17 17 18 19 20 21 21 24 25 26 28 30 30
+نَظِّفْ = পরিষ্কার করা; (দাঁত) মাজা = to clean; to brush (teeth) = schoonmaken; (tanden) poetsen  # 5 5
+مَشِّطْ = চুল আঁচড়ানো = to comb (hair) = (haar) kammen  # 5 5
+يَسْتَعْمِلُ = ব্যবহার করা = to use = gebruiken  # 5 5 5 13
+جَفِّفْ = শুকানো, মোছা = to dry = drogen, afdrogen  # 5 5
+اِسْتَحِمَّ = গোসল করা = to bathe, to shower = douchen, baden  # 5 5
+يَسْتَحِمُّ = গোসল করা = to bathe, to shower = douchen, baden  # 5 5 5 6
+قُصَّ = কাটা = To cut = Snijden  # 5 5
+دَوْرِي = আমার পালা = my turn = mijn beurt  # 5 28 29 30
+فَارِغٌ = খালি = empty = leeg  # 5 7 12 14 14 21 27 29 30
+مَشْغُولٌ = ব্যস্ত = busy, occupied = bezet, druk  # 5 12 13 14
+جَاهِزٌ = প্রস্তুত = ready = klaar  # 5 6 9
+أَسْرَعَ = তাড়াতাড়ি করা = to hurry = zich haasten  # 5 5 13 30 30
+أَمَامَ = সামনে = In front of = Voor  # 5 7 14 14 15 15 16 20 22 24 26 29 30
+طَوِيلٌ = লম্বা = Tall = Lang  # 5 6 6 14 14 15 20 23 25 26 26 27
+طَوِيلَةٌ = লম্বা = Tall = Lang  # 5 15 19
+أَضَعُهَا = সেগুলো রাখি = I put them = ik leg ze neer  # 5 6 25
+دَوْرٌ = পালা = turn = beurt  # 5 28
+بِجَانِبِ = পাশে (بِـ + جَانِبِ) = beside (بِـ + جَانِبِ) = naast (بِـ + جَانِبِ)  # 5 7 8 9 10 12 14 14 15 16 17 21 22 23 26 27
+كُوبٌ = কাপ, গ্লাস = cup, glass = kopje, glas  # 5 5 8 8 9 9 9 9 9 11 11 11 13 19 25 26 27 28
+أَعْطِينِي = আমাকে দাও = give me = geef me  # 5 6 7 11 12 13 16 22 27 29
+جَاهِزَةٌ = প্রস্তুত = ready = klaar  # 5
+قَمِيصٌ = শার্ট, জামা = shirt = overhemd  # 6 6 6 6 6 6 6 6 7 7 20 20 20 20 20 22 22
+سِرْوَالٌ = প্যান্ট, পায়জামা = trousers = broek  # 6 6 6 6 7
+ثَوْبٌ = লম্বা জামা (জুব্বা); পোশাক = long robe (jubba); garment = lang gewaad (jubba); kledingstuk  # 6 6 6 6 6 6 6 6 6 11 22 22
+عَبَاءَةٌ = বোরকা, আবায়া = abaya = abaya  # 6 6 6 6 6 6
+حِجَابٌ = হিজাব = hijab = hidjab  # 6 6 6 6
+طَاقِيَّةٌ = টুপি = Cap = Pet  # 6 6 6 6 7 22
+مِعْطَفٌ = কোট = coat = jas  # 6 6 6 6 6 7 13 13 28
+جَوْرَبٌ = মোজা = socks = sokken  # 6 6 6 7 13
+حِذَاءٌ = জুতা = shoes = schoenen  # 6 6 6 6 6 6 7 7 7 7 7 7 7 13 13 22 23 27
+حِزَامٌ = বেল্ট = belt = riem  # 6 6 7 14
+زِرٌّ = বোতাম = Button = Knop  # 6 6 26 27 27 27
+أَبْيَضُ = সাদা = White = Wit  # 6 6 6 6 6 6 7 11 16 20 20 23 23
+أَسْوَدُ = কালো = Black = Zwart  # 6 6 6 6 6 6 6 7 8 20 20 20 20
+أَحْمَرُ = লাল = Red = Rood  # 6 6 6 7 16 19 20 20 28
+أَزْرَقُ = নীল = Blue = Blauw  # 6 6 6 6 6 6 20 20 20 20 20 25
+أَخْضَرُ = সবুজ = Green = Groen  # 6 6 6 19 20 20 23
+كَبِيرٌ = বড় = Large = Groot  # 6 7 8 9 10 13 14 15 15 16 17 17 18 18 19 19 20 21 21 21 21 23 23 24 25 25 27 28 29 30 30 30 30
+صَغِيرٌ = ছোট = Small = Klein  # 6 7 10 11 12 13 15 16 18 20 21 21 21 22 22 25 25 26 26 29 29 29 29 30
+قَصِيرَةٌ = ছোট = Small = Klein  # 6 15
+وَاسِعٌ = ঢিলা, প্রশস্ত = Loose, wide = Ruim, wijd  # 6 6 6 12 13 15 20
+ضَيِّقٌ = আঁটসাঁট = Tight = Krap  # 6 6
+نَظِيفٌ = পরিষ্কার = clean = schoon  # 6 6 6 7 23
+يَخْتَارُ = বেছে নেওয়া = to choose = kiezen  # 6 6 6 19 20 20 20 21
+يَكْوِي = ইস্ত্রি করা = to iron = strijken  # 6 6 6 6
+يَلْبَسُ = পরা = to wear = dragen, aantrekken  # 6 6 6 6 10 20 20 20 29 29
+يُزَرِّرُ = বোতাম লাগানো = to do up (buttons) = (knopen) dichtdoen  # 6 6
+يَنْتَعِلُ = জুতা পরা = to put on shoes = schoenen aantrekken  # 6 6 13
+يَبْدَأُ = শুরু করা = To begin = Beginnen  # 6 7 16 17 22 22 22 24 24 25 30
+الْيُمْنَى = ডান (হাত) = right (hand) = rechter (hand)  # 6 9 22 22 23
+يَخْلَعُ = খোলা (পোশাক, জুতা) = to take off (clothes, shoes) = uittrekken (kleren, schoenen)  # 6 6 6 22
+الْيُسْرَى = বাম (হাত) = left (hand) = linker (hand)  # 6 9 10 22 22
+يَفُكُّ = (বোতাম) খোলা = to undo (a button) = (een knoop) losmaken  # 6 6 6
+يُبَدِّلُ = বদলানো = to change = veranderen  # 6 6
+مَلَابِسِي = আমার পোশাক = My clothes = Mijn kleren  # 6 13
+جَدِيدٌ = নতুন = New = Nieuw  # 6 6 6 10 10 11 12 16 16 18 19 20 24 25 25 26 26 26 27 27 27
+وَسِخٌ = ময়লা = dirty = vies  # 6 6 7 13
+يَنْشُرُ = (কাপড়) মেলে দেওয়া; পোস্ট করা, ছড়ানো (পাঠ ২৭) = to hang out (clothes); to post, to spread (lesson 27) = (kleren) ophangen; plaatsen, verspreiden (les 27)  # 6 6 27 27 27
+لَوْنٌ = রং = Colour = Kleur  # 6 6 6 6 6 6 19 20 20 20
+جَدِيدَةٌ = নতুন = New = Nieuw  # 6 12 13 17 18 21 24 27
+أَيُّ = কোন = which = welk  # 6 6 12 19 20 21 29 29 30
+يُعْجِبُ = ভালো লাগা (أَعْجَبَنِي) = to please, to like (أَعْجَبَنِي) = bevallen (أَعْجَبَنِي)  # 6 6 30
+يُعْجِبُنِي = আমার … ভালো লাগে = I like = Ik vind … leuk  # 6
+مَلَابِسُ = পোশাক = clothes = kleren  # 6 6 6 6 7 20 20 20 20 20
+اِلْبَسْ = পরা = to wear = dragen, aantrekken  # 6 6
+اِخْتَرْ = বেছে নেওয়া = to choose = kiezen  # 6 6 19 19 19 20 20
+زَرِّرْ = বোতাম লাগানো = to do up (buttons) = (knopen) dichtdoen  # 6 6
+اِرْبِطْ = বাঁধা = To tie = Vastmaken  # 6 14
+اُنْشُرْ = (কাপড়) মেলে দেওয়া; পোস্ট করা, ছড়ানো (পাঠ ২৭) = to hang out (clothes); to post, to spread (lesson 27) = (kleren) ophangen; plaatsen, verspreiden (les 27)  # 6 6 27
+اِكْوِ = ইস্ত্রি করা = to iron = strijken  # 6
+لِي = আমার জন্য, আমার = for me, mine = voor mij, van mij  # 6 10 11 12 13 15 17 18 19 21 22 23 24 24 25 26 27 28 29 29 30
+مُنَاسِبٌ = মানানসই = suitable = passend  # 6 20
+لَكَ = তোমার জন্য = for you = voor jou  # 6 11 12 17 20 21 24 25 27 29 30
+شَاءَ = চাইলেন (إِنْ شَاءَ اللَّهُ = আল্লাহ চাইলে) = willed (إِنْ شَاءَ اللَّهُ = if Allah wills) = wilde (إِنْ شَاءَ اللَّهُ = als Allah het wil)  # 6 7 8 9 10 11 12 14 17 18 20 21 22 23 24 25 26 27 28 30
+اللَّهُ = আল্লাহ = Allah = Allah  # 6 7 8 9 9 9 10 11 11 12 12 13 13 14 15 15 16 16 17 17 18 18 18 19 20 21 22 22 23 23 24 24 24 25 26 27 28 28 28 29 29 30 30 30 30
+جُمُعَةٌ = জুমা, শুক্রবার = Jumu'ah, Friday = Jumu'ah, vrijdag  # 6
+قَلِيلًا = একটু, অল্প = a little, few = een beetje, weinig  # 6 7 8 8 9 12 13 14 15 16 17 18 20 21 22 23 24 26 27 28 29 30
+اِبْدَأْ = শুরু করা = To begin = Beginnen  # 6 18 22 24
+الْجُمُعَةُ = জুমা, শুক্রবার = Jumu'ah, Friday = Jumu'ah, vrijdag  # 6 11 12 17 19 22 23 25 25
+لَكِنَّهُ = কিন্তু সেটি = but it = maar het  # 6 10 13 18 18 20 23 24 25
+أُعَلِّقُهُ = সেটি ঝুলিয়ে রাখি = I hang it up = ik hang het op  # 6
+قَدِيمٌ = পুরোনো = old = oud  # 6 18 20 20 21 24 24
+نَظِيفَةٌ = পরিষ্কার = clean = schoon  # 6 7 7 23 29
+أَيْضًا = -ও = also, too = ook  # 6 10 12 16 17 19 20 22 23 29 30
+هُنَاكَ = ওখানে = There = Daar  # 6 13 15 17 19 20 23 26
+لِلْمَطَرِ = বৃষ্টির জন্য = for the rain = voor de regen  # 6
+حِجَابًا = হিজাব = a headscarf = een hoofddoek  # 6
+أَبْيَضَ = সাদা = white = wit  # 6
+اِرْبِطِي = বাঁধা = To tie = Vastmaken  # 6 14
+لَكِ = তোমার জন্য = for you = voor jou  # 6 12 17 20 21 29 30
+غُرْفَةٌ = কক্ষ, ঘর = room = kamer  # 7 7 7 7 7 7 7 7 7 8 11 12 13 17 18 18 20 20 28 30
+بَابٌ = দরজা = door = deur  # 7 7 7 8 11 11 13 13 14 14 22 23 23 23 28 29 30
+جِدَارٌ = দেয়াল = wall = muur  # 7 7 16 17 23 25
+أَرْضٌ = মেঝে; মাটি = floor; ground = vloer; grond  # 7 7 7 8 11 20 23 28
+سَقْفٌ = ছাদ (ঘরের ভেতরের দিক) = ceiling = plafond  # 7 7 13
+خِزَانَةٌ = আলমারি = wardrobe = kledingkast  # 7 7 7 7 8 20
+مَكْتَبٌ = পড়ার টেবিল; অফিস (পাঠ ২৫) = desk; office (lesson 25) = bureau; kantoor (les 25)  # 7 7 7 25 25 25 25 25 26
+دُرْجٌ = ড্রয়ার = drawer = la  # 7 7 7 8 12 27
+مِرْوَحَةٌ = পাখা = fan = ventilator  # 7 7 7 8 23
+مُكَيِّفٌ = এসি = air conditioner = airco  # 7 7 7
+سَجَّادَةٌ = কার্পেট; জায়নামাজ = carpet; prayer mat = tapijt; gebedskleed  # 7 7 7 11 20
+مِشْجَبٌ = কাপড় ঝোলানোর স্ট্যান্ড বা হ্যাঙ্গার = clothes stand or hanger = kapstok of kleerhanger  # 7 7 13
+سَلَّةٌ = ঝুড়ি (سَلَّةُ الْمُهْمَلَاتِ = ময়লার ঝুড়ি) = basket (سَلَّةُ الْمُهْمَلَاتِ = wastebasket) = mand (سَلَّةُ الْمُهْمَلَاتِ = prullenbak)  # 7 7 7 8
+مُهْمَلَاتٌ = ময়লা-আবর্জনা = rubbish = afval  # 7 8
+مِكْنَسَةٌ = ঝাড়ু = broom = bezem  # 7 7 7 11
+زَاوِيَةٌ = কোণ = corner = hoek  # 7 7 11 19 23
+يَدْفَعُ = ঠেলা (দরজা, চেয়ার); টাকা দেওয়া (পাঠ ২১) = to push (a door, chair); to pay (lesson 21) = duwen (deur, stoel); betalen (les 21)  # 7 7 7 21 21 21 21 21 29
+الْجَوُّ = আবহাওয়া = weather = weer  # 7 20
+حَارٌّ = গরম = hot = heet, warm  # 7
+يُشَغِّلُ = চালু করা (পাখা, এসি, বাতি) = to switch on (fan, AC, light) = aanzetten (ventilator, airco, licht)  # 7 7 7 7 8 26 27
+يَسْحَبُ = টানা (ড্রয়ার) = to pull (a drawer) = (een la) opentrekken  # 7 7
+يَسْتَرِيحُ = বিশ্রাম নেওয়া = to rest = rusten  # 7 7 28 28 28
+يَرْفَعُ = তোলা = to lift = optillen  # 7 16 17 17 23 23 23
+يَجْمَعُ = জড়ো করা, কুড়ানো = to gather, to pick up = verzamelen, oprapen  # 7 9 25
+يَرْمِي = ফেলা = To throw = Gooien  # 7 7 7 8 21 21
+يَنْفُضُ = ঝাড়া (ধুলো) = to shake out (dust) = uitschudden (stof)  # 7
+يَكْنُسُ = ঝাড়ু দেওয়া = to sweep = vegen  # 7 7 7 11 23
+يَنْقُلُ = এক জায়গা থেকে আরেক জায়গায় নেওয়া; (রোগ) ছড়ানো (পাঠ ২৯) = to move from one place to another; to spread (an illness) (lesson 29) = verplaatsen; (een ziekte) overdragen (les 29)  # 7 9 11 29
+يَفْرُشُ = বিছানো = to spread out = uitspreiden  # 7 11
+فَوْقَ = ওপরে (না ছুঁয়ে) = Above (not touching) = Boven (zonder aan te raken)  # 7 24 26
+تَحْتَ = নিচে = Under = Onder  # 7 12 13 19 28
+بَيْنَ = মাঝে, মধ্যে = between, among = tussen  # 7 15 20 22 26
+خَلْفَ = পেছনে = Behind = Achter  # 7 12 14 22 23
+مُرَتَّبَةٌ = গোছানো = tidy = netjes  # 7 7
+شَغِّلْ = চালু করা (পাখা, এসি, বাতি) = to switch on (fan, AC, light) = aanzetten (ventilator, airco, licht)  # 7 7
+اُكْنُسْ = ঝাড়ু দেওয়া = to sweep = vegen  # 7 7 7 7
+يَتْرُكُ = ফেলে রাখা = to leave (lying) = laten liggen  # 7 7 9 9 9 13 13 14 18 18 18 20 20 22 22 24 24 24 25 25 29 29
+اِرْمِ = ফেলা = To throw = Gooien  # 7
+اِدْفَعْ = ঠেলা (দরজা, চেয়ার); টাকা দেওয়া (পাঠ ২১) = to push (a door, chair); to pay (lesson 21) = duwen (deur, stoel); betalen (les 21)  # 7 7
+اِسْتَرِحْ = বিশ্রাম নেওয়া = to rest = rusten  # 7 28
+دُخُولٌ = প্রবেশ করা = to enter = binnengaan  # 7 23
+اُنْقُلْ = এক জায়গা থেকে আরেক জায়গায় নেওয়া; (রোগ) ছড়ানো (পাঠ ২৯) = to move from one place to another; to spread (an illness) (lesson 29) = verplaatsen; (een ziekte) overdragen (les 29)  # 7 7
+إِنْ = যদি = if = als  # 7 10 11 12 14 17 18 20 21 22 23 24 25 28 30
+فَوْضَى = এলোমেলো অবস্থা = mess = rommel  # 7
+يَعْمَلُ = কাজ করা = to work = werken  # 7 10 10 17 23 25 25 25 25 25 26 26 27
+الْمَطْبَخُ = রান্নাঘর = The kitchen = De keuken  # 7 8 8 8 9 11 12 19 29
+اِرْمِي = ফেলা = To throw = Gooien  # 7
+اِسْتَرِيحِي = বিশ্রাম নেওয়া = to rest = rusten  # 7 28
+وَالْحِجَابُ = আর হিজাব = and the headscarf = en de hoofddoek  # 7
+أَنْتِ = তুমি (পুরুষ) = you (man) = jij (man)  # 7 9 10 20 21 22 28 30
+ثَلَّاجَةٌ = ফ্রিজ = fridge = koelkast  # 8 8 9 12 19
+مَوْقِدٌ = চুলা (مَوْقِدُ غَازٍ = গ্যাসের চুলা) = cooker (مَوْقِدُ غَازٍ = gas cooker) = fornuis (مَوْقِدُ غَازٍ = gasfornuis)  # 8 8 8
+غَازٍ = গ্যাস = gas = gas  # 8
+قِدْرٌ = হাঁড়ি, পাতিল = pot, pan = pan  # 8 8 8 8 9
+غِطَاءٌ = ঢাকনা = lid = deksel  # 8 8
+مِقْلَاةٌ = কড়াই, ফ্রাইপ্যান = frying pan = koekenpan  # 8 8 8 9
+سِكِّينٌ = ছুরি = knife = mes  # 8 8 8 9 29
+لَوْحٌ = ফলক, বোর্ড = board = bord  # 8 8 8
+تَقْطِيعٌ = টুকরা করে কাটা = to cut into pieces = in stukken snijden  # 8 8
+مِلْحٌ = লবণ = salt = zout  # 8 8 8 8 8 9 9
+سُكَّرٌ = চিনি = sugar = suiker  # 8 8 8 8 8 9 11 27
+زَيْتٌ = তেল = oil = olie  # 8 8 8 8 8 19
+أَرُزٌّ = চাল; ভাত = rice = rijst  # 8 8 8 9 9 9 9 9
+شَايٌ = চা = Tea = Thee  # 8 8 8 8 8 9 9 9 9 11 11 11 12 13 17 25 26 26 27 29 30
+بَيْضَةٌ = ডিম = egg = ei  # 8 8 8 8 8 8 9 9 19
+بَصَلَةٌ = পেঁয়াজ = onion = ui  # 8 8 8 8 8 19
+يُشْعِلُ = (চুলা) জ্বালানো = to light (the cooker) = (het fornuis) aansteken  # 8 8 8 8
+يَغْلِي = ফোটা = to boil = koken  # 8
+يُضِيفُ = যোগ করা = to add = toevoegen  # 8 8 27
+يُحَرِّكُ = নাড়া = to stir = roeren  # 8 8 22
+يَصُبُّ = ঢালা = to pour = schenken, gieten  # 8 8 8 9 11
+يُقَشِّرُ = খোসা ছাড়ানো = to peel = schillen  # 8 8
+يُقَطِّعُ = টুকরা করে কাটা = to cut into pieces = in stukken snijden  # 8 8 8 8
+يُسَخِّنُ = গরম করা = to heat = verwarmen  # 8 8
+يَقْلِي = ভাজা = to fry = bakken  # 8 8 8 8
+نَارٌ = আগুন, আঁচ = fire, flame = vuur  # 8
+هَادِئٌ = শান্ত (তাফযীল: أَهْدَأُ) = calm (tafdil: أَهْدَأُ) = rustig (tafdil: أَهْدَأُ)  # 8 20 23 26 30
+يَذُوقُ = চেখে দেখা = to taste = proeven  # 8 8 8
+يُعِدُّ = তৈরি করা (খাবার, চা) = to prepare (food, tea) = bereiden (eten, thee)  # 8 9 10 12 17 25 30 30
+يَطْبُخُ = রান্না করা = to cook = koken  # 8 8 8 8 10 11
+بِدُونِ = ছাড়া = without = zonder  # 8 11 13 16 17 18 20 22 24 27 29 30
+أَشْعِلْ = (চুলা) জ্বালানো = to light (the cooker) = (het fornuis) aansteken  # 8 8
+قَطِّعْ = টুকরা করে কাটা = to cut into pieces = in stukken snijden  # 8 8
+صُبَّ = ঢালা = to pour = schenken, gieten  # 8 8
+اِقْلِ = ভাজা = to fry = bakken  # 8
+كَثِيرٌ = অনেক = many, a lot = veel  # 8 13 17 23
+ذُقْ = চেখে দেখা = to taste = proeven  # 8 8
+أَعِدَّ = তৈরি করা (খাবার, চা) = to prepare (food, tea) = bereiden (eten, thee)  # 8 8 27 27
+اِحْذَرْ = সাবধান হওয়া = to be careful = oppassen  # 8 26
+أَغْلِقْ = বন্ধ করা = to close, to switch off = sluiten, uitzetten  # 8 16 22 22
+سَلِمَتْ = নিরাপদ থাকুক (سَلِمَتْ يَدَاكِ = তোমার হাত সালামতে থাকুক) = may they be safe (سَلِمَتْ يَدَاكِ = bless your hands) = mogen ze behouden blijven (سَلِمَتْ يَدَاكِ = gezegend zijn je handen)  # 8
+يَدَاكَ = তোমার দুই হাত = your two hands = je beide handen  # 8 8
+سَلَّمَكِ = তোমাকে নিরাপদ রাখুন (নারীকে) = may He keep you safe (to a woman) = moge Hij je behoeden (tegen een vrouw)  # 8
+اِمْلَأْ = ভরা = to fill = vullen  # 8 8
+أَطْيَبُ = আরও মজার, সবচেয়ে উত্তম = tastier, best = lekkerder, best  # 8
+رَائِحَةٌ = গন্ধ = smell = geur  # 8
+مَرِيضَةٌ = অসুস্থ = ill = ziek  # 8 30
+بَصَلٌ = পেঁয়াজ = onion = ui  # 8 8 19
+أَوَّلًا = প্রথমে = first, at first = eerst  # 8 11 13 14 15 18 21 22 23 25 26 27 28 29
+قَوِيٌّ = তীব্র = strong, intense = sterk, hevig  # 8 29
+قِشْرٌ = খোসা = peel = schil  # 8
+تَقُولُ = বলেন = says = zegt  # 8 12 12 23 28
+اِقْلِي = ভাজা = to fry = bakken  # 8
+اِحْذَرِي = সাবধান হওয়া = to be careful = oppassen  # 8
+أَغْلِقِي = বন্ধ করা = to close, to switch off = sluiten, uitzetten  # 8
+مَائِدَةٌ = খাবারের টেবিল; দস্তরখান = dining table; spread (cloth) = eettafel; eetkleed  # 9 9 9 11
+صَحْنٌ = প্লেট = plate = bord  # 9 9 9 9 11
+مِلْعَقَةٌ = চামচ = spoon = lepel  # 9 9 9 11 29 29
+شَوْكَةٌ = কাঁটাচামচ = fork = vork  # 9
+عَصِيرٌ = জুস = juice = sap  # 9 9 9 10 10 11 14 15 19 21 21
+خُبْزٌ = রুটি = Bread = Brood  # 9 9 9 14
+حَلِيبٌ = দুধ = milk = melk  # 9 9 9 9 11 28
+لَحْمٌ = মাংস = meat = vlees  # 9 9 9 9 11 14
+دَجَاجَةٌ = মুরগি = chicken = kip  # 9 9 9 9 9 9 19
+سَمَكَةٌ = মাছ = fish = vis  # 9 9 9 9 9 19 30
+عَدَسٌ = ডাল = lentils = linzen  # 9 9 9 9 9 9 11
+فَطُورٌ = সকালের নাশতা = Breakfast = Ontbijt  # 9 9 9 13 13
+غَدَاءٌ = দুপুরের খাবার = lunch = lunch  # 9 9 9
+الظُّهْرِ = যোহর, দুপুর = Dhuhr, noon = Dhuhr, middag  # 9 14 16 17 25
+عَشَاءٌ = রাতের খাবার = dinner = avondeten  # 9 9 25
+يَغْرِفُ = (চামচ দিয়ে) বেড়ে নেওয়া = to serve oneself (with a spoon) = (met een lepel) opscheppen  # 9 9 9
+يُقَدِّمُ = পরিবেশন করা, এগিয়ে দেওয়া = to serve, to offer = aanbieden, serveren  # 9 11 11
+يُسَمِّي = বিসমিল্লাহ বলা = to say Bismillah = Bismillah zeggen  # 9 26
+بِسْمِ = নামে (بِسْمِ اللَّهِ = আল্লাহর নামে) = in the name (بِسْمِ اللَّهِ = in the name of Allah) = in de naam (بِسْمِ اللَّهِ = in de naam van Allah)  # 9 13 22
+يَأْكُلُ = খাওয়া = to eat = eten  # 9 9 9 9 9 11 17 29 29
+يَقْسِمُ = ভাগ করা = to share out, to divide = verdelen  # 9 9
+يَمْضَغُ = চিবানো = to chew = kauwen  # 9 9
+يُنَاوِلُ = হাতে তুলে দেওয়া = to hand over = overhandigen  # 9
+يَلْعَقُ = (আঙুল) চেটে খাওয়া = to lick (fingers) = (vingers) aflikken  # 9
+إِصْبَعٌ = আঙুল = finger = vinger  # 9 22 22 22 22 22 22 27 29 29 29
+يُرِيدُ = চাওয়া = to want = willen  # 9 9 9 19 19 19 19 20 21 22 24 24 24 24 25 25 27 28 29 29 29 29 30
+جَائِعٌ = ক্ষুধার্ত = hungry = hongerig  # 9 19
+طَعَامٌ = খাবার = food = eten  # 9 9 9 10
+يَتَنَاوَلُ = (খাবার) গ্রহণ করা = to have (food) = (eten) nuttigen  # 9 9 9 29 29 29 29 29
+لَذِيذٌ = সুস্বাদু = Tasty = Lekker  # 9 19
+شَيْئًا = কিছু = some = wat, enkele  # 9 18 19 22 30
+آخَرُ = অন্য = other = ander  # 9 17 17 18 19 20 26 27
+كَفَى = যথেষ্ট হয়েছে = enough = genoeg  # 9
+شَبْعَانُ = পেট ভরা = full (after eating) = verzadigd  # 9 11
+سَمِّ = বিসমিল্লাহ বলা = to say Bismillah = Bismillah zeggen  # 9 9
+تَسْمِيَةٌ = বিসমিল্লাহ বলা = to say Bismillah = Bismillah zeggen  # 9
+كُلْ = খাওয়া = to eat = eten  # 9
+يَمِينٌ = ডান দিক, ডান হাত = right side, right hand = rechterkant, rechterhand  # 9 9 15 15 15 23
+اِغْرِفْ = (চামচ দিয়ে) বেড়ে নেওয়া = to serve oneself (with a spoon) = (met een lepel) opscheppen  # 9
+اِمْضَغْ = চিবানো = to chew = kauwen  # 9 9
+نَاوِلْنِي = আমাকে এগিয়ে দাও = pass me = geef me aan  # 9
+بِالْهَنَاءِ = তৃপ্তির সাথে (খাবারের দোয়া) = with enjoyment (wish at a meal) = smakelijk (wens bij het eten)  # 9
+شِفَاءٌ = আরোগ্য দান করা (আল্লাহ) = to heal (Allah) = genezen (Allah)  # 9 28 29
+أَبٌ = বাবা = Father = Vader  # 9 9 10 11 12 14 17 20 20 21 22 23 25 27 28 28 30
+فَقَطْ = শুধু = only = alleen, maar  # 9 17 19 23 24 25 26 27 28 29 30
+لَذِيذًا = সুস্বাদু = Tasty = Lekker  # 9 10
+بَيْتٌ = বাড়ি = House = Huis  # 9 10 11 11 11 11 11 11 12 12 12 12 13 13 13 14 14 15 18 19 21 23 24 25 26 28 29 29 30
+خَفِيفٌ = হালকা = light = licht  # 9 13
+يُسَاعِدُ = সাহায্য করা = to help = helpen  # 9 17 19 19 19 19 19 25 30
+يَقُولُ = বলা = To say = Zeggen  # 9 9 10 10 10 11 11 11 12 12 13 14 16 16 16 18 19 19 20 22 22 23 23 23 28 30 30
+يَقُولُ = আমরা বলি / তিনি বলেন = we say / he says = wij zeggen / hij zegt  # 9 10 11 21 22 23 25 30
+بُنَيَّ = আমার ছোট্ট ছেলে, বাবা (আদরে) = my dear little son = mijn lieve zoontje  # 9 13 19 20 25 28
+يَحْتَاجُ = প্রয়োজন হওয়া = to need = nodig hebben  # 9 19 19 19 19 24 29 30
+جَائِعَةٌ = ক্ষুধার্ত = hungry = hongerig  # 9 19
+شَبْعَى = পেট ভরা = full (after eating) = verzadigd  # 9
+كُلِي = খাওয়া = to eat = eten  # 9
+اِغْرِفِي = (চামচ দিয়ে) বেড়ে নেওয়া = to serve oneself (with a spoon) = (met een lepel) opscheppen  # 9
+نَاوِلِينِي = আমাকে এগিয়ে দাও = pass me = geef me aan  # 9
+خُذِي = নেওয়া = to take = nemen  # 9
+بُنَيَّتِي = আমার ছোট্ট মেয়ে (আদর করে) = my little daughter = mijn dochtertje  # 9 28
+أُسْرَةٌ = পরিবার = Family = Familie  # 10 10 10 10 10 10 10 10 10 11 14 27 27 29 30 30 30
+جَدٌّ = দাদা, নানা = grandfather = opa  # 10 10 10 10 11 11 20 20 21 21 21 22 22 22 23 26 27 27 28 29 29 30
+جَدَّةٌ = দাদি, নানি = grandmother = oma  # 10 10 10 10 11 11 11 11 11 11 13 14 17 19 19 25 30 30 30 30 30
+اِبْنٌ = ছেলে, পুত্র = boy, son = jongen, zoon  # 10 11 11 14 14 14 14 22
+بِنْتٌ = মেয়ে, কন্যা = girl, daughter = meisje, dochter  # 10 10 27
+صَدِيقٌ = বন্ধু = friend = vriend  # 10 10 10 12 13 18 19 26 27 29 29 30 30 30
+مُعَلِّمٌ = শিক্ষক = teacher (m.) = leraar  # 10 11
+طَالِبٌ = ছাত্র = student = student  # 10 10 10 10 10 10 16 16 16 21 21 21 23 24 24 26
+يُسَلِّمُ = সালাম দেওয়া = to greet with salam = met salam groeten  # 10 13 15 16 18 23 25
+يُصَافِحُ = হাত মেলানো = to shake hands = handen schudden  # 10 10 10 10 11
+يَسْأَلُ = জিজ্ঞেস করা = to ask = vragen  # 10 10 11 12 15 15 16 16 17 18 18 21 29
+يَتَعَرَّفُ = পরিচিত হওয়া = to get to know = kennismaken  # 10
+عُمَرُ = উমার (নাম) = Umar (name) = Umar (naam)  # 10 10 12 13 14 15 16 16 16 17 18 19 20 21 23 23 24 24 26 26 26 27 28 30
+فُرْصَةٌ = সুযোগ = opportunity = kans  # 10
+سَعِيدٌ = খুশি, সুখী (তাফযীল: أَسْعَدُ) = happy (tafdil: أَسْعَدُ) = blij, gelukkig (tafdil: أَسْعَدُ)  # 10 16 17 30 30
+يُعَرِّفُ = পরিচয় করিয়ে দেওয়া = to introduce = voorstellen  # 10 10 10
+يُجِيبُ = উত্তর দেওয়া = To answer = Antwoorden  # 10 10 10 10 16 18 18 18 18
+سُؤَالٌ = প্রশ্ন (سَأَلَ-এর মাসদারও) = question (also masdar of سَأَلَ) = vraag (ook masdar van سَأَلَ)  # 10 10 10 10 14 16 16 16 16 17 18 18 18 18 18 18 18 25 30
+أَبُوكَ = তোমার বাবা = your father = je vader  # 10 14 27
+يُعَلِّمُ = শেখানো = to teach = leren, onderwijzen  # 10 10 10 23 27 27
+يَسْكُنُ = বাস করা, থাকা = to live = wonen  # 10 10 10 12
+مَدِينَةٌ = শহর = City = Stad  # 10 15 25
+دَاكَا = ঢাকা (শহর) = Dhaka (city) = Dhaka (stad)  # 10 25
+بَنْغْلَادِيشُ = বাংলাদেশ = Bangladesh = Bangladesh  # 10 21
+أَخُوكَ = তোমার ভাই = your brother = je broer  # 10 30
+هُوَ = সে (পুরুষ) = he = hij  # 10 10 11 12 16 17 18 19 20 20 21 21 22 23 24 26 27 27 28 29 30
+يَدْرُسُ = পড়াশোনা করা = to study = studeren  # 10 10 10 12
+قِرَاءَةٌ = পড়া = to read = lezen  # 10 17 17 23 23 24 24 24 26 27
+حَالٌ = অবস্থা = State = Toestand  # 10 10 11 12 12 30 30
+بِخَيْرٍ = ভালো আছি, ভালো = I'm fine, well = het gaat goed, goed  # 10 11 12 15 30
+يَعْرِفُ = চেনা, জানা = to know = kennen  # 10 10 10 11 15 15 18 19 22 23 25 25 26 26 26 26 26 27 27 27 29 29 29 30 30 30 30
+سَلِّمْ = সালাম দেওয়া = to greet with salam = met salam groeten  # 10 10 11 11 29 29
+صَافِحْ = হাত মেলানো = to shake hands = handen schudden  # 10
+قُلْ = বলা = To say = Zeggen  # 10 10 22 22 28 28 30
+أَجِبْ = উত্তর দেওয়া = To answer = Antwoorden  # 10
+اُدْرُسْ = পড়াশোনা করা = to study = studeren  # 10
+عَرِّفْ = পরিচয় করিয়ে দেওয়া = to introduce = voorstellen  # 10 10
+بَارَكَ = বরকত দিন (بَارَكَ اللَّهُ فِيكَ) = bless (بَارَكَ اللَّهُ فِيكَ) = zegenen (بَارَكَ اللَّهُ فِيكَ)  # 10 11 13 19 21 22 23 24
+فِيكَ = তোমার মধ্যে = in you = in jou  # 10 10 10 13 19 22 23
+أَهْلًا = স্বাগতম = welcome = welkom  # 10 11 12 13 19 20 21 24
+سَهْلًا = স্বাগতম (أَهْلًا وَسَهْلًا) = welcome (أَهْلًا وَسَهْلًا) = welkom (أَهْلًا وَسَهْلًا)  # 10 11 12 18 19 20 24
+رَاجْشَاهِي = রাজশাহী (শহর) = Rajshahi (city) = Rajshahi (stad)  # 10 14 16 30
+أَخٌ = ভাই = brother = broer  # 10 28
+هِيَ = সে (নারী) = she = zij  # 10 10 12 14 16 19 20 20 21 24 27 29 30
+طَالِبَةٌ = ছাত্রী = student (female) = studente  # 10
+الْعَرَبِيَّةُ = আরবি (ভাষা) = Arabic (language) = Arabisch (taal)  # 10 17 27 30
+الْقُرْآنُ = কুরআন = Qur'an = Koran  # 10 20 23 23 24 24 24 27 27 30
+دَائِمًا = সবসময় = always = altijd  # 10 22 24 26 30
+أَبُوهُ = তার বাবা = his father = zijn vader  # 10 28
+قَبْلَ = আগে = before = voor, eerder  # 10 13 14 17 18 19 20 21 22 23 24 25 26 27 29 30
+الْجِيرَانُ = প্রতিবেশীরা = neighbours = buren  # 10
+لِعُمَرَ = উমারের আছে = Umar has = Umar heeft  # 10 17 20 21 28
+وَاحِدَةٌ = এক = One = Eén  # 10 14 17 17 19 19 22 22 24 29
+لَهَا = তার জন্য; তার আছে (নারী) = for her; she has = voor haar; zij heeft  # 10 12 26 29 30
+كُلٌّ = প্রত্যেক, সব = each, all = elk, alle  # 10 14 17 19 24 24 24 26 30 30 30 30
+وَالِدٌ = বাবা = Father = Vader  # 10
+بِكَ = তোমার সাথে, তোমাকে = with you, you = met jou, jou  # 10 20 30
+بَلَدٌ = দেশ = Country = Land  # 10 11 12
+شَيْءٌ = কিছু, জিনিস = something, thing = iets, ding  # 10 12 13 19 21 21 24 25 26 26 27 30 30
+طَيِّبَةٌ = ভালো = good = goed  # 10
+مُعَلِّمَةٌ = শিক্ষিকা = teacher (f.) = lerares  # 10
+مُعَلِّمٌ = শিক্ষক = teacher (m.) = leraar  # 10
+صَدِيقَتِي = আমার বান্ধবী = my (female) friend = mijn vriendin  # 10 12 13 19 26 30
+الطَّالِبَةِ = ছাত্রী = (female) student = studente  # 10
+الطَّالِبَةَ = ছাত্রী = (female) student = studente  # 10
+عَائِشَةَ = আয়েশা (নাম) = Aisha (name) = Aisha (naam)  # 10 15 16 21 24 26 27
+أَبُوكِ = তোমার বাবা = your father = je vader  # 10 14 27
+أَخُوكِ = তোমার ভাই = your brother = je broer  # 10
+أُخْتُكِ = তোমার বোন = your sister = je zus  # 10 14 30
+صَافِحِي = হাত মেলানো = to shake hands = handen schudden  # 10
+صَدِيقَتَكِ = তোমার বান্ধবী = your (female) friend = je vriendin  # 10
+أَجِيبِي = উত্তর দেওয়া = To answer = Antwoorden  # 10
+اُدْرُسِي = পড়াশোনা করা = to study = studeren  # 10
+بِصَدِيقَتِكِ = তোমার বান্ধবীর সঙ্গে = (to) your friend = aan je vriendin  # 10
+عَائِشَةُ = আয়েশা (নাম) = Aisha (name) = Aisha (naam)  # 10 12 14 16 17 19 20 24 26 30
+فِيكِ = তোমার মধ্যে = in you = in jou  # 10 23
+ضَيْفٌ = অতিথি = The guest = De gast  # 11 11 11 11 11 11 11
+عَمٌّ = চাচা = paternal uncle = oom (van vaderskant)  # 11 11 11 13 14 19 22 23 24 27 27 27 27
+عَمَّةٌ = ফুফু = paternal aunt = tante (van vaderskant)  # 11 27
+خَالٌ = মামা = maternal uncle = oom (van moederskant)  # 11 11 11 12 13 14 14 14
+خَالَةٌ = খালা = maternal aunt = tante (van moederskant)  # 11 12 14 15 15 15 15 19
+جَارٌ = প্রতিবেশী = neighbour = buurman, buur  # 11 13 22 23 27 27
+مَجْلِسٌ = বসার ঘর; বৈঠক = sitting room; gathering = woonkamer; bijeenkomst  # 11 11 11 30
+أَرِيكَةٌ = সোফা = sofa = bank  # 11 11 11 12 13 15
+جَرَسٌ = ঘণ্টা; কলিংবেল = bell; doorbell = bel; deurbel  # 11 11 11 29
+هَدِيَّةٌ = উপহার = gift = cadeau  # 11 11 19 20 20 20 20 25 29 30 30
+تَمْرَةٌ = খেজুর = dates = dadels  # 11 11 11 12 15
+قَهْوَةٌ = কফি = coffee = koffie  # 11 11 11 11
+حَلْوَى = মিষ্টি = sweets = zoetigheid  # 11 11 11 12 14 17 21 21
+يَسْمَعُ = শোনা = To listen = Luisteren  # 11 12 12 12 12 18 23 23 24 24 24 26 27 27 27 28
+يَسْتَقْبِلُ = অভ্যর্থনা জানানো = to receive, to welcome = ontvangen, verwelkomen  # 11 11 23 23
+يُرَحِّبُ = স্বাগত জানানো = to welcome = verwelkomen  # 11 11
+حَيٌّ = এলাকা, মহল্লা = area, neighbourhood = buurt, wijk  # 11 11 13 15 15 15 19 21 23 24 24 28 29 29
+يُجْلِسُ = বসানো = to seat = laten zitten  # 11 11 12
+جَزَاكَ = তোমাকে প্রতিদান দিন = reward you = je belonen  # 11 12 14 15 16 17 21 23 24 25 26 27 28 29
+خَيْرًا = ভালো, কল্যাণ (جَزَاكَ اللَّهُ خَيْرًا = আল্লাহ তোমাকে উত্তম প্রতিদান দিন) = good (جَزَاكَ اللَّهُ خَيْرًا = may Allah reward you with good) = het goede (جَزَاكَ اللَّهُ خَيْرًا = moge Allah je met het goede belonen)  # 11 12 14 15 16 17 21 22 23 24 25 26 27 28 29 30
+يُكْرِمُ = সম্মান ও আপ্যায়ন করা = to honour and entertain (a guest) = (een gast) eren en ontvangen  # 11
+يُوَدِّعُ = বিদায় জানানো = to say goodbye = afscheid nemen  # 11 11
+زِيَارَةٌ = বেড়াতে যাওয়া, সাক্ষাৎ = to visit, a visit = bezoeken, bezoek  # 11 11 15 17 28 28
+خَالِدٌ = খালিদ (নাম) = Khalid (name) = Khalid (naam)  # 11 22 23 27
+يَدُقُّ = টোকা দেওয়া; (বেল) বাজানো = to knock; to ring (a bell) = kloppen; (een bel) laten gaan  # 11 11 11
+يَزُورُ = বেড়াতে যাওয়া = to visit = op bezoek gaan  # 11 11 11 11 11 11 11 12 17 17 28 28
+يَرْجِعُ = ফিরে যাওয়া = to go back = teruggaan  # 11 11 11 11 11 19 30
+اِسْتَأْذِنْ = অনুমতি চাওয়া = to ask permission = toestemming vragen  # 11
+اُدْخُلْ = প্রবেশ করা = to enter = binnengaan  # 11 11
+اِسْتِئْذَانٌ = অনুমতি চাওয়া = to ask permission = toestemming vragen  # 11
+دُقَّ = টোকা দেওয়া; (বেল) বাজানো = to knock; to ring (a bell) = kloppen; (een bel) laten gaan  # 11 11
+رَحِّبْ = স্বাগত জানানো = to welcome = verwelkomen  # 11 11
+فَتْحٌ = খোলা = to open = openen  # 11
+زُرْ = বেড়াতে যাওয়া = to visit = op bezoek gaan  # 11
+تَعَالَ = এসো = come = kom  # 11 15 18 22 27 30
+اِشْرَبْ = পান করা = to drink = drinken  # 11 28 28
+يُتْعِبُ = কষ্ট দেওয়া, ক্লান্ত করা = to tire = vermoeien  # 11 11
+نَفْسَكَ = নিজেকে = oneself = zichzelf  # 11
+أَمَانٌ = নিরাপত্তা = safety = veiligheid  # 11 12 14 15
+لَكُمْ = তোমাদের জন্য; তোমাদের আছে = for you (plural); you have = voor jullie; jullie hebben  # 11
+وَإِيَّاكِ = তোমাকেও (নারী) = and you (to a woman) = jij ook (tegen een vrouw)  # 11
+نَحْنُ = আমরা = We = Wij  # 11 11 12 16 19 29
+يَنْتَظِرُ = অপেক্ষা করা = to wait = wachten  # 11 12 12 14 22 22 23 23 23 25 25 26 28 28 29
+زَوْجٌ = স্বামী = husband = echtgenoot  # 11 11 11
+تَصْنَعُ = বানায় = makes = maakt  # 11
+الْعَصْرُ = আসর (নামাজ); বিকেল = Asr (prayer); afternoon = Asr (gebed); namiddag  # 11 12 14 15 17 18 22 23 24
+يُسْرِعُ = তাড়াতাড়ি করা = to hurry = zich haasten  # 11 13 13 13 22 22 23 23 24 24
+الثَّانِيَةُ = দ্বিতীয় (স্ত্রীলিঙ্গ) = second (feminine) = tweede (vrouwelijk)  # 11 15 29
+يُهْدِي = উপহার দেওয়া = to give as a gift = cadeau geven  # 11 30
+إِلَيَّ = আমার দিকে, আমার কাছে = to me = naar mij  # 11 22 27 28 30
+مَعًا = একসঙ্গে = together = samen  # 11 13 16 17 18 22 24 30
+الْأَهْلُ = পরিবার-পরিজন = family = familie  # 11 30
+بَعِيدٌ = দূরে = far = ver  # 11 12 15 23
+لَهُ = তার জন্য; তার আছে = for him; he has = voor hem; hij heeft  # 11 13 14 15 16 18 19 21 22 23 24 26 28 29 30
+قِطْعَةٌ = টুকরা = piece = stuk  # 11 14
+مَكَانٌ = জায়গা = place = plek  # 11 14 14 17 18 20 23 23 23 26 26 29
+مُتْعَبُونَ = ক্লান্ত = tired = moe  # 11
+لَكِنَّ = কিন্তু = but = maar  # 11 13 18 30
+إِكْرَامٌ = সম্মান ও আপ্যায়ন করা = to honour and entertain (a guest) = (een gast) eren en ontvangen  # 11
+أَنْتُمْ = তোমরা = you (plural) = jullie  # 11
+عَمِّكَ = তোমার চাচা = your uncle = je oom  # 11
+اِسْتَأْذِنِي = অনুমতি চাওয়া = to ask permission = toestemming vragen  # 11
+زُورِي = বেড়াতে যাওয়া = to visit = op bezoek gaan  # 11
+تَنْسَيْ = ভুলো (لَا تَنْسَ = ভুলো না) = forget (لَا تَنْسَ = don't forget) = vergeet (لَا تَنْسَ = vergeet niet)  # 11 12 14 22 24 29 30
+تَعَالَيْ = এসো = come = kom  # 11 18 27 30
+نَفْسَكِ = নিজেকে = oneself = zichzelf  # 11
+عَمِّكِ = তোমার চাচা = your uncle = je oom  # 11
+رَقْمٌ = নম্বর = Number = Nummer  # 12 12 12 12 12 12 12 25 25 27 27 27 27 27
+مُكَالَمَةٌ = ফোনকল = phone call = telefoontje  # 12 12 12 27
+رِسَالَةٌ = মেসেজ, বার্তা; চিঠি = message; letter = bericht; brief  # 12 12 12 12 12 25 26 27 27 27 27 27
+بَطَّارِيَّةٌ = ব্যাটারি = battery = batterij  # 12 12 27
+شَبَكَةٌ = নেটওয়ার্ক = network = netwerk  # 12 15 27
+جَيِّدَةٌ = ভালো = good = goed  # 12 18 24 26 29
+صَوْتٌ = আওয়াজ, কণ্ঠ = sound, voice = geluid, stem  # 12 12 12 16 16 16 17 17 17 19 23 23 23 23 23 25 27 28 30
+خَبَرٌ = খবর = news = nieuws  # 12 12 12 12 12 12 12 27 27 27
+مَوْعِدٌ = নির্ধারিত সময়, অ্যাপয়েন্টমেন্ট = set time, appointment = afgesproken tijd, afspraak  # 12 12 12 12 17 17 21 25 25 25 25 25 25 26 28 28
+دَرْسٌ = পাঠ, ক্লাস = lesson, class = les  # 12 12 13 13 16 16 16 16 17 18 21 23 26 27 27 28 30 30
+يَطْلُبُ = চাওয়া; (নম্বরে) ডায়াল করা = to want; to dial (a number) = willen; (een nummer) bellen  # 12 12 12 19 20 26 29
+يَتَّصِلُ = ফোন করা, যোগাযোগ করা = to call, to contact = bellen, contact opnemen  # 12 12 12 12 12 12 12 14 25 27 27 28 30
+يَرُدُّ = উত্তর দেওয়া; (ফোন) ধরা = to answer; to pick up (the phone) = antwoorden; (de telefoon) opnemen  # 12 12 12 12 12 12 27 27 30 30
+أَلُو = হ্যালো (ফোনে) = Hello (on the phone) = Hallo (aan de telefoon)  # 12
+يَتَكَلَّمُ = কথা বলা = To speak = Spreken  # 12 12 12 16 24 24 30
+غَيْرُ = ছাড়া; অ- (না-বোধক) = without; non- (negative) = zonder; niet- (ontkenning)  # 12 26 27
+وَاضِحٌ = স্পষ্ট = clear = duidelijk  # 12
+يَفْهَمُ = বোঝা = to understand = begrijpen  # 12 16 18 24 24
+يَضْحَكُ = হাসা = to laugh = lachen  # 12 16 18
+يُخْبِرُ = জানানো, খবর দেওয়া = to inform, to tell = op de hoogte brengen, vertellen  # 12 12 20 28 30
+يَحْفَظُ = সংরক্ষণ করা; মুখস্থ করা; (ফাইল) সেভ করা (পাঠ ২৬) = to keep; to memorise; to save (a file) (lesson 26) = bewaren; uit het hoofd leren; (een bestand) opslaan (les 26)  # 12 19 24 24 24 24 24 24 24 26 30 30
+يُرْسِلُ = পাঠানো = to send = sturen  # 12 12 12 12 25 25 25 26 27 27 27
+غَدًا = আগামীকাল = tomorrow = morgen  # 12 14 17 21 23 24 25 28 30
+ضَعِيفَةٌ = দুর্বল = weak = zwak  # 12 18 24
+يَنْقَطِعُ = বিচ্ছিন্ন হওয়া, কেটে যাওয়া = to be cut off, to drop = afgesneden worden, wegvallen  # 12
+لِمَاذَا = কেন = Why = Waarom  # 12 13 14 16 18 20 22 24 25 26 27 28 29 30
+يَنْتَهِي = শেষ হওয়া = to end = eindigen  # 12 16
+عُطْلَةٌ = ছুটি = holiday = vakantie  # 12 17 25
+السَّبْتُ = শনিবার = Saturday = Zaterdag  # 12 17 25
+اِتَّصِلْ = ফোন করা, যোগাযোগ করা = to call, to contact = bellen, contact opnemen  # 12 12 30 30
+رُدَّ = উত্তর দেওয়া; (ফোন) ধরা = to answer; to pick up (the phone) = antwoorden; (de telefoon) opnemen  # 12 12
+اِحْفَظْ = সংরক্ষণ করা; মুখস্থ করা; (ফাইল) সেভ করা (পাঠ ২৬) = to keep; to memorise; to save (a file) (lesson 26) = bewaren; uit het hoofd leren; (een bestand) opslaan (les 26)  # 12 24 24 26 26 29 29
+كَرِّرْ = আবার বলা, পুনরাবৃত্তি করা = to repeat = herhalen  # 12 12 12 15 15 16 24 24
+أَرْسِلْ = পাঠানো = to send = sturen  # 12 25 26 27 27
+بِي = আমার সাথে, আমাকে = with me, me = met mij, mij  # 12 14 15 20 30
+مَعَكَ = তোমার সঙ্গে; (ফোনে) আমি … বলছি = with you; (on the phone) this is … speaking = met jou; (aan de telefoon) je spreekt met …  # 12 15 17 19 22 24 29 30
+لَنَا = আমাদের জন্য; আমাদের আছে = for us; we have = voor ons; wij hebben  # 12 17 18 22 25 27 28
+اللِّقَاءِ = সাক্ষাৎ (إِلَى اللِّقَاءِ = আবার দেখা হবে) = meeting (إِلَى اللِّقَاءِ = see you again) = ontmoeting (إِلَى اللِّقَاءِ = tot ziens)  # 12 23
+وَإِيَّاكَ = তোমাকেও (উত্তরে বলা হয়) = and you (said in reply) = jij ook (als antwoord)  # 12 15 16 18 21 25 29
+شَخْصٌ = ব্যক্তি = Person = Persoon  # 12 29
+يَذْهَبُ = যাওয়া = to go = gaan  # 12 14 17 17 21 28 28 28 28 29 29
+الْجَمِيعُ = সবাই = everyone = iedereen  # 12 16 25 26 29
+الْقَلْبُ = হৃদয় = heart = hart  # 12 22 30
+بِأَبِيكَ = তোমার বাবাকে = your father = je vader  # 12
+زَيْنَبَ = যায়নাব (নাম) = Zaynab (name) = Zaynab (naam)  # 12 16 30
+بِزَيْنَبَ = যায়নাব (নাম) = Zaynab (name) = Zaynab (naam)  # 12
+اِحْفَظِي = সংরক্ষণ করা; মুখস্থ করা; (ফাইল) সেভ করা (পাঠ ২৬) = to keep; to memorise; to save (a file) (lesson 26) = bewaren; uit het hoofd leren; (een bestand) opslaan (les 26)  # 12 26
+أَرْسِلِي = পাঠানো = to send = sturen  # 12 26 27
+مَعَكِ = তোমার সঙ্গে; (ফোনে) আমি … বলছি = with you; (on the phone) this is … speaking = met jou; (aan de telefoon) je spreekt met …  # 12 15 17 19 24 29 30
+جَزَاكِ = তোমাকে প্রতিদান দিন = reward you = je belonen  # 12 23 24 26 27 28
+وَإِيَّاكِ = তোমাকেও (উত্তরে বলা হয়) = and you (said in reply) = jij ook (als antwoord)  # 12 15 18 29
+بِأَبِيكِ = তোমার বাবাকে = your father = je vader  # 12
+بِنَايَةٌ = ভবন, বিল্ডিং = building = gebouw  # 13 13
+قُفْلٌ = তালা = lock = slot  # 13 13 14
+مِصْعَدٌ = লিফট = lift = lift  # 13 13 15 25
+يَصْعَدُ = ওঠা (ওপরে) = to go up = naar boven gaan  # 13 14 25
+يَنْزِلُ = নামা = To get off = Uitstappen  # 13 13 14 14 14 15 30
+بِهِ = তার সাথে, তা দিয়ে = with him/it, by it = met hem/het, ermee  # 13 14 27 28 30
+سُلَّمٌ = সিঁড়ি = stairs = trap  # 13 13 13 13
+بَوَّابَةٌ = গেট, ফটক = gate = poort  # 13 13 13 14
+حَارِسٌ = দারোয়ান, প্রহরী = caretaker, guard = conciërge, bewaker  # 13 13 13 15 23
+شَارِعٌ = রাস্তা, সড়ক = road, street = weg, straat  # 13 13 14 14 15 15 15 15 15 15 15 23
+رَصِيفٌ = ফুটপাত = pavement = stoep  # 13 13 15
+طَرِيقٌ = পথ = Way = Weg  # 13 13 13 14 14 14 15 15 17 22 23 25 26 28
+جَامِعَةٌ = বিশ্ববিদ্যালয় = University = Universiteit  # 13 14 17 21 26 27 28 30
+زِحَامٌ = ভিড়, যানজট = crowd, traffic jam = drukte, file  # 13
+مَطَرٌ = বৃষ্টি = rain = regen  # 13 13 13 25 28 30
+يَسْتَعِدُّ = প্রস্তুত হওয়া = to get ready = zich klaarmaken  # 13
+خُرُوجٌ = বের হওয়া = To go out = Naar buiten gaan  # 13 21
+تَوَكَّلَ = (আল্লাহর ওপর) ভরসা করা = to put trust (in Allah) = vertrouwen (op Allah)  # 13
+يُقْفِلُ = তালা দেওয়া = to lock = op slot doen  # 13
+يَتَأَكَّدُ = নিশ্চিত হওয়া, দেখে নেওয়া = to make sure, to check = zich ervan vergewissen, controleren  # 13 22
+يَمْشِي = হাঁটা = to walk = lopen  # 13 13 13 13 14 23 23
+يُقَابِلُ = সাক্ষাৎ হওয়া, দেখা করা = to meet = ontmoeten  # 13
+يَمُرُّ = পাশ দিয়ে যাওয়া = to pass by = langskomen  # 13 15
+يَصِلُ = পৌঁছানো = to arrive = aankomen  # 13 14 15 15 22 25 25 27
+خَرَجَ = বের হওয়া = To go out = Naar buiten gaan  # 13 13 13 13 14 14 16 22 25 29
+أَقْفَلَ = তালা দেওয়া = to lock = op slot doen  # 13 13 13 14
+تَأَكَّدَ = নিশ্চিত হওয়া, দেখে নেওয়া = to make sure, to check = zich ervan vergewissen, controleren  # 13 14
+نَزَلَ = নামা = To get off = Uitstappen  # 13 13 13 13 15 15
+اِسْتَعْمَلَ = ব্যবহার করা = to use = gebruiken  # 13
+قَابَلَ = সাক্ষাৎ হওয়া, দেখা করা = to meet = ontmoeten  # 13 13 13
+ذَهَبَ = যাওয়া = to go = gaan  # 13 13 13 14 15 22 25 27 28 28 29
+رَجَعَ = ফিরে যাওয়া = to go back = teruggaan  # 13 13 13 14 15 19 23 29
+نَسِيَ = ভুলে যাওয়া = To forget = Vergeten  # 13 13 13 18 18 22 22 23 30 30
+مَشَى = হাঁটা = to walk = lopen  # 13 13 13 13 21 22
+وَصَلَ = পৌঁছানো = to arrive = aankomen  # 13 13 13 13 14 14 14 15 18 25 25 27 27 27 27 27
+اُخْرُجْ = বের হওয়া = To go out = Naar buiten gaan  # 13
+أَقْفِلْ = তালা দেওয়া = to lock = op slot doen  # 13 13
+اِمْشِ = হাঁটা = to walk = lopen  # 13 15 23
+اِنْزِلْ = নামা = To get off = Uitstappen  # 13
+تَأَكَّدْ = নিশ্চিত হওয়া, দেখে নেওয়া = to make sure, to check = zich ervan vergewissen, controleren  # 13 13
+مَفْتُوحٌ = খোলা = to open = openen  # 13
+اِذْهَبْ = যাওয়া = to go = gaan  # 13 29
+اِنْتَظِرْ = অপেক্ষা করা = to wait = wachten  # 13 13 14 14 22 22 23 23
+اِنْتَبِهْ = মনোযোগ দেওয়া, খেয়াল করা = to pay attention = opletten  # 13 13 16 16 18
+نَفْسٌ = নিজে; প্রাণ = self; soul = zelf; ziel  # 13 13
+أَسْرِعْ = তাড়াতাড়ি করা = to hurry = zich haasten  # 13
+كَانَ = ছিল = was = was  # 13 18 27 28 29
+أَخَذَ = নেওয়া = to take = nemen  # 13 13 13 13 21 25 29 30
+سَلَّمَ = সালাম দেওয়া = to greet with salam = met salam groeten  # 13 13 15 16 22 23 28
+أَمْسِ = গতকাল (মাবনি, সবসময় যের) = yesterday (mabni, always with kasra) = gisteren (mabni, altijd met kasra)  # 13 15 16 18 20 24 25 27 28 30
+اِسْتَيْقَظَ = জাগা = to wake up = wakker worden  # 13
+لَمْ = না (لَمْ + বর্তমান রূপ = অতীতের না) = not (لَمْ + present form = past negative) = niet (لَمْ + tegenwoordige vorm = ontkenning in het verleden)  # 13 15 18 18 19 20 21 21 22 22 23 24 25 26 26 27 28 28 30 30
+غَسَلَ = ধোয়া = to wash = wassen  # 13 19 22 22
+لَبِسَ = পরা = to wear = dragen, aantrekken  # 13 22 27 28
+قَالَ = বলা = To say = Zeggen  # 13 13 13 13 14 14 15 15 15 15 16 16 16 18 18 19 19 19 19 20 20 20 21 21 21 22 22 22 22 23 23 24 24 24 24 25 25 25 25 26 26 27 27 27 28 28 28 28 29 29 29 29 30 30 30 30
+اُدْعُ = দোয়া করো = pray = doe een smeekbede  # 13 18
+مُتَأَخِّرٌ = দেরিতে, বিলম্বিত = late = laat  # 13 14
+مَرَّ = পাশ দিয়ে যাওয়া = to pass by = langskomen  # 13 15
+فَجْأَةً = হঠাৎ = suddenly = plotseling  # 13 14 26 26
+فَتَحَ = খোলা = to open = openen  # 13 14 20 21 22 24 25 26 26 28
+وَقَفَ = থামা, দাঁড়ানো = To stop, to stand = Stoppen, staan  # 13 14 14 14 14 23
+مَحَلٌّ = দোকান = Shop = Winkel  # 13 19 20 20 20
+مَسَحَ = মোছা = to wipe = afvegen  # 13 18 22 22
+رَجُلٌ = পুরুষ, লোক (رَجُلٌ كَبِيرٌ = বয়স্ক লোক) = man (رَجُلٌ كَبِيرٌ = elderly man) = man (رَجُلٌ كَبِيرٌ = oudere man)  # 13 13 14 14 15 15 15 15 15 21 23 23 25 25 29 30
+لَيْسَ = নয় = Nine = Negen  # 13 23 27 29
+أَوْصَلْتُهُ = তাঁকে পৌঁছে দিলাম = I took him there = ik heb hem gebracht  # 13
+ذَلِكَ = ওটি, ওই (পুংলিঙ্গ) = that (masculine) = dat, die (mannelijk)  # 13 16 18 22 24 25 30
+شَدِيدٌ = প্রবল = heavy, intense = hevig  # 13 25 27 28
+مَلِيءٌ = ভর্তি = full = vol  # 13
+وَجَدَ = খুঁজে পাওয়া = to find = vinden  # 13 15 20 25 30
+ضَحِكَ = হাসা = to laugh = lachen  # 13 14 16 16 22 26 27 28 30 30
+كُنْتَ = তুমি ছিলে = you were = jij was  # 13
+شَرَحَ = ব্যাখ্যা করা = to explain = uitleggen  # 13 16 26 29
+أَعْطَى = দেওয়া = to give = geven  # 13 16 25 29 29
+نَسَخَ = নকল করা = to copy = overschrijven  # 13
+بَدَّلَ = বদলানো = to change = veranderen  # 13
+نَشَرَ = (কাপড়) মেলে দেওয়া; পোস্ট করা, ছড়ানো (পাঠ ২৭) = to hang out (clothes); to post, to spread (lesson 27) = (kleren) ophangen; plaatsen, verspreiden (les 27)  # 13
+شَرِبَ = পান করা = to drink = drinken  # 13 14 19 21 30
+أَخْبَرَ = জানানো, খবর দেওয়া = to inform, to tell = op de hoogte brengen, vertellen  # 13 25
+تَأَخَّرَ = দেরি করা = to be late = laat zijn  # 13 14 14 25 28 30 30
+سَاعَدَ = সাহায্য করা = to help = helpen  # 13
+مُحْتَاجٌ = যার সাহায্য দরকার = in need of help = hulpbehoevend  # 13 21
+أَصْلَحَ = মেরামত করা, ঠিক করা = to repair, to fix = repareren  # 13 26 26 26
+مَسْجِدٌ = মসজিদ = Mosque = Moskee  # 13 14 15 15 15 17 22 23 23 23 23 23 24 27 30
+جَارِنَا = আমাদের প্রতিবেশী = our neighbour = onze buurman  # 13
+اُخْرُجِي = বের হওয়া = To go out = Naar buiten gaan  # 13
+اِمْشِي = হাঁটা = to walk = lopen  # 13 15 23
+اِنْزِلِي = নামা = To get off = Uitstappen  # 13
+اِذْهَبِي = যাওয়া = to go = gaan  # 13
+أَسْرِعِي = তাড়াতাড়ি করা = to hurry = zich haasten  # 13
+حَافِلَةٌ = বাস = Bus = Bus  # 14 14 14 14 14 14 15 15 15 18 23 28
+سَيَّارَةٌ = গাড়ি = car = auto  # 14 14 14 14 14 14 15 21 27
+يَقُودُ = (গাড়ি) চালানো = to drive (a car) = (een auto) besturen  # 14 14 14 14
+أُجْرَةٌ = ভাড়া = fare = ritprijs  # 14 14 21
+قِطَارٌ = ট্রেন = train = trein  # 14 14 14 14 14 16 25
+مَحَطَّةٌ = স্টেশন, বাসস্টপ = station, bus stop = station, halte  # 14 14 14 15
+سَائِقٌ = চালক = driver = chauffeur  # 14 14 15 23
+رَاكِبٌ = যাত্রী = passenger = passagier  # 14
+تَذْكِرَةٌ = টিকিট = ticket = kaartje  # 14 14 14 14 14 14 14 14
+مَقْعَدٌ = আসন, সিট = seat = zitplaats  # 14 14 14 14 16 30 30
+دَرَّاجَةٌ = সাইকেল = bicycle = fiets  # 14 14 15 21
+يَشْتَرِي = কেনা = To buy = Kopen  # 14 19 20 20 20 21 21 29 30
+يَقِفُ = থামা, দাঁড়ানো = To stop, to stand = Stoppen, staan  # 14 14 14 14 15 23
+يَرْكُضُ = দৌড়ানো = to run = rennen  # 14 14 14 23 23 23
+يَلْحَقُ = ধরা (বাস, ট্রেন), নাগাল পাওয়া = to catch (a bus, train), to reach = halen (bus, trein), bereiken  # 14
+بِهَا = তার সাথে, তা দিয়ে (স্ত্রীলিঙ্গ) = with her/it, by it (feminine) = met haar/het, ermee (vrouwelijk)  # 14 26
+يَرْكَبُ = চড়া, (যানবাহনে) ওঠা = to ride, to get on (a vehicle) = rijden, instappen  # 14 21
+يَتَحَرَّكُ = চলতে শুরু করা, নড়া = to set off, to move = vertrekken, in beweging komen  # 14 28 28
+يَزْدَحِمُ = ভিড় হওয়া, যানজট হওয়া = to be crowded, to be jammed = druk zijn, vastzitten in het verkeer  # 14
+رَكِبَ = চড়া, (যানবাহনে) ওঠা = to ride, to get on (a vehicle) = rijden, instappen  # 14 14 15 21 28
+فَاتَتْهُ = তার ছুটে গেছে = he missed it = hij heeft het gemist  # 14 18 23
+قَادَ = (গাড়ি) চালানো = to drive (a car) = (een auto) besturen  # 14 14
+لَحِقَ = ধরা (বাস, ট্রেন), নাগাল পাওয়া = to catch (a bus, train), to reach = halen (bus, trein), bereiken  # 14 14 14
+رَكَضَ = দৌড়ানো = to run = rennen  # 14
+اِشْتَرَى = কেনা = To buy = Kopen  # 14 14 14 15 19 19 19 20 28
+سَافَرَ = সফর করা, ভ্রমণ করা = to travel = reizen  # 14 16 30 30
+اِسْتَغْرَقَ = (সময়) লাগা = to take (time) = (tijd) kosten  # 14 14
+رِحْلَةٌ = যাত্রা, ভ্রমণ = journey, trip = reis  # 14 14
+اِزْدَحَمَ = ভিড় হওয়া, যানজট হওয়া = to be crowded, to be jammed = druk zijn, vastzitten in het verkeer  # 14 14
+عَمَلٌ = কাজ, পেশা = work, profession = werk, beroep  # 14 17 17 23 25 25 25 25 26 26 30
+اِشْتَرِ = কেনা = To buy = Kopen  # 14
+اِسْأَلْ = জিজ্ঞেস করা = to ask = vragen  # 14 15 15 16
+رُكُوبٌ = চড়া, (যানবাহনে) ওঠা = to ride, to get on (a vehicle) = rijden, instappen  # 14
+قِفْ = থামা, দাঁড়ানো = To stop, to stand = Stoppen, staan  # 14
+وُقُوفٌ = থামা, দাঁড়ানো = To stop, to stand = Stoppen, staan  # 14
+قُدْ = (গাড়ি) চালানো = to drive (a car) = (een auto) besturen  # 14 14
+مَهْلِكَ = (عَلَى مَهْلِكَ = ধীরে-সুস্থে) = (عَلَى مَهْلِكَ = take your time) = (عَلَى مَهْلِكَ = rustig aan)  # 14 15
+أَوْقِفْ = (গাড়ি) থামানো = to stop (a car) = (een auto) laten stoppen  # 14
+اِتَّصَلَ = ফোন করা, যোগাযোগ করা = to call, to contact = bellen, contact opnemen  # 14 14 15 26 28
+فَاتَ = ছুটে যাওয়া, হাতছাড়া হওয়া = to miss (be missed) = gemist worden  # 14 18 23
+اِنْتَظَرَ = অপেক্ষা করা = to wait = wachten  # 14 21 21 21 26
+مُزْدَحِمٌ = ভিড় = crowd = drukte  # 14 25
+سَلَّمَكَ = তোমাকে নিরাপদ রাখুন = may He keep you safe = moge Hij je behoeden  # 14
+جَلَسَ = বসা = to sit = zitten  # 14 14 14 15 16 16 20 21 24 24 26 26 29
+مُزْدَحِمٌ = ভিড়ে ভরা = crowded = druk  # 14 19
+سَفَرٌ = সফর করা, ভ্রমণ করা = to travel = reizen  # 14
+شَهْرٌ = মাস = Month = Maand  # 14 17 18 21 21 21 23 24 24 24 25 26 27 28
+الْمَاضِي = গত = past = verleden  # 14 23
+زَوْجَةٌ = স্ত্রী = wife = echtgenote  # 14
+أَوْقَفَ = (গাড়ি) থামানো = to stop (a car) = (een auto) laten stoppen  # 14
+ثَلَاثُ = তিন = Three = Drie  # 14 19 19 22 22 23 24 24 26 26 27 28 29
+حَمَلَ = বহন করা = to carry = dragen  # 14 19 19
+أَمْسَكَ = ধরা = to hold = vasthouden  # 14 22
+تَحَرَّكَ = চলতে শুরু করা, নড়া = to set off, to move = vertrekken, in beweging komen  # 14
+دَقِيقَةٌ = মিনিট = Minute = Minuut  # 14 21 23 25 26 30
+سِتُّ = ছয় = Six = Zes  # 14 19
+أَخْرَجَ = বের করা = to take out = eruit halen  # 14 20 21
+دَخَلَ = প্রবেশ করা = to enter = binnengaan  # 14 15 16 23 24 26 28 29
+قَامَ = ওঠা, দাঁড়ানো = to get up, to stand = opstaan, staan  # 14 20 23 23 27
+شَكَرَ = ধন্যবাদ দেওয়া, কৃতজ্ঞতা জানানো = to thank = bedanken  # 14 15 21 25 29 30 30
+أَهْدَى = উপহার দেওয়া = to give as a gift = cadeau geven  # 14 27
+نَظَرَ = তাকানো = to look = kijken  # 14 15 18 20 22 23 25 27 28 30
+سَأَلَ = জিজ্ঞেস করা = to ask = vragen  # 14 15 16 20 22 23 23 24 25 26 27 28 28 29 30 30
+أَجَابَ = উত্তর দেওয়া = To answer = Antwoorden  # 14 16 18 18 30
+تَعِبَ = ক্লান্ত হলো = got tired = werd moe  # 14
+اِسْتَقْبَلَتْهُمْ = তাদের অভ্যর্থনা জানালেন = she welcomed them = zij verwelkomde hen  # 14
+أَكَلَ = খাওয়া = to eat = eten  # 14
+لَحِقَتْ = ধরা (বাস, ট্রেন), নাগাল পাওয়া = to catch (a bus, train), to reach = halen (bus, trein), bereiken  # 14
+رَكَضَتْ = দৌড়ানো = to run = rennen  # 14
+اِشْتَرِي = কেনা = To buy = Kopen  # 14
+اِسْأَلِي = জিজ্ঞেস করা = to ask = vragen  # 14 16
+قِفِي = থামা, দাঁড়ানো = To stop, to stand = Stoppen, staan  # 14
+مَهْلِكِ = (عَلَى مَهْلِكَ = ধীরে-সুস্থে) = (عَلَى مَهْلِكَ = take your time) = (عَلَى مَهْلِكَ = rustig aan)  # 14 15
+مَدْرَسَةٌ = স্কুল, মাদরাসা = school, madrasa = school, madrasa  # 15 15 15 15 15 16
+مُسْتَشْفًى = হাসপাতাল = hospital = ziekenhuis  # 15 15
+مَصْرِفٌ = ব্যাংক (بَنْكٌ-ও প্রচলিত) = bank (بَنْكٌ is also common) = bank (ook بَنْكٌ is gangbaar)  # 15 15 15 15 17
+حَدِيقَةٌ = পার্ক, বাগান = park, garden = park, tuin  # 15 15 15 15 15 29
+مَطْعَمٌ = রেস্তোরাঁ = restaurant = restaurant  # 15 15 15 15 16 17
+مَيْدَانٌ = চত্বর, স্কয়ার = square = plein  # 15 15
+جِسْرٌ = সেতু = bridge = brug  # 15 15 16
+إِشَارَةٌ = ইশারা করা = to point = wijzen  # 15 15 15
+مُرُورٌ = পাশ দিয়ে যাওয়া = to pass by = langskomen  # 15 26 26 27
+تَقَاطُعٌ = মোড়, চৌরাস্তা = junction, crossroads = kruising, kruispunt  # 15 15
+خَرِيطَةٌ = মানচিত্র, ম্যাপ = map = kaart  # 15 15 15 15 27
+يَجِدُ = খুঁজে পাওয়া = to find = vinden  # 15 15 15 15 17 26
+يَقْتَرِبُ = কাছে যাওয়া = to go near, to approach = naderen, dichterbij komen  # 15
+يُشِيرُ = ইশারা করা = to point = wijzen  # 15
+يُكَرِّرُ = আবার বলা, পুনরাবৃত্তি করা = to repeat = herhalen  # 15 24
+كَلَامٌ = কথা = speech, words = woorden  # 15 24 28 29
+يَشْكُرُ = ধন্যবাদ দেওয়া, কৃতজ্ঞতা জানানো = to thank = bedanken  # 15 16 27 27 30
+يَسِيرُ = চলা, এগিয়ে যাওয়া = to go along, to proceed = doorgaan, verder gaan  # 15 15 15
+حَتَّى = পর্যন্ত, যাতে = until, so that = tot, zodat  # 15 17 24 30
+يَعْبُرُ = পার হওয়া = to cross = oversteken  # 15 15 15
+يَنْعَطِفُ = মোড় নেওয়া = to turn = afslaan  # 15 15 15
+يَمِينًا = ডানে = on the right = rechts  # 15
+يَسْتَمِرُّ = চালিয়ে যাওয়া = to continue = doorgaan  # 15
+مَشْيٌ = হাঁটা = to walk = lopen  # 15
+يَسَارٌ = বাম দিক = the left side = de linkerkant  # 15 15 15 23
+أَوَّلُ = প্রথম = first = eerste  # 15 15 24 24 28
+نِهَايَةٌ = শেষ, শেষ মাথা = end = eind  # 15 15 16 18 18 23 25 29
+سِرْ = চলা, এগিয়ে যাওয়া = to go along, to proceed = doorgaan, verder gaan  # 15
+اِنْعَطِفْ = মোড় নেওয়া = to turn = afslaan  # 15 15 15
+يَسَارًا = বাঁয়ে = to the left = naar links  # 15
+قَرِيبٌ = কাছে, নিকটে = near, close = dichtbij, nabij  # 15 17 30
+مَسَافَةٌ = দূরত্ব = distance = afstand  # 15
+اُعْبُرْ = পার হওয়া = to cross = oversteken  # 15 15
+اِتَّجِهْ = (কোনো দিকে) যাওয়া, মুখ করা = to head (towards), to face = gaan (naar), zich richten  # 15 15 15
+دَلَّ = পথ দেখানো = to show the way = de weg wijzen  # 15 15 15
+ضَلَّ = পথ হারানো = to lose one's way = verdwalen  # 15 15 15 15
+اِسْتَمِرَّ = চালিয়ে যাওয়া = to continue = doorgaan  # 15 15
+اِتْبَعْ = পেছনে পেছনে যাওয়া, অনুসরণ করা = to follow = volgen  # 15 15
+يَتْبَعُ = পেছনে পেছনে যাওয়া, অনুসরণ করা = to follow = volgen  # 15 15
+دُلَّ = পথ দেখানো = to show the way = de weg wijzen  # 15 15
+مَرِضَ = অসুস্থ হওয়া = to fall ill = ziek worden  # 15 23 28 28 28 30 30 30
+سَارَ = চলা, এগিয়ে যাওয়া = to go along, to proceed = doorgaan, verder gaan  # 15
+اِنْقَطَعَ = বিচ্ছিন্ন হওয়া, কেটে যাওয়া = to be cut off, to drop = afgesneden worden, wegvallen  # 15 26 27
+أَشَارَ = ইশারা করা = to point = wijzen  # 15
+جِهَةٌ = দিক = Direction = Richting  # 15 23
+الثَّانِي = দ্বিতীয় = second = tweede  # 15 16 20
+الْيَمِينِ = ডান দিক = the right side = de rechterkant  # 15 20
+كَرَّرَ = আবার বলা, পুনরাবৃত্তি করা = to repeat = herhalen  # 15
+الْكَلَامُ = কথা = speech, words = woorden  # 15 17 30
+عَبَرَ = পার হওয়া = to cross = oversteken  # 15 16
+اِقْتَرَبَ = কাছে যাওয়া = to go near, to approach = naderen, dichterbij komen  # 15
+أَبِيهِ = তার বাবা = his father = zijn vader  # 15 22
+الْمَرَّةُ = বার = Times = Keer  # 15
+بِمَسْجِدٍ = একটি মসজিদের পাশ দিয়ে = by a mosque = langs een moskee  # 15
+سِيرِي = চলা, এগিয়ে যাওয়া = to go along, to proceed = doorgaan, verder gaan  # 15
+اِنْعَطِفِي = মোড় নেওয়া = to turn = afslaan  # 15
+قَاعَةٌ = হলরুম, ক্লাসরুম (قَاعَةُ الدَّرْسِ) = hall, classroom (قَاعَةُ الدَّرْسِ) = zaal, lokaal (قَاعَةُ الدَّرْسِ)  # 16 16 16 17 18 18 21 28 30
+سَبُّورَةٌ = বোর্ড = board = bord  # 16 16 18
+شَاشَةٌ = পর্দা, স্ক্রিন = curtain, screen = gordijn, scherm  # 16 16 26 26 26 27
+أُسْتَاذٌ = শিক্ষক, প্রফেসর, উস্তায = teacher, professor, ustadh = docent, professor, ustadh  # 16 16 16 16 17 18 18 30 30
+زَمِيلٌ = সহপাঠী, সহকর্মী = classmate, colleague = klasgenoot, collega  # 16 16 18 18 25 25 25 25 27 30 30 30 30 30 30
+صَفٌّ = সারি; শ্রেণি = row; class = rij; klas  # 16 16 23 23 23 23
+مُحَاضَرَةٌ = লেকচার, ক্লাস = lecture, class = college, les  # 16 16 16 18 27
+مَادَّةٌ = বিষয় (পাঠ্য বিষয়) = subject (of study) = vak  # 16 16 16 16
+النَّحْوُ = নাহু = grammar (nahw) = grammatica (nahw)  # 16 16 18
+جَوَابٌ = উত্তর = Answer = Antwoord  # 16 16 18 18
+مِثَالٌ = উদাহরণ = Example = Voorbeeld  # 16 16 16 16 16
+مُلَاحَظَةٌ = নোট, মন্তব্য = note, remark = aantekening, opmerking  # 16 16 17 18 26 30
+مَجْمُوعَةٌ = দল, গ্রুপ = group = groep  # 16 16 16 16 16 17
+قَائِمَةٌ = তালিকা (قَائِمَةُ الْحُضُورِ = হাজিরা তালিকা) = list (قَائِمَةُ الْحُضُورِ = register) = lijst (قَائِمَةُ الْحُضُورِ = presentielijst)  # 16 16 19 19 19 25 25
+حُضُورٌ = উপস্থিত হওয়া = to attend, to be present = aanwezig zijn  # 16 16
+يَحْضُرُ = উপস্থিত হওয়া = to attend, to be present = aanwezig zijn  # 16 17 17 18 18 18 23 23 24 24 25 25 30
+يُسَجِّلُ = লিখে রাখা, নথিভুক্ত করা = to write down, to record = noteren, registreren  # 16 16 16 17 18
+حَاضِرٌ = উপস্থিত; জি, আচ্ছা = present; yes, all right = aanwezig; ja, goed  # 16
+يَسْكُتُ = চুপ থাকা = to keep quiet = zwijgen  # 16 16 30
+يَنْتَبِهُ = মনোযোগ দেওয়া, খেয়াল করা = to pay attention = opletten  # 16
+يَشْرَحُ = ব্যাখ্যা করা = to explain = uitleggen  # 16 16 29
+قَاعِدَةٌ = নিয়ম = rule = regel  # 16
+يَسْتَمِعُ = মন দিয়ে শোনা = to listen attentively = aandachtig luisteren  # 16 16 23 29
+شَرْحٌ = ব্যাখ্যা করা = to explain = uitleggen  # 16 16
+يُنَاقِشُ = আলোচনা করা = to discuss = bespreken  # 16 25
+يُوَزِّعُ = বিতরণ করা = to hand out = uitdelen  # 16 18
+حَضَرَ = উপস্থিত হওয়া = to attend, to be present = aanwezig zijn  # 16 16 16 18
+غَابَ = অনুপস্থিত থাকা (নিষেধ: لَا تَغِبْ) = to be absent (prohibition: لَا تَغِبْ) = afwezig zijn (verbod: لَا تَغِبْ)  # 16 23 28
+تَفْسِيرٌ = তাফসির = tafsir = tafsir  # 16 17 18 24 24
+تَعَلَّمَ = শেখা = To learn = Leren  # 16 16 16 21 23 24 26 26
+أَمْرٌ = ব্যাপার; আদেশ (আমর) = matter; command (amr) = zaak; bevel (amr)  # 16 16 22 28
+جَمَاعَةٌ = জামাত, দল = congregation, group = gemeenschap, groep  # 16 23
+فَهِمَ = বোঝা = to understand = begrijpen  # 16 16 16 16 22 27 28
+بِوُضُوحٍ = স্পষ্টভাবে = clearly = duidelijk  # 16
+اِسْتَمِعْ = মন দিয়ে শোনা = to listen attentively = aandachtig luisteren  # 16 16 24
+شَارِكْ = অংশ নেওয়া = to take part = deelnemen  # 16 16
+مُنَاقَشَةٌ = আলোচনা করা = to discuss = bespreken  # 16 30
+اُحْضُرْ = উপস্থিত হওয়া = to attend, to be present = aanwezig zijn  # 16 16
+يَغِيبُ = অনুপস্থিত থাকা (নিষেধ: لَا تَغِبْ) = to be absent (prohibition: لَا تَغِبْ) = afwezig zijn (verbod: لَا تَغِبْ)  # 16 18
+سَبَبٌ = কারণ = Because = Omdat  # 16 25 29 29 30 30
+اِسْمَعْ = শোনা = To listen = Luisteren  # 16 24
+اِرْفَعْ = তোলা = to lift = optillen  # 16 29
+وَرَحْمَةُ = এবং রহমত = and mercy = en barmhartigheid  # 16 23 30
+بَرَكَةٌ = বরকত = His blessings = Zijn zegeningen  # 16
+تَفَضَّلُوا = এই নিন; আসুন (একাধিক জনকে) = please, go ahead (to several people) = alsjeblieft, ga je gang (tegen meerdere mensen)  # 16 27
+جُلُوسٌ = বসা = to sit = zitten  # 16 28
+غَائِبٌ = অনুপস্থিত = absent = afwezig  # 16
+وَاحِدٌ = এক = One = Eén  # 16 16 18 19 21 23 27 29
+أَلِفٌ = ا হরফ = the letter ا = de letter ا  # 16 16
+وَاوٌ = و হরফ = the letter و = de letter و  # 16
+جَيِّدٌ = ভালো = good = goed  # 16 25 26
+نَقْرَؤُهَا = আমরা সেটি পড়ি = we read it = wij lezen het  # 16
+اِعْمَلْ = কাজ করা = to work = werken  # 16 16
+مُرْتَفِعٌ = উঁচু, বেশি = high = hoog  # 16 17 19 28
+أَحْسَنْتُمْ = শাবাশ! (তোমাদের) = well done! (plural) = goed gedaan! (meervoud)  # 16
+اِنْتَهَى = শেষ হওয়া = to end = eindigen  # 16 18 25 26 29 29
+تَنْسَوُا = তোমরা ভোলো = you (group) forget = jullie vergeten  # 16
+بَدَأَ = শুরু করা = To begin = Beginnen  # 16 21 24 25 26 30 30
+قَرَأَ = পড়া = to read = lezen  # 16 24 24 27
+طَالِبَانِ = দুজন ছাত্র = two students = twee studenten  # 16
+مَرِيضٌ = রোগী; অসুস্থ (পাঠ ১৮-এ সহায়ক) = patient; ill (helpful in lesson 18) = patiënt; ziek (handig bij les 18)  # 16 18 28 28 28 29 30
+فَاتَهُ = তার ছুটে গেছে = he missed it = hij heeft het gemist  # 16
+بَعْضٌ = কিছু = some = wat, enkele  # 16 29
+نَبِيلٌ = নাবীল (নাম) = Nabil (name) = Nabil (naam)  # 16 16 18 18 18 19 19 24 24 27 30 30
+كَتَبَ = লেখা = to write = schrijven  # 16 16 16 17 18 18 18 21 25 26 27 28 29
+وَزَّعَ = বিতরণ করা = to hand out = uitdelen  # 16 28
+نَاقِشْ = আলোচনা করা = to discuss = bespreken  # 16
+فَكَّرَ = ভাবা, চিন্তা করা = to think = nadenken  # 16 22 26 27
+نَاقَشَ = আলোচনা করা = to discuss = bespreken  # 16 30
+شَارَكَ = অংশ নেওয়া = to take part = deelnemen  # 16
+أَخْطَأَ = ভুল করা = to make a mistake = een fout maken  # 16 24 24 24
+يَتَعَلَّمُ = শেখা = To learn = Leren  # 16 24 24
+رَفَعَ = তোলা = to lift = optillen  # 16 26 30
+صَعْبٌ = কঠিন = difficult = moeilijk  # 16 17 18 18 18 25
+سَكَتَ = চুপ থাকা = to keep quiet = zwijgen  # 16 25
+فَرِحَ = খুশি হওয়া = to be happy = blij zijn  # 16 19 22 27 30
+رَاجِعْ = রিভিশন দেওয়া, পুনরালোচনা করা = to revise, to review = herhalen  # 16 24 24 24
+هُمْ = তারা = they = zij (meervoud)  # 16
+زَمِيلَتِي = সহপাঠিনী, নারী সহকর্মী = (female) classmate, colleague = klasgenote, vrouwelijke collega  # 16 18 25
+زَمِيلَاتِي = আমার সহপাঠিনীরা, নারী সহকর্মীরা = my (female) classmates = mijn klasgenotes  # 16 25 27 30
+حَاضِرَةٌ = উপস্থিত; জি, আচ্ছা = present; yes, all right = aanwezig; ja, goed  # 16
+اِرْفَعِي = তোলা = to lift = optillen  # 16
+اِفْتَحِي = খোলা = to open = openen  # 16 26 28
+اِسْتَمِعِي = মন দিয়ে শোনা = to listen attentively = aandachtig luisteren  # 16 24
+اُكْتُبِي = লেখা = to write = schrijven  # 16 26
+اِنْتَبِهِي = মনোযোগ দেওয়া, খেয়াল করা = to pay attention = opletten  # 16 18
+شَارِكِي = অংশ নেওয়া = to take part = deelnemen  # 16
+اُحْضُرِي = উপস্থিত হওয়া = to attend, to be present = aanwezig zijn  # 16
+مَكْتَبَةٌ = লাইব্রেরি; বইয়ের দোকান = library; bookshop = bibliotheek; boekwinkel  # 17 17 17 17 18 21 21
+أَمِينٌ = বিশ্বস্ত = trustworthy = betrouwbaar  # 17 17 17 18 29
+قِسْمٌ = বিভাগ, সেকশন = section, department = afdeling  # 17 17
+فِهْرِسٌ = ক্যাটালগ; সূচিপত্র = catalogue; index = catalogus; register  # 17 17 18
+مَرْجِعٌ = রেফারেন্স বই, তথ্যসূত্র = reference book, source = naslagwerk, bron  # 17 17 17 17 17 17 18 26
+مُهِمٌّ = গুরুত্বপূর্ণ = important = belangrijk  # 17 25 26 26 27
+مَوْسُوعَةٌ = বিশ্বকোষ = encyclopedia = encyclopedie  # 17 17
+رِوَايَةٌ = উপন্যাস; (হাদিসের) বর্ণনা = novel; narration (of a hadith) = roman; overlevering (van een hadith)  # 17 17 17 17
+جُزْءٌ = খণ্ড; অংশ, পারা = part; section, juz = deel; stuk, juz  # 17 17 24 24 24
+نُسْخَةٌ = কপি, অনুলিপি = copy = exemplaar, kopie  # 17 17 26 26
+مَوْضُوعٌ = বিষয়, টপিক = subject, topic = onderwerp  # 17 17 18 25
+بَحْثٌ = গবেষণা-প্রবন্ধ, অ্যাসাইনমেন্ট (بَحَثَ-এর মাসদারও) = research essay, assignment (also masdar of بَحَثَ) = werkstuk, opdracht (ook masdar van بَحَثَ)  # 17 17 17 17 17 17 26 26 26 26 26 30 30
+غَرَامَةٌ = জরিমানা = fine (penalty) = boete  # 17 17 17
+تَأَخُّرٌ = দেরি করা = to be late = laat zijn  # 17 17
+بِهُدُوءٍ = চুপচাপ, শান্তভাবে = Quietly, calmly = Stil, rustig  # 17 18 23 25 26 28 30
+يُطَالِعُ = পড়া, অধ্যয়ন করা = to study = studeren  # 17 17
+يَحْجِزُ = বুক করা, সংরক্ষণ করে রাখা = to book, to reserve = reserveren  # 17 28 28
+الْقَادِمُ = আগামী = next, coming = volgend, komend  # 17 17 18 21
+يُوَقِّعُ = সই করা = to sign = ondertekenen  # 17 17 25 25 25
+يُصَوِّرُ = ফটোকপি করা; ছবি তোলা (পাঠ ২৭) = to photocopy; to take a photo (lesson 27) = kopiëren; een foto maken (les 27)  # 17 17 27 27 27 27
+يُلَخِّصُ = সারসংক্ষেপ করা = to summarise = samenvatten  # 17 17
+يَهْمِسُ = ফিসফিস করে বলা = to whisper = fluisteren  # 17 17
+يَسْتَفِيدُ = উপকৃত হওয়া = to benefit = baat hebben bij  # 17 17
+يَبْقَى = থাকা, রয়ে যাওয়া = to stay, to remain = blijven  # 17 17 30
+يُجَدِّدُ = নবায়ন করা = to renew = verlengen  # 17 17 17 17
+اِسْتِعَارَةٌ = ধার নেওয়া = to borrow = lenen  # 17
+سَوْفَ = ভবিষ্যতে (করব) = in the future (will do) = in de toekomst (zal doen)  # 17 17
+نَبِيٌّ = নবী = prophet = profeet  # 17
+يُرَاجِعُ = রিভিশন দেওয়া, পুনরালোচনা করা = to revise, to review = herhalen  # 17 17 17 17 18 18 24 25 30
+غَدٌ = আগামীকাল (غَدًا) = tomorrow (غَدًا) = morgen (غَدًا)  # 17 18 25
+آدَابٌ = আদবসমূহ = good manners = goede manieren  # 17 17 26
+اِسْتَعَارَ = ধার নেওয়া = to borrow = lenen  # 17 17 17
+يُعِيرُ = ধার দেওয়া = to lend = uitlenen  # 17 17 17
+يَسْمَحُ = অনুমতি দেওয়া = to permit, to allow = toestaan, toestemming geven  # 17
+أَكْلٌ = খাওয়া = to eat = eten  # 17 17 29
+مَمْنُوعٌ = নিষিদ্ধ = forbidden = verboden  # 17
+اُطْلُبْ = চাওয়া; (নম্বরে) ডায়াল করা = to want; to dial (a number) = willen; (een nummer) bellen  # 17 17
+تَسْجِيلٌ = লিখে রাখা, নথিভুক্ত করা = to write down, to record = noteren, registreren  # 17
+تَكَلَّمْ = কথা বলা = To speak = Spreken  # 17 17 17 17
+إِعَادَةٌ = ফিরিয়ে রাখা = to put back = terugzetten  # 17
+لَخِّصْ = সারসংক্ষেপ করা = to summarise = samenvatten  # 17 17
+اِبْقَ = থাকো = stay = blijf  # 17 30
+حَدِيثٌ = হাদিস; কথা = hadith; talk = hadith; gesprek  # 17 21
+اِسْمَحْ = অনুমতি দেওয়া = to permit, to allow = toestaan, toestemming geven  # 17
+تَصْوِيرٌ = ফটোকপি করা; ছবি তোলা (পাঠ ২৭) = to photocopy; to take a photo (lesson 27) = kopiëren; een foto maken (les 27)  # 17
+صَوِّرْ = ফটোকপি করা; ছবি তোলা (পাঠ ২৭) = to photocopy; to take a photo (lesson 27) = kopiëren; een foto maken (les 27)  # 17 17 17 17 27
+جَدِّدْ = নবায়ন করা = to renew = verlengen  # 17
+أَعِرْ = ধার দেওয়া = to lend = uitlenen  # 17 17 24 24 26 26
+اِبْحَثْ عَنْ = খোঁজা = to look for = zoeken  # 17 17
+أَوْ = অথবা = or = of  # 17 17 21 28 29 30 30
+اِسْتَعِرْ = ধার নেওয়া = to borrow = lenen  # 17 17
+وَاحِدًا = এক = One = Eén  # 17 18 19 24 25 27 28 29
+مَرَّة = খুব (সৌদি কথ্য); একবার = very (Saudi spoken); once = heel (Saoedische spreektaal); één keer  # 17 18 19 22 22 23 24 24 26 28 28 29 30
+وَقِّعْ = সই করা = to sign = ondertekenen  # 17 17 25
+الْمَغْرِبُ = মাগরিব = Maghrib = Maghrib  # 17 18 23 23 25
+هُدُوءٌ = শান্ত হওয়া = to calm down = tot rust komen  # 17 30
+خُطَّةٌ = পরিকল্পনা = plan = plan  # 17 18 18 21 25
+عَلَّقَ = ঝুলিয়ে রাখা = to hang up = ophangen  # 17
+أَنْ = যে, যাতে = that, so that = dat, zodat  # 17 21 22 23 23 24 25 27 28 29 30
+نَوْمٌ = ঘুমানো = to sleep = slapen  # 17 29
+الْأَحَدُ = রবিবার = Sunday = Zondag  # 17 25 30
+الِاثْنَيْنِ = সোমবার = Monday = Maandag  # 17 27
+الثُّلَاثَاءُ = মঙ্গলবার = Tuesday = Dinsdag  # 17 25
+نَصِيحَةٌ = উপদেশ, পরামর্শ = advice = advies  # 17 18 26 30
+الْأَرْبِعَاءُ = বুধবার = Wednesday = Woensdag  # 17 25
+الْخَمِيسُ = বৃহস্পতিবার = Thursday = Donderdag  # 17 25
+أَمَّا = আর … -এর ব্যাপারে = as for = wat betreft  # 17 20 27
+الرَّاحَةُ = বিশ্রাম = rest = rust  # 17 28
+التَّوْفِيقُ = তাওফিক = tawfiq = tawfiq  # 17 18 18 18
+الْأَخِيرَةُ = শেষ = end = einde  # 17 26
+يُعْطِي = দেওয়া = to give = geven  # 17 21 25 26 26 26 27 29
+لِعَائِشَةَ = আয়েশাকে = to Aisha = tegen Aisha  # 17
+اِبْقَيْ = থাকো = stay = blijf  # 17 30
+جَدْوَلٌ = রুটিন, সময়সূচি; ছক = timetable, schedule; table = rooster, schema; tabel  # 18 18 18 25
+اِمْتِحَانٌ = পরীক্ষা = Test = Toets  # 18 18 18 18 18 18 18 30 30 30
+اِخْتِبَارٌ = টেস্ট, ছোট পরীক্ষা = test, quiz = toets  # 18 18
+إِجَابَةٌ = উত্তর দেওয়া = To answer = Antwoorden  # 18
+مُرَاقِبٌ = পরিদর্শক (গার্ড) = invigilator (guard) = surveillant (bewaker)  # 18 18
+نَمُوذَجٌ = নমুনা, মডেল = model, sample = voorbeeld, model  # 18 18
+مُذَاكَرَةٌ = পরীক্ষার পড়া পড়া = to study for an exam = leren voor een examen  # 18
+هَدَفٌ = লক্ষ্য = Goals = Doelen  # 18 18
+نَتِيجَةٌ = ফলাফল = result = uitslag  # 18 18 18 30 30
+دَرَجَةٌ = নম্বর, গ্রেড; মর্যাদার স্তর; ডিগ্রি (তাপমাত্রা, পাঠ ২৮) = mark, grade; rank; degree (temperature, lesson 28) = cijfer; rang; graad (temperatuur, les 28)  # 18 18 18 18 18 28
+شَهَادَةٌ = সনদ, সার্টিফিকেট = certificate = diploma, certificaat  # 18 18
+نَجَاحٌ = পাস করা, সফল হওয়া = to pass, to succeed = slagen  # 18 18
+يُذَاكِرُ = পরীক্ষার পড়া পড়া = to study for an exam = leren voor een examen  # 18 18 18 18
+يَحُلُّ = সমাধান করা = to solve = oplossen  # 18
+يَسْهَرُ = রাত জাগা = to stay up late = laat opblijven  # 18 18 18 18 18 30 30 30
+يُرَكِّزُ = মনোযোগ কেন্দ্রীভূত করা = to concentrate = zich concentreren  # 18
+سَهْلٌ = সহজ = easy = makkelijk  # 18 18 26 27
+إِجَابَةٌ = উত্তর = Answer = Antwoord  # 18 18 18 18
+ذَاكَرَ = পরীক্ষার পড়া পড়া = to study for an exam = leren voor een examen  # 18 18 18
+سَهِرَ = রাত জাগা = to stay up late = laat opblijven  # 18 18 18
+قَلِقٌ = উদ্বিগ্ন = worried = bezorgd  # 18 30 30 30 30
+نَجَحَ = পাস করা, সফল হওয়া = to pass, to succeed = slagen  # 18 30
+مُمْتَازٌ = চমৎকার = excellent = uitstekend  # 18 18 20 24 25 30
+تَوَقَّعَ = আশা করা, প্রত্যাশা করা = to hope, to expect = hopen, verwachten  # 18 18 18
+يَتَوَقَّعُ = আশা করা, প্রত্যাশা করা = to hope, to expect = hopen, verwachten  # 18 21
+ذَاكِرْ = পরীক্ষার পড়া পড়া = to study for an exam = leren voor een examen  # 18
+رَكِّزْ = মনোযোগ কেন্দ্রীভূত করা = to concentrate = zich concentreren  # 18 18
+اِقْرَأْ = পড়া = to read = lezen  # 18 18 29 29
+اِجْتَهِدْ = পরিশ্রম করা = to work hard = hard werken  # 18
+تَوَكَّلْ = (আল্লাহর ওপর) ভরসা করা = to put trust (in Allah) = vertrouwen (op Allah)  # 18 18
+يَقْلَقُ = দুশ্চিন্তা করা (নিষেধ: لَا تَقْلَقْ) = to worry (prohibition: لَا تَقْلَقْ) = zich zorgen maken (verbod: لَا تَقْلَقْ)  # 18 18 24 24 27 28 28 30 30 30
+حُلَّ = সমাধান করা = to solve = oplossen  # 18 18
+يَغُشُّ = নকল করা, প্রতারণা করা (নিষেধ: لَا تَغُشَّ) = to copy, to cheat (prohibition: لَا تَغُشَّ) = overschrijven, spieken (verbod: لَا تَغُشَّ)  # 18 18
+اِشْرَحْ = ব্যাখ্যা করা = to explain = uitleggen  # 18 24 30
+أُخْرَى = অন্য (স্ত্রীলিঙ্গ) = other (feminine) = ander (vrouwelijk)  # 18 20 22 23 24 29
+وَفَّقَكَ = তোমাকে তাওফিক দিন = grant you success = je succes geven  # 18 21 21 23 23 24 30
+رَاجَعَ = রিভিশন দেওয়া, পুনরালোচনা করা = to revise, to review = herhalen  # 18 18 18 18
+فِكْرَةٌ = ধারণা, আইডিয়া = idea = idee  # 18 24 26 29
+آمِينَ = আমিন (কবুল করো) = ameen (accept it) = amien (verhoor het)  # 18 21 25
+سَنَةٌ = বছর = year = jaar  # 18 20 21 21 22 23 28
+الْمَاضِيَةُ = গত = past = verleden  # 18 20
+رَسَبَ = ফেল করা = to fail = zakken  # 18 18 18
+كَامِلَةٌ = পুরো = complete, whole = volledig, heel  # 18 20
+أَيْقَظَ = (কাউকে) জাগানো = to wake (someone) = (iemand) wekken  # 18
+إِلَّا = ছাড়া = without = zonder  # 18 22 24
+حَزِنَ = দুঃখ পাওয়া (নিষেধ: لَا تَحْزَنْ) = to be sad (prohibition: لَا تَحْزَنْ) = verdrietig zijn (verbod: لَا تَحْزَنْ)  # 18 30
+زَارَ = বেড়াতে যাওয়া = to visit = op bezoek gaan  # 18 22 23 28 30 30
+بَلْ = বরং = rather, in fact = eerder, sterker nog  # 18 19
+يَجْتَهِدُ = পরিশ্রম করা = to work hard = hard werken  # 18
+يَسْتَطِيعُ = পারা, সক্ষম হওয়া = to be able = kunnen  # 18 21 24 24 25 25 25 28
+وَضَعَ = রাখা = to put = leggen, zetten  # 18 19 19 20 21 21 22 26 27 27 29
+غِشٌّ = নকল করা, প্রতারণা করা (নিষেধ: لَا تَغُشَّ) = to copy, to cheat (prohibition: لَا تَغُشَّ) = overschrijven, spieken (verbod: لَا تَغُشَّ)  # 18
+رَكَّزَ = মনোযোগ কেন্দ্রীভূত করা = to concentrate = zich concentreren  # 18
+حَلَّ = সমাধান করা = to solve = oplossen  # 18
+اِسْتَفَادَ = উপকৃত হওয়া = to benefit = baat hebben bij  # 18
+ذَاكِرَةٌ = মেমোরি; স্মৃতিশক্তি (ذَاكِرَةٌ خَارِجِيَّةٌ = বাইরের মেমোরি) = memory (ذَاكِرَةٌ خَارِجِيَّةٌ = external memory) = geheugen (ذَاكِرَةٌ خَارِجِيَّةٌ = extern geheugen)  # 18 24 26 26
+جَاءَ = আসা = to come = komen  # 18 20 25 26 27 29 30
+قَلِقَ = দুশ্চিন্তা করা (নিষেধ: لَا تَقْلَقْ) = to worry (prohibition: لَا تَقْلَقْ) = zich zorgen maken (verbod: لَا تَقْلَقْ)  # 18
+ظَهَرَ = দেখা দেওয়া, প্রকাশ পাওয়া = to appear = verschijnen  # 18
+حَصَلَ = পাওয়া, অর্জন করা = to get, to obtain = krijgen, behalen  # 18
+يَنْجَحُ = পাস করা, সফল হওয়া = to pass, to succeed = slagen  # 18
+وَحْدِي = একা আমি = I alone = ik alleen  # 18 25
+جُهْدٌ = পরিশ্রম, প্রচেষ্টা = hard work, effort = inspanning, moeite  # 18
+جَمِيعًا = সবাই = everyone = iedereen  # 18 22 28
+يَحْزَنُ = দুঃখ পাওয়া (নিষেধ: لَا تَحْزَنْ) = to be sad (prohibition: لَا تَحْزَنْ) = verdrietig zijn (verbod: لَا تَحْزَنْ)  # 18 30 30
+حَضَرَتْ = উপস্থিত হওয়া = to attend, to be present = aanwezig zijn  # 18
+هِيَ = সে, তিনি (স্ত্রীলিঙ্গ) = she = zij  # 18 28
+مَرِيضَةٌ = রোগী; অসুস্থ (পাঠ ১৮-এ সহায়ক) = patient; ill (helpful in lesson 18) = patiënt; ziek (handig bij les 18)  # 18 28
+ذَاكِرِي = পরীক্ষার পড়া পড়া = to study for an exam = leren voor een examen  # 18
+زَمِيلَتِكِ = সহপাঠিনী, নারী সহকর্মী = (female) classmate, colleague = klasgenote, vrouwelijke collega  # 18
+اِجْتَهِدِي = পরিশ্রম করা = to work hard = hard werken  # 18
+اُدْعِي = দোয়া করো = pray = doe een smeekbede  # 18
+وَفَّقَكِ = তোমাকে তাওফিক দিন = grant you success = je succes geven  # 18 24 30
+تَحْزَنِي = দুঃখ করা = to be sad = verdrietig zijn  # 18 30
+اِبْدَئِي = শুরু করা = To begin = Beginnen  # 18 22 24
+فَاتَتْهَا = তার ছুটে গেছে = he missed it = hij heeft het gemist  # 18
+سُوقٌ = বাজার = Market = Markt  # 19 19 19 19 19 20 20 21
+خُضَارٌ = শাকসবজি = vegetables = groenten  # 19 19 19
+فَاكِهَةٌ = ফল = Fruit = Fruit  # 19 19 19 19 19 19 19 19 19
+بَائِعٌ = বিক্রেতা = seller = verkoper  # 19 19 19 19 19 19 20 20 21 21 23
+طَازَجٌ = তাজা = fresh = vers  # 19 19 19
+تُفَّاحَةٌ = আপেল = apple = appel  # 19
+بُرْتُقَالَةٌ = কমলা = orange = sinaasappel  # 19 19
+مَوْزَةٌ = কলা = banana = banaan  # 19 19
+لَيْمُونَةٌ = লেবু = lemon = citroen  # 19 19
+حَبَّةٌ = একটি (ফল ইত্যাদির একক); দানা = one (unit of fruit etc.); grain = stuk (eenheid van fruit e.d.); korrel  # 19 19 19 19 19
+مَانْجُو = আম (অপরিবর্তনীয়; গুনতে حَبَّةُ مَانْجُو) = mango (indeclinable; to count: حَبَّةُ مَانْجُو) = mango (onverbuigbaar; tellen: حَبَّةُ مَانْجُو)  # 19 19 19
+بَطَاطِسُ = আলু = potato = aardappel  # 19 19 19 19
+جَزَرَةٌ = গাজর = carrot = wortel  # 19 19
+كِيلُو = কিলো, কেজি = kilo = kilo  # 19
+بُرْتُقَالٌ = কমলা = orange = sinaasappel  # 19 19 19 28 28
+كِيسٌ = থলে, ব্যাগ = bag = tas  # 19 19 19 19 19 28
+عَدَدٌ = সংখ্যা = Number = Getal  # 19
+خَمْسَةٌ = পাঁচ = Five = Vijf  # 19 21 21 29
+اِثْنَانِ = দুই = Two = Twee  # 19
+ثَلَاثَةٌ = তিন = Three = Drie  # 19 19 19 21 25 26 28 28 29 29
+أَرْبَعَةٌ = চার = Four = Vier  # 19 19 21 21 28
+سِتَّةٌ = ছয় = Six = Zes  # 19 21 27
+سَبْعَةٌ = সাত = Seven = Zeven  # 19 19 21
+ثَمَانِيَةٌ = আট = Eight = Acht  # 19 21 25
+تِسْعَةٌ = নয় (৯) =  =   # 19 21
+عَشَرَةٌ = দশ = Ten = Tien  # 19 25
+جَزَرٌ = গাজর = carrot = wortel  # 19 19
+يَتَسَوَّقُ = বাজার করা, কেনাকাটা করা = to go shopping = boodschappen doen  # 19 19 19 19 19
+يَفْحَصُ = পরীক্ষা করে দেখা; রোগী দেখা (পাঠ ২৮) = to examine; to see a patient (lesson 28) = onderzoeken; een patiënt onderzoeken (les 28)  # 19 19 28 28
+يَزِنُ = ওজন করা = to weigh = wegen  # 19
+يَعُدُّ = গোনা = Counting = Tellen  # 19 21
+عَشْرُ = দশ = Ten = Tien  # 19 23 24 24 25
+بُرْتُقَالَةٌ = কমলা (একটি) = orange (one) = sinaasappel (één)  # 19 19
+خَمْسُ = পাঁচ = Five = Vijf  # 19 19 21 23 23 24 24 24 26
+يُحْضِرُ = নিয়ে আসা = to bring = brengen  # 19 20 21 29 29
+يُفَضِّلُ = বেশি পছন্দ করা = to prefer = de voorkeur geven  # 19 19 19
+مَوْزٌ = কলা = banana = banaan  # 19 19 19 19 28
+تُفَّاحٌ = আপেল = apple = appel  # 19 19 19 19 28
+مَوْزَةٌ = কলা (একটি) = banana (one) = banaan (één)  # 19
+أَرْبَعٌ = চার = Four = Vier  # 19 19 19 19 23
+لَيْمُونَةٌ = লেবু (একটি) = lemon (one) = citroen (één)  # 19
+زِدْ = বাড়ানো, বেশি দেওয়া; বেড়ে যাওয়া = to increase, to add more; to rise = verhogen, meer geven; toenemen  # 19
+نَضِجَ = পাকা (ফল); বিশেষণ نَاضِجٌ = ripe (fruit); adjective نَاضِجٌ = rijp (fruit); bijvoeglijk naamwoord نَاضِجٌ  # 19
+يَنْضَجُ = পাকা (ফল); বিশেষণ نَاضِجٌ = ripe (fruit); adjective نَاضِجٌ = rijp (fruit); bijvoeglijk naamwoord نَاضِجٌ  # 19 19
+بَعْدُ = এখনো (না বাক্যে) = yet (in negative sentences) = nog (in ontkennende zinnen)  # 19 21 25
+وَزَنَ = ওজন করা = to weigh = wegen  # 19
+الْعَاشِرَةُ = দশম (السَّاعَةُ الْعَاشِرَةُ = দশটা) = tenth (السَّاعَةُ الْعَاشِرَةُ = ten o'clock) = tiende (السَّاعَةُ الْعَاشِرَةُ = tien uur)  # 19 25 26
+عُدَّ = গোনা = Counting = Tellen  # 19 19 21 21
+يَلْمِسُ = ছোঁয়া, স্পর্শ করা (يَلْمُسُ-ও) = to touch (also يَلْمُسُ) = aanraken (ook يَلْمُسُ)  # 19 19 19 20
+زِنْ = ওজন করা = to weigh = wegen  # 19
+اِفْحَصْ = পরীক্ষা করে দেখা; রোগী দেখা (পাঠ ২৮) = to examine; to see a patient (lesson 28) = onderzoeken; een patiënt onderzoeken (les 28)  # 19 19
+أَحْضِرْ = নিয়ে আসা = to bring = brengen  # 19
+خَمْسٌ = পাঁচ = Five = Vijf  # 19
+نَاضِجٌ = পাকা = ripe = rijp  # 19 19
+حَمْلٌ = বহন করা = to carry = dragen  # 19
+خِدْمَةٌ = সেবা (خِدْمَةُ الْعُمَلَاءِ = গ্রাহকসেবা) = service (خِدْمَةُ الْعُمَلَاءِ = customer service) = dienst (خِدْمَةُ الْعُمَلَاءِ = klantenservice)  # 19 20 21 27 29
+مَوْسِمٌ = মৌসুম = season = seizoen  # 19
+سَبْعٌ = সাত = Seven = Zeven  # 19 22 25
+يَبِيعُ = বিক্রি করা = to sell = verkopen  # 19 19 29 29
+بِالْكِيلُو = কেজি দরে = by the kilo = per kilo  # 19
+بِالْحَبَّةِ = পিস হিসেবে = by the piece = per stuk  # 19
+لَيْمُونٌ = লেবু = lemon = citroen  # 19 19 27 30
+نِصْفٌ = অর্ধেক; আধা = half = half; helft  # 19 19
+الثَّامِنَةُ = অষ্টম (السَّاعَةُ الثَّامِنَةُ = আটটা) = eighth (السَّاعَةُ الثَّامِنَةُ = eight o'clock) = achtste (السَّاعَةُ الثَّامِنَةُ = acht uur)  # 19 25
+سَبْتٍ = শনিবার = Saturday = zaterdag  # 19
+كِيلُوغْرَامٌ = কিলোগ্রাম = kilogram = kilogram  # 19
+بَصَلَةٌ = পেঁয়াজ (একটি) = onion (one) = ui (één)  # 19
+الشِّرَاءُ = কেনা = To buy = Kopen  # 19 20
+صَفْرَاءُ = হলুদ = yellow = geel  # 19
+عَدَّ = গোনা = Counting = Tellen  # 19 19 21
+اِثْنَتَانِ = দুই = Two = Twee  # 19 21
+ثَلَاثٌ = তিন = Three = Drie  # 19
+زَادَ = বাড়ানো, বেশি দেওয়া; বেড়ে যাওয়া = to increase, to add more; to rise = verhogen, meer geven; toenemen  # 19
+دَعَا = দোয়া করা = to make du'a, to pray for = du'a doen, bidden voor  # 19
+نَبِيلًا = নাবীল (নাম) = Nabil (name) = Nabil (naam)  # 19
+طَلَبَ = চাওয়া; (নম্বরে) ডায়াল করা = to want; to dial (a number) = willen; (een nummer) bellen  # 19 25 25 25 27
+أَرْبَعًا = চারটি = four = vier  # 19
+أَعَادَ = ফিরিয়ে রাখা = to put back = terugzetten  # 19 26
+الصِّدْقُ = সততা = honesty = eerlijkheid  # 19 25
+الْمَالُ = সম্পদ = money, wealth = geld, bezit  # 19
+التَّاسِعَةُ = নবম (السَّاعَةُ التَّاسِعَةُ = নয়টা) = ninth (السَّاعَةُ التَّاسِعَةُ = nine o'clock) = negende (السَّاعَةُ التَّاسِعَةُ = negen uur)  # 19 19 25
+مَعَهُمَا = দুজন ফিরল / দুজনের সঙ্গে = the two came back / with the two = zij twee kwamen terug / met hen twee  # 19
+عَصَرَ = চিপে বের করা = to squeeze out = uitknijpen  # 19
+زِنِي = ওজন করা = to weigh = wegen  # 19
+أَحْضِرِي = নিয়ে আসা = to bring = brengen  # 19
+زَبُونٌ = ক্রেতা, খদ্দের = buyer, customer = koper, klant  # 20 20
+صَيْفٌ = গ্রীষ্মকাল = summer = zomer  # 20
+شِتَاءٌ = শীতকাল = winter = winter  # 20 20 20
+سُتْرَةٌ = জ্যাকেট = jacket = jas  # 20 20 20 20 20 20 20 20
+كَنْزَةٌ = সোয়েটার = jumper = trui  # 20 20 20 20
+صُوفٌ = পশম, উল = wool = wol  # 20 20 20
+قُطْنٌ = সুতি, তুলা = cotton = katoen  # 20 20 20
+قُمَاشٌ = কাপড় (থান, ফ্যাব্রিক) = fabric, cloth = stof, textiel  # 20 20 20 20
+نَاعِمٌ = নরম, মসৃণ (তাফযীল: أَنْعَمُ) = soft, smooth (tafdil: أَنْعَمُ) = zacht, glad (tafdil: أَنْعَمُ)  # 20
+جَوْدَةٌ = মান, কোয়ালিটি = quality = kwaliteit  # 20 20
+وِشَاحٌ = মাফলার, স্কার্ফ = scarf = sjaal  # 20 20 20 20 20 20 20 20
+كُمٌّ = হাতা = sleeve = mouw  # 20 20 20 22 22 22 22
+مَقَاسٌ = মাপ, সাইজ = size = maat  # 20 20 20 20 20 20 20 20 20
+قِيَاسٌ = মাপা; (তাপমাত্রা) মাপা (পাঠ ২৮) = to measure; to take (a temperature) (lesson 28) = meten; (de temperatuur) opnemen (les 28)  # 20
+تَخْفِيضٌ = মূল্যছাড় (خَفَّضَ-এর মাসদার, পাঠ ২১) = discount (masdar of خَفَّضَ, lesson 21) = korting (masdar van خَفَّضَ, les 21)  # 20 20
+يَتَجَوَّلُ = ঘুরে ঘুরে দেখা = to look around = rondkijken  # 20
+يَعْرِضُ = দেখানো, প্রদর্শন করা = to show, to display = laten zien, tonen  # 20
+يُقَارِنُ = তুলনা করা = to compare = vergelijken  # 20
+بَيْنَهُمَا = দুটির মাঝে = between the two = tussen beide  # 20
+أَنْعَمُ = আরও নরম, সবচেয়ে নরম = softer, softest = zachter, zachtst  # 20 20 20
+يُجَرِّبُ = চেষ্টা করে দেখা; (পোশাক) পরে দেখা = to try; to try on (clothes) = uitproberen; (kleren) passen  # 20 20
+أَكْبَرُ = বড়, আরও বড়, সবচেয়ে বড় = big, bigger, biggest = groot, groter, grootst  # 20 20 23
+أَصْغَرُ = আরও ছোট, সবচেয়ে ছোট = smaller, smallest = kleiner, kleinst  # 20 20 20
+يُنَاسِبُ = মানানো, উপযুক্ত হওয়া = to suit, to fit = passen, staan  # 20 20
+يَقِيسُ = মাপা; (তাপমাত্রা) মাপা (পাঠ ২৮) = to measure; to take (a temperature) (lesson 28) = meten; (de temperatuur) opnemen (les 28)  # 20
+أَطْوَلُ = আরও লম্বা, সবচেয়ে লম্বা = longer, longest = langer, langst  # 20 30
+يُقَصِّرُ = ছোট করা; (কাজে) ত্রুটি করা = to shorten; to fall short (in work) = inkorten; tekortschieten (in werk)  # 20 20 20
+أَدْفَأُ = আরও উষ্ণ = warmer = warmer  # 20
+يَلُفُّ = মোড়ানো = to wrap = inpakken  # 20
+وَرَقٌ = কাগজ; পাতা = paper; leaf = papier; blad  # 20
+أَيُّهُمَا = দুটির কোনটি = which of the two = welke van de twee  # 20
+أَعْجَبَ = ভালো লাগা (أَعْجَبَنِي) = to please, to like (أَعْجَبَنِي) = bevallen (أَعْجَبَنِي)  # 20 20 20 20
+مُتَوَسِّطٌ = মাঝারি = medium = gemiddeld, middelgroot  # 20
+أَغْلَى = আরও দামি, সবচেয়ে দামি = more expensive, most expensive = duurder, duurst  # 20 21
+أَخَفُّ = আরও হালকা, সবচেয়ে হালকা = lighter, lightest = lichter, lichtst  # 20
+مِنِّي = আমার কাছ থেকে = from me = van mij  # 20 30
+رَخِيصٌ = সস্তা (তাফযীল: أَرْخَصُ) = cheap (tafdil: أَرْخَصُ) = goedkoop (tafdil: أَرْخَصُ)  # 20
+يَلِيقُ = মানানো, শোভা পাওয়া = to suit = passen bij, goed staan  # 20 20
+يَسْتَبْدِلُ = বদলে নেওয়া = to exchange = ruilen  # 20 20
+أَضْيَقُ = আরও আঁটসাঁট = tighter = strakker  # 20
+لَازِمٌ = প্রয়োজনীয় = necessary = nodig  # 20
+جَرِّبْ = চেষ্টা করে দেখা; (পোশাক) পরে দেখা = to try; to try on (clothes) = uitproberen; (kleren) passen  # 20 20 20
+تَجْرِبَةٌ = চেষ্টা করে দেখা; (পোশাক) পরে দেখা = to try; to try on (clothes) = uitproberen; (kleren) passen  # 20
+قَارِنْ = তুলনা করা = to compare = vergelijken  # 20
+يَتَرَدَّدُ = দ্বিধা করা (নিষেধ: لَا تَتَرَدَّدْ) = to hesitate (prohibition: لَا تَتَرَدَّدْ) = aarzelen (verbod: لَا تَتَرَدَّدْ)  # 20 20 20
+قِسْ = মাপা; (তাপমাত্রা) মাপা (পাঠ ২৮) = to measure; to take (a temperature) (lesson 28) = meten; (de temperatuur) opnemen (les 28)  # 20 20 28
+أَرْجِعْ = ফেরত দেওয়া, ফিরিয়ে রাখা = to return, to put back = teruggeven, terugzetten  # 20 20
+أَرِنِي = আমাকে দেখাও = show me = laat me zien  # 20
+مِثْلُ = …-এর মতো = like … = zoals …  # 20 23 24 29 29 30 30
+أَبْرَدُ = বেশি ঠান্ডা = colder = kouder  # 20
+أَرْخَصُ = আরও সস্তা, সবচেয়ে সস্তা = cheaper, cheapest = goedkoper, goedkoopst  # 20
+يَدَاهُ = তাঁর দুই হাত = his two hands = zijn twee handen  # 20
+لَنْ = কখনো না (ভবিষ্যতে) = never (in the future) = nooit (in de toekomst)  # 20 23 25 25 26 27 29 30 30
+تَجَوَّلَ = ঘুরে ঘুরে দেখা = to look around = rondkijken  # 20
+عَرَضَ = দেখানো, প্রদর্শন করা = to show, to display = laten zien, tonen  # 20
+لَمَسَ = ছোঁয়া, স্পর্শ করা (يَلْمُسُ-ও) = to touch (also يَلْمُسُ) = aanraken (ook يَلْمُسُ)  # 20 20
+أَقْصَرُ = আরও খাটো, সবচেয়ে খাটো = shorter, shortest = korter, kortst  # 20
+أَقَلُّ = আরও কম, সবচেয়ে কম = less, least = minder, minst  # 20
+قَارَنَ = তুলনা করা = to compare = vergelijken  # 20
+بَيْنَهَا = সেগুলোর মাঝে = between them = ertussen  # 20
+تَرَدَّدَ = দ্বিধা করা (নিষেধ: لَا تَتَرَدَّدْ) = to hesitate (prohibition: لَا تَتَرَدَّدْ) = aarzelen (verbod: لَا تَتَرَدَّدْ)  # 20
+يَضْحَكُ = সে হাসে = he laughs = hij lacht  # 20 30
+أَصْعَبُ = আরও কঠিন, সবচেয়ে কঠিন = harder, hardest = moeilijker, moeilijkst  # 20
+إِذَا = যখন, যদি = when, if = wanneer, als  # 20 22 23 25 27 27 28 28 29 30 30
+خِلَالَ = -এর মধ্যে = during, within = tijdens, binnen  # 20
+جَرَّبَ = চেষ্টা করে দেখা; (পোশাক) পরে দেখা = to try; to try on (clothes) = uitproberen; (kleren) passen  # 20
+مُرِيحٌ = আরামদায়ক (তাফযীল: أَكْثَرُ رَاحَةً) = comfortable (tafdil: أَكْثَرُ رَاحَةً) = comfortabel (tafdil: أَكْثَرُ رَاحَةً)  # 20
+أَنِيقٌ = রুচিশীল, পরিপাটি (তাফযীল: أَكْثَرُ أَنَاقَةً) = elegant, neat (tafdil: أَكْثَرُ أَنَاقَةً) = chic, verzorgd (tafdil: أَكْثَرُ أَنَاقَةً)  # 20
+لَفَّ = মোড়ানো = to wrap = inpakken  # 20
+قَبَّلَ = চুমু দেওয়া = to kiss = kussen  # 20
+رَأْسٌ = মাথা = Head = Hoofd  # 20 22 22 22 22 22 23 26 28 29 30
+اِبْتَسَمَ = মুচকি হাসা = to smile = glimlachen  # 20 21 24 29
+أَدْفَأَهُ = কী উষ্ণ এটি = how warm it is = wat is het warm  # 20
+أَفْضَلُ = আরও ভালো, সবচেয়ে ভালো = better, best = beter, best  # 20 21 23
+بِكَثِيرٍ = অনেক গুণে = by far = veel, met afstand  # 20
+سَكَتُّ = আমি চুপ রইলাম = I was silent = ik zweeg  # 20
+كَانَتْ = ছিল (স্ত্রীলিঙ্গ) = was (feminine) = was (vrouwelijk)  # 20
+بِكِ = তোমার সাথে, তোমাকে = with you, you = met jou, jou  # 20 30
+قَارِنِي = তুলনা করা = to compare = vergelijken  # 20
+نُقُودٌ = টাকাপয়সা = money = geld  # 21 21 21 21 30 30
+عُمْلَةٌ = মুদ্রা = currency = munteenheid  # 21
+تَاكَا = টাকা = money, taka = geld, taka  # 21 21 27 29
+سِعْرٌ = দাম (বিক্রেতার নির্ধারিত) = price (set by the seller) = prijs (door de verkoper bepaald)  # 21 21 21 21 21 21
+ثَمَنٌ = মূল্য (যা পরিশোধ করা হয়) = price (what is paid) = prijs (wat betaald wordt)  # 21 21 29
+مَبْلَغٌ = টাকার অঙ্ক, পরিমাণ = sum of money, amount = bedrag  # 21 21 21 21 25
+صُنْدُوقٌ = বাক্স; ক্যাশ কাউন্টার (صُنْدُوقُ الدَّفْعِ) = box; cash desk (صُنْدُوقُ الدَّفْعِ) = kist; kassa (صُنْدُوقُ الدَّفْعِ)  # 21 21 21 21
+دَفْعٌ = ঠেলা (দরজা, চেয়ার); টাকা দেওয়া (পাঠ ২১) = to push (a door, chair); to pay (lesson 21) = duwen (deur, stoel); betalen (les 21)  # 21
+مُحَاسِبٌ = ক্যাশিয়ার; হিসাবরক্ষক = cashier; accountant = kassier; boekhouder  # 21 21
+حِسَابٌ = হিসাব; বিল (حَسَبَ-এর মাসদারও); অ্যাকাউন্ট (পাঠ ২৭) = account; bill (also masdar of حَسَبَ); account (lesson 27) = rekening (ook masdar van حَسَبَ); account (les 27)  # 21 21 21 27 27 29
+فَاتُورَةٌ = বিল, চালান = bill, invoice = rekening, factuur  # 21 21 21 21
+إِيصَالٌ = রসিদ = receipt = bon, kwitantie  # 21 21 21 21 21 29
+دَيْنٌ = ঋণ, ধার = debt, loan = schuld, lening  # 21 21 21 21 21 21
+سِتُّونَ = ষাট = sixty = zestig  # 21
+عُمْرٌ = বয়স = age = leeftijd  # 21 21 21 21 21 22
+عِشْرُونَ = বিশ = twenty = twintig  # 21 21
+أَحَدَ = এক (أَحَدَ عَشَرَ = এগারো) = one (أَحَدَ عَشَرَ = eleven) = één (أَحَدَ عَشَرَ = elf)  # 21 26 26 27 28 30
+عَشَرَ = দশ (এগারো–উনিশের অংশ) = ten (in eleven to nineteen) = tien (in elf tot negentien)  # 21
+اِثْنَا = দুই (اِثْنَا عَشَرَ = বারো) = two (اِثْنَا عَشَرَ = twelve) = twee (اِثْنَا عَشَرَ = twaalf)  # 21 21
+ثَلَاثُونَ = ত্রিশ = thirty = dertig  # 21 21 28
+أَرْبَعُونَ = চল্লিশ = forty = veertig  # 21
+خَمْسُونَ = পঞ্চাশ = fifty = vijftig  # 21 21 27
+سَبْعُونَ = সত্তর = seventy = zeventig  # 21
+ثَمَانُونَ = আশি = eighty = tachtig  # 21
+تِسْعُونَ = নব্বই = ninety = negentig  # 21 29
+مِئَةُ = একশো = a hundred = honderd  # 21 21 21 21 27
+يُسَاوِمُ = দরদাম করা = to bargain = afdingen  # 21 21 21
+غَالٍ = দামি (মানসুব غَالِيًا; তাফযীল: أَغْلَى) = expensive (mansub غَالِيًا; tafdil: أَغْلَى) = duur (mansub غَالِيًا; tafdil: أَغْلَى)  # 21
+يُخَفِّضُ = (দাম) কমানো = to lower (the price) = (de prijs) verlagen  # 21 21
+خَمْسِينَ = পঞ্চাশ = fifty = vijftig  # 21 21
+يَحْسُبُ = হিসাব করা = to calculate = uitrekenen  # 21
+يَبْلُغُ = (পরিমাণে) পৌঁছা, দাঁড়ানো = to come to, to amount to = uitkomen op, bedragen  # 21
+سَبْعِينَ = সত্তর = seventy = zeventig  # 21
+نَقْدًا = নগদে = in cash = contant  # 21
+يَسْتَلِمُ = গ্রহণ করা, বুঝে নেওয়া = to receive, to take = ontvangen, in ontvangst nemen  # 21
+الْبَاقِي = বাকি টাকা, ফেরত টাকা = Change (money returned) = Wisselgeld  # 21 21
+يَحْتَفِظُ = রেখে দেওয়া, সংরক্ষণ করা = to keep, to save = bewaren  # 21
+يُنْفِقُ = খরচ করা, ব্যয় করা = to spend = uitgeven  # 21 21 21
+يُوَفِّرُ = জমানো, সঞ্চয় করা = to save (money) = sparen  # 21 21 21 30 30
+عِشْرِينَ = বিশ = twenty = twintig  # 21 21 23
+يُسَدِّدُ = (ঋণ) পরিশোধ করা = to pay off (a debt) = (een schuld) afbetalen  # 21
+سِتِّينَ = ষাট = sixty = zestig  # 21 29
+يُكَلِّفُ = (দাম) পড়া, খরচ লাগা = to cost = kosten  # 21
+ثَمَانِينَ = আশি = eighty = tachtig  # 21
+بِالْبِطَاقَةِ = কার্ডে = by card = met de kaart  # 21
+فِيهَا = তার মধ্যে = in it = erin  # 21 23 24 26 26
+عَشْرَةَ = দশ = Ten = Tien  # 21 26
+أَنْفَقَ = খরচ করা, ব্যয় করা = to spend = uitgeven  # 21 21
+وَفَّرَ = জমানো, সঞ্চয় করা = to save (money) = sparen  # 21
+ثَلَاثِينَ = ত্রিশ = thirty = dertig  # 21 21 23 29
+اُحْسُبْ = হিসাব করা = to calculate = uitrekenen  # 21 21
+اِحْتَفِظْ = রেখে দেওয়া, সংরক্ষণ করা = to keep, to save = bewaren  # 21
+وَفِّرْ = জমানো, সঞ্চয় করা = to save (money) = sparen  # 21 21
+سَدِّدْ = (ঋণ) পরিশোধ করা = to pay off (a debt) = (een schuld) afbetalen  # 21 21
+خَفِّضْ = (দাম) কমানো = to lower (the price) = (de prijs) verlagen  # 21
+آخِرُ = শেষ = end = einde  # 21 23 24 25 26 30 30
+يَصْرِفُ = (নোট) ভাঙানো; খরচ করা; (প্রেসক্রিপশনের ওষুধ) দেওয়া (পাঠ ২৯) = to change (a note); to spend; to dispense (prescription medicine) (lesson 29) = (een biljet) wisselen; uitgeven; (receptmedicijn) meegeven (les 29)  # 21 29
+يَنْقُصُ = কম পড়া, কমে যাওয়া (يَنْقُصُنِي …) = to be short, to decrease (يَنْقُصُنِي …) = tekortkomen, minder worden (يَنْقُصُنِي …)  # 21 21
+أَكْثَرُ = আরও বেশি, সবচেয়ে বেশি = more, most = meer, meest  # 21 24 26 29
+دِرَاسَةٌ = পড়াশোনা করা = to study = studeren  # 21 21 26 29
+حَسَبَ = হিসাব করা = to calculate = uitrekenen  # 21
+اِحْتَفَظَ = রেখে দেওয়া, সংরক্ষণ করা = to keep, to save = bewaren  # 21
+أَرْبَعِينَ = চল্লিশ = forty = veertig  # 21 21
+سَاوَمَ = দরদাম করা = to bargain = afdingen  # 21
+خَفَّضَ = (দাম) কমানো = to lower (the price) = (de prijs) verlagen  # 21
+سَدَّدَ = (ঋণ) পরিশোধ করা = to pay off (a debt) = (een schuld) afbetalen  # 21
+نَقَصَ = কম পড়া, কমে যাওয়া (يَنْقُصُنِي …) = to be short, to decrease (يَنْقُصُنِي …) = tekortkomen, minder worden (يَنْقُصُنِي …)  # 21 21
+ذَكَّرَ = স্মরণ করিয়ে দিলেন = he reminded us = hij herinnerde ons eraan  # 21
+النَّبِيُّ = নবী = prophet = profeet  # 21 22 23
+ﷺ = আল্লাহ তাঁর ওপর রহমত ও শান্তি বর্ষণ করুন = may Allah bless him and give him peace = Allahs zegen en vrede zij met hem  # 21
+صَدَقَةٌ = সদকা = charity = liefdadigheid  # 21
+مَالٌ = সম্পদ = money, wealth = geld, bezit  # 21
+اِحْتَفِظِي = রেখে দেওয়া, সংরক্ষণ করা = to keep, to save = bewaren  # 21
+طَالِبَةٌ = ছাত্রী = (female) student = studente  # 21
+مِيضَأَةٌ = ওযুখানা = wudu area = wudu-ruimte  # 22 22 22 23
+وُضُوءٌ = ওযু (وَضُوءٌ = ওযুর পানি) = wudu (وَضُوءٌ = water for wudu) = wudu (وَضُوءٌ = water voor de wudu)  # 22 22 22 22
+نِيَّةٌ = নিয়ত (نَوَى-এর মাসদারও) = intention (also masdar of نَوَى) = intentie (ook masdar van نَوَى)  # 22 22 22
+كَفٌّ = হাতের তালু = palm of the hand = handpalm  # 22 22
+فَمٌ = মুখ (মুখগহ্বর) = mouth = mond  # 22 22 28 28 28 28 28
+أَنْفٌ = নাক = nose = neus  # 22 22 22 23
+ذِرَاعٌ = বাহু (আঙুল থেকে কনুই) = arm (from fingers to elbow) = arm (van vingers tot elleboog)  # 22 22
+مِرْفَقٌ = কনুই = elbow = elleboog  # 22 22 22 22
+أُذُنٌ = কান = Ear = Oor  # 22 22 22
+رِجْلٌ = পা = Foot = Voet  # 22 22 23
+كَعْبٌ = গোড়ালির গাঁট (টাখনু) = ankle = enkel  # 22 22 22
+عَقِبٌ = পায়ের গোড়ালি (পেছনের অংশ) = heel (back of the foot) = hiel (achterkant van de voet)  # 22 22 22 22 22 22 22
+مَرَّةٌ = বার = Times = Keer  # 22 22 24 26 28 28 29 29
+يُشَمِّرُ = (হাতা) গোটানো = to roll up (sleeves) = (mouwen) opstropen  # 22
+يَنْوِي = নিয়ত করা = to make the intention = de intentie maken  # 22
+قَلْبٌ = হৃদয়, অন্তর (আগে শব্দগুচ্ছে) = heart (earlier in phrases) = hart (eerder in uitdrukkingen)  # 22 22 23 24 28 30
+يُسْرِفُ = অপচয় করা (নিষেধ: لَا تُسْرِفْ) = to waste (prohibition: لَا تُسْرِفْ) = verspillen (verbod: لَا تُسْرِفْ)  # 22 22 22 22
+كَفَّيَّ = আমার দুই কবজি পর্যন্ত হাত = my two hands up to the wrists = mijn twee handen tot de polsen  # 22
+يُمَضْمِضُ = কুলি করা (হাদিসে تَمَضْمَضَ-ও) = to rinse the mouth (in hadith also تَمَضْمَضَ) = de mond spoelen (in hadith ook تَمَضْمَضَ)  # 22
+يَسْتَنْشِقُ = নাকে পানি টেনে নেওয়া = to sniff water into the nose = water opsnuiven  # 22
+يَسْتَنْثِرُ = নাক ঝাড়া = to blow the nose = de neus snuiten  # 22
+يُبَلِّلُ = ভেজানো = to wet = nat maken  # 22 22 22
+أُذُنَيَّ = আমার দুই কান = my two ears = mijn twee oren  # 22
+يُخَلِّلُ = (আঙুলের) ফাঁকে পানি পৌঁছানো = to get water between (the fingers) = water laten komen tussen (de vingers)  # 22 22 22
+رِجْلَيَّ = আমার দুই পা = my two feet = mijn twee voeten  # 22 22
+غَسْلٌ = ধোয়া = to wash = wassen  # 22
+أَخِيرًا = শেষে, অবশেষে = finally = ten slotte  # 22 23
+يَدْعُو = দোয়া করা = to make du'a, to pray for = du'a doen, bidden voor  # 22 23 30 30
+يَشْهَدُ = সাক্ষ্য দেওয়া = to testify = getuigen  # 22
+إِلَهَ = উপাস্য, ইলাহ = god, deity = god  # 22
+أَنَّ = যে = that, who = die, dat  # 22 26 30
+مُحَمَّدًا = মুহাম্মাদ (নাম) = Muhammad (name) = Muhammad (naam)  # 22
+عَبْدٌ = বান্দা = servant = dienaar  # 22 29 29
+رَسُولٌ = রাসুল = messenger = boodschapper  # 22
+وُضُوءٌ = অজু = wudu = wudu  # 22
+اِنْتَقَضَ = (ওযু) ভেঙে যাওয়া = (wudu) to break = (de wudu) verbroken worden  # 22 23
+وُضُوئِي = আমার ওযু = my wudu = mijn wudu  # 22 23
+يَتَوَضَّأُ = ওযু করা = to do wudu = de wudu doen  # 22 22 23 23 23
+ذِرَاعَيَّ = আমার দুই বাহু (কনুই পর্যন্ত) = my two forearms (up to the elbow) = mijn twee onderarmen (tot de elleboog)  # 22 22
+عَلَّمَ = শেখানো = to teach = leren, onderwijzen  # 22 22 22 23 24 27
+جَزَاهُ = তাকে প্রতিদান দিন = may He reward him = moge Hij hem belonen  # 22
+أَحْيَانًا = মাঝে মাঝে = sometimes = soms  # 22 30
+أَسْبِغْ = পূর্ণভাবে করা = to do fully = volledig doen  # 22 22 22
+اِسْتَنْشِقْ = নাকে পানি টেনে নেওয়া = to sniff water into the nose = water opsnuiven  # 22
+اِسْتَنْثِرْ = নাক ঝাড়া = to blow the nose = de neus snuiten  # 22 22
+خَلِّلْ = (আঙুলের) ফাঁকে পানি পৌঁছানো = to get water between (the fingers) = water laten komen tussen (de vingers)  # 22 22
+مَسْحٌ = মোছা = to wipe = afvegen  # 22
+شَمِّرْ = (হাতা) গোটানো = to roll up (sleeves) = (mouwen) opstropen  # 22 22
+عَلِّمْ = শেখানো = to teach = leren, onderwijzen  # 22 26 26 27 27
+تَوَضَّأْ = ওযু করা = to do wudu = de wudu doen  # 22 22
+اِنْوِ = নিয়ত করা = to make the intention = de intentie maken  # 22
+مَضْمَضَ = কুলি করা (হাদিসে تَمَضْمَضَ-ও) = to rinse the mouth (in hadith also تَمَضْمَضَ) = de mond spoelen (in hadith ook تَمَضْمَضَ)  # 22 22
+اِسْتَنْشَقَ = নাকে পানি টেনে নেওয়া = to sniff water into the nose = water opsnuiven  # 22 22
+فَعَلَ = করা = to do = doen  # 22 23
+صَلَّى = নামাজ পড়া = to pray = bidden  # 22 23 23
+وَيْلٌ = দুর্ভোগ = woe = wee  # 22
+النَّارُ = আগুন = fire = vuur  # 22
+يُسْبِغُ = পূর্ণভাবে করা = to do fully = volledig doen  # 22
+ادْعُ = দোয়া পড়ো = make the dua = zeg de smeekbede  # 22
+دُعَاءٌ = দোয়া করা = to make du'a, to pray for = du'a doen, bidden voor  # 22 30
+حَمْزَةُ = হামযা (নাম) = Hamza (name) = Hamza (naam)  # 22 22 23
+لِسَانٌ = জিহ্বা = tongue = tong  # 22
+شَمَّرَ = (হাতা) গোটানো = to roll up (sleeves) = (mouwen) opstropen  # 22
+بِقُوَّةٍ = জোরে = loudly = hard  # 22
+بَلَّلَ = ভেজানো = to wet = nat maken  # 22
+أَغْلَقَ = বন্ধ করা = to close, to switch off = sluiten, uitzetten  # 22
+اِسْتَنْثَرَ = নাক ঝাড়া = to blow the nose = de neus snuiten  # 22
+عَطَسَ = হাঁচি দেওয়া (يَعْطُسُ-ও) = to sneeze (also يَعْطُسُ) = niezen (ook يَعْطُسُ)  # 22 28 28
+يَرْحَمُكَ = তোমার প্রতি দয়া করুন = may He have mercy on you = moge Hij je genadig zijn  # 22
+حَاوِلْ = চেষ্টা করা = to try = proberen  # 22
+خَلَّلَ = (আঙুলের) ফাঁকে পানি পৌঁছানো = to get water between (the fingers) = water laten komen tussen (de vingers)  # 22
+أَعْضَاءٌ = অঙ্গসমূহ = limbs = ledematen  # 22
+نَظَافَةٌ = পরিচ্ছন্নতা = cleanliness = netheid  # 22
+أَجْرٌ = প্রতিদান, সওয়াব = reward = beloning  # 22 24 24 25
+أَسْبَغَ = পূর্ণভাবে করা = to do fully = volledig doen  # 22
+خَطَايَا = গুনাহসমূহ = sins = zonden  # 22
+إِذْنٌ = অনুমতি = permission = toestemming  # 22 27 27 28
+إِذَنْ = তাহলে = then, in that case = dan, in dat geval  # 22
+جَفَّفَ = শুকানো, মোছা = to dry = drogen, afdrogen  # 22
+اِسْتَنْشِقِي = নাকে পানি টেনে নেওয়া = to sniff water into the nose = water opsnuiven  # 22
+اِحْمِلِي = বহন করা = to carry = dragen  # 22
+مِئْذَنَةٌ = মিনার = Minaret = Minaret  # 23 23
+مُؤَذِّنٌ = মুয়াজ্জিন = muezzin = muezzin  # 23 27
+أَذَانٌ = আযান = adhan (call to prayer) = adhan (gebedsoproep)  # 23 23
+إِقَامَةٌ = ইকামত = iqama = iqama  # 23 23 23
+قَدْ = অবশ্যই, ইতিমধ্যে = of course, already = natuurlijk, al  # 23 29
+إِمَامٌ = ইমাম = imam = imam  # 23 23
+مِحْرَابٌ = মেহরাব = mihrab = mihrab  # 23 23 23 24
+مِنْبَرٌ = মিম্বার = minbar = minbar  # 23 23
+يَخْطُبُ = খুতবা দেওয়া = to give a sermon = een preek houden  # 23
+قِبْلَةٌ = কিবলা = qibla = qibla  # 23 23
+مُصَلٍّ = নামাজি, মুসল্লি = worshippers, people praying = biddende mensen  # 23 23 23
+رَكْعَةٌ = রাকআত = rak'ah = rak'ah  # 23 23 23 23 23 23
+سَجْدَةٌ = একটি সিজদা = one prostration = één sujud  # 23
+فَرْضٌ = ফরজ = obligatory (fard) = verplicht (fard)  # 23
+مُسْلِمٌ = মুসলিম = Muslim = moslim  # 23 28
+عِشَاءٌ = এশা (عَشَاءٌ = রাতের খাবার, পাঠ ৯) = Isha (عَشَاءٌ = dinner, lesson 9) = Isha (عَشَاءٌ = avondeten, les 9)  # 23 23 23
+الظُّهْرُ = যোহর, দুপুর = Dhuhr, noon = Dhuhr, middag  # 23
+اللَّهُمَّ = হে আল্লাহ = O Allah = o Allah  # 23
+رَحْمَةٌ = রহমত, দয়া = mercy = barmhartigheid  # 23
+يُسَوِّي = সোজা করা, সমান করা (কাতার) = to straighten, to level (the rows) = rechtzetten (de rijen)  # 23 23
+يُكَبِّرُ = তাকবির বলা = to say the takbir = de takbier zeggen  # 23 23
+يَخْشَعُ = বিনয়ী ও একাগ্র হওয়া = to be humble and focused = nederig en geconcentreerd zijn  # 23 23
+يَرْكَعُ = রুকু করা = to bow (ruku) = de ruku doen  # 23 23
+يَطْمَئِنُّ = স্থির হওয়া = to be still, to settle = tot rust komen  # 23 23 23
+رُكُوعٌ = রুকু করা = to bow (ruku) = de ruku doen  # 23 23 23 23 23
+يَسْجُدُ = সিজদা করা = to prostrate = in sujud gaan  # 23
+جَبْهَةٌ = কপাল = forehead = voorhoofd  # 23
+يَلْتَفِتُ = এদিক-ওদিক তাকানো (নিষেধ: لَا تَلْتَفِتْ) = to look around (prohibition: لَا تَلْتَفِتْ) = om je heen kijken (verbod: لَا تَلْتَفِتْ)  # 23 23 23 23
+يَتَشَهَّدُ = তাশাহহুদ পড়া = to recite the tashahhud = de tashahhud reciteren  # 23
+أَذَّنَ = আযান দেওয়া = to call the adhan = de adhan roepen  # 23 27
+شَيْخٌ = শায়খ, শিক্ষক; বয়োজ্যেষ্ঠ = shaykh, teacher; elder = shaykh, leraar; oudere  # 23 24 24 24 24
+إِبْرَاهِيمُ = ইবরাহিম (নাম) = Ibrahim (name) = Ibrahim (naam)  # 23 24 24
+أَبُو = বাবা; অমুকের বাবা = father; father of = vader; vader van  # 23 24 27
+أَدْرَكَ = পাওয়া, ধরতে পারা (জামাত, রাকআত) = to catch (the congregation, a rak'ah) = halen (de gemeenschap, een rak'ah)  # 23 23 23
+الْأُولَى = প্রথম (স্ত্রীলিঙ্গ) = first (feminine) = eerste (vrouwelijk)  # 23 24
+يَجِبُ = আবশ্যক হওয়া = to be necessary, to be required = nodig zijn, verplicht zijn  # 23 23 23 24 25 28 29 30
+سُبْحَانَ = পবিত্রতা ঘোষণা = glorification (of Allah) = verheerlijking (van Allah)  # 23
+رَبِّي = আমার রব = my Lord = mijn Heer  # 23
+عَظِيمٌ = মহান = great, magnificent = geweldig  # 23
+سُجُودٌ = সিজদা করা = to prostrate = in sujud gaan  # 23 23 23 23
+الْأَعْلَى = সর্বোচ্চ = the Highest = de Allerhoogste  # 23
+كَبِّرْ = তাকবির বলা = to say the takbir = de takbier zeggen  # 23 23
+اِخْشَعْ = বিনয়ী ও একাগ্র হওয়া = to be humble and focused = nederig en geconcentreerd zijn  # 23 23
+اِطْمَئِنَّ = স্থির হওয়া = to be still, to settle = tot rust komen  # 23 23
+سَوِّ = সোজা করা, সমান করা (কাতার) = to straighten, to level (the rows) = rechtzetten (de rijen)  # 23 23
+اِقْتَرِبْ = কাছে যাওয়া = to go near, to approach = naderen, dichterbij komen  # 23
+اُدْعُ = দোয়া করুন = pray = bid  # 23 24
+ذَاهِبٌ = যাচ্ছে, যাচ্ছি = going (I'm/he's going) = gaand (ik ga / hij gaat)  # 23
+سَلَامٌ = শান্তি, সালাম = peace, salam = vrede, salam  # 23
+رَأَيْتُكَ = আমি তোমাকে দেখেছি = I saw you = ik zag je  # 23
+أَرَادَ = চাওয়া = to want = willen  # 23 24 27 27 27 30 30
+يُدْرِكُ = পাওয়া, ধরতে পারা (জামাত, রাকআত) = to catch (the congregation, a rak'ah) = halen (de gemeenschap, een rak'ah)  # 23
+يَنْبَغِي = উচিত = should = het hoort  # 23 23
+حَلْقَةٌ = হালাকা, পাঠচক্র = study circle (halaqa) = studiekring (halaqa)  # 23 24 24 24
+نَرَاهَا = সেটি দেখি = we see it = wij zien het  # 23
+سَجَّادُهُ = তার গালিচা = its carpet = het tapijt ervan  # 23
+بَسِيطٌ = সহজ, সাধারণ = easy, simple = makkelijk, eenvoudig  # 23 28
+خَشَبٌ = কাঠ = wood = hout  # 23
+خُطْبَةٌ = খুতবা দেওয়া = to give a sermon = een preek houden  # 23
+مُصْحَفٌ = মুসহাফ (কুরআনের লিখিত কপি) = mushaf (a written copy of the Qur'an) = mushaf (een geschreven exemplaar van de Koran)  # 23 24 24 24 24 24 24 24
+مُنْذُ = থেকে, যাবৎ (সময়) = since, for (time) = sinds, al (tijd)  # 23 27 28 30
+بِلَالٌ = বিলাল (নাম) = Bilal (name) = Bilal (naam)  # 23 23
+عَمِلَ = কাজ করা = to work = werken  # 23
+يُؤَذِّنُ = আযান দেওয়া = to call the adhan = de adhan roepen  # 23
+أَلَا = কি না …? ; শোনো, জেনে রাখো = won't …?; listen, know that = … niet?; luister, weet dat  # 23
+يَتْعَبُ = ক্লান্ত হওয়া = to get tired = moe worden  # 23 23
+أَوْصَلْتُ = আমি পৌঁছে দিয়েছি = I took, I delivered = ik bracht, ik bezorgde  # 23
+نَاسٌ = মানুষ, লোকজন = people = mensen  # 23 27 29 29
+سِنِينَ = বছর (বহু) = years = jaren  # 23
+يَأْتِي = আসে = comes = komt  # 23 30
+طَبِيبٌ = ডাক্তার (উপাধি: الدُّكْتُورُ) = doctor (title: الدُّكْتُورُ) = dokter (titel: الدُّكْتُورُ)  # 23 28 28 28 28 29 29
+أَلَّا = যে না, যাতে না = that not, so that not = dat niet, zodat niet  # 23
+يُتِمَّهَا = তা পূর্ণ করবে = he completes it = hij voltooit het  # 23
+تَعَرَّفَ = পরিচিত হওয়া = to get to know = kennismaken  # 23
+أَحَدٌ = কেউ = one of, anyone = iemand, een van  # 23 25 27 27 27 29
+كَنَسَ = ঝাড়ু দেওয়া = to sweep = vegen  # 23
+لَمَّا = যখন = when = toen  # 23 28
+بَكَى = কাঁদা (নিষেধ: لَا تَبْكِ) = to cry (prohibition: لَا تَبْكِ) = huilen (verbod: لَا تَبْكِ)  # 23
+الْفَرَحُ = আনন্দ = Joy = Vreugde  # 23 30 30
+يُغْلَقَ = বন্ধ করা হয় = is closed = gesloten wordt  # 23
+أُمِّي = আমার মা = my mother = mijn moeder  # 23
+تَقُولِينَ = বলেন = says = zegt  # 23
+أَطْفِئِي = বন্ধ করা, নেভানো = to switch off, to put out = uitzetten, doven  # 23
+اِقْتَرِبِي = কাছে যাওয়া = to go near, to approach = naderen, dichterbij komen  # 23
+سُورَةٌ = সূরা = surah = soera  # 24 24 24 24 24 24 30
+مُلْكٌ = রাজত্ব (سُورَةُ الْمُلْكِ = সূরা আল-মুলক) = dominion (سُورَةُ الْمُلْكِ = Surah al-Mulk) = heerschappij (سُورَةُ الْمُلْكِ = Soera al-Mulk)  # 24 24 30
+آيَةٌ = আয়াত = verse (ayah) = vers (ayah)  # 24 24 24 24 24 24
+تِلَاوَةٌ = তিলাওয়াত (تَلَا-এর মাসদারও) = recitation (also masdar of تَلَا) = recitatie (ook masdar van تَلَا)  # 24 24 24 24 24
+تَجْوِيدٌ = তাজবিদ = tajwid = tajwid  # 24 24
+حَرَكَةٌ = হরকত; নড়াচড়া = haraka; movement = haraka; beweging  # 24 24 24 24
+فَتْحَةٌ = যবর = Fatha = Fatha  # 24
+ضَمَّةٌ = পেশ = Damma = De naamvallen met damma  # 24
+مَخْرَجٌ = উচ্চারণস্থল (মাখরাজ) = point of articulation (makhraj) = articulatieplaats (makhraj)  # 24 24 24
+حَاءٌ = ح হরফ = the letter ح = de letter ح  # 24 24
+وَسَطٌ = মাঝখান = middle = midden  # 24 24
+حَلْقٌ = গলা = Throat = Keel  # 24 28 28 28 28
+حَافِظٌ = হাফেজ = hafiz = hafiz  # 24 24
+وِرْدٌ = নিয়মিত দৈনিক পাঠ = regular daily reading = vaste dagelijkse lezing  # 24 24 24 24 24
+حَسَنَةٌ = নেকি, ভালো কাজ = good deed = goede daad  # 24 24 24
+يَسْتَعِيذُ = আশ্রয় চাওয়া (আউযুবিল্লাহ পড়া) = to seek refuge (saying a'udhu billah) = toevlucht zoeken (a'oedhoe billah zeggen)  # 24
+أَعُوذُ = আশ্রয় চাই = I seek refuge = ik zoek toevlucht  # 24 30
+الشَّيْطَانِ = শয়তান = Shaytan = Shaytan  # 24 30
+الرَّجِيمِ = বিতাড়িত = accursed (rajim) = vervloekt (rajim)  # 24 30
+يُنْصِتُ = চুপ করে মনোযোগ দিয়ে শোনা = to listen silently and attentively = stil en aandachtig luisteren  # 24 24
+يَتْلُو = তিলাওয়াত করা = to recite = reciteren  # 24
+يُرَتِّلُ = তারতিলের সঙ্গে পড়া = to recite with tartil = met tartiel reciteren  # 24
+مَهْلٍ = ধীর গতি = ease = gemak  # 24
+يَنْطِقُ = উচ্চারণ করা = to pronounce = uitspreken  # 24 24
+يُسَمِّعُ = (মুখস্থ পড়া) শোনানো = to recite (from memory) to someone = (uit het hoofd) opzeggen  # 24 24 24 24
+حِفْظٌ = সংরক্ষণ করা; মুখস্থ করা; (ফাইল) সেভ করা (পাঠ ২৬) = to keep; to memorise; to save (a file) (lesson 26) = bewaren; uit het hoofd leren; (een bestand) opslaan (les 26)  # 24 24 24 24 24 26 26 30
+ظَهْرٌ = পিঠ (ظُهْرٌ = দুপুর) = back (ظُهْرٌ = noon) = rug (ظُهْرٌ = middag)  # 24 28 28 28
+يُخْطِئُ = ভুল করা = to make a mistake = een fout maken  # 24 24 30
+خَطَئِي = আমার ভুল = my mistake = mijn fout  # 24
+يُتْقِنُ = নিখুঁত করা, পাকা করা = to perfect = perfectioneren  # 24 24 24
+يَتَدَبَّرُ = গভীরভাবে চিন্তা করা = to reflect deeply = diep nadenken  # 24
+يُشَجِّعُ = উৎসাহ দেওয়া = to encourage = aanmoedigen  # 24 24
+تَبَارَكَ = বরকতময় = blessed = gezegend  # 24
+يُحَاوِلُ = চেষ্টা করা = to try = proberen  # 24
+يَخْتِمُ = খতম করা, শেষ করা = to finish (reading), to complete = uitlezen, afronden  # 24 24 24
+الْيَوْمِيُّ = দৈনিক = daily = dagelijks  # 24 24
+رَتِّلْ = তারতিলের সঙ্গে পড়া = to recite with tartil = met tartiel reciteren  # 24 24
+أَنْصِتْ = চুপ করে মনোযোগ দিয়ে শোনা = to listen silently and attentively = stil en aandachtig luisteren  # 24
+اِسْتَعِذْ = আশ্রয় চাওয়া (আউযুবিল্লাহ পড়া) = to seek refuge (saying a'udhu billah) = toevlucht zoeken (a'oedhoe billah zeggen)  # 24
+مُرَاجَعَةٌ = রিভিশন দেওয়া, পুনরালোচনা করা = to revise, to review = herhalen  # 24 24 26
+اُتْلُ = পড়ো = recite = reciteer  # 24
+سَمِّعْ = (মুখস্থ পড়া) শোনানো = to recite (from memory) to someone = (uit het hoofd) opzeggen  # 24 24
+أَوَّلِ = প্রথম = first = eerste  # 24
+حَفِظَ = সংরক্ষণ করা; মুখস্থ করা; (ফাইল) সেভ করা (পাঠ ২৬) = to keep; to memorise; to save (a file) (lesson 26) = bewaren; uit het hoofd leren; (een bestand) opslaan (les 26)  # 24 24 24 26 26 26
+ضَعِيفٌ = দুর্বল = weak = zwak  # 24 28
+اتْلُ = পড়ো = recite = reciteer  # 24
+﴿تَبَارَكَ = বরকতময় = blessed is = gezegend is  # 24
+الَّذِي = যে, যা (পুংলিঙ্গ) = who, which (masculine) = die, dat (mannelijk)  # 24 30
+قَدِيرٌ﴾ = ক্ষমতাবান = able = bij machte  # 24
+حَيَاةٌ = জীবন = life = leven  # 24 30
+نَطَقَ = উচ্চারণ করা = to pronounce = uitspreken  # 24 24
+هَاءٌ = ه হরফ = the letter ه = de letter ه  # 24
+تَذَكَّرَ = মনে করা = to think, to consider = denken, achten  # 24 30
+خَيْرُ = সর্বোত্তম; ভালো = best; good = beste; goed  # 24
+حَوْلَ = চারপাশে = around = rondom  # 24 30
+أُصْبِحُ = হয়ে যাই = I become = ik word  # 24
+هَمٌّ = দুশ্চিন্তা = worry = zorg  # 24
+بِبُطْءٍ = ধীরে = slowly = langzaam  # 24 27
+نَظَرٌ = তাকানো = to look = kijken  # 24
+شَجَّعَ = উৎসাহ দেওয়া = to encourage = aanmoedigen  # 24
+الثَّالِثُ = তৃতীয় = third = derde  # 24 29
+تَعِبَ = ক্লান্ত হওয়া = to get tired = moe worden  # 24
+النَّهَارُ = দিন = Day = Dag  # 24
+مَعَانٍ = অর্থসমূহ = meanings = betekenissen  # 24
+أَصْبَحْتُ = আমি হয়েছি = I have become = ik ben geworden  # 24
+السَّمَاءُ = আকাশ = sky = hemel  # 24
+الطَّيْرُ = পাখি = birds = vogels  # 24
+فَأَرَاهُ = তখন তাকে দেখি = so I see it = dan zie ik hem  # 24
+هَكَذَا = এভাবে = like this = zo  # 24
+ثَبَتَ = পোক্ত হলো = became firm = werd vast  # 24
+خَتَمَ = খতম করা, শেষ করা = to finish (reading), to complete = uitlezen, afronden  # 24
+أَتْقَنَ = নিখুঁত করা, পাকা করা = to perfect = perfectioneren  # 24
+أَمْثَالِهَا = তার সমান সংখ্যা = its like = zijn gelijke  # 24
+خَائِفٌ = ভীত = Frightened = Bang  # 24 30
+الطَّالِبَاتِ = ছাত্রীরা = (female) students = studentes  # 24
+الْمُعَلِّمَةِ = শিক্ষিকা = (female) teacher = lerares  # 24
+بَعْدَهَا = তাঁর পরে (স্ত্রীলিঙ্গ) = after her = na haar  # 24
+لِلْمُعَلِّمَةِ = শিক্ষিকা = (female) teacher = lerares  # 24
+الْمُعَلِّمَةُ = শিক্ষিকা = (female) teacher = lerares  # 24
+مُعَلِّمَةُ = শিক্ষিকা = (female) teacher = lerares  # 24
+هُدَى = হুদা (নাম) = Huda (name) = Huda (naam)  # 24
+أُمُّ = মা = mother = moeder  # 24
+أَنْصِتِي = চুপ করে মনোযোগ দিয়ে শোনা = to listen silently and attentively = stil en aandachtig luisteren  # 24
+اِسْتَعِيذِي = আশ্রয় চাওয়া (আউযুবিল্লাহ পড়া) = to seek refuge (saying a'udhu billah) = toevlucht zoeken (a'oedhoe billah zeggen)  # 24
+رَاجِعِي = রিভিশন দেওয়া, পুনরালোচনা করা = to revise, to review = herhalen  # 24
+اُتْلِي = পড়ো = recite = reciteer  # 24
+اِسْمَعِي = শোনা = To listen = Luisteren  # 24
+مُعَلِّمَتِي = আমার শিক্ষিকা = my teacher = mijn lerares  # 24
+اِشْرَحِي = ব্যাখ্যা করা = to explain = uitleggen  # 24
+اُدْعِي = দোয়া করুন = pray = bid  # 24
+اتْلِي = পড়ো = recite = reciteer  # 24
+أَحْسَنْتِ = শাবাশ! (পুরুষকে) = Well done! (to a man) = Goed zo! (tegen een man)  # 24
+شَرِكَةٌ = কোম্পানি = company = bedrijf  # 25 25 25
+مُدِيرٌ = ব্যবস্থাপক, ম্যানেজার = manager = manager  # 25 25 25
+فَرِيقٌ = টিম, দল = team = team  # 25 25 25 25 25 25
+مُوَظَّفٌ = কর্মচারী = employee = medewerker  # 25 25 25
+عَمِيلٌ = ক্লায়েন্ট, গ্রাহক = client, customer = klant, cliënt  # 25 25 25 25 25 27
+مَلَفٌّ = ফাইল (কাগজের; কম্পিউটারের — পাঠ ২৬) = file (paper; computer — lesson 26) = map / bestand (papier; computer — les 26)  # 25 25 25 25 26 26 26 26 26 26 26 26 26
+وَثِيقَةٌ = দলিল, ডকুমেন্ট = document = document  # 25 25 25 25 25
+تَقْرِيرٌ = রিপোর্ট, প্রতিবেদন = report = rapport  # 25 25 25 25
+دَبَّاسَةٌ = স্ট্যাপলার = stapler = nietmachine  # 25 25 25 26
+اِجْتِمَاعٌ = মিটিং, সভা (اِجْتَمَعَ-এর মাসদারও) = meeting (also masdar of اِجْتَمَعَ) = vergadering (ook masdar van اِجْتَمَعَ)  # 25 25 25 25 25
+مَهَمَّةٌ = দায়িত্ব, কাজ (আধুনিক লেখায় مُهِمَّةٌ-ও) = duty, task (in modern writing also مُهِمَّةٌ) = taak (in modern schrift ook مُهِمَّةٌ)  # 25 25 25 25 25
+دَوَامٌ = অফিসের সময়, ডিউটি = working hours, duty = werktijd, dienst  # 25 25
+الْخَامِسَةُ = পঞ্চম (السَّاعَةُ الْخَامِسَةُ = পাঁচটা) = fifth (السَّاعَةُ الْخَامِسَةُ = five o'clock) = vijfde (السَّاعَةُ الْخَامِسَةُ = vijf uur)  # 25 28 28
+رَاتِبٌ = বেতন = salary = salaris  # 25 25
+إِجَازَةٌ = (চাকরি থেকে নেওয়া) ছুটি = leave (from work) = verlof (van het werk)  # 25 25 25 25 30
+يُنَظِّمُ = গুছিয়ে সাজানো, আয়োজন করা = to organise, to arrange = ordenen, regelen  # 25 25
+يَجْتَمِعُ = মিটিং করা, একত্র হওয়া = to meet, to gather = vergaderen, bijeenkomen  # 25
+يَتَعَاوَنُ = সহযোগিতা করা = to cooperate = samenwerken  # 25 25
+يُتَابِعُ = খোঁজ রাখা, ফলো-আপ করা = to follow up = opvolgen  # 25
+يُنْجِزُ = সম্পন্ন করা = to complete = voltooien  # 25 25 25 25 25
+يُوَافِقُ = রাজি হওয়া, অনুমোদন দেওয়া = to agree, to approve = instemmen, goedkeuren  # 25
+يَعْتَذِرُ = দুঃখপ্রকাশ করা; অপারগতা জানানো = to apologise; to excuse oneself = zich verontschuldigen; afzeggen  # 25 30
+يُؤَجِّلُ = পিছিয়ে দেওয়া = to postpone = uitstellen  # 25 25 25
+يَرْفُضُ = প্রত্যাখ্যান করা = to refuse = weigeren  # 25
+بِأَدَبٍ = আদবের সঙ্গে = politely = beleefd  # 25 30
+يَعِدُ = প্রতিশ্রুতি দেওয়া = to promise = beloven  # 25
+يُغَادِرُ = (জায়গা) ছেড়ে যাওয়া = to leave (a place) = (een plek) verlaten  # 25 25 25 25
+وَافَقَ = রাজি হওয়া, অনুমোদন দেওয়া = to agree, to approve = instemmen, goedkeuren  # 25 25
+نَظِّمْ = গুছিয়ে সাজানো, আয়োজন করা = to organise, to arrange = ordenen, regelen  # 25 25 27 27
+تَابِعْ = খোঁজ রাখা, ফলো-আপ করা = to follow up = opvolgen  # 25
+رَدٌّ = উত্তর দেওয়া; (ফোন) ধরা = to answer; to pick up (the phone) = antwoorden; (de telefoon) opnemen  # 25
+تَعَاوَنْ = সহযোগিতা করা = to cooperate = samenwerken  # 25
+نَاقِصٌ = অসম্পূর্ণ, কম = incomplete, less = onvolledig, minder  # 25
+اِلْتَزِمْ = মেনে চলা, অঙ্গীকার রক্ষা করা = to keep to, to commit to = zich houden aan  # 25
+أَنْجِزْ = সম্পন্ন করা = to complete = voltooien  # 25 25 25
+أَجِّلْ = পিছিয়ে দেওয়া = to postpone = uitstellen  # 25
+كَمَا = যেমন = as = zoals  # 25 29
+سَاعِدْ = সাহায্য করা = to help = helpen  # 25 26 26
+أَقْرَبُ = আরও কাছে, সবচেয়ে কাছে = nearer, nearest = dichterbij, dichtstbij  # 25
+وَقَّعَ = সই করা = to sign = ondertekenen  # 25
+سَلِيمٌ = সালিম (নাম) = Salim (name) = Salim (naam)  # 25 25
+كَرِيمٌ = কারীম (নাম) = Karim (name) = Karim (naam)  # 25
+تَذَكَّرْ = মনে করা = to think, to consider = denken, achten  # 25
+يَتَكَرَّرُ = বারবার হওয়া = to be repeated = zich herhalen  # 25
+أَعَانَكَ = তোমাকে সাহায্য করুন = may He help you = moge Hij je helpen  # 25
+أَعَدَّ = তৈরি করা (খাবার, চা) = to prepare (food, tea) = bereiden (eten, thee)  # 25
+جَمَعَ = জড়ো করা, কুড়ানো = to gather, to pick up = verzamelen, oprapen  # 25 26
+شَابٌّ = তরুণ = young man = jongeman  # 25 29 29
+تَعَاوَنَ = সহযোগিতা করা = to cooperate = samenwerken  # 25
+مُنْخَفِضٌ = নিচু, কম = low = laag  # 25
+غَيِّرْ = বদলানো = to change = veranderen  # 25
+يُغَيِّرُ = বদলানো = to change = veranderen  # 25
+حَلَالٌ = হালাল = halal = halal  # 25
+غَادَرَ = (জায়গা) ছেড়ে যাওয়া = to leave (a place) = (een plek) verlaten  # 25
+حَكَى = গল্প বলা = to tell a story = een verhaal vertellen  # 25
+يُضِيعُ = নষ্ট করা, হারিয়ে ফেলা (নিষেধ: لَا تُضِعْ) = to waste, to lose (prohibition: لَا تُضِعْ) = verspillen, verliezen (verbod: لَا تُضِعْ)  # 25 27 27 27
+أَلَمٌ = ব্যথা = pain = pijn  # 25 28 28 28 28 28 29 29
+يَخَافُ = ভয় পাওয়া (নিষেধ: لَا تَخَفْ) = to be afraid (prohibition: لَا تَخَفْ) = bang zijn (verbod: لَا تَخَفْ)  # 25 25 30 30 30 30 30
+يَلْتَزِمُ = মেনে চলা, অঙ্গীকার রক্ষা করা = to keep to, to commit to = zich houden aan  # 25
+أَنْجَزَ = সম্পন্ন করা = to complete = voltooien  # 25
+سَأَحْضُرُهُ = আমি তাতে উপস্থিত থাকব = I will attend it = ik zal erbij zijn  # 25
+بِالْمُدِيرَةِ = পরিচালিকার সঙ্গে = with the (female) manager = met de directrice  # 25
+تُوَافِقُ = রাজি হওয়া, অনুমোদন দেওয়া = to agree, to approve = instemmen, goedkeuren  # 25
+الْمُدِيرَةُ = পরিচালিকা = the (female) manager = de directrice  # 25
+تَقُولُ = আমরা বলি / তিনি বলেন = we say / he says = wij zeggen / hij zegt  # 25 30
+تَابِعِي = খোঁজ রাখা, ফলো-আপ করা = to follow up = opvolgen  # 25
+تَعَاوَنِي = সহযোগিতা করা = to cooperate = samenwerken  # 25
+زَمِيلَاتِكِ = তোমার নারী সহকর্মীরা = your (female) colleagues = je vrouwelijke collega’s  # 25
+اِلْتَزِمِي = মেনে চলা, অঙ্গীকার রক্ষা করা = to keep to, to commit to = zich houden aan  # 25
+حَاسُوبٌ = কম্পিউটার (حَاسُوبٌ مَحْمُولٌ = ল্যাপটপ) = computer (حَاسُوبٌ مَحْمُولٌ = laptop) = computer (حَاسُوبٌ مَحْمُولٌ = laptop)  # 26 26 26 26 26 26
+مَحْمُولٌ = বহনযোগ্য (حَاسُوبٌ مَحْمُولٌ = ল্যাপটপ) = portable (حَاسُوبٌ مَحْمُولٌ = laptop) = draagbaar (حَاسُوبٌ مَحْمُولٌ = laptop)  # 26
+لَوْحَةٌ = ফলক, প্যানেল (لَوْحَةُ الْمَفَاتِيحِ = কীবোর্ড) = board, panel (لَوْحَةُ الْمَفَاتِيحِ = keyboard) = bord, paneel (لَوْحَةُ الْمَفَاتِيحِ = toetsenbord)  # 26 26
+فَأْرَةٌ = মাউস = mouse = muis  # 26 26
+طَابِعَةٌ = প্রিন্টার = printer = printer  # 26 26 26
+يَطْبَعُ = প্রিন্ট করা, ছাপা = to print = printen  # 26 26 26
+بَرْنَامَجٌ = প্রোগ্রাম, সফটওয়্যার = program, software = programma, software  # 26 26 26 26 26 26
+كِتَابَةٌ = লেখা = to write = schrijven  # 26 26 26 26 26 26 26 26
+مُجَلَّدٌ = ফোল্ডার; (বইয়ের) খণ্ড = folder; volume (of a book) = map; deel (van een boek)  # 26 26 26
+بَرِيدٌ = ডাক, মেইল = mail = post, mail  # 26 26 26 26
+إِلِكْتُرُونِيٌّ = ইলেকট্রনিক = electronic = elektronisch  # 26 26
+خَارِجِيٌّ = বাইরের = external = extern  # 26 26
+سَمَّاعَةٌ = হেডফোন; স্পিকার = headphones; speaker = koptelefoon; luidspreker  # 26 26 26
+سِلْكٌ = তার = Wire = Draad  # 26 26
+جِهَازٌ = যন্ত্র, ডিভাইস = device = apparaat  # 26 26 26 26 26 26 26
+سَرِيعٌ = দ্রুত = fast = snel  # 26 26 26
+فَيْرُوسٌ = ভাইরাস = virus = virus  # 26 26
+اِسْتِخْدَامٌ = ব্যবহার করা = to use = gebruiken  # 26 26 26 27 27
+مَهَارَةٌ = দক্ষতা = skill = vaardigheid  # 26 26
+يَنْقُرُ = ক্লিক করা = to click = klikken  # 26
+يُنْشِئُ = তৈরি করা (ফাইল, ফোল্ডার, অ্যাকাউন্ট) = to create (a file, folder, account) = aanmaken (bestand, map, account)  # 26 27
+يُلْصِقُ = পেস্ট করা, সাঁটা (মেনুতে «لَصْق») = to paste, to stick (in menus «لَصْق») = plakken (in menu's «لَصْق»)  # 26
+يَحْذِفُ = মুছে ফেলা, বাদ দেওয়া = to delete, to remove = verwijderen  # 26
+يَرْبِطُ = বাঁধা = To tie = Vastmaken  # 26
+يَتَعَطَّلُ = বিকল হওয়া = to break down = kapotgaan  # 26
+مُسَاعَدَةٌ = সাহায্য করা = to help = helpen  # 26
+يُصْلِحُ = মেরামত করা, ঠিক করা = to repair, to fix = repareren  # 26 26
+يُحَمِّلُ = ডাউনলোড করা = to download = downloaden  # 26 26 26 27
+حِمَايَةٌ = রক্ষা, সুরক্ষা = protection = bescherming  # 26 26 27
+يُثَبِّتُ = ইনস্টল করা; দৃঢ় করা = to install; to make firm = installeren; vastzetten  # 26 26 27
+يُحَدِّثُ = আপডেট করা; কথা বলা = to update; to talk = bijwerken; praten  # 26
+يَسْتَخْدِمُ = ব্যবহার করা = to use = gebruiken  # 26 26 26 27 27 27 27
+بِعِنَايَةٍ = যত্নের সঙ্গে = carefully = zorgvuldig  # 26
+يَتَدَرَّبُ = অনুশীলন করা, প্রশিক্ষণ নেওয়া = to practise, to train = oefenen, trainen  # 26 26 26
+طِبَاعَةٌ = প্রিন্ট করা, ছাপা = to print = printen  # 26 26
+فِيمَ = কোন বিষয়ে, কী কাজে = in what, for what = waarin, waarvoor  # 26
+مُشْكِلَةٌ = সমস্যা = problem = probleem  # 26
+تَمَّ = সম্পন্ন হয়েছে = has been completed = is voltooid  # 26
+اُنْقُرْ = ক্লিক করা = to click = klikken  # 26 26 26
+حَذْفٌ = মুছে ফেলা, বাদ দেওয়া = to delete, to remove = verwijderen  # 26
+إِغْلَاقٌ = বন্ধ করা = to close, to switch off = sluiten, uitzetten  # 26
+حَدِّثْ = আপডেট করা; কথা বলা = to update; to talk = bijwerken; praten  # 26 26
+قَوِيٌّ = শক্তিশালী = strong = sterk  # 26
+تَدَرَّبْ = অনুশীলন করা, প্রশিক্ষণ নেওয়া = to practise, to train = oefenen, trainen  # 26 26
+إِصْلَاحٌ = মেরামত করা, ঠিক করা = to repair, to fix = repareren  # 26 26
+اِطْبَعْ = প্রিন্ট করা, ছাপা = to print = printen  # 26
+إِنْشَاءٌ = তৈরি করা (ফাইল, ফোল্ডার, অ্যাকাউন্ট) = to create (a file, folder, account) = aanmaken (bestand, map, account)  # 26
+خُطْوَةٌ = ধাপ, পদক্ষেপ = step = stap  # 26 27
+بَطِيءٌ = ধীর = slow = langzaam  # 26
+تَعَطَّلَ = বিকল হওয়া = to break down = kapotgaan  # 26 27
+تَعَطُّلٌ = বিকল হওয়া = to break down = kapotgaan  # 26
+تَشْغِيلٌ = চালু করা (পাখা, এসি, বাতি) = to switch on (fan, AC, light) = aanzetten (ventilator, airco, licht)  # 26 27
+اِحْذِفْ = মুছে ফেলা, বাদ দেওয়া = to delete, to remove = verwijderen  # 26 26
+حَذَفَ = মুছে ফেলা, বাদ দেওয়া = to delete, to remove = verwijderen  # 26 27
+تَحْدِيثٌ = আপডেট করা; কথা বলা = to update; to talk = bijwerken; praten  # 26
+يَكْفِي = যথেষ্ট হয় = is enough = is genoeg  # 26
+تَدَرُّبٌ = অনুশীলন করা, প্রশিক্ষণ নেওয়া = to practise, to train = oefenen, trainen  # 26
+تَعَلُّمٌ = শেখা = To learn = Leren  # 26 27 27
+التَّسْلِيمُ = জমা দেওয়া = to hand in = inleveren  # 26
+التَّيَّارُ = বিদ্যুৎ = electricity = stroom  # 26
+أَظْلَمَتِ = অন্ধকার হয়ে গেল = it became dark = het werd donker  # 26
+عَادَ = রোগী দেখতে যাওয়া (عَادَ إِلَى = ফিরে আসা, মাসদার عَوْدَةٌ) = to visit a sick person (عَادَ إِلَى = to come back, masdar عَوْدَةٌ) = een zieke bezoeken (عَادَ إِلَى = terugkomen, masdar عَوْدَةٌ)  # 26
+بَحَثَ = খোঁজা = to look for = zoeken  # 26
+ضَاعَ = হারিয়ে যাওয়া = to be lost = kwijtraken  # 26
+كَامِلٌ = পুরো = complete, whole = volledig, heel  # 26
+قَلَقٌ = দুশ্চিন্তা করা (নিষেধ: لَا تَقْلَقْ) = to worry (prohibition: لَا تَقْلَقْ) = zich zorgen maken (verbod: لَا تَقْلَقْ)  # 26
+أَرْسَلَ = পাঠানো = to send = sturen  # 26 26 27
+نَقَرَ = ক্লিক করা = to click = klikken  # 26
+بَدَآ = দুজন খুলল / ক্লিক করল / শুরু করল = the two opened / clicked / started = zij twee openden / klikten / begonnen  # 26
+تَحْمِيلٌ = ডাউনলোড করা = to download = downloaden  # 26 26
+اِثْنَتَا = দুই (اِثْنَتَا عَشْرَةَ = বারো) = two (اِثْنَتَا عَشْرَةَ = twelve) = twee (اِثْنَتَا عَشْرَةَ = twaalf)  # 26
+الْمُهِمُّ = জরুরি কথা = the important thing = het belangrijkste  # 26
+مَوْجُودٌ = আছে = there is, present = aanwezig, er is  # 26
+أَسْهَلُ = আরও সহজ, সবচেয়ে সহজ = easier, easiest = makkelijker, makkelijkst  # 26 28
+تَصْحِيحٌ = শুদ্ধ করা = to correct = verbeteren  # 26
+لَيْلٌ = রাত = night = nacht  # 26
+طَبَعَ = প্রিন্ট করা, ছাপা = to print = printen  # 26
+زَمَنٌ = যুগ = era = tijdperk  # 26
+كُنَّا = আমরা ছিলাম = we were = wij waren  # 26
+يَضِيعُ = হারিয়ে যাওয়া = to be lost = kwijtraken  # 26
+مِنَّا = আমাদের থেকে; আমাদের মধ্যে = from us; one of us = van ons  # 26 29
+أَلْصَقَ = পেস্ট করা, সাঁটা (মেনুতে «لَصْق») = to paste, to stick (in menus «لَصْق») = plakken (in menu's «لَصْق»)  # 26
+فَأْرَتَكَ = তোমার মাউস = your mouse = je muis  # 26
+فَاطِمَةَ = ফাতিমা (নাম) = Fatima (name) = Fatima (naam)  # 26
+اُنْقُرِي = ক্লিক করা = to click = klikken  # 26
+اِطْبَعِي = প্রিন্ট করা, ছাপা = to print = printen  # 26
+أَعِيدِي = ফিরিয়ে রাখা = to put back = terugzetten  # 26
+فَأْرَتَكِ = তোমার মাউস = your mouse = je muis  # 26
+ذَكِيٌّ = চালাক; স্মার্ট = clever; smart = slim  # 27 27
+كَامِيرَا = ক্যামেরা (অপরিবর্তনীয়) = camera (indeclinable) = camera (onverbuigbaar)  # 27 27 27
+تَطْبِيقٌ = অ্যাপ; প্রয়োগ = app; application = app; toepassing  # 27 27 27 27 27
+فِيدْيُو = ভিডিও (অপরিবর্তনীয়) = video (indeclinable) = video (onverbuigbaar)  # 27 27
+إِشْعَارٌ = নোটিফিকেশন, বিজ্ঞপ্তি = notification = melding  # 27
+مُحَادَثَةٌ = চ্যাট, কথোপকথন = chat, conversation = chat, gesprek  # 27 27
+مَوْقِعٌ = ওয়েবসাইট; অবস্থান, লোকেশন = website; location = website; locatie  # 27 27 27
+الْإِنْتَرْنِتُ = ইন্টারনেট (الشَّابِكَةُ-ও) = internet (also الشَّابِكَةُ) = internet (ook الشَّابِكَةُ)  # 27 27 27
+إِعْدَادَاتٌ = সেটিংস = settings = instellingen  # 27
+رَمْزٌ = কোড; প্রতীক = code; symbol = code; symbool  # 27 27 27
+تَحَقُّقٌ = যাচাই করা = to verify, to check = verifiëren, controleren  # 27
+رَصِيدٌ = (ফোনের) ব্যালান্স = (phone) credit = (bel)tegoed  # 27 27 27
+بَاقَةٌ = (ইন্টারনেট) প্যাকেজ; তোড়া = (internet) bundle; bouquet = (internet)bundel; boeket  # 27 27
+وَسِيلَةٌ = মাধ্যম (وَسَائِلُ التَّوَاصُلِ الِاجْتِمَاعِيِّ = সামাজিক যোগাযোগমাধ্যম) = means (وَسَائِلُ التَّوَاصُلِ الِاجْتِمَاعِيِّ = social media) = middel (وَسَائِلُ التَّوَاصُلِ الِاجْتِمَاعِيِّ = sociale media)  # 27
+تَوَاصُلٌ = যোগাযোগ রাখা = to keep in touch = contact houden  # 27
+اِجْتِمَاعِيٌّ = সামাজিক = social = sociaal  # 27
+خُصُوصِيَّةٌ = গোপনীয়তা, প্রাইভেসি = privacy = privacy  # 27 27
+يَضْغَطُ = চাপ দেওয়া = to press = drukken  # 27 27 27 27 28 28
+يُفَعِّلُ = চালু করা, সক্রিয় করা = to activate = activeren  # 27
+يَتَحَقَّقُ = যাচাই করা = to verify, to check = verifiëren, controleren  # 27
+يَتَوَاصَلُ = যোগাযোগ রাখা = to keep in touch = contact houden  # 27 27 27
+يُشَاهِدُ = দেখা (ভিডিও, অনুষ্ঠান) = to watch (a video, programme) = kijken (video, programma)  # 27 27 27
+يَشْتَرِكُ = সাবস্ক্রাইব করা, সদস্য হওয়া = to subscribe, to join = zich abonneren, lid worden  # 27 27
+يَتَصَفَّحُ = ব্রাউজ করা; পাতা উল্টে দেখা = to browse; to leaf through = doorbladeren, browsen  # 27 27 27
+غَرِيبٌ = অদ্ভুত; অচেনা = strange; unknown = vreemd; onbekend  # 27 27
+يَتَجَاهَلُ = উপেক্ষা করা = to ignore = negeren  # 27 27
+يَحْظُرُ = ব্লক করা; নিষিদ্ধ করা = to block; to ban = blokkeren; verbieden  # 27 27
+مَجْهُولٌ = অজানা = unknown = onbekend  # 27 27
+يَحْتَرِمُ = সম্মান করা = to respect = respecteren  # 27
+يَنْشَغِلُ = ব্যস্ত হয়ে পড়া (নিষেধ: لَا تَنْشَغِلْ) = to get busy with (prohibition: لَا تَنْشَغِلْ) = bezig raken met (verbod: لَا تَنْشَغِلْ)  # 27 27
+وَضْعٌ = রাখা = to put = leggen, zetten  # 27 27
+صَامِتٌ = নীরব, সাইলেন্ট = silent = stil  # 27 27
+تَقْرِيبًا = প্রায় = almost = bijna  # 27
+فَعَّلَ = চালু করা, সক্রিয় করা = to activate = activeren  # 27 27 27
+كُنْتُ = আমি ছিলাম = I was = ik was  # 27 30
+تَحَقَّقْ = যাচাই করা = to verify, to check = verifiëren, controleren  # 27 27 27
+نَشْرٌ = (কাপড়) মেলে দেওয়া; পোস্ট করা, ছড়ানো (পাঠ ২৭) = to hang out (clothes); to post, to spread (lesson 27) = (kleren) ophangen; plaatsen, verspreiden (les 27)  # 27
+اِحْتَرِمْ = সম্মান করা = to respect = respecteren  # 27
+غَيْرُ = ছাড়া; অন্য; অ- (না-বোধক) = other than; not, un- = anders dan; niet, on-  # 27 27
+فَعِّلْ = চালু করা, সক্রিয় করা = to activate = activeren  # 27 27
+تَجَاهَلَ = উপেক্ষা করা = to ignore = negeren  # 27 27
+رَابِطٌ = লিংক = link = link  # 27 27
+اِضْغَطْ = চাপ দেওয়া = to press = drukken  # 27 27
+اِبْتَسِمْ = মুচকি হাসা = to smile = glimlachen  # 27 27
+مَكْتُوبٌ = লেখা, লিখিত = written; text = geschreven; tekst  # 27
+ضَغَطَ = চাপ দেওয়া = to press = drukken  # 27 27
+أَقْرَأَ = পড়ানো = to teach to read = leren lezen  # 27
+ثَبَّتُّ = আমি ইনস্টল করেছি = I installed = ik heb geïnstalleerd  # 27
+أَبَدًا = কখনো না; সব সময় = never; always = nooit; altijd  # 27
+صَدَقْتَ = তুমি ঠিক বলেছ = you are right = je hebt gelijk  # 27
+الْبِدَايَةُ = শুরু = start = begin  # 27
+خَافَ = ভয় পাওয়া (নিষেধ: لَا تَخَفْ) = to be afraid (prohibition: لَا تَخَفْ) = bang zijn (verbod: لَا تَخَفْ)  # 27 28
+صَوْتِيٌّ = অডিও, শব্দ-সংক্রান্ত = audio = audio  # 27
+مَبْرُوكٌ = অভিনন্দন = congratulations = gefeliciteerd  # 27 30
+رَبِحَ = জেতা, লাভ করা = to win = winnen  # 27 27
+جَائِزَةٌ = পুরস্কার = prize = prijs  # 27
+نَادَى = ডাকা = to call, to invite = roepen, uitnodigen  # 27
+هَؤُلَاءِ = এরা = these (people) = dezen  # 27
+يَسْرِقُ = চুরি করা = to steal = stelen  # 27
+مَالٌ = টাকাপয়সা, সম্পদ = money, wealth = geld, bezittingen  # 27
+حَظَرَ = ব্লক করা; নিষিদ্ধ করা = to block; to ban = blokkeren; verbieden  # 27
+حَذَّرَ = সতর্ক করা = to warn = waarschuwen  # 27
+وَشْكِ = (عَلَى وَشْكِ = ঠিক করতে যাচ্ছে এমন অবস্থায়) = (عَلَى وَشْكِ = about to) = (عَلَى وَشْكِ = op het punt om)  # 27
+شُرْبٌ = পান করা = to drink = drinken  # 27 28 28
+يُعَالِجُ = চিকিৎসা করা = to treat (medically) = behandelen  # 27 28 28 28 28
+مَرَضٌ = রোগ, অসুখ (مَرِضَ-এর মাসদারও) = illness (also masdar of مَرِضَ) = ziekte (ook masdar van مَرِضَ)  # 27 28 29 29 30
+الْعَقْلُ = বুদ্ধি = mind = verstand  # 27
+صَوِّرْنِي = আমার ছবি তোলো = take a photo of me = maak een foto van mij  # 27
+سَأُفَعِّلُهَا = আমি তা চালু করব = I will activate it = ik zal het activeren  # 27
+وَصَدِيقَاتِي = ও আমার বান্ধবীরা = and my friends = en mijn vriendinnen  # 27
+اِحْتَرِمِي = সম্মান করা = to respect = respecteren  # 27
+اِضْغَطِي = চাপ দেওয়া = to press = drukken  # 27
+صَوِّرِينَا = আমাদের ছবি তুলে দিন = take our picture = maak een foto van ons  # 27
+تَفَضَّلْنَ = এই নিন; আসুন (একাধিক জনকে) = please, go ahead (to several people) = alsjeblieft, ga je gang (tegen meerdere mensen)  # 27
+اِشْحَنِي = চার্জ দেওয়া = to charge = opladen  # 27
+صَوِّرِينِي = আমার ছবি তুলে দিন = take my picture = maak een foto van mij  # 27
+عِيَادَةٌ = ক্লিনিক, চেম্বার; রোগী দেখতে যাওয়া (عَادَ-এর মাসদার, পাঠ ৩০) = clinic, surgery; visiting a sick person (masdar of عَادَ, lesson 30) = praktijk, kliniek; ziekenbezoek (masdar van عَادَ, les 30)  # 28 28 28 28 28 29
+دُكْتُورٌ = ডাক্তার (উপাধি); ড. = doctor (title); Dr = dokter (titel); dr.  # 28 28 28 29
+حَسَنٌ = ভালো = good = goed  # 28 28 29
+مُمَرِّضَةٌ = নার্স (পুরুষ: مُمَرِّضٌ) = nurse (m.: مُمَرِّضٌ) = verpleegkundige (m.: مُمَرِّضٌ)  # 28
+حُمَّى = জ্বর = fever = koorts  # 28 28 29
+حَرَارَةٌ = তাপমাত্রা; গরম = temperature; heat = temperatuur; warmte  # 28 28 28 28 28 28 29
+تِسْعٌ = নয় (৯) =  =   # 28
+صُدَاعٌ = মাথাব্যথা = headache = hoofdpijn  # 28 28 29
+زُكَامٌ = সর্দি = a cold = verkoudheid  # 28 28 29 29
+سُعَالٌ = কাশি (سَعَلَ-এর মাসদারও) = cough (also masdar of سَعَلَ) = hoest (ook masdar van سَعَلَ)  # 28 28 29 29
+بَطْنٌ = পেট = Stomach = Buik  # 28 28 29
+صِحَّةٌ = স্বাস্থ্য, সুস্থতা = health = gezondheid  # 28 28 28 29 30 30 30
+يَعُودُ = রোগী দেখতে যাওয়া (عَادَ إِلَى = ফিরে আসা, মাসদার عَوْدَةٌ) = to visit a sick person (عَادَ إِلَى = to come back, masdar عَوْدَةٌ) = een zieke bezoeken (عَادَ إِلَى = terugkomen, masdar عَوْدَةٌ)  # 28 30 30 30
+يَشْعُرُ = অনুভব করা = to feel = voelen  # 28 28 28 28 29 30 30 30 30
+تَعَبٌ = ক্লান্ত হওয়া = to get tired = moe worden  # 28 28 30
+يُؤْلِمُ = ব্যথা দেওয়া (رَأْسِي يُؤْلِمُنِي) = to hurt (رَأْسِي يُؤْلِمُنِي) = pijn doen (رَأْسِي يُؤْلِمُنِي)  # 28 29 29
+يَعْطِسُ = হাঁচি দেওয়া (يَعْطُسُ-ও) = to sneeze (also يَعْطُسُ) = niezen (ook يَعْطُسُ)  # 28
+يَسْعُلُ = কাশি দেওয়া = to cough = hoesten  # 28 28 28 28 28
+يَرْتَفِعُ = বেড়ে যাওয়া, ওপরে ওঠা = to rise, to go up = stijgen, omhooggaan  # 28
+يَسْتَلْقِي = চিত হয়ে শোয়া = to lie on one's back = op je rug liggen  # 28
+يَتَنَفَّسُ = শ্বাস নেওয়া = to breathe = ademen  # 28 28 28 28
+يَنْصَحُ = পরামর্শ দেওয়া (نَصَحَهُ بِـ) = to advise (نَصَحَهُ بِـ) = adviseren (نَصَحَهُ بِـ)  # 28 28 28 28 28 28
+يَتَحَسَّنُ = উন্নতি হওয়া, ভালো হতে থাকা = to improve, to get better = verbeteren, beter worden  # 28 28 28 28 29 30
+جُوعٌ = ক্ষুধা = hunger = honger  # 28 29
+أَحْسَنُ = আরও ভালো, সবচেয়ে ভালো = better, best = beter, best  # 28
+مَاهِرٌ = দক্ষ = skilled = bekwaam  # 28
+اِسْتَلْقِ = চিত হয়ে শোয়া = to lie on one's back = op je rug liggen  # 28
+تَنَفَّسْ = শ্বাস নেওয়া = to breathe = ademen  # 28 28 30 30
+دَافِئٌ = উষ্ণ, গরম — পোশাক (তাফযীল: أَدْفَأُ) = warm — of clothing (tafdil: أَدْفَأُ) = warm — van kleding (tafdil: أَدْفَأُ)  # 28 28
+قَرِيبٌ = কাছের = near = dichtbij  # 28 29 30
+آ = আ (গলা দেখানোর আওয়াজ) = ah = aa  # 28
+آآآ = আআআ (গলা দেখানোর আওয়াজ) = aaah = aaa  # 28
+عَطَشٌ = তৃষ্ণা = thirst = dorst  # 28
+شَفَاكَ = তোমাকে আরোগ্য দিন = heal you = je genezen  # 28 29
+اُدْعُ = দোয়া করুন = pray, make du’a = doe dua  # 28 30
+عَافَاكَ = তোমাকে সুস্থতা দিন = may He give you health = moge Hij je gezondheid geven  # 28 28
+قَاسَ = মাপা; (তাপমাত্রা) মাপা (পাঠ ২৮) = to measure; to take (a temperature) (lesson 28) = meten; (de temperatuur) opnemen (les 28)  # 28 28
+طَهُورٌ = পবিত্রকারী = purifying = reinigend  # 28
+يَنْخَفِضُ = কমা, নামা = to go down = dalen  # 28
+اِرْجِعْ = ফিরে যাওয়া = to go back = teruggaan  # 28 28
+وَإِيَّاكُمْ = তোমাদেরও = to you too (plural) = jullie ook  # 28
+رَدَّ = উত্তর দেওয়া; (ফোন) ধরা = to answer; to pick up (the phone) = antwoorden; (de telefoon) opnemen  # 28
+جِسْمٌ = শরীর = body = lichaam  # 28
+أَنَّ = যে = that, who = die, dat  # 28 29 29 30 30 30 30 30 30 30 30
+حَقٌّ = হক, অধিকার = right, due = recht  # 28
+أَدْخَلَ = ঢোকানো = to put in = erin stoppen  # 28
+مُسْتَلْقِيًا = শোয়া অবস্থায় = lying down = liggend  # 28
+بَرْدٌ = ঠান্ডা, শীত = cold = kou  # 28
+الْحَرُّ = গরম = hot = heet, warm  # 28
+نَصَحَ = পরামর্শ দেওয়া (نَصَحَهُ بِـ) = to advise (نَصَحَهُ بِـ) = adviseren (نَصَحَهُ بِـ)  # 28
+عِنْدَمَا = যখন = when = toen  # 28 30
+اِرْتَفَعَ = বেড়ে যাওয়া, ওপরে ওঠা = to rise, to go up = stijgen, omhooggaan  # 28
+عِلَاجٌ = চিকিৎসা করা = to treat (medically) = behandelen  # 28
+مُبَكِّرٌ = আগেভাগে, সকাল সকাল = early = vroeg  # 28
+فَحَصَ = পরীক্ষা করে দেখা; রোগী দেখা (পাঠ ২৮) = to examine; to see a patient (lesson 28) = onderzoeken; een patiënt onderzoeken (les 28)  # 28
+دَوَاءٌ = ওষুধ = Medicine = Medicijn  # 28 28 29 29 29 29 29 29 29 29 29 29
+لَطِيفٌ = অমায়িক = kind, gentle = vriendelijk  # 28
+شَعَرَ = অনুভব করা = to feel = voelen  # 28 28 30 30 30
+الْوَحْدَةُ = একাকিত্ব = loneliness = eenzaamheid  # 28 30
+رَأَيْتُكُمْ = তোমাদের দেখলাম = I saw you = ik zag jullie  # 28
+خَفَّفَ = হালকা করা, কমানো = to lighten, to reduce = verlichten, verminderen  # 28 28
+وَالْعَطَشِ = আর পিপাসা = and thirst = en dorst  # 28
+الطَّبِيبَةَ = নারী ডাক্তার = (female) doctor = vrouwelijke arts  # 28
+الطَّبِيبَةُ = নারী ডাক্তার = (female) doctor = vrouwelijke arts  # 28 29
+تَنْظُرُ = তাকানো = to look = kijken  # 28
+الدُّكْتُورَةُ = নারী ডাক্তার = (female) doctor = vrouwelijke arts  # 28
+سَلْمَى = সালমা (নাম) = Salma (name) = Salma (naam)  # 28 29
+طَبِيبَةٌ = নারী ডাক্তার = (female) doctor = vrouwelijke arts  # 28
+مَاهِرَةٌ = দক্ষ = skilled = bekwaam  # 28
+اِسْتَلْقِي = চিত হয়ে শোয়া = to lie on one's back = op je rug liggen  # 28
+اِشْرَبِي = পান করা = to drink = drinken  # 28
+ضَعِي = রাখা = to put = leggen, zetten  # 28 29
+الطَّبِيبَةِ = নারী ডাক্তার = (female) doctor = vrouwelijke arts  # 28
+حَرَارَتَهَا = তার তাপমাত্রা (স্ত্রীলিঙ্গ) = her temperature = haar temperatuur  # 28
+دُكْتُورَةُ = নারী ডাক্তার = (female) doctor = vrouwelijke arts  # 28
+شَفَاكِ = তোমাকে আরোগ্য দিন = heal you = je genezen  # 28 29
+وَحَرَارَتُهَا = আর তার তাপমাত্রা (স্ত্রীলিঙ্গ) = and her temperature = en haar temperatuur  # 28
+صَيْدَلِيَّةٌ = ফার্মেসি, ওষুধের দোকান = pharmacy = apotheek  # 29 29 29
+صَيْدَلِيٌّ = ফার্মাসিস্ট = pharmacist = apotheker  # 29 29
+وَصْفَةٌ = প্রেসক্রিপশন (وَصْفَةٌ طِبِّيَّةٌ); রেসিপি = prescription (وَصْفَةٌ طِبِّيَّةٌ); recipe = recept (وَصْفَةٌ طِبِّيَّةٌ); kookrecept  # 29 29 29 29 29
+طِبِّيٌّ = চিকিৎসা-সংক্রান্ত = medical = medisch  # 29
+قُرْصٌ = ট্যাবলেট (حَبَّةٌ-ও) = tablet (also حَبَّةٌ) = tablet (ook حَبَّةٌ)  # 29 29 29 29 29 29 29 29
+شَرَابٌ = সিরাপ; পানীয় = syrup; drink = siroop; drank  # 29 29 29 29 29
+مَرْهَمٌ = মলম = ointment = zalf  # 29 29 29
+جُرْحٌ = ক্ষত, কাটা = wound, cut = wond, snee  # 29 29 29
+قَطْرَةٌ = ফোঁটা; ড্রপ = drop; drops = druppel; druppels  # 29 29 29 29
+ضِمَادَةٌ = ব্যান্ডেজ = bandage = verband  # 29 29 29 29
+مِيزَانٌ = দাঁড়িপাল্লা, ওজনযন্ত্র = scales = weegschaal  # 29
+كَمَّامَةٌ = মাস্ক = mask = mondkapje  # 29 29
+جُرْعَةٌ = ডোজ, মাত্রা = dose = dosis  # 29 29 29
+مَعِدَةٌ = পাকস্থলী = stomach = maag  # 29 29 29 29 29
+حَسَاسِيَّةٌ = অ্যালার্জি = allergy = allergie  # 29 29
+يَرُجُّ = ঝাঁকানো = to shake = schudden  # 29
+اِسْتِعْمَالٌ = ব্যবহার করা = to use = gebruiken  # 29
+يَبْتَلِعُ = গিলে ফেলা = to swallow = doorslikken  # 29 29 29
+يَجْرَحُ = ক্ষত করা, কেটে ফেলা = to wound, to cut = verwonden, snijden  # 29
+يَدْهُنُ = (মলম) লাগানো, মাখা = to apply (ointment), to rub on = (zalf) aanbrengen, insmeren  # 29
+يُضَمِّدُ = ব্যান্ডেজ করা = to bandage = verbinden  # 29
+يُقَطِّرُ = ফোঁটা ফোঁটা দেওয়া = to put drops in = druppelen  # 29
+يُخَفِّفُ = হালকা করা, কমানো = to lighten, to reduce = verlichten, verminderen  # 29
+يَتَجَنَّبُ = এড়িয়ে চলা = to avoid = vermijden  # 29
+يُسَبِّبُ = কারণ হওয়া, ঘটানো = to cause = veroorzaken  # 29
+وَصَفَ = বর্ণনা করা; (ওষুধ) লিখে দেওয়া = to describe; to prescribe (medicine) = beschrijven; (medicijn) voorschrijven  # 29
+وَجْبَةٌ = এক বেলার খাবার = meal = maaltijd  # 29
+يُوجَدُ = আছে, পাওয়া যায় = there is, is available = er is, is verkrijgbaar  # 29
+لِأَنَّ = কারণ = Because = Omdat  # 29 30 30
+يَتَوَقَّفُ = বিরত হওয়া, বন্ধ করা = to stop, to refrain = stoppen, ophouden  # 29 29 29
+اِبْتَلِعْ = গিলে ফেলা = to swallow = doorslikken  # 29 29
+رُجَّ = ঝাঁকানো = to shake = schudden  # 29 29
+تَجَنَّبَ = এড়িয়ে চলা = to avoid = vermijden  # 29 29
+يَزِيدُ = বাড়ানো, বেশি দেওয়া; বেড়ে যাওয়া = to increase, to add more; to rise = verhogen, meer geven; toenemen  # 29 29
+جَرَحَ = ক্ষত করা, কেটে ফেলা = to wound, to cut = verwonden, snijden  # 29 29
+تَنَاوَلَ = (খাবার) গ্রহণ করা = to have (food) = (eten) nuttigen  # 29 29
+مَجْمُوعٌ = বহুবচন করা = making plural = meervoud maken  # 29
+الرَّحْمَنِ = পরম দয়ালু (আল্লাহ) = the Most Merciful (Allah) = de Meest Barmhartige (Allah)  # 29
+كُلَّمَا = যখনই = whenever = telkens als  # 29
+تَحَسَّنَ = উন্নতি হওয়া, ভালো হতে থাকা = to improve, to get better = verbeteren, beter worden  # 29
+غَضِبَ = রাগ করা (নিষেধ: لَا تَغْضَبْ) = to get angry (prohibition: لَا تَغْضَبْ) = boos worden (verbod: لَا تَغْضَبْ)  # 29 30 30 30
+طِفْلٌ = শিশু = child = kind  # 29 30
+يَبْكِي = কাঁদা (নিষেধ: لَا تَبْكِ) = to cry (prohibition: لَا تَبْكِ) = huilen (verbod: لَا تَبْكِ)  # 29 30 30 30 30 30
+رُكْبَةٌ = হাঁটু = knee = knie  # 29
+بَطَلٌ = বীর = hero = held  # 29
+اِغْسِلْ = ধোয়া = to wash = wassen  # 29
+ضَمِّدْ = ব্যান্ডেজ করা = to bandage = verbinden  # 29
+قَمَرٌ = চাঁদ = moon = maan  # 29 29
+يَرْبَحُ = জেতা, লাভ করা = to win = winnen  # 29
+أَمَانَةٌ = আমানত = trust = toevertrouwd goed  # 29
+يُصَدِّقُ = বিশ্বাস করা = to trust = vertrouwen  # 29
+يَكْذِبُ = মিথ্যা বলা = to lie = liegen  # 29
+الشَّافِي = আরোগ্যদাতা = the Healer = de Genezer  # 29
+دَفَعَ = ঠেলা (দরজা, চেয়ার); টাকা দেওয়া (পাঠ ২১) = to push (a door, chair); to pay (lesson 21) = duwen (deur, stoel); betalen (les 21)  # 29
+يُفَكِّرُ = ভাবা, চিন্তা করা = to think = nadenken  # 29
+قَطَّرَ = ফোঁটা ফোঁটা দেওয়া = to put drops in = druppelen  # 29
+مَرْهَمًا = মলম = an ointment = een zalf  # 29
+وَصَفَتْ = বর্ণনা করা; (ওষুধ) লিখে দেওয়া = to describe; to prescribe (medicine) = beschrijven; (medicijn) voorschrijven  # 29
+قَالَتِ = বলা = To say = Zeggen  # 29
+الدُّكْتُورَةِ = নারী ডাক্তার = (female) doctor = vrouwelijke arts  # 29
+حَزِينٌ = দুঃখিত (তাফযীল: أَحْزَنُ) = sad (tafdil: أَحْزَنُ) = verdrietig (tafdil: أَحْزَنُ)  # 30
+يَظْهَرُ = দেখা দেওয়া, প্রকাশ পাওয়া = to appear = verschijnen  # 30
+دَمْعَةٌ = অশ্রুবিন্দু = teardrop = traan  # 30 30 30
+فَرَحٌ = আনন্দ = Joy = Vreugde  # 30 30
+غَاضِبٌ = রাগান্বিত = Angry = Boos  # 30
+خَوْفٌ = ভয় = fear = angst  # 30 30
+غَضَبٌ = রাগ = anger = boosheid  # 30 30
+حُزْنٌ = দুঃখ = Sadness = Verdriet  # 30 30
+شُعُورٌ = অনুভূতি (شَعَرَ-এর মাসদার) = feeling (masdar of شَعَرَ) = gevoel (masdar van شَعَرَ)  # 30 30 30 30
+طَبِيعِيٌّ = স্বাভাবিক = Normal = Normaal  # 30 30
+صَبْرٌ = ধৈর্য = patience = geduld  # 30
+أَمَلٌ = আশা = hope = hoop  # 30
+نُورٌ = আলো = Light = Licht  # 30
+شَوْقٌ = আকুলতা, মিস করা = longing, missing = verlangen, missen  # 30 30 30
+مَلَلٌ = একঘেয়েমি, বিরক্তি = boredom = verveling  # 30 30
+فَرَاغٌ = অবসর = free time = vrije tijd  # 30
+سَعَادَةٌ = সুখ = happiness = geluk  # 30 30 30 30
+نِعْمَةٌ = নিয়ামত, অনুগ্রহ = blessing, favour = gunst, zegen  # 30 30 30 30
+مُفَاجَأَةٌ = চমক, হঠাৎ ঘটনা = surprise = verrassing  # 30 30
+يَعْتَنِي = যত্ন নেওয়া = to take care of = zorgen voor  # 30 30
+يَشْتَاقُ = আকুল হওয়া, মিস করা = to long for, to miss = verlangen naar, missen  # 30
+اِصْبِرْ = ধৈর্য ধরা = to be patient = geduld hebben  # 30
+يَصْبِرُ = ধৈর্য ধরা = to be patient = geduld hebben  # 30
+يَفْرَحُ = খুশি হওয়া = to be happy = blij zijn  # 30 30 30 30
+بِزِيَارَتِهِمَا = তাদের দুজনকে দেখতে যাওয়া = visiting the two of them = hen twee bezoeken  # 30
+يَهْدَأُ = শান্ত হওয়া = to calm down = tot rust komen  # 30
+يُعَبِّرُ = প্রকাশ করা = to express = uiten  # 30 30 30 30
+يَتَوَكَّلُ = (আল্লাহর ওপর) ভরসা করা = to put trust (in Allah) = vertrouwen (op Allah)  # 30
+يَغْضَبُ = রাগ করেন = gets angry = wordt boos  # 30
+يَتَمَنَّى = কামনা করা = to wish = wensen  # 30 30 30 30
+مِمَّ = কী থেকে, কিসের = from what = waarvan  # 30
+اِشْتَاقَ = আকুল হওয়া, মিস করা = to long for, to miss = verlangen naar, missen  # 30 30 30
+حُبٌّ = ভালোবাসা, পছন্দ করা = to love, to like = houden van  # 30 30
+إِنَّ = নিশ্চয়ই = surely, indeed = zeker, inderdaad  # 30 30
+اِهْدَأْ = শান্ত হওয়া = to calm down = tot rust komen  # 30
+يَغْضَبُ = রাগ করা (নিষেধ: لَا تَغْضَبْ) = to get angry (prohibition: لَا تَغْضَبْ) = boos worden (verbod: لَا تَغْضَبْ)  # 30 30
+عَبِّرْ = প্রকাশ করা = to express = uiten  # 30 30
+اِفْرَحْ = খুশি হওয়া = to be happy = blij zijn  # 30
+سَيَكُونُ = হবে = will be = zal zijn  # 30
+اِعْتَنِ = যত্ন নেওয়া = to take care of = zorgen voor  # 30
+أَخْبِرْ = জানানো, খবর দেওয়া = to inform, to tell = op de hoogte brengen, vertellen  # 30 30
+أَجْلِكَ = (مِنْ أَجْلِكَ = তোমার জন্য) = (مِنْ أَجْلِكَ = for your sake) = (مِنْ أَجْلِكَ = voor jou)  # 30
+مُتْعَبٌ = ক্লান্ত = tired = moe  # 30
+شِرَاءٌ = কেনা = To buy = Kopen  # 30
+صَبَرَ = ধৈর্য ধরা = to be patient = geduld hebben  # 30 30 30 30
+يُفْرِحُ = খুশি করা = to make happy = blij maken  # 30 30
+جَزَاكُمُ = তোমাদের প্রতিদান দিন = may He reward you (plural) = moge Hij jullie belonen  # 30
+شَفَى = আরোগ্য দান করা (আল্লাহ) = to heal (Allah) = genezen (Allah)  # 30
+الْعَزِيزُ = প্রিয় = dear, beloved = geliefd  # 30 30
+سَمِعَ = শোনা = To listen = Luisteren  # 30
+إِنَّ = যে = that, who = die, dat  # 30
+أَحْكِي = গল্প করি = we chat = wij praten  # 30
+بَرَدَ = ঠান্ডা হওয়া = to be comforted (eye), to cool = tot rust komen, afkoelen  # 30
+تَنَفَّسَ = শ্বাস নেওয়া = to breathe = ademen  # 30
+رَبٌّ = রব, প্রতিপালক = Lord = Heer  # 30
+صَدْرٌ = বুক = chest = borst  # 30
+هَدَأَ = শান্ত হওয়া = to calm down = tot rust komen  # 30
+طَرِيقَةٌ = ধরন = kind = soort  # 30
+اُسْكُتْ = চুপ থাকা = to keep quiet = zwijgen  # 30 30
+سَكَتُّ = আমি চুপ থাকলাম = I was silent = ik zweeg  # 30
+اِعْتَذَرَ = দুঃখপ্রকাশ করা; অপারগতা জানানো = to apologise; to excuse oneself = zich verontschuldigen; afzeggen  # 30 30
+يَخْسَرُ = ক্ষতিগ্রস্ত হওয়া = to be damaged = beschadigd raken  # 30
+وَاقِفًا = দাঁড়ানো = standing = staan  # 30
+أَجْمَلَهَا = কত সুন্দর তা = how beautiful it is = hoe mooi het is  # 30
+رَأَيْتُ = আমি দেখেছি = I saw = ik zag  # 30
+تِلْكَ = ওটি, ওই (স্ত্রীলিঙ্গ) = that (feminine) = dat, die (vrouwelijk)  # 30
+عَرَفَ = চেনা, জানা = to know = kennen  # 30
+عُدْ = রোগী দেখতে যাওয়া (عَادَ إِلَى = ফিরে আসা, মাসদার عَوْدَةٌ) = to visit a sick person (عَادَ إِلَى = to come back, masdar عَوْدَةٌ) = een zieke bezoeken (عَادَ إِلَى = terugkomen, masdar عَوْدَةٌ)  # 30
+رَاحَةٌ = স্বস্তি = comfort = comfort  # 30
+بِهِمُ = তাদের (সঙ্গে) = (with) them = (met) hen  # 30
+اِصْبِرِي = ধৈর্য ধরা = to be patient = geduld hebben  # 30
+وَزَيْنَبُ = যায়নাব (নাম) = Zaynab (name) = Zaynab (naam)  # 30
+لِزَمِيلَاتِي = আমার সহপাঠিনীদের কাছে = to my (female) classmates = aan mijn klasgenotes  # 30
+تَغْضَبُ = রাগ করেন = gets angry = wordt boos  # 30
+زَمِيلَةٌ = সহপাঠিনী, নারী সহকর্মী = (female) classmate, colleague = klasgenote, vrouwelijke collega  # 30
+مَرِضَتْ = অসুস্থ হওয়া = to fall ill = ziek worden  # 30
+حَزِينَةٌ = দুঃখিত (তাফযীল: أَحْزَنُ) = sad (tafdil: أَحْزَنُ) = verdrietig (tafdil: أَحْزَنُ)  # 30
+صَدِيقَةٌ = বান্ধবী = (female) friend = vriendin  # 30
+اِهْدَئِي = শান্ত হওয়া = to calm down = tot rust komen  # 30
+اِفْرَحِي = খুশি হওয়া = to be happy = blij zijn  # 30
+اِعْتَنِي = যত্ন নেওয়া = to take care of = zorgen voor  # 30
+اُدْعِي = দোয়া করুন = pray, make du’a = doe dua  # 30
+سَعِيدَةٌ = খুশি, সুখী (তাফযীল: أَسْعَدُ) = happy (tafdil: أَسْعَدُ) = blij, gelukkig (tafdil: أَسْعَدُ)  # 30
+أَجْلِكِ = (مِنْ أَجْلِكَ = তোমার জন্য) = (مِنْ أَجْلِكَ = for your sake) = (مِنْ أَجْلِكَ = voor jou)  # 30
+أُخْتِي = আমার বোন = my sister = mijn zus  # 30
+قُولِي = বলা = To say = Zeggen  # 30
+مُتْعَبَةٌ = ক্লান্ত = tired = moe  # 30
+تُخْطِئُ = ভুল করা = to make a mistake = een fout maken  # 30
+جَاءَتِ = আসা = to come = komen  # 30
+الزَّمِيلَةُ = সহপাঠিনী, নারী সহকর্মী = (female) classmate, colleague = klasgenote, vrouwelijke collega  # 30
+صَدِيقَةً = বান্ধবী = (female) friend = vriendin  # 30
+عُودِي = ফিরে আসা = come back = terugkomen  # 30
+تَحْفَظُ = সংরক্ষণ করা; মুখস্থ করা; (ফাইল) সেভ করা (পাঠ ২৬) = to keep; to memorise; to save (a file) (lesson 26) = bewaren; uit het hoofd leren; (een bestand) opslaan (les 26)  # 30
+بَدَأَتْ = শুরু করা = To begin = Beginnen  # 30

@@ -1,0 +1,8 @@
+const fs=require('fs');const {boot,wait,init}=require('./boot.js');(async()=>{await init();const R=[],K=[],DU=[];let tot=0;
+const mkS=(me,ar)=>({me,mode:'solo',lvl:'adult',lang:'bn',as:32,ar,bn:true,sec:0,rate:.8,snd:{solo:true},n:20,done:{},box:{},days:[]});
+for(let n=1;n<=30;n++){const o={};for(const me of 'bg')for(const ar of ['fusha','saudi']){const b=boot(mkS(me,ar),'',390,664);await b.UI.load(n);const M=b.UI.model(n);o[me+ar]=M.I;if(me==='g'&&ar==='fusha'){const s=new Set();for(let r=0;r<1;r++){for(const c of b.UI.duoQ(M)||[])if(c.l&&c.l.ar)s.add(JSON.stringify([c.l.ar,c.g,c.both||0]))}o.d=[...s].map(JSON.parse)}}
+ const B=o.bfusha,G=o.gfusha,seen=new Set(),lines=new Set();for(const x of B)for(const k of 'ab')if(x[k]&&x[k].ar)lines.add(x[k].ar);
+ for(let i=0;i<G.length;i++){const g=G[i],b=B.find(x=>x.id===g.id);if(!b){console.log('no',n,g.id);continue}const bs=o.bsaudi.find(x=>x.id===g.id),gs=o.gsaudi.find(x=>x.id===g.id);let ch=0;for(const k of ['a','b'])if(g[k]&&g[k].ar&&b[k]){tot++;if(g[k].ar!==b[k].ar){ch=1;lines.add(g[k].ar);const kk=b[k].ar+g[k].ar;if(!seen.has(kk)){seen.add(kk);R.push([n,g.st,b[k].ar,g[k].ar,g[k].t&&(g[k].t.bn||g[k].t[0])||''])}}if(b[k]&&g[k]&&b[k].sa&&g[k].sa&&b[k].sa!==g[k].sa){const kk='s'+b[k].sa+g[k].sa;if(!seen.has(kk)){seen.add(kk);R.push([n,'sa',b[k].sa,g[k].sa,''])}}}}
+ for(const [ar,g] of o.d||[])if(!lines.has(ar))DU.push([n,ar,g]);
+ }
+ fs.writeFileSync('/home/user/w/femlist.json',JSON.stringify({R,DU,tot}));const c={};R.forEach(r=>c[r[1]]=(c[r[1]]||0)+1);console.log(R.length,c,'duo',DU.length,DU.slice(0,20),tot,R.slice(0,6));process.exit()})()

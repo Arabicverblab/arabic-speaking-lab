@@ -1,0 +1,108 @@
+### 10 التَّعَارُفُ rt:أُسْرَةُ صَدِيقِي عُمَرَ
+-- know
+k0 هَذِهِ أُسْرَتِي. = এটি আমার পরিবার। | This is my family. | Dit is mijn familie.
+k1 هَذَا أَبِي، وَهَذِهِ أُمِّي. = ইনি আমার বাবা, আর ইনি আমার মা। | This is my father, and this is my mother. | Dit is mijn vader, en dit is mijn moeder.
+k2 هَذَا أَخِي الْكَبِيرُ. = এ আমার বড় ভাই। | This is my big brother. | Dit is mijn grote broer.
+k3 هَذِهِ أُخْتِي الصَّغِيرَةُ. = এ আমার ছোট বোন। | This is my little sister. | Dit is mijn kleine zus.
+k4 هَذَا جَدِّي، وَهَذِهِ جَدَّتِي. = ইনি আমার দাদা, আর ইনি আমার দাদি। | This is my grandfather, and this is my grandmother. | Dit is mijn opa, en dit is mijn oma.
+k5 هَذَا ابْنُ أَخِي، وَهَذِهِ بِنْتُ أُخْتِي. = এ আমার ভাইয়ের ছেলে, আর এ আমার বোনের মেয়ে। | This is my brother's son, and this is my sister's daughter. | Dit is de zoon van mijn broer, en dit is de dochter van mijn zus.
+k6 هَذَا صَدِيقِي يُوسُفُ. = এ আমার বন্ধু ইউসুফ। | This is my friend Yusuf. | Dit is mijn vriend Yusuf. ♀ هَذِهِ صَدِيقَتِي زَيْنَبُ. ♀T এ আমার বান্ধবী যায়নাব। | This is my friend Zaynab. | Dit is mijn vriendin Zaynab.
+k7 هَذَا مُعَلِّمٌ، وَهَذَا طَالِبٌ. = ইনি একজন শিক্ষক, আর এ একজন ছাত্র। | This is a teacher, and this is a student. | Dit is een leraar, en dit is een student.
+-- do
+d0 أَقُومُ مِنَ الْكُرْسِيِّ. = আমি চেয়ার থেকে উঠি। | I get up from the chair. | Ik sta op van de stoel.
+d1 أُسَلِّمُ عَلَى الطَّالِبِ الْجَدِيدِ. = আমি নতুন ছাত্রকে সালাম দিই। | I greet the new student with salam. | Ik groet de nieuwe student met salam. ♀ أُسَلِّمُ عَلَى الطَّالِبَةِ الْجَدِيدَةِ. ♀T আমি নতুন ছাত্রীকে সালাম দিই। | I greet the new student. | Ik groet de nieuwe studente.
+d2 أُصَافِحُ الطَّالِبَ وَأَبْتَسِمُ. = আমি ছাত্রটির সঙ্গে হাত মেলাই এবং মুচকি হাসি। | I shake hands with the student and smile. | Ik geef de student een hand en glimlach. ♀ أُصَافِحُ الطَّالِبَةَ وَأَبْتَسِمُ. ♀T আমি ছাত্রীটির সঙ্গে হাত মেলাই আর মুচকি হাসি। | I shake hands with the student and smile. | Ik geef de studente een hand en glimlach.
+d3 أَقُولُ اسْمِي. = আমি আমার নাম বলি। | I say my name. | Ik zeg mijn naam.
+d4 أَسْأَلُ الطَّالِبَ عَنِ اسْمِهِ. = আমি ছাত্রটিকে তার নাম জিজ্ঞেস করি। | I ask the student his name. | Ik vraag de student hoe hij heet. ♀ أَسْأَلُ الطَّالِبَةَ عَنِ اسْمِهَا. ♀T আমি ছাত্রীটিকে তার নাম জিজ্ঞেস করি। | I ask the student her name. | Ik vraag de studente hoe ze heet.
+d5 أَتَعَرَّفُ عَلَى عُمَرَ. = আমি উমারের সঙ্গে পরিচিত হই। | I get to know Umar. | Ik maak kennis met Umar. ♀ أَتَعَرَّفُ عَلَى عَائِشَةَ. ♀T আমি আয়েশার সঙ্গে পরিচিত হই। | I get to know Aisha. | Ik maak kennis met Aisha.
+d6 أَقُولُ: «فُرْصَةٌ سَعِيدَةٌ». = আমি বলি: "পরিচিত হয়ে খুশি হলাম।" | I say: "Pleased to meet you." | Ik zeg: "Aangenaam kennis te maken."
+d7 أُخْرِجُ هَاتِفِي مِنْ جَيْبِي. = আমি পকেট থেকে আমার ফোন বের করি। | I take my phone out of my pocket. | Ik haal mijn telefoon uit mijn zak.
+d8 أَفْتَحُ صُورَةَ أَبِي وَجَدِّي. = আমি বাবা ও দাদার ছবি খুলি। | I open the photo of my father and grandfather. | Ik open de foto van mijn vader en opa.
+d9 أُعَرِّفُ عُمَرَ بِأُسْرَتِي. = আমি উমারকে আমার পরিবারের সঙ্গে পরিচয় করিয়ে দিই। | I introduce Umar to my family. | Ik stel Umar voor aan mijn familie. ♀ أُعَرِّفُ عَائِشَةَ بِأُسْرَتِي. ♀T আমি আয়েশাকে আমার পরিবারের সঙ্গে পরিচয় করিয়ে দিই। | I introduce Aisha to my family. | Ik stel Aisha voor aan mijn familie.
+d10 أُجِيبُ عَنْ سُؤَالِهِ. = আমি তার প্রশ্নের উত্তর দিই। | I answer his question. | Ik beantwoord zijn vraag. ♀ أُجِيبُ عَنْ سُؤَالِهَا. ♀T আমি তার প্রশ্নের উত্তর দিই। | I answer her question. | Ik geef antwoord op haar vraag.
+d11 أُعِيدُ الْهَاتِفَ إِلَى جَيْبِي. = আমি ফোনটি আবার পকেটে রাখি। | I put the phone back in my pocket. | Ik stop de telefoon weer in mijn zak.
+d12 أَجْلِسُ بِجَانِبِ عُمَرَ. = আমি উমারের পাশে বসি। | I sit next to Umar. | Ik ga naast Umar zitten. ♀ أَجْلِسُ بِجَانِبِ عَائِشَةَ. ♀T আমি আয়েশার পাশে বসি। | I sit next to Aisha. | Ik ga naast Aisha zitten.
+-- qa
+q0a مَنْ هَذَا؟ = ইনি কে? | Who is this? | Wie is dit?
+q0b هَذَا أَبِي. = ইনি আমার বাবা। | This is my father. | Dit is mijn vader.
+q1a مَاذَا يَعْمَلُ أَبُوكَ؟ = তোমার বাবা কী করেন? | What does your father do? | Wat doet je vader? ♀ مَاذَا يَعْمَلُ أَبُوكِ؟
+q1b أَبِي مُعَلِّمٌ، يُعَلِّمُ الطُّلَّابَ. = তিনি শিক্ষক, ছাত্রদের পড়ান। | He's a teacher; he teaches students. | Hij is leraar; hij geeft les aan studenten.
+q2a وَأُمُّكَ، مَاذَا تَعْمَلُ؟ = আর তোমার মা কী করেন? | And what does your mother do? | En wat doet je moeder? ♀ وَأُمُّكِ، مَاذَا تَعْمَلُ؟
+q2b أُمِّي تَعْمَلُ فِي الْبَيْتِ. = মা ঘরে কাজ করেন। | Mum works at home. | Mama werkt thuis.
+q3a أَيْنَ تَسْكُنُ أُسْرَتُكَ؟ = তোমার পরিবার কোথায় থাকে? | Where does your family live? | Waar woont je familie? ♀ أَيْنَ تَسْكُنُ أُسْرَتُكِ؟
+q3b أُسْرَتِي تَسْكُنُ فِي مَدِينَةِ دَاكَا. = ঢাকা শহরে। | In the city of Dhaka. | In de stad Dhaka.
+q4a مِنْ أَيْنَ أَنْتَ؟ = তুমি কোথাকার? | Where are you from? | Waar kom je vandaan? ♀ مِنْ أَيْنَ أَنْتِ؟
+q4b أَنَا مِنْ بَنْغْلَادِيشَ. = আমি বাংলাদেশের। | I'm from Bangladesh. | Ik kom uit Bangladesh.
+q5a هَلْ أَخُوكَ طَالِبٌ؟ = তোমার ভাই কি ছাত্র? | Is your brother a student? | Is je broer student? ♀ هَلْ أَخُوكِ طَالِبٌ؟
+q5b نَعَمْ، هُوَ طَالِبٌ، يَدْرُسُ كَثِيرًا. = হ্যাঁ, সে অনেক পড়াশোনা করে। | Yes, he studies a lot. | Ja, hij studeert veel.
+q6a مَاذَا تُحِبُّ أُخْتُكَ؟ = তোমার বোন কী পছন্দ করে? | What does your sister like? | Waar houdt je zus van? ♀ مَاذَا تُحِبُّ أُخْتُكِ؟
+q6b أُخْتِي تُحِبُّ الْقِرَاءَةَ. = সে পড়তে ভালোবাসে। | She loves reading. | Ze leest graag.
+q7a كَيْفَ حَالُكِ يَا مَرْيَمُ؟ = কেমন আছ মারইয়াম? | How are you, Maryam? | Hoe gaat het, Maryam?
+q7b بِخَيْرٍ، وَالْحَمْدُ لِلَّهِ. = ভালো, আলহামদুলিল্লাহ। | Fine, alhamdulillah. | Goed, alhamdulillah.
+q8a هَلْ تَعْرِفُ عُمَرَ؟ = তুমি কি উমারকে চেনো? | Do you know Umar? | Ken je Umar? ♀ هَلْ تَعْرِفِينَ عَائِشَةَ؟ ♀T তুমি কি আয়েশাকে চেনো? | Do you know Aisha? | Ken je Aisha?
+q8b نَعَمْ، هُوَ صَدِيقِي. = হ্যাঁ, সে আমার বন্ধু। | Yes, he's my friend. | Ja, hij is mijn vriend. ♀ نَعَمْ، هِيَ صَدِيقَتِي. ♀T হ্যাঁ, সে আমার বান্ধবী। | Yes, she is my friend. | Ja, zij is mijn vriendin.
+-- cmd
+c0a سَلِّمْ عَلَى جَدِّكَ. = দাদাকে সালাম দাও | Greet Grandpa with salam | Groet opa met salam ♀ سَلِّمِي عَلَى جَدِّكِ.
+c0b لَا تَنْسَ السَّلَامَ. = সালাম ভুলো না | don't forget the salam | vergeet de salam niet ♀ لَا تَنْسَيِ السَّلَامَ.
+c1a صَافِحْ صَدِيقَكَ. = বন্ধুর সঙ্গে হাত মেলাও | Shake hands with your friend | Geef je vriend een hand ♀ صَافِحِي صَدِيقَتَكِ. ♀T তোমার বান্ধবীর সঙ্গে হাত মেলাও | Shake hands with your friend | Geef je vriendin een hand
+c1b لَا تُصَافِحْ بِالْيُسْرَى. = বাম হাতে মিলিয়ো না | don't shake with your left hand | niet met je linkerhand ♀ لَا تُصَافِحِي بِالْيُسْرَى.
+c2a قُلِ اسْمَكَ. = তোমার নাম বলো | Say your name | Zeg je naam ♀ قُولِي اسْمَكِ.
+c2b لَا تَقُلِ اسْمَكَ بِسُرْعَةٍ. = তাড়াহুড়া করে বোলো না | don't say it in a hurry | zeg het niet gehaast ♀ لَا تَقُولِي اسْمَكِ بِسُرْعَةٍ.
+c3a أَجِبْ عَنِ السُّؤَالِ. = প্রশ্নের উত্তর দাও | Answer the question | Beantwoord de vraag ♀ أَجِيبِي عَنِ السُّؤَالِ.
+c3b لَا تُجِبْ بِسُرْعَةٍ. = তাড়াহুড়া করে উত্তর দিয়ো না | don't answer in a hurry | antwoord niet gehaast ♀ لَا تُجِيبِي بِسُرْعَةٍ.
+c4a اُدْرُسْ جَيِّدًا. = ভালোভাবে পড়াশোনা করো | Study well | Studeer goed ♀ اُدْرُسِي جَيِّدًا.
+c4b لَا تَنَمْ مُتَأَخِّرًا. = দেরিতে ঘুমিয়ো না | don't go to sleep late | ga niet laat slapen ♀ لَا تَنَامِي مُتَأَخِّرَةً.
+-- req
+r0a عَرِّفْنِي بِصَدِيقِكَ، مِنْ فَضْلِكَ. = অনুগ্রহ করে তোমার বন্ধুর সঙ্গে পরিচয় করিয়ে দাও। | Please introduce me to your friend. | Stel me alsjeblieft voor aan je vriend. ♀ عَرِّفِينِي بِصَدِيقَتِكِ، مِنْ فَضْلِكِ. ♀T অনুগ্রহ করে তোমার বান্ধবীর সঙ্গে পরিচয় করিয়ে দাও। | Please introduce your friend to me. | Stel me alsjeblieft voor aan je vriendin.
+r0b بِكُلِّ سُرُورٍ، هَذَا عُمَرُ. = সানন্দে, এ উমার। | With pleasure, this is Umar. | Graag, dit is Umar. ♀ بِكُلِّ سُرُورٍ، هَذِهِ عَائِشَةُ. ♀T সানন্দে, এ আয়েশা। | With pleasure, this is Aisha. | Graag, dit is Aisha.
+r1a أَعِدِ اسْمَكَ، لَوْ سَمَحْتَ. = দয়া করে নামটা আবার বলো। | Please say your name again. | Zeg je naam nog eens, alsjeblieft. ♀ أَعِيدِي اسْمَكِ، لَوْ سَمَحْتِ.
+r1b اِسْمِي عُمَرُ. = আমার নাম উমার। | My name is Umar. | Ik heet Umar. ♀ اِسْمِي عَائِشَةُ. ♀T আমার নাম আয়েশা। | My name is Aisha. | Ik heet Aisha.
+r2a سَلِّمْ لِي عَلَى أُسْرَتِكَ. = তোমার পরিবারকে আমার সালাম দিয়ো। | Give my salams to your family. | Doe je familie de groeten van me. ♀ سَلِّمِي لِي عَلَى أُسْرَتِكِ.
+r2b إِنْ شَاءَ اللَّهُ. = ইনশাআল্লাহ। | InshaAllah. | InshaAllah.
+r3a شُكْرًا، بَارَكَ اللَّهُ فِيكَ. = ধন্যবাদ, আল্লাহ তোমাকে বরকত দিন। | Thank you, may Allah bless you. | Dank je, moge Allah je zegenen. ♀ شُكْرًا، بَارَكَ اللَّهُ فِيكِ.
+r3b وَفِيكَ بَارَكَ اللَّهُ. = তোমাকেও। | And you. | Jij ook. ♀ وَفِيكِ بَارَكَ اللَّهُ.
+-- dlg
+g0(أَحْمَدُ) السَّلَامُ عَلَيْكُمْ. أَنَا أَحْمَدُ. مَا اسْمُكَ؟ = আসসালামু আলাইকুম। আমি আহমাদ। তোমার নাম কী? | Assalamu alaikum. I'm Ahmad. What's your name? | Assalamu alaikum. Ik ben Ahmad. Hoe heet jij? SA السَّلَامُ عَلَيْكُمْ. أَنَا أَحْمَد. وِشْ اسْمَك؟ ♀ السَّلَامُ عَلَيْكُمْ. أَنَا فَاطِمَةُ. مَا اسْمُكِ؟ ♀SA السَّلَامُ عَلَيْكُمْ. أَنَا فَاطْمَة. وِشْ اسْمِك؟ ♀T আসসালামু আলাইকুম। আমি ফাতিমা। তোমার নাম কী? | Assalamu alaikum. I'm Fatima. What's your name? | Assalamu alaikum. Ik ben Fatima. Hoe heet jij?
+g1(عُمَرُ) وَعَلَيْكُمُ السَّلَامُ. اِسْمِي عُمَرُ. = ওয়া আলাইকুমুস সালাম। আমার নাম উমার। | Wa alaikum assalam. My name is Umar. | Wa alaikum assalam. Ik heet Umar. SA وَعَلَيْكُمُ السَّلَام. اسْمِي عُمَر. ♀ وَعَلَيْكُمُ السَّلَامُ. اِسْمِي عَائِشَةُ. ♀SA وَعَلَيْكُمُ السَّلَام. اسْمِي عَايْشَة. ♀T ওয়া আলাইকুমুস সালাম। আমার নাম আয়েশা। | Wa alaikum assalam. My name is Aisha. | Wa alaikum assalam. Ik heet Aisha.
+g2(أَحْمَدُ) أَهْلًا وَسَهْلًا يَا عُمَرُ! مِنْ أَيْنَ أَنْتَ؟ = স্বাগতম উমার! তুমি কোথাকার? | Welcome, Umar! Where are you from? | Welkom, Umar! Waar kom je vandaan? SA هَلَا وَالله يَا عُمَر! مِنْ وِينْ أَنْتْ؟ ♀ أَهْلًا وَسَهْلًا يَا عَائِشَةُ! مِنْ أَيْنَ أَنْتِ؟ ♀SA هَلَا وَالله يَا عَايْشَة! مِنْ وِينْ أَنْتِ؟ ♀T স্বাগতম আয়েশা! তুমি কোথাকার? | Welcome, Aisha! Where are you from? | Welkom, Aisha! Waar kom je vandaan?
+g3(عُمَرُ) أَنَا مِنْ رَاجْشَاهِي، وَأَسْكُنُ الْآنَ فِي دَاكَا. = আমি রাজশাহীর, এখন ঢাকায় থাকি। | I'm from Rajshahi, and now I live in Dhaka. | Ik kom uit Rajshahi en woon nu in Dhaka. SA أَنَا مِنْ رَاجْشَاهِي، وْسَاكِنْ الْحِينْ فِي دَاكَا. ♀SA أَنَا مِنْ رَاجْشَاهِي، وْسَاكْنَة الْحِينْ فِي دَاكَا.
+g4(أَحْمَدُ) فُرْصَةٌ سَعِيدَةٌ. هَلْ عِنْدَكَ إِخْوَةٌ؟ = পরিচিত হয়ে খুশি হলাম। তোমার ভাইবোন আছে? | Nice to meet you. Do you have brothers and sisters? | Leuk je te ontmoeten. Heb je broers en zussen? SA تِشَرَّفْنَا. عِنْدَكْ إِخْوَان؟ ♀ فُرْصَةٌ سَعِيدَةٌ. هَلْ عِنْدَكِ إِخْوَةٌ؟ ♀SA تِشَرَّفْنَا. عِنْدِكْ إِخْوَان؟
+g5(عُمَرُ) عِنْدِي أُخْتٌ. هِيَ طَالِبَةٌ، تَدْرُسُ الْعَرَبِيَّةَ. = আমার একটি বোন আছে। সে ছাত্রী, আরবি পড়ে। | I have a sister. She's a student; she studies Arabic. | Ik heb een zus. Ze is student; ze studeert Arabisch. SA عِنْدِي أُخْت. هِي طَالْبَة، تِدْرِسْ عَرَبِي.
+g6(أَحْمَدُ) جَمِيلٌ! وَمَاذَا يَعْمَلُ أَبُوكَ؟ = চমৎকার! আর তোমার বাবা কী করেন? | Lovely! And what does your father do? | Mooi! En wat doet je vader? SA حِلُو! وْأَبُوكْ وِشْ يِشْتِغِل؟ ♀ جَمِيلٌ! وَمَاذَا يَعْمَلُ أَبُوكِ؟ ♀SA حِلُو! وْأَبُوكِ وِشْ يِشْتِغِل؟
+g7(عُمَرُ) أَبِي مُعَلِّمٌ، يُعَلِّمُ الْقُرْآنَ. = আমার বাবা শিক্ষক, কুরআন শেখান। | My father is a teacher; he teaches the Qur'an. | Mijn vader is leraar; hij geeft Koranles. SA أَبُويْ مُدَرِّس، يِدَرِّسْ الْقُرْآن.
+g8(أَحْمَدُ) اُنْظُرْ، أُعَرِّفُكَ بِأُسْرَتِي. هَذَا جَدِّي، هُوَ يَقْرَأُ الْقُرْآنَ كُلَّ يَوْمٍ. = (ফোনে ছবি দেখিয়ে) দেখো, তোমাকে আমার পরিবারের সঙ্গে পরিচয় করাই। ইনি আমার দাদা, তিনি প্রতিদিন কুরআন পড়েন। | (Showing a photo on the phone) Look, let me introduce my family. This is my grandfather; he reads the Qur'an every day. | (Laat een foto op de telefoon zien) Kijk, ik stel je voor aan mijn familie. Dit is mijn opa; hij leest elke dag de Koran. SA شُوفْ، أَعَرْفَكْ عَلَى أَهْلِي. هَذَا جِدِّي، يِقْرَا الْقُرْآنْ كِلْ يُوم. ♀ اُنْظُرِي، أُعَرِّفُكِ بِأُسْرَتِي. هَذَا جَدِّي، هُوَ يَقْرَأُ الْقُرْآنَ كُلَّ يَوْمٍ. ♀SA شُوفِي، أَعَرْفِكْ عَلَى أَهْلِي. هَذَا جِدِّي، يِقْرَا الْقُرْآنْ كِلْ يُوم.
+g9(عُمَرُ) مَا شَاءَ اللَّهُ! وَمَنْ هَذَا؟ = মাশাআল্লাহ! আর ইনি কে? | MashaAllah! And who is this? | MashaAllah! En wie is dit? SA مَا شَاءَ الله! وْمِينْ هَذَا؟
+g10(أَحْمَدُ) هَذَا أَبِي، هُوَ يَعْمَلُ كَثِيرًا. وَأُمِّي تَطْبُخُ طَعَامًا لَذِيذًا! = ইনি আমার বাবা, তিনি অনেক কাজ করেন। আর মা মজার খাবার রান্না করেন! | This is my father; he works a lot. And my mother cooks delicious food! | Dit is mijn vader; hij werkt veel. En mijn moeder kookt heerlijk eten! SA هَذَا أَبُويْ، يِشْتِغِلْ كَثِير. وْأُمِّي تِطْبُخْ أَكِلْ لَذِيذ!
+g11(عُمَرُ) بَارَكَ اللَّهُ فِيكَ وَفِي أُسْرَتِكَ. = আল্লাহ তোমাকে ও তোমার পরিবারকে বরকত দিন। | May Allah bless you and your family. | Moge Allah jou en je familie zegenen. SA الله يْبَارِكْ فِيكْ وْفِي أَهْلَك. ♀ بَارَكَ اللَّهُ فِيكِ وَفِي أُسْرَتِكِ. ♀SA الله يْبَارِكْ فِيكِ وْفِي أَهْلِك.
+g12(أَحْمَدُ) وَفِيكَ بَارَكَ اللَّهُ. = তোমাকেও আল্লাহ বরকত দিন। | And may Allah bless you too. | En moge Allah jou ook zegenen. SA وْفِيكْ بَارَكْ الله. ♀ وَفِيكِ بَارَكَ اللَّهُ. ♀SA وْفِيكِ بَارَكْ الله.
+-- story
+p0 هَذَا صَدِيقِي عُمَرُ. = এ আমার বন্ধু উমার। | This is my friend Umar. | Dit is mijn vriend Umar.
+p1 هُوَ طَالِبٌ مِنْ مَدِينَةِ رَاجْشَاهِي، وَيَسْكُنُ الْآنَ مَعَ أُسْرَتِهِ فِي دَاكَا. = সে রাজশাহী শহরের ছাত্র, এখন পরিবারের সঙ্গে ঢাকায় থাকে। | He is a student from the city of Rajshahi, and he now lives with his family in Dhaka. | Hij is een student uit de stad Rajshahi en woont nu met zijn familie in Dhaka.
+p2 عُمَرُ يَدْرُسُ كَثِيرًا، وَيَلْبَسُ نَظَّارَةً، وَيَحْمِلُ حَقِيبَةً ثَقِيلَةً كُلَّ يَوْمٍ. = উমার অনেক পড়ে, চশমা পরে এবং প্রতিদিন একটি ভারী ব্যাগ বহন করে। | Umar studies a lot, wears glasses and carries a heavy bag every day. | Umar studeert veel, draagt een bril en draagt elke dag een zware tas.
+p3 هُوَ يُحِبُّ الْقِرَاءَةَ، وَيَبْتَسِمُ دَائِمًا. = সে পড়তে ভালোবাসে, আর সবসময় হাসিমুখে থাকে। | He loves reading and always smiles. | Hij houdt van lezen en glimlacht altijd.
+p4 أَبُوهُ مُعَلِّمٌ يُعَلِّمُ الْقُرْآنَ. = তার বাবা কুরআনের শিক্ষক। | His father is a teacher who teaches the Quran. | Zijn vader is een leraar die de Koran onderwijst.
+p5 يَسْتَيْقِظُ قَبْلَ الْفَجْرِ، وَيُصَلِّي، ثُمَّ يَجْلِسُ مَعَ الطُّلَّابِ. = তিনি ফজরের আগে জাগেন, নামাজ পড়েন, তারপর ছাত্রদের সঙ্গে বসেন। | He wakes up before dawn and prays, then he sits with the students. | Hij wordt voor zonsopgang wakker en bidt, daarna zit hij bij de studenten.
+p6 يَسْأَلُ الطُّلَّابُ، وَهُوَ يُجِيبُ عَنْ كُلِّ سُؤَالٍ. = ছাত্ররা প্রশ্ন করে, আর তিনি প্রতিটি প্রশ্নের উত্তর দেন। | The students ask, and he answers every question. | De studenten vragen, en hij beantwoordt elke vraag.
+p7 وَأُمُّهُ تَعْمَلُ فِي الْبَيْتِ: تَطْبُخُ وَتُرَتِّبُ وَتُعَلِّمُ بِنْتَ الْجِيرَانِ الْقِرَاءَةَ. = তার মা ঘরে কাজ করেন: রান্না করেন, গোছান এবং প্রতিবেশীদের মেয়েকে পড়তে শেখান। | And his mother works at home: she cooks, tidies up and teaches the neighbours' daughter to read. | En zijn moeder werkt thuis: ze kookt, ruimt op en leert de dochter van de buren lezen.
+p8 وَهِيَ تُعِدُّ عَصِيرًا لَذِيذًا! = তিনি মজার জুসও বানান! | And she makes delicious juice! | En ze maakt heerlijk sap!
+p9 لِعُمَرَ أُخْتٌ وَاحِدَةٌ. = উমারের একটি বোন আছে। | Umar has one sister. | Umar heeft één zus.
+p10 هِيَ طَالِبَةٌ أَيْضًا، وَتَدْرُسُ الْعَرَبِيَّةَ. = সে-ও ছাত্রী, আরবি পড়ে। | She is a student too, and she studies Arabic. | Zij is ook studente en studeert Arabisch.
+p11 فِي الْمَسَاءِ تَجْلِسُ مَعَ جَدَّتِهَا، وَتَقْرَأُ لَهَا قِصَّةً مِنْ مَجَلَّةٍ قَدِيمَةٍ. = সন্ধ্যায় দাদির সঙ্গে বসে তাঁকে পুরোনো ম্যাগাজিন থেকে গল্প পড়ে শোনায়। | In the evening she sits with her grandmother and reads her a story from an old magazine. | ’s Avonds zit ze bij haar oma en leest haar een verhaal voor uit een oud tijdschrift.
+p12 الْجَدَّةُ لَا تَقْرَأُ، لَكِنَّهَا تَعْرِفُ قِصَصًا كَثِيرَةً، وَتُعَلِّمُ الْأُسْرَةَ كُلَّهَا. = দাদি পড়তে পারেন না, কিন্তু অনেক গল্প জানেন এবং পুরো পরিবারকে শেখান। | The grandmother does not read, but she knows many stories and teaches the whole family. | Oma leest niet, maar ze kent veel verhalen en leert het hele gezin.
+p13 أَنَا أَعْرِفُ هَذِهِ الْأُسْرَةَ جَيِّدًا. = আমি এই পরিবারকে ভালো করে চিনি। | I know this family well. | Ik ken deze familie goed.
+p14 أُسَلِّمُ عَلَى وَالِدِ عُمَرَ بَعْدَ الصَّلَاةِ، وَأُصَافِحُهُ، وَهُوَ يَقُولُ لِي: «أَهْلًا بِكَ يَا أَحْمَدُ! = নামাজের পরে উমারের বাবাকে সালাম দিই ও হাত মেলাই, তিনি আমাকে বলেন: "স্বাগতম আহমাদ! | I greet Umar's father after the prayer and shake his hand, and he says to me: “Welcome, Ahmad! | Ik groet de vader van Umar na het gebed en geef hem een hand, en hij zegt tegen mij: “Welkom, Ahmad!
+p15 كَيْفَ حَالُ جَدِّكَ؟» = তোমার দাদা কেমন আছেন?" | How is your grandfather?” | Hoe gaat het met je opa?”
+p16 أَقُولُ: «بِخَيْرٍ، وَالْحَمْدُ لِلَّهِ». = আমি বলি: "ভালো, আলহামদুলিল্লাহ।" | I say: “Well, praise be to Allah”. | Ik zeg: “Goed, alle lof aan Allah”.
+p17 بَلَدُنَا جَمِيلٌ، وَأَجْمَلُ شَيْءٍ فِيهِ هَذِهِ الْأُسَرُ الطَّيِّبَةُ. = আমাদের দেশ সুন্দর, আর এর সবচেয়ে সুন্দর জিনিস এই ভালো পরিবারগুলো। | Our country is beautiful, and the most beautiful thing in it is these good families. | Ons land is mooi, en het mooiste erin zijn deze goede families.
+-- sw
+x0 هَذَا جَدِّي. = ইনি আমার দাদা। | This is my grandfather. | Dit is mijn opa.
+x1 أُمِّي مُعَلِّمَةٌ، تُعَلِّمُ الطُّلَّابَ. = আমার মা শিক্ষিকা, তিনি ছাত্রদের পড়ান। | My mother is a teacher; she teaches the students. | Mijn moeder is lerares; zij onderwijst de studenten.
+x2 أُخْتِي تُحِبُّ الْعَصِيرَ. = আমার বোন জুস ভালোবাসে। | My sister loves juice. | Mijn zus houdt van sap.
+x3 أُسَلِّمُ عَلَى الْمُعَلِّمِ. = আমি শিক্ষককে সালাম দিই। | I greet the teacher. | Ik groet de leraar.
+x4 أُصَافِحُ صَدِيقِي وَأَبْتَسِمُ. = আমি আমার বন্ধুর সঙ্গে হাত মেলাই এবং মুচকি হাসি। | I shake my friend's hand and smile. | Ik geef mijn vriend een hand en glimlach. ♀ أُصَافِحُ صَدِيقَتِي وَأَبْتَسِمُ. ♀T আমি আমার বান্ধবীর সঙ্গে হাত মেলাই এবং মুচকি হাসি। | I shake hands with my friend and smile. | Ik geef mijn vriendin een hand en glimlach.
+x5 أَفْتَحُ صُورَةَ أُمِّي وَجَدَّتِي. = আমি মা ও দাদির ছবি খুলি। | I open the picture of my mother and my grandmother. | Ik open de foto van mijn moeder en mijn oma.
+x6 نَعَمْ، هُوَ أَخِي. = হ্যাঁ, সে আমার ভাই। | Yes, he is my brother. | Ja, hij is mijn broer.
+x7 أُسْرَتِي تَسْكُنُ فِي مَدِينَةِ رَاجْشَاهِي. = আমার পরিবার রাজশাহী শহরে থাকে। | My family lives in the city of Rajshahi. | Mijn familie woont in de stad Rajshahi.
+cn নারীকে বললে: سَلِّمِي — صَافِحِي — قُولِي — أَجِيبِي — اُدْرُسِي — لَا تَقُولِي — لَا تُجِيبِي লক্ষ্য করুন: قُلْ ও أَجِبْ-এ মাঝের হরফ পড়ে যায়; নারীর রূপে আবার ফিরে আসে: قُولِي، أَجِيبِي (نَمْ — نَامِي-এর মতো)। قُلْ-এর পরে হামযাতুল ওয়াসল এলে লামে যের হয়: قُلِ اسْمَكَ। | To a woman: سَلِّمِي — صَافِحِي — قُولِي — أَجِيبِي — اُدْرُسِي — لَا تَقُولِي — لَا تُجِيبِي Notice: in قُلْ and أَجِبْ the middle letter drops and comes back in the feminine: قُولِي، أَجِيبِي (نَمْ — like نَامِي). When a hamzat al-wasl comes after قُلْ, the lam takes a kasra: قُلِ اسْمَكَ. | Tegen een vrouw: سَلِّمِي — صَافِحِي — قُولِي — أَجِيبِي — اُدْرُسِي — لَا تَقُولِي — لَا تُجِيبِي Let op: in قُلْ en أَجِبْ valt de middelste letter weg en komt in het vrouwelijk terug: قُولِي، أَجِيبِي (نَمْ — zoals نَامِي). Komt er na قُلْ een hamzat al-wasl, dan krijgt de lam een kasra: قُلِ اسْمَكَ.
+duo {"q":[["r3","yusuf","ahmad",{"w":1}],["q1","yusuf","ahmad",{"w":1}],["q2","yusuf","ahmad",{"w":1}]],"c":["c0","c1"],"t":["d3","d11"]}
+img ض	g5,p10 ; أ ب ت	p10

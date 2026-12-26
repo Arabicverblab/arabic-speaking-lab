@@ -1,0 +1,129 @@
+### 25 فِي الْمَكْتَبِ rt:يَوْمٌ طَوِيلٌ فِي الْمَكْتَبِ
+-- know
+k0 هَذِهِ شَرِكَةٌ كَبِيرَةٌ فِي مَدِينَةِ دَاكَا. = এটি ঢাকা শহরের একটি বড় কোম্পানি। | This is a big company in the city of Dhaka. | Dit is een groot bedrijf in de stad Dhaka.
+k1 هَذَا مَكْتَبُ أَبِي فِي الشَّرِكَةِ. = এটি কোম্পানিতে আমার বাবার অফিস। | This is my father's office at the company. | Dit is het kantoor van mijn vader bij het bedrijf.
+k2 هَذَا الْمُدِيرُ؛ يَعْمَلُ مَعَهُ فَرِيقٌ صَغِيرٌ. = ইনি ম্যানেজার; তাঁর সঙ্গে একটি ছোট টিম কাজ করে। | This is the manager; a small team works with him. | Dit is de manager; er werkt een klein team met hem.
+k3 هَذَا مُوَظَّفٌ جَدِيدٌ فِي الْفَرِيقِ. = ইনি টিমের একজন নতুন কর্মচারী। | This is a new employee on the team. | Dit is een nieuwe medewerker in het team.
+k4 هَذَا عَمِيلٌ؛ يَنْتَظِرُ الْمُدِيرَ. = ইনি একজন ক্লায়েন্ট; ম্যানেজারের জন্য অপেক্ষা করছেন। | This is a client; he's waiting for the manager. | Dit is een klant; hij wacht op de manager.
+k5 هَذَا مَلَفٌّ أَزْرَقُ، وَفِيهِ وَثَائِقُ مُهِمَّةٌ. = এটি একটি নীল ফাইল, এতে গুরুত্বপূর্ণ দলিল আছে। | This is a blue file; there are important documents in it. | Dit is een blauwe map; er zitten belangrijke documenten in.
+k6 هَذَا تَقْرِيرُ الشَّهْرِ. = এটি মাসের রিপোর্ট। | This is the monthly report. | Dit is het maandrapport.
+k7 هَذِهِ دَبَّاسَةٌ، وَهَذِهِ أَوْرَاقٌ. = এটি একটি স্ট্যাপলার, আর এগুলো কাগজ। | This is a stapler, and these are papers. | Dit is een nietmachine, en dit zijn papieren.
+k8 هَذَا جَدْوَلُ الِاجْتِمَاعَاتِ عَلَى الْجِدَارِ. = এটি দেয়ালে টাঙানো মিটিংয়ের সময়সূচি। | This is the meeting timetable hanging on the wall. | Dit is het vergaderschema aan de muur.
+k9 هَذِهِ قَائِمَةُ الْمَهَامِّ لِهَذَا الْأُسْبُوعِ. = এটি এই সপ্তাহের কাজের তালিকা। | This is this week's task list. | Dit is de takenlijst van deze week.
+k10 الدَّوَامُ مِنَ السَّاعَةِ التَّاسِعَةِ إِلَى السَّاعَةِ الْخَامِسَةِ. = অফিসের সময় নয়টা থেকে পাঁচটা। | Office hours are from nine to five. | De werktijden zijn van negen tot vijf.
+k11 يَصِلُ الرَّاتِبُ فِي آخِرِ الشَّهْرِ. = বেতন আসে মাসের শেষে। | The salary comes at the end of the month. | Het salaris komt aan het eind van de maand.
+k12 هَذِهِ وَرَقَةُ طَلَبِ إِجَازَةٍ. = এটি ছুটির আবেদনপত্র। | This is the leave application form. | Dit is het verlofaanvraagformulier.
+-- do
+d0 أَصِلُ إِلَى الشَّرِكَةِ قَبْلَ الدَّوَامِ بِعَشْرِ دَقَائِقَ. = অফিস শুরুর দশ মিনিট আগে কোম্পানিতে পৌঁছাই। | I reach the company ten minutes before work starts. | Ik ben tien minuten voor werktijd bij het bedrijf.
+d1 أَصْعَدُ بِالْمِصْعَدِ إِلَى مَكْتَبِي. = লিফটে চড়ে আমার অফিসে উঠি। | I take the lift up to my office. | Ik ga met de lift naar mijn kantoor.
+d2 أُسَلِّمُ عَلَى زُمَلَائِي فِي الْفَرِيقِ. = টিমের সহকর্মীদের সালাম দিই। | I greet my team colleagues with salam. | Ik groet mijn teamgenoten met salam. ♀ أُسَلِّمُ عَلَى زَمِيلَاتِي فِي الْفَرِيقِ.
+d3 أَفْتَحُ قَائِمَةَ الْمَهَامِّ، وَأُنَظِّمُ عَمَلَ الْيَوْمِ. = কাজের তালিকা খুলি এবং দিনের কাজ সাজিয়ে নিই। | I open the task list and plan the day's work. | Ik open de takenlijst en plan het werk van de dag.
+d4 أُرَتِّبُ الْمَلَفَّاتِ عَلَى الرَّفِّ. = তাকে ফাইলগুলো গুছিয়ে রাখি। | I put the files away on the shelf. | Ik zet de mappen netjes op de plank.
+d5 أَجْمَعُ الْأَوْرَاقَ بِالدَّبَّاسَةِ، وَأَضَعُهَا فِي الْمَلَفِّ. = স্ট্যাপলার দিয়ে কাগজগুলো একসঙ্গে আটকাই এবং ফাইলে রাখি। | I staple the papers together and put them in the file. | Ik niet de papieren aan elkaar en stop ze in de map.
+d6 أَجْتَمِعُ بِالْمُدِيرِ وَالْفَرِيقِ فِي السَّاعَةِ الْعَاشِرَةِ. = দশটায় ম্যানেজার ও টিমের সঙ্গে মিটিং করি। | At ten I have a meeting with the manager and the team. | Om tien uur vergader ik met de manager en het team. ♀ أَجْتَمِعُ بِالْمُدِيرَةِ وَالْفَرِيقِ فِي السَّاعَةِ الْعَاشِرَةِ. ♀T আমি দশটায় পরিচালিকা ও দলের সঙ্গে বৈঠক করি। | I meet the manager and the team at ten o’clock. | Ik vergader om tien uur met de directrice en het team.
+d7 أُنَاقِشُ خُطَّةَ الشَّهْرِ، وَأَتَعَاوَنُ مَعَ زُمَلَائِي. = মাসের পরিকল্পনা নিয়ে আলোচনা করি এবং সহকর্মীদের সঙ্গে সহযোগিতা করি। | I discuss the month's plan and work together with my colleagues. | Ik bespreek het maandplan en werk samen met mijn collega's. ♀ أُنَاقِشُ خُطَّةَ الشَّهْرِ، وَأَتَعَاوَنُ مَعَ زَمِيلَاتِي.
+d8 أَتَّصِلُ بِعَمِيلٍ، وَأُتَابِعُ طَلَبَهُ. = একজন ক্লায়েন্টকে ফোন করি এবং তাঁর অনুরোধের খোঁজ রাখি। | I call a client and follow up his request. | Ik bel een klant en volg zijn verzoek op.
+d9 أُعِدُّ التَّقْرِيرَ، وَأُنْجِزُ مَهَمَّةً بَعْدَ مَهَمَّةٍ. = রিপোর্ট তৈরি করি এবং একটার পর একটা কাজ সম্পন্ন করি। | I prepare the report and complete one task after another. | Ik maak het rapport en rond de ene taak na de andere af.
+d10 يُوَافِقُ الْمُدِيرُ عَلَى التَّقْرِيرِ، وَيُوَقِّعُهُ. = ম্যানেজার রিপোর্ট অনুমোদন করেন এবং তাতে সই করেন। | The manager approves the report and signs it. | De manager keurt het rapport goed en tekent het. ♀ تُوَافِقُ الْمُدِيرَةُ عَلَى التَّقْرِيرِ، وَتُوَقِّعُهُ. ♀T পরিচালিকা প্রতিবেদনে সম্মতি দেন ও তাতে সই করেন। | The manager approves the report and signs it. | De directrice keurt het verslag goed en ondertekent het.
+d11 أَعْتَذِرُ عَنْ مَوْعِدِ الْجُمُعَةِ، وَأُؤَجِّلُهُ إِلَى يَوْمِ السَّبْتِ. = শুক্রবারের অ্যাপয়েন্টমেন্টে অপারগতা জানাই এবং তা শনিবারে পিছিয়ে দিই। | I say I can't make Friday's appointment and move it to Saturday. | Ik zeg dat ik vrijdag niet kan en verzet de afspraak naar zaterdag.
+d12 أَرْفُضُ هَدِيَّةً مِنْ عَمِيلٍ بِأَدَبٍ. = একজন ক্লায়েন্টের উপহার ভদ্রভাবে ফিরিয়ে দিই। | I politely decline a client's gift. | Ik weiger beleefd het cadeau van een klant.
+d13 أَعِدُ زَمِيلِي: «لَنْ أَنْسَى مَوْعِدَ الْغَدِ». = সহকর্মীকে কথা দিই: «কালকের অ্যাপয়েন্টমেন্ট ভুলব না।» | I promise my colleague: «I won't forget tomorrow's appointment.» | Ik beloof mijn collega: «Ik vergeet de afspraak van morgen niet.» ♀ أَعِدُ زَمِيلَتِي: «لَنْ أَنْسَى مَوْعِدَ الْغَدِ».
+d14 يَقُولُ زَمِيلِي: «اِنْتَهَى الدَّوَامُ»، فَأُغَادِرُ الْمَكْتَبَ. = সহকর্মী বলেন: «অফিসের সময় শেষ», তখন অফিস ছেড়ে যাই। | A colleague says: «Office hours are over», so I leave the office. | Een collega zegt: «Het werk zit erop», dus ik verlaat het kantoor. ♀ تَقُولُ زَمِيلَتِي: «اِنْتَهَى الدَّوَامُ»، فَأُغَادِرُ الْمَكْتَبَ.
+-- qa
+q0a أَيْنَ تَعْمَلُ؟ = কোথায় কাজ করো? | Where do you work? | Waar werk je?
+q0b أَعْمَلُ فِي شَرِكَةٍ فِي دَاكَا. = ঢাকার একটি কোম্পানিতে কাজ করি। | I work at a company in Dhaka. | Ik werk bij een bedrijf in Dhaka.
+q1a مَتَى يَبْدَأُ الدَّوَامُ؟ = অফিস কখন শুরু হয়? | When does work start? | Hoe laat begint het werk?
+q1b فِي السَّاعَةِ التَّاسِعَةِ. = নয়টায়। | At nine. | Om negen uur.
+q2a هَلْ سَتَحْضُرُ الِاجْتِمَاعَ؟ = মিটিংয়ে থাকবে? | Will you be at the meeting? | Ben je bij de vergadering?
+q2b لَا، لَنْ أَحْضُرَهُ؛ عِنْدِي مَوْعِدٌ. = না, থাকব না; আমার একটি অ্যাপয়েন্টমেন্ট আছে। | No, I won't; I have an appointment. | Nee; ik heb een afspraak.
+q3a مَتَى تُنْهِي التَّقْرِيرَ؟ = রিপোর্ট কখন শেষ করবে? | When will you finish the report? | Wanneer heb je het rapport af?
+q3b سَأُنْهِيهِ غَدًا، إِنْ شَاءَ اللَّهُ. = কাল শেষ করব, ইনশাআল্লাহ। | I'll finish it tomorrow, inshaAllah. | Morgen, inshaAllah.
+q4a هَلْ تُحِبُّ عَمَلَكَ؟ = তোমার কাজ কি তোমার ভালো লাগে? | Do you like your work? | Vind je je werk leuk?
+q4b نَعَمْ، أُحِبُّهُ كَثِيرًا. = হ্যাঁ, খুব ভালো লাগে। | Yes, I like it very much. | Ja, heel leuk.
+q5a كَمْ مُوَظَّفًا فِي فَرِيقِكَ؟ = তোমার টিমে কতজন কর্মচারী? | How many employees are on your team? | Hoeveel medewerkers zitten er in je team?
+q5b ثَمَانِيَةُ مُوَظَّفِينَ. = আটজন। | Eight. | Acht.
+q6a هَلْ وَافَقَ الْمُدِيرُ عَلَى الْإِجَازَةِ؟ = ম্যানেজার কি ছুটি মঞ্জুর করেছেন? | Has the manager approved the leave? | Heeft de manager het verlof goedgekeurd?
+q6b نَعَمْ، وَافَقَ عَلَيْهَا. = হ্যাঁ, মঞ্জুর করেছেন। | Yes, he has. | Ja.
+q7a هَلْ سَتَعْمَلُ يَوْمَ الْجُمُعَةِ؟ = শুক্রবার কাজ করবে? | Will you work on Friday? | Werk je op vrijdag?
+q7b لَا، لَنْ أَعْمَلَ؛ الْجُمُعَةُ عُطْلَةٌ. = না, করব না; শুক্রবার ছুটি। | No, I won't; Friday is a holiday. | Nee; vrijdag is een vrije dag.
+q8a مَاذَا يَجِبُ أَنْ أُنْجِزَ الْيَوْمَ؟ = আজ আমাকে কী সম্পন্ন করতে হবে? | What must I finish today? | Wat moet ik vandaag afmaken?
+q8b يَجِبُ أَنْ تُنْجِزَ التَّقْرِيرَ. = রিপোর্টটি সম্পন্ন করতে হবে। | You must finish the report. | Je moet het rapport afmaken.
+q9a لِمَاذَا تَأَخَّرَ التَّقْرِيرُ؟ = রিপোর্ট দেরি হলো কেন? | Why was the report late? | Waarom was het rapport te laat?
+q9b لَمْ يُرْسِلِ الْعَمِيلُ الْوَثَائِقَ. = ক্লায়েন্ট দলিলগুলো পাঠাননি। | The client didn't send the documents. | De klant had de documenten niet gestuurd.
+-- cmd
+c0a نَظِّمْ وَقْتَكَ. = সময় গুছিয়ে নাও | Organise your time | Deel je tijd goed in ♀ نَظِّمِي وَقْتَكِ.
+c0b لَا تُؤَجِّلْ عَمَلَ الْيَوْمِ إِلَى الْغَدِ. = আজকের কাজ কালকের জন্য ফেলে রেখো না | don't leave today's work for tomorrow | stel het werk van vandaag niet uit tot morgen ♀ لَا تُؤَجِّلِي عَمَلَ الْيَوْمِ إِلَى الْغَدِ.
+c1a تَابِعْ طَلَبَ الْعَمِيلِ. = ক্লায়েন্টের অনুরোধের খোঁজ রাখো | Follow up the client's request | Volg het verzoek van de klant op ♀ تَابِعِي طَلَبَ الْعَمِيلِ.
+c1b لَا تَنْسَ الرَّدَّ عَلَى رِسَالَتِهِ. = তাঁর মেসেজের উত্তর দিতে ভুলো না | don't forget to answer his message | vergeet zijn bericht niet te beantwoorden ♀ لَا تَنْسَيِ الرَّدَّ عَلَى رِسَالَتِهِ.
+c2a تَعَاوَنْ مَعَ زُمَلَائِكَ. = সহকর্মীদের সঙ্গে সহযোগিতা করো | Work together with your colleagues | Werk samen met je collega's ♀ تَعَاوَنِي مَعَ زَمِيلَاتِكِ.
+c2b لَا تَتْرُكِ الْمَهَمَّةَ نَاقِصَةً. = কাজ অসম্পূর্ণ রেখো না | don't leave work unfinished | laat geen werk onafgemaakt ♀ لَا تَتْرُكِي الْمَهَمَّةَ نَاقِصَةً.
+c3a اِلْتَزِمْ بِالْمَوْعِدِ. = নির্ধারিত সময় মেনে চলো | Keep to the set time | Hou je aan de afgesproken tijd ♀ اِلْتَزِمِي بِالْمَوْعِدِ.
+c3b لَا تَتَأَخَّرْ عَنِ الِاجْتِمَاعِ. = মিটিংয়ে দেরি কোরো না | don't be late for the meeting | kom niet te laat op de vergadering ♀ لَا تَتَأَخَّرِي عَنِ الِاجْتِمَاعِ.
+c4a أَنْجِزِ الْمَهَمَّةَ أَوَّلًا. = আগে কাজটা শেষ করো | Finish the work first | Maak eerst het werk af ♀ أَنْجِزِي الْمَهَمَّةَ أَوَّلًا.
+c4b لَا تُغَادِرْ قَبْلَ نِهَايَةِ الدَّوَامِ. = অফিসের সময় শেষ হওয়ার আগে চলে যেয়ো না | don't leave before office hours end | ga niet weg voor de werktijd voorbij is ♀ لَا تُغَادِرِي قَبْلَ نِهَايَةِ الدَّوَامِ.
+-- req
+r0a أَجِّلِ الِاجْتِمَاعَ سَاعَةً، مِنْ فَضْلِكَ. = অনুগ্রহ করে মিটিংটা এক ঘণ্টা পিছিয়ে দিন। | Please put the meeting back by an hour. | Wilt u de vergadering een uur uitstellen?
+r0b حَسَنًا، كَمَا تُرِيدُ. = আচ্ছা, আপনি যেমন চান। | All right, as you wish. | Goed, zoals u wilt.
+r1a سَاعِدْنِي فِي هَذَا التَّقْرِيرِ، لَوْ سَمَحْتَ. = দয়া করে এই রিপোর্টে আমাকে সাহায্য করো। | Please help me with this report. | Help me alsjeblieft met dit rapport.
+r1b بِكُلِّ سُرُورٍ. = সানন্দে। | With pleasure. | Graag.
+r2a أَرْسِلْ لِي الْمَلَفَّ فِي أَقْرَبِ وَقْتٍ. = যত দ্রুত সম্ভব ফাইলটা আমাকে পাঠাও। | Send me the file as soon as possible. | Stuur me het bestand zo snel mogelijk.
+r2b حَسَنًا، سَأُرْسِلُهُ الْآنَ. = আচ্ছা, এখনই পাঠাচ্ছি। | All right, I'm sending it now. | Goed, ik stuur het nu.
+r3a وَقِّعْ هَذِهِ الْوَثِيقَةَ، مِنْ فَضْلِكَ. = অনুগ্রহ করে এই দলিলে সই করুন। | Please sign this document. | Wilt u dit document ondertekenen?
+r3b تَفَضَّلْ، وَقَّعْتُهَا. = এই নিন, সই করেছি। | Here you are, I've signed it. | Alstublieft, ik heb getekend.
+r4a هَلْ أَسْتَطِيعُ أَنْ آخُذَ إِجَازَةً يَوْمَ الْخَمِيسِ؟ = বৃহস্পতিবার কি ছুটি নিতে পারি? | May I take Thursday off? | Mag ik donderdag vrij nemen?
+r4b لَا بَأْسَ، أَنْجِزْ مَهَامَّكَ أَوَّلًا. = অসুবিধা নেই, আগে তোমার কাজগুলো শেষ করো। | No problem, finish your work first. | Geen probleem, maak eerst je werk af.
+-- dlg
+g0(الْمُدِيرُ) صَبَاحُ الْخَيْرِ يَا سَلِيمُ. أَيْنَ تَقْرِيرُ الشَّهْرِ؟ = সুপ্রভাত সালিম। মাসের রিপোর্ট কোথায়? | Good morning, Salim. Where is the monthly report? | Goedemorgen, Salim. Waar is het maandrapport? SA صَبَاحْ الْخِيرْ يَا سَلِيم. وِينْ تَقْرِيرْ الشَّهَر؟
+g1(سَلِيمٌ) صَبَاحُ النُّورِ. آسِفٌ، لَمْ أُنْهِهِ بَعْدُ. = সুপ্রভাত। দুঃখিত, এখনো শেষ করিনি। | Good morning. Sorry, I haven't finished it yet. | Goedemorgen. Sorry, ik heb het nog niet af. SA صَبَاحْ النُّور. آسِف، لِلْحِينْ مَا خَلَّصْتَه.
+g2(الْمُدِيرُ) لِمَاذَا؟ الِاجْتِمَاعُ مَعَ الْعَمِيلِ غَدًا. = কেন? ক্লায়েন্টের সঙ্গে মিটিং তো কাল। | Why? The meeting with the client is tomorrow. | Waarom? De vergadering met de klant is morgen. SA لِيش؟ الِاجْتِمَاعْ مَعْ الْعَمِيلْ بُكْرَة.
+g3(سَلِيمٌ) وَصَلَتِ الْوَثَائِقُ أَمْسِ فِي الْمَسَاءِ فَقَطْ. = দলিলগুলো গতকাল কেবল সন্ধ্যায় পৌঁছেছে। | The documents only arrived yesterday evening. | De documenten kwamen pas gisteravond binnen. SA الْأَوْرَاقْ مَا وِصْلَتْ إِلَّا أَمْسْ فِي اللِّيل.
+g4(الْمُدِيرُ) هَلْ تَسْتَطِيعُ أَنْ تُنْجِزَهُ الْيَوْمَ؟ = আজ কি শেষ করতে পারবে? | Can you get it done today? | Kun je het vandaag afmaken? SA تِقْدَرْ تْخَلْصَه الْيُوم؟
+g5(سَلِيمٌ) نَعَمْ، إِنْ شَاءَ اللَّهُ. لَنْ أُغَادِرَ الْمَكْتَبَ قَبْلَ أَنْ أُنْهِيَهُ. = হ্যাঁ, ইনশাআল্লাহ। এটা শেষ না করে অফিস ছাড়ব না। | Yes, inshaAllah. I won't leave the office before I finish it. | Ja, inshaAllah. Ik ga niet weg van kantoor voordat het af is. SA إِيه، إِنْ شَاءَ الله. مَا بَطْلَعْ مِنْ الْمَكْتَبْ قَبْلْ مَا أَخَلْصَه.
+g6(الْمُدِيرُ) جَيِّدٌ. هَلْ يُسَاعِدُكَ زَمِيلٌ مِنَ الْفَرِيقِ؟ = ভালো। টিমের কোনো সহকর্মী কি তোমাকে সাহায্য করবে? | Good. Will a colleague from the team help you? | Goed. Helpt een collega uit het team je? SA زِين. فِيه زَمِيلْ مِنْ الْفَرِيقْ يْسَاعْدَك؟
+g7(سَلِيمٌ) نَعَمْ، سَيَتَعَاوَنُ مَعِي زَمِيلِي كَرِيمٌ. = হ্যাঁ, আমার সহকর্মী করিম আমার সঙ্গে কাজ করবে। | Yes, my colleague Karim will work with me. | Ja, mijn collega Karim werkt met me samen. SA إِيه، زَمِيلِي كَرِيمْ بِيْسَاعِدْنِي.
+g8(الْمُدِيرُ) مُمْتَازٌ. وَوَافَقْتُ عَلَى إِجَازَتِكَ يَوْمَ الْخَمِيسِ. = চমৎকার। আর বৃহস্পতিবার তোমার ছুটি মঞ্জুর করেছি। | Excellent. And I've approved your leave on Thursday. | Uitstekend. En ik heb je vrije dag op donderdag goedgekeurd. SA مُمْتَاز. وْوَافَقْتْ عَلَى إِجَازْتَكْ يُومْ الْخَمِيس.
+g9(سَلِيمٌ) جَزَاكَ اللَّهُ خَيْرًا. أَعِدُكَ: لَنْ يَتَأَخَّرَ عَمَلِي بِسَبَبِ الْإِجَازَةِ. = জাযাকাল্লাহু খাইরান। কথা দিচ্ছি: ছুটির কারণে আমার কাজ পিছিয়ে যাবে না। | May Allah reward you with good. I promise: my work won't be delayed because of the leave. | Moge Allah u met het goede belonen. Ik beloof het: mijn werk loopt geen vertraging op door die vrije dag. SA الله يِجْزَاكْ خِير. أَوْعِدَك: شُغْلِي مَا بِيِتْأَخَّرْ عَشَانْ الْإِجَازَة.
+g10(الْمُدِيرُ) وَإِيَّاكَ. وَتَذَكَّرْ: الْعَمِيلُ لَنْ يَنْتَظِرَ طَوِيلًا. = তোমাকেও। আর মনে রেখো: ক্লায়েন্ট বেশিক্ষণ অপেক্ষা করবেন না। | And you too. And remember: the client won't wait long. | Jij ook. En onthoud: de klant gaat niet lang wachten. SA وِيَّاك. وْتَذَكَّر: الْعَمِيلْ مَا بِيِنْتِظِرْ كَثِير.
+g11(سَلِيمٌ) لَنْ يَتَكَرَّرَ ذَلِكَ. سَأُرْسِلُ لَكَ التَّقْرِيرَ فِي أَقْرَبِ وَقْتٍ. = এমন আর হবে না। যত দ্রুত সম্ভব আপনাকে রিপোর্টটি পাঠাব। | It won't happen again. I'll send you the report as soon as possible. | Het gebeurt niet weer. Ik stuur u het rapport zo snel mogelijk. SA مَا رَاحْ تِتْكَرَّر. بَرْسِلْ لَكْ التَّقْرِيرْ بِأَسْرَعْ وَقْت.
+g12(الْمُدِيرُ) أَعَانَكَ اللَّهُ. = আল্লাহ তোমাকে সাহায্য করুন। | May Allah help you. | Moge Allah je helpen. SA الله يْعِينَك.
+g13(سَلِيمٌ) آمِينَ، وَإِيَّاكَ. = আমিন, আপনাকেও। | Ameen, and you too. | Amien, en jij ook. SA آمِين، وْإِيَّاك.
+-- story
+p0 أَبِي سَلِيمٌ مُوَظَّفٌ فِي شَرِكَةٍ كَبِيرَةٍ. = আমার বাবা সালিম একটি বড় কোম্পানির কর্মচারী। | My father Salim is an employee in a big company. | Mijn vader Salim is een werknemer in een groot bedrijf.
+p1 فِي هَذَا الصَّبَاحِ وَصَلَ إِلَى الْمَكْتَبِ مُبَكِّرًا، وَوَجَدَ عَلَى مَكْتَبِهِ سَبْعَ وَثَائِقَ وَوَرَقَةً صَغِيرَةً: «اِجْتِمَاعُ الْفَرِيقِ فِي السَّاعَةِ التَّاسِعَةِ. = আজ সকালে তিনি আগেভাগে অফিসে পৌঁছালেন, আর তাঁর ডেস্কে সাতটি দলিল আর একটি ছোট কাগজ পেলেন: “টিমের মিটিং নয়টায়। | This morning he arrived at the office early, and found on his desk seven documents and a small paper: “The team meeting is at nine o’clock. | Vanochtend kwam hij vroeg op kantoor aan, en vond op zijn bureau zeven documenten en een klein papiertje: “De teamvergadering is om negen uur.
+p2 الْمَوْضُوعُ: الْعَمِيلُ الْجَدِيدُ». = বিষয়: নতুন ক্লায়েন্ট।” | The subject: the new client”. | Het onderwerp: de nieuwe klant”.
+p3 أَعَدَّ كُوبَ شَايٍ، وَفَتَحَ الْمَلَفَّ، وَكَتَبَ قَائِمَةَ الْمَهَامِّ. = তিনি এক কাপ চা বানালেন, ফাইলটি খুললেন আর কাজের তালিকা লিখলেন। | He made a cup of tea, opened the file and wrote the task list. | Hij maakte een kopje thee, opende de map en schreef de takenlijst.
+p4 ثُمَّ أَخَذَ الدَّبَّاسَةَ وَجَمَعَ الْأَوْرَاقَ. = তারপর স্ট্যাপলার নিয়ে কাগজগুলো একসঙ্গে আটকালেন। | Then he took the stapler and put the papers together. | Daarna nam hij de nietmachine en voegde de papieren samen.
+p5 فِي الِاجْتِمَاعِ قَالَ الْمُدِيرُ: «الْعَمِيلُ يُرِيدُ التَّقْرِيرَ يَوْمَ الْأَرْبِعَاءِ، لَا يَوْمَ الْأَحَدِ». = মিটিংয়ে ম্যানেজার বললেন: “ক্লায়েন্ট রিপোর্ট চান বুধবার, রবিবার নয়।” | In the meeting the manager said: “The client wants the report on Wednesday, not on Sunday”. | In de vergadering zei de manager: “De klant wil het rapport op woensdag, niet op zondag”.
+p6 سَكَتَ الْجَمِيعُ. = সবাই চুপ হয়ে গেল। | Everyone fell silent. | Iedereen zweeg.
+p7 ثُمَّ قَالَ مُوَظَّفٌ شَابٌّ: «هَذَا صَعْبٌ جِدًّا، لَنْ نُنْجِزَهُ فِي ثَلَاثَةِ أَيَّامٍ!» = তারপর এক তরুণ কর্মচারী বলল: “এটা খুব কঠিন, তিন দিনে আমরা শেষ করতে পারব না!” | Then a young employee said: “This is very hard, we will not finish it in three days!” | Toen zei een jonge werknemer: “Dit is heel moeilijk, wij zullen het niet in drie dagen afmaken!”
+p8 نَظَرَ أَبِي إِلَى فَرِيقِهِ وَقَالَ: «وَحْدِي لَنْ أَسْتَطِيعَ، وَلَكِنْ إِذَا تَعَاوَنَّا فَلَنْ نَتَأَخَّرَ. = বাবা তাঁর টিমের দিকে তাকিয়ে বললেন: “একা আমি পারব না, কিন্তু আমরা একে অন্যকে সাহায্য করলে দেরি হবে না। | My father looked at his team and said: “Alone I will not be able to, but if we cooperate we will not be late. | Mijn vader keek naar zijn team en zei: “Alleen zal ik het niet kunnen, maar als wij samenwerken zullen wij niet te laat zijn.
+p9 كَرِيمٌ يُرَاجِعُ الْأَرْقَامَ، وَأَنَا أَكْتُبُ، وَأَنْتَ تُنَظِّمُ الْمَلَفَّاتِ». = করিম সংখ্যাগুলো মিলিয়ে দেখবে, আমি লিখব, আর তুমি ফাইলগুলো গোছাবে।” | Karim checks the numbers, I write, and you organise the files”. | Karim controleert de cijfers, ik schrijf, en jij ordent de mappen”.
+p10 وَافَقَ الْمُدِيرُ، وَبَدَأَ الْعَمَلُ. = ম্যানেজার রাজি হলেন, আর কাজ শুরু হলো। | The manager agreed, and the work began. | De manager stemde in, en het werk begon.
+p11 بَعْدَ الظُّهْرِ جَاءَ رَجُلٌ إِلَى أَبِي وَقَالَ بِصَوْتٍ مُنْخَفِضٍ: «غَيِّرْ هَذَا الرَّقْمَ فِي التَّقْرِيرِ، وَسَأُعْطِيكَ مَبْلَغًا جَيِّدًا». = দুপুরের পর এক লোক বাবার কাছে এসে নিচু গলায় বলল: “রিপোর্টে এই সংখ্যাটা বদলে দিন, আমি আপনাকে ভালো অঙ্কের টাকা দেব।” | In the afternoon a man came to my father and said in a low voice: “Change this number in the report, and I will give you a good amount”. | Na de middag kwam een man naar mijn vader en zei met zachte stem: “Verander dit cijfer in het rapport, en ik geef u een goed bedrag”.
+p12 قَالَ أَبِي بِهُدُوءٍ: «لَنْ أُغَيِّرَ حَرْفًا وَاحِدًا». = বাবা শান্তভাবে বললেন: “আমি একটি অক্ষরও বদলাব না।” | My father said calmly: “I will not change a single letter”. | Mijn vader zei rustig: “Ik zal geen enkele letter veranderen”.
+p13 قَالَ الرَّجُلُ: «لَنْ يَعْرِفَ أَحَدٌ!» = লোকটি বলল: “কেউ জানবে না!” | The man said: “Nobody will know!” | De man zei: “Niemand zal het weten!”
+p14 فَقَالَ أَبِي: «اللَّهُ يَعْرِفُ. = বাবা বললেন: “আল্লাহ জানেন। | So my father said: “Allah knows. | Toen zei mijn vader: “Allah weet het.
+p15 وَرَاتِبِي قَلِيلٌ، لَكِنَّهُ حَلَالٌ». = আমার বেতন অল্প, কিন্তু তা হালাল।” | And my salary is small, but it is halal”. | En mijn salaris is klein, maar het is halal”.
+p16 خَرَجَ الرَّجُلُ، وَأَخْبَرَ أَبِي الْمُدِيرَ بِكُلِّ شَيْءٍ. = লোকটি বেরিয়ে গেল, আর বাবা ম্যানেজারকে সব জানালেন। | The man went out, and my father told the manager everything. | De man ging weg, en mijn vader vertelde de manager alles.
+p17 غَادَرَ أَبِي الْمَكْتَبَ بَعْدَ الْمَغْرِبِ. = বাবা মাগরিবের পরে অফিস ছাড়লেন। | My father left the office after Maghrib. | Mijn vader verliet het kantoor na Maghrib.
+p18 الطَّرِيقُ مُزْدَحِمٌ، وَالْمَطَرُ شَدِيدٌ. = রাস্তায় ভিড়, আর প্রবল বৃষ্টি। | The road was crowded, and the rain was heavy. | De weg was druk, en de regen was hevig.
+p19 عِنْدَ الْعَشَاءِ حَكَى لَنَا الْقِصَّةَ. = রাতের খাবারের সময় তিনি আমাদের ঘটনাটি বললেন। | At dinner he told us the story. | Bij het avondeten vertelde hij ons het verhaal.
+p20 قَالَتْ أُمِّي: «لَنْ يُضِيعَ اللَّهُ أَجْرَكَ». = মা বললেন: “আল্লাহ আপনার প্রতিদান নষ্ট করবেন না।” | My mother said: “Allah will not let your reward be lost”. | Mijn moeder zei: “Allah zal je beloning niet verloren laten gaan”.
+p21 وَسَأَلْتُهُ أَنَا: «أَلَمْ تَخَفْ مِنْهُ يَا أَبِي؟» = আর আমি তাঁকে জিজ্ঞেস করলাম: “আপনি কি তাকে ভয় পাননি, বাবা?” | And I asked him: “Were you not afraid of him, father?” | En ik vroeg hem: “Was u niet bang voor hem, vader?”
+p22 قَالَ: «يَا بُنَيَّ، مَنْ يَلْتَزِمُ بِالصِّدْقِ لَنْ يَخَافَ مِنَ السُّؤَالِ». = তিনি বললেন: “বাবা, যে সত্য আঁকড়ে থাকে, সে প্রশ্নকে ভয় পাবে না।” | He said: “My son, whoever keeps to the truth will not fear being asked”. | Hij zei: “Mijn zoon, wie zich aan de waarheid houdt, zal niet bang zijn voor de vraag”.
+p23 أَنْجَزَ الْفَرِيقُ التَّقْرِيرَ يَوْمَ الثُّلَاثَاءِ، قَبْلَ الْمَوْعِدِ بِيَوْمٍ! = টিম মঙ্গলবারেই রিপোর্ট শেষ করল, নির্ধারিত সময়ের এক দিন আগে! | The team finished the report on Tuesday, a day before the deadline! | Het team maakte het rapport op dinsdag af, een dag voor de afspraak!
+p24 شَكَرَهُمُ الْعَمِيلُ، وَأَعْطَى الْمُدِيرُ أَبِي إِجَازَةً يَوْمَ الْخَمِيسِ. = ক্লায়েন্ট তাঁদের ধন্যবাদ জানালেন, আর ম্যানেজার বাবাকে বৃহস্পতিবার ছুটি দিলেন। | The client thanked them, and the manager gave my father a day off on Thursday. | De klant bedankte hen, en de manager gaf mijn vader een vrije dag op donderdag.
+p25 فَأَيْنَ ذَهَبْنَا؟ = তাহলে আমরা কোথায় গেলাম? | So where did we go? | Waar gingen wij dus heen?
+p26 إِلَى بَيْتِ جَدَّتِي، بِالْقِطَارِ! = দাদির বাড়িতে, ট্রেনে করে! | To my grandmother’s house, by train! | Naar het huis van mijn oma, met de trein!
+-- sw
+x0 فِي السَّاعَةِ الثَّامِنَةِ. = আটটায়। | At eight o’clock. | Om acht uur.
+x1 عَشَرَةُ مُوَظَّفِينَ. = দশজন কর্মচারী। | Ten employees. | Tien werknemers.
+x2 أَرْسِلْ لِي التَّقْرِيرَ فِي أَقْرَبِ وَقْتٍ. = যত দ্রুত সম্ভব রিপোর্টটা আমাকে পাঠাও। | Send me the report as soon as possible. | Stuur mij het rapport zo snel mogelijk.
+x3 سَأُنْهِيهِ الْيَوْمَ، إِنْ شَاءَ اللَّهُ. = আজ শেষ করব, ইনশাআল্লাহ। | I will finish it today, in sha Allah. | Ik maak het vandaag af, in sha Allah.
+x4 هَلْ أَسْتَطِيعُ أَنْ آخُذَ إِجَازَةً يَوْمَ الْأَحَدِ؟ = রবিবার কি ছুটি নিতে পারি? | Can I take a day off on Sunday? | Kan ik zondag vrij nemen?
+x5 أَجِّلِ الْمَوْعِدَ يَوْمًا، مِنْ فَضْلِكَ. = অনুগ্রহ করে অ্যাপয়েন্টমেন্টটা এক দিন পিছিয়ে দিন। | Postpone the appointment by a day, please. | Stel de afspraak een dag uit, alstublieft.
+x6 نَعَمْ، سَأَحْضُرُهُ، إِنْ شَاءَ اللَّهُ. = হ্যাঁ, থাকব, ইনশাআল্লাহ। | Yes, I will attend it, in sha Allah. | Ja, ik zal erbij zijn, in sha Allah.
+x7 يُوَافِقُ الْمُدِيرُ عَلَى الْإِجَازَةِ، وَيُوَقِّعُ الْوَرَقَةَ. = ম্যানেজার ছুটি মঞ্জুর করেন এবং কাগজটিতে সই করেন। | The manager agrees to the leave and signs the paper. | De manager stemt in met het verlof en ondertekent het papier.
+cn নারীকে: نَظِّمِي — تَابِعِي — اِلْتَزِمِي — أَنْجِزِي — لَا تُؤَجِّلِي — لَا تُغَادِرِي দলকে (পাঠ ১৬): نَظِّمُوا — تَعَاوَنُوا — اِلْتَزِمُوا — لَا تُؤَجِّلُوا — لَا تَتَأَخَّرُوا লক্ষ্য করুন: وَعَدَ — يَعِدُ — عِدْ (প্রথম و পড়ে যায়, وَصَلَ — صِلْ ও وَقَفَ — قِفْ-এর মতো)। أَجَّلَ — يُؤَجِّلُ — أَجِّلْ (আমরে হামযা আলিফের ওপর ফিরে আসে)। نَاقِصَةٌ = অসম্পূর্ণ (نَقَصَ, পাঠ ২১)। | To a woman: نَظِّمِي — تَابِعِي — اِلْتَزِمِي — أَنْجِزِي — لَا تُؤَجِّلِي — لَا تُغَادِرِي To a group (lesson 16): نَظِّمُوا — تَعَاوَنُوا — اِلْتَزِمُوا — لَا تُؤَجِّلُوا — لَا تَتَأَخَّرُوا Notice: وَعَدَ — يَعِدُ — عِدْ (the first و drops, like وَصَلَ — صِلْ and وَقَفَ — قِفْ). أَجَّلَ — يُؤَجِّلُ — أَجِّلْ (in the amr the hamza returns on an alif). نَاقِصَةٌ = incomplete (نَقَصَ, lesson 21). | Tegen een vrouw: نَظِّمِي — تَابِعِي — اِلْتَزِمِي — أَنْجِزِي — لَا تُؤَجِّلِي — لَا تُغَادِرِي Tegen een groep (les 16): نَظِّمُوا — تَعَاوَنُوا — اِلْتَزِمُوا — لَا تُؤَجِّلُوا — لَا تَتَأَخَّرُوا Let op: وَعَدَ — يَعِدُ — عِدْ (de eerste و valt weg, zoals وَصَلَ — صِلْ en وَقَفَ — قِفْ). أَجَّلَ — يُؤَجِّلُ — أَجِّلْ (in de amr komt de hamza terug op een alif). نَاقِصَةٌ = onvolledig (نَقَصَ, les 21).
+duo {"q":[],"c":["c0","c1","c2"],"t":["d4","d12"]}
+img دَاكَا	k0,q0b ; الْجُمُعَة	d11,q7a,q7b ; السَّبْت	d11 ; الْخَمِيس	r4a,g8,p24 ; الْأَرْبِعَاء	p5 ; الْأَحَد	p5,x4 ; حَرْف	p12 ; اللَّهُ	p14,p20 ; حَلَالٌ	p15 ; أجرة	p18 ; الثُّلَاثَاء	p23

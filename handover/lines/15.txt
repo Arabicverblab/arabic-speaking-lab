@@ -1,0 +1,117 @@
+### 15 أَسْأَلُ عَنِ الطَّرِيقِ rt:كَيْفَ وَصَلْنَا إِلَى الْمُسْتَشْفَى؟
+-- know
+k0 هَذَا مَسْجِدُ الْحَيِّ. = এটি মহল্লার মসজিদ। | This is the neighbourhood mosque. | Dit is de buurtmoskee.
+k1 هَذِهِ مَدْرَسَةٌ. = এটি একটি স্কুল। | This is a school. | Dit is een school.
+k2 هَذَا مُسْتَشْفًى كَبِيرٌ. = এটি একটি বড় হাসপাতাল। | This is a big hospital. | Dit is een groot ziekenhuis.
+k3 هَذَا مَصْرِفٌ. = এটি একটি ব্যাংক। | This is a bank. | Dit is een bank.
+k4 هَذِهِ حَدِيقَةٌ جَمِيلَةٌ. = এটি একটি সুন্দর পার্ক। | This is a beautiful park. | Dit is een mooi park.
+k5 هَذَا مَطْعَمٌ. = এটি একটি রেস্তোরাঁ। | This is a restaurant. | Dit is een restaurant.
+k6 هَذَا مَيْدَانٌ وَاسِعٌ. = এটি একটি প্রশস্ত চত্বর। | This is a wide square. | Dit is een ruim plein.
+k7 هَذَا جِسْرٌ طَوِيلٌ. = এটি একটি লম্বা সেতু। | This is a long bridge. | Dit is een lange brug.
+k8 هَذِهِ إِشَارَةُ الْمُرُورِ. = এটি ট্রাফিক সিগন্যাল। | This is the traffic light. | Dit is het verkeerslicht.
+k9 هَذَا تَقَاطُعٌ. = এটি একটি মোড় (চৌরাস্তা)। | This is a junction (crossroads). | Dit is een kruising (kruispunt).
+k10 هَذِهِ خَرِيطَةُ الْمَدِينَةِ. = এটি শহরের মানচিত্র। | This is the city map. | Dit is de stadsplattegrond.
+-- do
+d0 أَنْزِلُ مِنَ الْحَافِلَةِ فِي حَيِّ عُمَرَ. = আমি উমারের মহল্লায় বাস থেকে নামি। | I get off the bus in Umar's neighbourhood. | Ik stap uit de bus in de wijk van Umar. ♀ أَنْزِلُ مِنَ الْحَافِلَةِ فِي حَيِّ عَائِشَةَ. ♀T আমি আয়েশার মহল্লায় বাস থেকে নামি। | I get off the bus in Aisha's neighbourhood. | Ik stap uit de bus in de wijk van Aisha.
+d1 أَنْظُرُ إِلَى الْخَرِيطَةِ فِي هَاتِفِي. = ফোনে মানচিত্র দেখি। | I look at the map on my phone. | Ik kijk op de kaart op mijn telefoon.
+d2 أَبْحَثُ عَنْ شَارِعِ الْحَدِيقَةِ، وَلَا أَجِدُهُ! = পার্ক রোড খুঁজি, কিন্তু খুঁজে পাই না! | I look for Park Road, but I can't find it! | Ik zoek de Parkweg, maar ik kan hem niet vinden!
+d3 أَقْتَرِبُ مِنْ رَجُلٍ عِنْدَ الْمَسْجِدِ. = মসজিদের কাছে একজন লোকের দিকে এগিয়ে যাই। | I go up to a man near the mosque. | Ik loop naar een man bij de moskee.
+d4 أُسَلِّمُ عَلَيْهِ وَأَسْأَلُهُ عَنِ الطَّرِيقِ. = তাঁকে সালাম দিয়ে পথ জিজ্ঞেস করি। | I greet him with salam and ask the way. | Ik groet hem met salam en vraag de weg.
+d5 يُشِيرُ الرَّجُلُ بِيَدِهِ إِلَى الْأَمَامِ. = লোকটি হাত দিয়ে সামনের দিকে ইশারা করেন। | The man points ahead with his hand. | De man wijst met zijn hand naar voren.
+d6 أُكَرِّرُ كَلَامَهُ وَأَشْكُرُهُ. = আমি তাঁর কথাটা আবার বলি এবং তাঁকে ধন্যবাদ দিই। | I repeat what he said and thank him. | Ik herhaal wat hij zei en bedank hem.
+d7 أَسِيرُ إِلَى الْأَمَامِ حَتَّى إِشَارَةِ الْمُرُورِ. = ট্রাফিক সিগন্যাল পর্যন্ত সোজা সামনে চলি। | I go straight ahead as far as the traffic lights. | Ik loop rechtdoor tot aan de verkeerslichten.
+d8 أَقِفُ عِنْدَ الْإِشَارَةِ، ثُمَّ أَعْبُرُ الشَّارِعَ. = সিগন্যালে দাঁড়াই, তারপর রাস্তা পার হই। | I stop at the traffic lights, then cross the road. | Ik wacht bij de verkeerslichten en steek dan de straat over.
+d9 أَنْعَطِفُ يَمِينًا. = ডানে মোড় নিই। | I turn right. | Ik sla rechtsaf.
+d10 أَسْتَمِرُّ فِي الْمَشْيِ قَلِيلًا. = আরও একটু হাঁটতে থাকি। | I keep walking a little further. | Ik loop nog een stukje door.
+d11 أَمُرُّ بِمَدْرَسَةٍ عَلَى يَسَارِي. = বাঁ পাশে একটি স্কুল পার হই। | I pass a school on the left. | Ik kom links langs een school.
+d12 أَدْخُلُ أَوَّلَ شَارِعٍ بَعْدَ الْمَدْرَسَةِ. = স্কুলের পরের প্রথম রাস্তায় ঢুকি। | I turn into the first street after the school. | Ik ga de eerste straat na de school in.
+d13 أَجِدُ الْحَدِيقَةَ وَبَيْتَ عُمَرَ فِي نِهَايَةِ الشَّارِعِ. = রাস্তার শেষে পার্ক আর উমারের বাড়ি খুঁজে পাই। | At the end of the street I find the park and Umar's house. | Aan het eind van de straat vind ik het park en het huis van Umar. ♀ أَجِدُ الْحَدِيقَةَ وَبَيْتَ عَائِشَةَ فِي نِهَايَةِ الشَّارِعِ. ♀T রাস্তার শেষে পার্ক আর আয়েশার বাড়ি খুঁজে পাই। | At the end of the street I find the park and Aisha's house. | Aan het eind van de straat vind ik het park en het huis van Aisha.
+-- qa
+q0a أَيْنَ الْمَسْجِدُ، لَوْ سَمَحْتَ؟ = মসজিদ কোথায়, দয়া করে বলবেন? | Could you tell me where the mosque is? | Kunt u me zeggen waar de moskee is?
+q0b سِرْ إِلَى الْأَمَامِ، ثُمَّ انْعَطِفْ يَسَارًا. = সোজা যান, তারপর বাঁয়ে মোড় নিন। | Go straight on, then turn left. | Ga rechtdoor en sla dan linksaf. ♀ سِيرِي إِلَى الْأَمَامِ، ثُمَّ انْعَطِفِي يَسَارًا.
+q1a هَلِ الْمُسْتَشْفَى قَرِيبٌ مِنْ هُنَا؟ = হাসপাতাল কি এখান থেকে কাছে? | Is the hospital near here? | Is het ziekenhuis hier dichtbij?
+q1b نَعَمْ، قَرِيبٌ جِدًّا. = হ্যাঁ, খুব কাছে। | Yes, very near. | Ja, heel dichtbij.
+q2a هَلِ الْمَطْعَمُ بَعِيدٌ عَنْ هُنَا؟ = রেস্তোরাঁ কি এখান থেকে দূরে? | Is the restaurant far from here? | Is het restaurant ver hiervandaan?
+q2b لَا، الْمَسَافَةُ قَصِيرَةٌ. = না, দূরত্ব অল্প। | No, it's not far. | Nee, het is dichtbij.
+q3a كَيْفَ أَصِلُ إِلَى الْجِسْرِ؟ = সেতুতে কীভাবে যাব? | How do I get to the bridge? | Hoe kom ik bij de brug?
+q3b اُعْبُرِ الشَّارِعَ، ثُمَّ اتَّجِهْ إِلَى الْمَيْدَانِ. = রাস্তা পার হও, তারপর চত্বরের দিকে যাও। | Cross the road, then go towards the square. | Steek de straat over en loop dan richting het plein. ♀ اُعْبُرِي الشَّارِعَ، ثُمَّ اتَّجِهِي إِلَى الْمَيْدَانِ.
+q4a أَيْنَ أَنْعَطِفُ؟ = কোথায় মোড় নেব? | Where shall I turn? | Waar moet ik afslaan?
+q4b عِنْدَ التَّقَاطُعِ. = মোড়ে (চৌরাস্তায়)। | At the junction (crossroads). | Bij de kruising.
+q5a مَاذَا تَجِدُ عَلَى يَمِينِكَ؟ = তোমার ডানে কী দেখছ? | What do you see on your right? | Wat zie je aan je rechterkant? ♀ مَاذَا تَجِدِينَ عَلَى يَمِينِكِ؟
+q5b أَجِدُ مَصْرِفًا وَمَطْعَمًا. = একটি ব্যাংক আর একটি রেস্তোরাঁ। | A bank and a restaurant. | Een bank en een restaurant.
+q6a مَا اسْمُ هَذَا الشَّارِعِ؟ = এই রাস্তার নাম কী? | What's the name of this street? | Hoe heet deze straat?
+q6b شَارِعُ الْمَسْجِدِ. = মসজিদ রোড। | Mosque Road. | Moskeeweg.
+q7a مَنْ دَلَّكَ عَلَى الطَّرِيقِ؟ = কে তোমাকে পথ দেখাল? | Who showed you the way? | Wie wees je de weg? ♀ مَنْ دَلَّكِ عَلَى الطَّرِيقِ؟
+q7b دَلَّنِي رَجُلٌ عِنْدَ الْمَسْجِدِ. = মসজিদের কাছের একজন লোক। | A man near the mosque. | Een man bij de moskee.
+q8a هَلْ ضَلَلْتَ الطَّرِيقَ؟ = তুমি কি পথ হারিয়েছ? | Have you lost your way? | Ben je verdwaald? ♀ هَلْ ضَلَلْتِ الطَّرِيقَ؟
+q8b نَعَمْ، لَا أَعْرِفُ هَذَا الْحَيَّ. = হ্যাঁ, এই এলাকা চিনি না। | Yes, I don't know this area. | Ja, ik ken deze buurt niet.
+q9a هَلْ مَعَكَ خَرِيطَةٌ؟ = তোমার কাছে কি মানচিত্র আছে? | Do you have a map? | Heb je een kaart? ♀ هَلْ مَعَكِ خَرِيطَةٌ؟
+q9b نَعَمْ، فِي هَاتِفِي. = হ্যাঁ, ফোনে। | Yes, on my phone. | Ja, op mijn telefoon.
+-- cmd
+c0a اُعْبُرِ الشَّارِعَ عِنْدَ الْإِشَارَةِ. = সিগন্যালে রাস্তা পার হও | Cross the road at the lights | Steek over bij het verkeerslicht ♀ اُعْبُرِي الشَّارِعَ عِنْدَ الْإِشَارَةِ.
+c0b لَا تَعْبُرْ بَيْنَ السَّيَّارَاتِ. = গাড়ির ফাঁক দিয়ে পার হয়ো না | don't cross between cars | steek niet over tussen de auto's door ♀ لَا تَعْبُرِي بَيْنَ السَّيَّارَاتِ.
+c1a اِنْعَطِفْ يَمِينًا. = ডানে মোড় নাও | Turn right | Sla rechtsaf ♀ اِنْعَطِفِي يَمِينًا.
+c1b لَا تَنْعَطِفْ يَسَارًا. = বাঁয়ে মোড় নিয়ো না | don't turn left | sla niet linksaf ♀ لَا تَنْعَطِفِي يَسَارًا.
+c2a سِرْ عَلَى الرَّصِيفِ. = ফুটপাত দিয়ে চলো | Walk on the pavement | Loop op de stoep ♀ سِيرِي عَلَى الرَّصِيفِ.
+c2b لَا تَسِرْ وَأَنْتَ تَنْظُرُ إِلَى الْهَاتِفِ. = ফোনের দিকে তাকিয়ে হেঁটো না | don't walk looking at your phone | loop niet op je telefoon te kijken ♀ لَا تَسِيرِي وَأَنْتِ تَنْظُرِينَ إِلَى الْهَاتِفِ.
+c3a اِسْتَمِرَّ إِلَى نِهَايَةِ الشَّارِعِ. = রাস্তার শেষ পর্যন্ত চলতে থাকো | Carry on to the end of the street | Loop door tot het eind van de straat ♀ اِسْتَمِرِّي إِلَى نِهَايَةِ الشَّارِعِ.
+c3b لَا تَدْخُلْ هَذَا الشَّارِعَ. = এই রাস্তায় ঢুকো না | don't go into this street | ga deze straat niet in ♀ لَا تَدْخُلِي هَذَا الشَّارِعَ.
+c4a اِتْبَعْنِي. = আমার পেছনে পেছনে এসো | Follow me | Volg mij ♀ اِتْبَعِينِي.
+c4b لَا تَتْبَعِ الْخَرِيطَةَ الْقَدِيمَةَ. = পুরোনো মানচিত্র অনুসরণ কোরো না | don't follow the old map | volg de oude kaart niet ♀ لَا تَتْبَعِي الْخَرِيطَةَ الْقَدِيمَةَ.
+-- req
+r0a لَوْ سَمَحْتَ، دُلَّنِي عَلَى الطَّرِيقِ إِلَى الْمَسْجِدِ. = দয়া করে মসজিদের পথটা দেখিয়ে দিন। | Please show me the way to the mosque. | Wilt u me de weg naar de moskee wijzen? ♀ لَوْ سَمَحْتِ، دُلِّينِي عَلَى الطَّرِيقِ إِلَى الْمَسْجِدِ.
+r0b بِكُلِّ سُرُورٍ، اِتْبَعْنِي. = সানন্দে, আমার সঙ্গে আসুন। | With pleasure, come with me. | Graag, loop maar mee. ♀ بِكُلِّ سُرُورٍ، اِتْبَعِينِي.
+r1a هَلْ تَعْرِفُ شَارِعَ الْحَدِيقَةِ؟ = আপনি কি পার্ক রোড চেনেন? | Do you know Park Road? | Kent u de Parkweg?
+r1b آسِفٌ، لَا أَعْرِفُ. اِسْأَلِ الْحَارِسَ هُنَاكَ. = দুঃখিত, চিনি না। ওখানে দারোয়ানকে জিজ্ঞেস করুন। | Sorry, I don't. Ask the caretaker over there. | Sorry, die ken ik niet. Vraag het de conciërge daar. ♀ آسِفٌ، لَا أَعْرِفُ. اِسْأَلِي الْحَارِسَ هُنَاكَ.
+r2a كَرِّرْ عَلَى مَهْلِكَ، مِنْ فَضْلِكَ. = অনুগ্রহ করে ধীরে আবার বলুন। | Please say it again slowly. | Zegt u het nog eens langzaam, alstublieft. ♀ كَرِّرِي عَلَى مَهْلِكِ، مِنْ فَضْلِكِ.
+r2b حَسَنًا: يَمِينًا، ثُمَّ يَسَارًا. = আচ্ছা: ডানে, তারপর বাঁয়ে। | All right: right, then left. | Goed: rechts, dan links.
+r3a اُكْتُبْ لِي الْعُنْوَانَ، لَوْ سَمَحْتَ. = দয়া করে ঠিকানাটা লিখে দিন। | Please write down the address. | Wilt u het adres opschrijven?
+r3b تَفَضَّلْ. = এই নিন। | Here you are. | Alstublieft. ♀ تَفَضَّلِي.
+-- dlg
+g0(أَحْمَدُ) السَّلَامُ عَلَيْكُمْ. لَوْ سَمَحْتَ، أَبْحَثُ عَنْ شَارِعِ الْحَدِيقَةِ. = আসসালামু আলাইকুম। দয়া করে বলবেন, আমি পার্ক রোড খুঁজছি। | Assalamu alaikum. Excuse me, I'm looking for Park Street. | Assalamu alaikum. Pardon, ik zoek de Parkstraat. SA السَّلَامُ عَلَيْكُمْ. لَوْ سَمَحْت، أَدَوِّرْ شَارِعْ الْحَدِيقَة.
+g1(الرَّجُلُ) وَعَلَيْكُمُ السَّلَامُ. شَارِعُ الْحَدِيقَةِ قَرِيبٌ مِنْ هُنَا. = ওয়া আলাইকুমুস সালাম। পার্ক রোড এখান থেকে কাছে। | Wa alaikum assalam. Park Street is near here. | Wa alaikum assalam. De Parkstraat is hier vlakbij. SA وَعَلَيْكُمُ السَّلَام. شَارِعْ الْحَدِيقَة قَرِيبْ مِنْ هِنَا.
+g2(أَحْمَدُ) الْحَمْدُ لِلَّهِ! ضَلَلْتُ الطَّرِيقَ. كَيْفَ أَصِلُ إِلَيْهِ؟ = আলহামদুলিল্লাহ! আমি পথ হারিয়ে ফেলেছি। সেখানে কীভাবে যাব? | Alhamdulillah! I've lost my way. How do I get there? | Alhamdulillah! Ik ben verdwaald. Hoe kom ik daar? SA الْحَمْدُ لِلَّه! ضِعْتْ الطَّرِيق. كَيْفْ أَوْصَلْ لَه؟
+g3(الرَّجُلُ) سِرْ إِلَى الْأَمَامِ حَتَّى إِشَارَةِ الْمُرُورِ. = ট্রাফিক সিগন্যাল পর্যন্ত সোজা যান। | Go straight on as far as the traffic lights. | Ga rechtdoor tot aan het verkeerslicht. SA امْشِ سِيدَا لِينْ الْإِشَارَة. ♀ سِيرِي إِلَى الْأَمَامِ حَتَّى إِشَارَةِ الْمُرُورِ. ♀SA امْشِي سِيدَا لِينْ الْإِشَارَة.
+g4(أَحْمَدُ) ثُمَّ؟ = তারপর? | And then? | En dan? SA وْبَعْدِين؟
+g5(الرَّجُلُ) اُعْبُرِ الشَّارِعَ عِنْدَ الْإِشَارَةِ، ثُمَّ انْعَطِفْ يَمِينًا. = সিগন্যালে রাস্তা পার হন, তারপর ডানে মোড় নিন। | Cross the street at the lights, then turn right. | Steek bij het verkeerslicht over en ga dan rechtsaf. SA اقْطَعْ الشَّارِعْ عِنْدْ الْإِشَارَة، وْبَعْدِينْ لِفّْ يَمِين. ♀ اُعْبُرِي الشَّارِعَ عِنْدَ الْإِشَارَةِ، ثُمَّ انْعَطِفِي يَمِينًا. ♀SA اقْطَعِي الشَّارِعْ عِنْدْ الْإِشَارَة، وْبَعْدِينْ لِفِّي يَمِين.
+g6(أَحْمَدُ) أَعْبُرُ الشَّارِعَ، ثُمَّ أَنْعَطِفُ يَمِينًا. صَحِيحٌ؟ = রাস্তা পার হব, তারপর ডানে মোড় নেব। ঠিক তো? | I cross the street, then turn right. Is that right? | Ik steek over en ga dan rechtsaf. Klopt dat? SA أَقْطَعْ الشَّارِع، وْبَعْدِينْ أَلِفّْ يَمِين. صَحّ؟
+g7(الرَّجُلُ) صَحِيحٌ. اِسْتَمِرَّ قَلِيلًا؛ تَجِدُ مَدْرَسَةً عَلَى يَسَارِكَ. = ঠিক। একটু এগিয়ে যান; বাঁ পাশে একটি স্কুল পাবেন। | Right. Carry on a little; you'll find a school on your left. | Klopt. Loop nog een stukje door; je ziet links een school. SA صَحّ. كَمِّلْ شْوَيّ؛ بِتْلَاقِي مَدْرَسَة عَلَى يَسَارَك. ♀ صَحِيحٌ. اِسْتَمِرِّي قَلِيلًا؛ تَجِدِينَ مَدْرَسَةً عَلَى يَسَارِكِ. ♀SA صَحّ. كَمِّلِي شْوَيّ؛ بِتْلَاقِينْ مَدْرَسَة عَلَى يَسَارِك.
+g8(أَحْمَدُ) وَشَارِعُ الْحَدِيقَةِ بَعْدَ الْمَدْرَسَةِ؟ = আর পার্ক রোড স্কুলের পরে? | And Park Street is after the school? | En de Parkstraat komt na de school? SA وْشَارِعْ الْحَدِيقَة بَعْدْ الْمَدْرَسَة؟
+g9(الرَّجُلُ) نَعَمْ، أَوَّلُ شَارِعٍ بَعْدَ الْمَدْرَسَةِ، وَالْحَدِيقَةُ فِي نِهَايَتِهِ. = হ্যাঁ, স্কুলের পরের প্রথম রাস্তা; আর পার্কটা তার শেষ মাথায়। | Yes, the first street after the school, and the park is at the end of it. | Ja, de eerste straat na de school, en het park ligt aan het eind. SA إِيه، أَوَّلْ شَارِعْ بَعْدْ الْمَدْرَسَة، وِالْحَدِيقَة فِي آخْرَه.
+g10(أَحْمَدُ) هَلِ الْمَسَافَةُ طَوِيلَةٌ؟ = দূরত্ব কি অনেক? | Is it far? | Is het ver? SA الْمَسَافَة طَوِيلَة؟
+g11(الرَّجُلُ) لَا، قَصِيرَةٌ. اِمْشِ عَلَى مَهْلِكَ. = না, অল্প। ধীরে-সুস্থে হেঁটে যান। | No, it's short. Take your time. | Nee, het is dichtbij. Doe het rustig aan. SA لَا، قَصِيرَة. امْشِ عَلَى رَاحْتَك. ♀ لَا، قَصِيرَةٌ. اِمْشِي عَلَى مَهْلِكِ. ♀SA لَا، قَصِيرَة. امْشِي عَلَى رَاحْتِك.
+g12(أَحْمَدُ) جَزَاكَ اللَّهُ خَيْرًا. = আল্লাহ আপনাকে উত্তম প্রতিদান দিন। | May Allah reward you with good. | Moge Allah u met het goede belonen. SA جَزَاكْ الله خِير.
+g13(الرَّجُلُ) وَإِيَّاكَ. فِي أَمَانِ اللَّهِ. = আপনাকেও। আল্লাহর হেফাজতে থাকুন। | And you. Stay in Allah's protection. | U ook. Blijf in Allahs bescherming. SA وْإِيَّاك. فِي أَمَانْ الله. ♀ وَإِيَّاكِ. فِي أَمَانِ اللَّهِ. ♀SA وْإِيَّاكِ. فِي أَمَانْ الله.
+-- story
+p0 أَمْسِ مَرِضَتْ خَالَةُ يُوسُفَ، وَذَهَبَتْ إِلَى الْمُسْتَشْفَى الْكَبِيرِ. = গতকাল ইউসুফের খালা অসুস্থ হয়ে বড় হাসপাতালে গেলেন। | Yesterday Yusuf's aunt fell ill and went to the big hospital. | Gisteren werd de tante van Yusuf ziek en ging zij naar het grote ziekenhuis.
+p1 اِتَّصَلَ بِي يُوسُفُ وَقَالَ: «تَعَالَ مَعِي لِزِيَارَةِ خَالَتِي، لَكِنِّي لَا أَعْرِفُ الطَّرِيقَ». = ইউসুফ আমাকে ফোন করে বলল: "আমার সঙ্গে এসো, খালাকে দেখতে যাই, কিন্তু আমি পথ চিনি না।" | Yusuf called me and said: “Come with me to visit my aunt, but I do not know the way”. | Yusuf belde mij en zei: “Kom met mij mee om mijn tante te bezoeken, maar ik ken de weg niet”.
+p2 رَكِبْنَا الْحَافِلَةَ مِنَ الْمَحَطَّةِ، وَنَزَلْنَا عِنْدَ الْمَيْدَانِ. = আমরা স্টেশন থেকে বাসে উঠলাম এবং চত্বরে নামলাম। | We took the bus from the stop, and got off at the square. | Wij namen de bus vanaf de halte en stapten uit bij het plein.
+p3 قَالَ السَّائِقُ: «الْمُسْتَشْفَى قَرِيبٌ مِنْ هُنَا، اِتَّجِهَا إِلَى الْجِسْرِ». = চালক বললেন: "হাসপাতাল এখান থেকে কাছেই, তোমরা সেতুর দিকে যাও।" | The driver said: “The hospital is near here, head towards the bridge”. | De chauffeur zei: “Het ziekenhuis is hier dichtbij, ga in de richting van de brug”.
+p4 سِرْنَا إِلَى الْأَمَامِ، وَمَرَرْنَا بِمَدْرَسَةٍ وَمَصْرِفٍ وَمَطْعَمٍ صَغِيرٍ. = সোজা চললাম; একটি স্কুল, একটি ব্যাংক ও একটি ছোট রেস্তোরাঁর পাশ দিয়ে গেলাম। | We walked straight ahead and passed a school, a bank and a small restaurant. | Wij liepen rechtdoor en kwamen langs een school, een bank en een klein restaurant.
+p5 لَكِنْ عِنْدَ التَّقَاطُعِ ضَلَلْنَا الطَّرِيقَ! = কিন্তু মোড়ে এসে পথ হারিয়ে ফেললাম! | But at the crossroads we lost our way! | Maar bij het kruispunt raakten wij de weg kwijt!
+p6 نَظَرَ يُوسُفُ إِلَى الْخَرِيطَةِ فِي هَاتِفِهِ، فَانْقَطَعَتِ الشَّبَكَةُ. = ইউসুফ ফোনে মানচিত্র দেখল, তখনই নেটওয়ার্ক চলে গেল। | Yusuf looked at the map on his phone, and then the network was cut off. | Yusuf keek op de kaart in zijn telefoon, en toen viel het netwerk weg.
+p7 قُلْتُ لَهُ: «لَا بَأْسَ، نَسْأَلُ رَجُلًا». = বললাম: "অসুবিধা নেই, কাউকে জিজ্ঞেস করি।" | I said to him: “Never mind, let us ask a man”. | Ik zei tegen hem: “Geeft niets, wij vragen het aan een man”.
+p8 وَجَدْنَا رَجُلًا عَلَى دَرَّاجَةٍ عِنْدَ إِشَارَةِ الْمُرُورِ. = ট্রাফিক সিগন্যালে সাইকেলে একজন লোককে পেলাম। | We found a man on a bicycle at the traffic light. | Wij vonden een man op een fiets bij het verkeerslicht.
+p9 سَلَّمْنَا عَلَيْهِ وَسَأَلْنَاهُ: «لَوْ سَمَحْتَ، كَيْفَ نَصِلُ إِلَى الْمُسْتَشْفَى؟» = সালাম দিয়ে জিজ্ঞেস করলাম: "একটু শুনবেন, হাসপাতালে কীভাবে যাব?" | We greeted him and asked him: “Excuse me, how do we get to the hospital?” | Wij groetten hem en vroegen hem: “Neem me niet kwalijk, hoe komen wij bij het ziekenhuis?”
+p10 أَشَارَ إِلَى الْجِهَةِ الثَّانِيَةِ وَقَالَ: «اُعْبُرِ الشَّارِعَ أَوَّلًا، ثُمَّ خُذِ الشَّارِعَ الثَّانِيَ عَلَى الْيَمِينِ. = তিনি অন্য দিকে ইশারা করে বললেন: "আগে রাস্তা পার হও, তারপর ডানের দ্বিতীয় রাস্তা ধরো। | He pointed to the other side and said: “Cross the street first, then take the second street on the right. | Hij wees naar de andere kant en zei: “Steek eerst de straat over en neem dan de tweede straat rechts.
+p11 اِسْتَمِرَّ حَتَّى الْحَدِيقَةِ، ثُمَّ انْعَطِفْ يَسَارًا. = পার্ক পর্যন্ত চলতে থাকো, তারপর বাঁয়ে মোড় নাও। | Continue as far as the park, then turn left. | Ga door tot het park en sla dan linksaf.
+p12 تَجِدُ الْمُسْتَشْفَى أَمَامَكَ، بِجَانِبِ الْمَسْجِدِ. = সামনে মসজিদের পাশে হাসপাতাল পাবে। | You will find the hospital in front of you, beside the mosque. | Je vindt het ziekenhuis voor je, naast de moskee.
+p13 الْمَسَافَةُ قَصِيرَةٌ». = দূরত্ব কম।" | The distance is short”. | De afstand is kort”.
+p14 كَرَّرَ يُوسُفُ الْكَلَامَ، وَشَكَرْنَا الرَّجُلَ. = ইউসুফ কথাগুলো আবার বলল, আর আমরা লোকটিকে ধন্যবাদ দিলাম। | Yusuf repeated the words, and we thanked the man. | Yusuf herhaalde de woorden, en wij bedankten de man.
+p15 عَبَرْنَا الشَّارِعَ، وَاقْتَرَبْنَا مِنَ الْحَدِيقَةِ، وَاشْتَرَيْنَا عَصِيرًا وَتَمْرًا. = রাস্তা পার হয়ে পার্কের কাছে এলাম এবং জুস ও খেজুর কিনলাম। | We crossed the street, came near the park, and bought juice and dates. | Wij staken de straat over, kwamen bij het park en kochten sap en dadels.
+p16 وَصَلْنَا إِلَى الْمُسْتَشْفَى بَعْدَ الْعَصْرِ. = আসরের পরে হাসপাতালে পৌঁছালাম। | We arrived at the hospital after the Asr prayer. | Wij kwamen na het Asr-gebed bij het ziekenhuis aan.
+p17 نَزَلَتْ أُمُّ يُوسُفَ مِنَ الْمِصْعَدِ وَقَالَتْ: «الْحَمْدُ لِلَّهِ، خَالَتُكَ بِخَيْرٍ الْآنَ». = ইউসুফের মা লিফট থেকে নেমে বললেন: "আলহামদুলিল্লাহ, তোমার খালা এখন ভালো।" | Yusuf's mother came down from the lift and said: “Praise be to Allah, your aunt is well now”. | De moeder van Yusuf kwam uit de lift en zei: “Alle lof aan Allah, je tante maakt het nu goed”.
+p18 دَخَلَ يُوسُفُ عَلَى خَالَتِهِ، وَجَلَسْتُ أَنَا عَلَى الْأَرِيكَةِ مَعَ أَبِيهِ. = ইউসুফ খালার কাছে গেল, আর আমি তার বাবার সঙ্গে সোফায় বসলাম। | Yusuf went in to his aunt, and I sat on the sofa with his father. | Yusuf ging bij zijn tante naar binnen, en ik zat op de bank met zijn vader.
+p19 فِي الْمَسَاءِ رَجَعْنَا بِالْحَافِلَةِ، وَلَمْ نَنْسَ الطَّرِيقَ هَذِهِ الْمَرَّةَ! = সন্ধ্যায় বাসে ফিরলাম, আর এবার পথ ভুলিনি! | In the evening we returned by bus, and we did not forget the way this time! | In de avond gingen wij met de bus terug, en wij vergaten de weg deze keer niet!
+-- sw
+x0 أَيْنَ الْمَدْرَسَةُ، لَوْ سَمَحْتَ؟ = স্কুলটা কোথায়, দয়া করে বলবেন? | Where is the school, please? | Waar is de school, alstublieft?
+x1 هَلِ الْمَسْجِدُ قَرِيبٌ مِنْ هُنَا؟ = মসজিদ কি এখান থেকে কাছে? | Is the mosque near here? | Is de moskee hier dichtbij?
+x2 كَيْفَ أَصِلُ إِلَى الْمَصْرِفِ؟ = ব্যাংকে কীভাবে যাব? | How do I get to the bank? | Hoe kom ik bij de bank?
+x3 أَجِدُ مَدْرَسَةً وَحَدِيقَةً. = একটি স্কুল আর একটি পার্ক দেখছি। | I find a school and a park. | Ik zie een school en een park.
+x4 شَارِعُ الْمَدْرَسَةِ. = স্কুল রোড। | School Street. | Schoolstraat.
+x5 أَنْعَطِفُ يَسَارًا. = বাঁয়ে মোড় নিই। | I turn left. | Ik sla linksaf.
+x6 أَمُرُّ بِمَسْجِدٍ عَلَى يَمِينِي. = ডান পাশে একটি মসজিদ পার হই। | I pass a mosque on my right. | Ik kom langs een moskee aan mijn rechterkant.
+x7 لَوْ سَمَحْتَ، دُلَّنِي عَلَى الطَّرِيقِ إِلَى الْمُسْتَشْفَى. = দয়া করে হাসপাতালের পথটা দেখিয়ে দিন। | Please show me the way to the hospital. | Wijs mij alstublieft de weg naar het ziekenhuis. ♀ لَوْ سَمَحْتِ، دُلِّينِي عَلَى الطَّرِيقِ إِلَى الْمُسْتَشْفَى.
+cn নারীকে বললে: اُعْبُرِي — اِنْعَطِفِي — سِيرِي — اِسْتَمِرِّي — اِتْبَعِينِي — لَا تَعْبُرِي — لَا تَسِيرِي — لَا تَدْخُلِي লক্ষ্য করুন: سَارَ-এর আমর سِرْ, নিষেধ لَا تَسِرْ — মাঝের ي পড়ে যায়; নারীর রূপে ফেরে: سِيرِي। اِسْتَمَرَّ মুদা'আফ: আমর اِسْتَمِرَّ (শেষে যবর), নারীকে اِسْتَمِرِّي। | To a woman: اُعْبُرِي — اِنْعَطِفِي — سِيرِي — اِسْتَمِرِّي — اِتْبَعِينِي — لَا تَعْبُرِي — لَا تَسِيرِي — لَا تَدْخُلِي Notice: the amr of سَارَ is سِرْ, the prohibition لَا تَسِرْ — the middle ي drops; it comes back in the feminine: سِيرِي. اِسْتَمَرَّ is muda'af: amr اِسْتَمِرَّ (fatha at the end), to a woman اِسْتَمِرِّي. | Tegen een vrouw: اُعْبُرِي — اِنْعَطِفِي — سِيرِي — اِسْتَمِرِّي — اِتْبَعِينِي — لَا تَعْبُرِي — لَا تَسِيرِي — لَا تَدْخُلِي Let op: de amr van سَارَ is سِرْ, het verbod لَا تَسِرْ — de middelste ي valt weg; in het vrouwelijk komt hij terug: سِيرِي. اِسْتَمَرَّ is muda'af: amr اِسْتَمِرَّ (fatha aan het eind), tegen een vrouw اِسْتَمِرِّي.
+duo {"q":[["r0","yusuf","man",{"w":1}],["q5","yusuf","ahmad",{"w":1}],["q7","mom","ahmad",{"w":1}]],"c":["c0","c1"],"t":["d3","d12"]}
+img أ ب ت	k1,d11,d12,g7,g8,g9 ; أجرة	c0b

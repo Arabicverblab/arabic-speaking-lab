@@ -1,0 +1,119 @@
+### 6 مَلَابِسِي rt:أَيَّ ثَوْبٍ أَخْتَارُ؟
+-- know
+k0 هَذَا قَمِيصٌ. = এটি একটি শার্ট। | This is a shirt. | Dit is een overhemd.
+k1 هَذَا سِرْوَالٌ. = এটি একটি প্যান্ট। | These are trousers. | Dit is een broek.
+k2 هَذَا ثَوْبٌ. = এটি একটি লম্বা জামা (জুব্বা)। | This is a long robe (jubba). | Dit is een lang gewaad (jubba).
+k3 هَذِهِ عَبَاءَةٌ. = এটি একটি বোরকা। | This is an abaya. | Dit is een abaya.
+k4 هَذَا حِجَابٌ. = এটি একটি হিজাব। | This is a hijab. | Dit is een hidjab.
+k5 هَذِهِ طَاقِيَّةٌ. = এটি একটি টুপি। | This is a cap. | Dit is een kalotje.
+k6 هَذَا مِعْطَفٌ. = এটি একটি কোট। | This is a coat. | Dit is een jas.
+k7 هَذَا جَوْرَبٌ. = এটি একটি মোজা। | This is a sock. | Dit is een sok.
+k8 هَذَا حِذَاءٌ. = এটি একজোড়া জুতা। | This is a pair of shoes. | Dit is een paar schoenen.
+k9 هَذَا حِزَامٌ، وَهَذَا زِرٌّ. = এটি একটি বেল্ট, আর এটি একটি বোতাম। | This is a belt, and this is a button. | Dit is een riem, en dit is een knoop.
+k10 ثَوْبٌ أَبْيَضُ = সাদা জামা | a white robe | een wit gewaad
+k10f طَاقِيَّةٌ بَيْضَاءُ = সাদা টুপি | a white cap | een wit mutsje
+k11 حِذَاءٌ أَسْوَدُ = কালো জুতা | black shoes | zwarte schoenen
+k11f عَبَاءَةٌ سَوْدَاءُ = কালো বোরকা | a black abaya | een zwarte abaya
+k12 قَمِيصٌ أَحْمَرُ = লাল শার্ট | a red shirt | een rood overhemd
+k12f وَرَقَةٌ حَمْرَاءُ = লাল কাগজ | a red sheet of paper | een rood papier
+k13 سِرْوَالٌ أَزْرَقُ = নীল প্যান্ট | blue trousers | een blauwe broek
+k13f حَقِيبَةٌ زَرْقَاءُ = নীল ব্যাগ | a blue bag | een blauwe tas
+k14 حِزَامٌ أَخْضَرُ = সবুজ বেল্ট | a green belt | een groene riem
+k14f مِنْشَفَةٌ خَضْرَاءُ = সবুজ তোয়ালে | a green towel | een groene handdoek
+k15 مِعْطَفٌ كَبِيرٌ = বড় কোট | a big coat | een grote jas
+k15f مِرْآةٌ صَغِيرَةٌ = ছোট আয়না | a small mirror | een kleine spiegel
+k16 ثَوْبٌ طَوِيلٌ = লম্বা জামা | a long robe | een lang gewaad
+k16f عَبَاءَةٌ قَصِيرَةٌ = খাটো বোরকা | a short abaya | een korte abaya
+k17 قَمِيصٌ وَاسِعٌ = ঢিলা শার্ট | a loose shirt | een wijd overhemd
+k17f عَبَاءَةٌ ضَيِّقَةٌ = আঁটসাঁট বোরকা | a tight abaya | een strakke abaya
+-- do
+d0 أَبْحَثُ عَنْ ثَوْبٍ نَظِيفٍ. = আমি একটি পরিষ্কার জামা খুঁজি। | I look for a clean shirt. | Ik zoek een schoon overhemd.
+d1 أَخْتَارُ الثَّوْبَ الْأَبْيَضَ. = আমি সাদা জামাটি বেছে নিই। | I choose the white shirt. | Ik kies het witte overhemd.
+d2 أَكْوِي الثَّوْبَ. = আমি জামাটি ইস্ত্রি করি। | I iron the shirt. | Ik strijk het overhemd.
+d3 أَلْبَسُ السِّرْوَالَ، ثُمَّ الثَّوْبَ. = আমি পায়জামা পরি, তারপর জামা। | I put on my trousers, then my shirt. | Ik trek mijn broek aan en dan mijn overhemd.
+d4 أُزَرِّرُ الْأَزْرَارَ. = আমি বোতামগুলো লাগাই। | I do up the buttons. | Ik doe de knopen dicht.
+d5 أَلْبَسُ طَاقِيَّةً بَيْضَاءَ. = আমি একটি সাদা টুপি পরি। | I put on a white cap. | Ik zet een wit kalotje op. ♀ أَلْبَسُ حِجَابًا أَبْيَضَ. ♀T আমি একটা সাদা হিজাব পরি। | I put on a white headscarf. | Ik doe een witte hoofddoek om.
+d6 أَلْبَسُ الْجَوَارِبَ. = আমি মোজা পরি। | I put on my socks. | Ik trek mijn sokken aan.
+d7 أَنْتَعِلُ الْحِذَاءَ الْأَسْوَدَ، وَأَبْدَأُ بِالْيُمْنَى. = আমি কালো জুতা পরি, ডান পা দিয়ে শুরু করি। | I put on my black shoes, starting with the right foot. | Ik trek mijn zwarte schoenen aan en begin met de rechtervoet.
+d8 أَخْلَعُ الْحِذَاءَ، وَأَبْدَأُ بِالْيُسْرَى. = আমি জুতা খুলি, বাম পা দিয়ে শুরু করি। | I take off my shoes, starting with the left foot. | Ik trek mijn schoenen uit en begin met de linkervoet.
+d9 أَفُكُّ الْأَزْرَارَ. = আমি বোতামগুলো খুলি। | I undo the buttons. | Ik maak de knopen los.
+d10 أُبَدِّلُ مَلَابِسِي. = আমি পোশাক বদলাই। | I change my clothes. | Ik kleed me om.
+d11 أُعَلِّقُ الثَّوْبَ الْجَدِيدَ. = আমি নতুন জামাটি ঝুলিয়ে রাখি। | I hang up the new shirt. | Ik hang het nieuwe overhemd op.
+d12 أَغْسِلُ الْقَمِيصَ الْوَسِخَ. = আমি ময়লা শার্টটি ধুই। | I wash the dirty shirt. | Ik was het vieze overhemd.
+d13 أَنْشُرُ الْقَمِيصَ فِي الشَّمْسِ. = আমি শার্টটি রোদে মেলে দিই। | I hang the shirt out in the sun. | Ik hang het overhemd in de zon.
+d14 أَطْوِي السِّرْوَالَ النَّظِيفَ. = আমি পরিষ্কার প্যান্টটি ভাঁজ করি। | I fold the clean trousers. | Ik vouw de schone broek op.
+-- qa
+q0a مَا لَوْنُ ثَوْبِكَ؟ = তোমার জামার রং কী? | What colour is your shirt? | Welke kleur heeft je overhemd? ♀ مَا لَوْنُ ثَوْبِكِ؟
+q0b ثَوْبِي أَبْيَضُ. = আমার জামা সাদা। | My shirt is white. | Mijn overhemd is wit.
+q1a هَلْ عَبَاءَتُكِ جَدِيدَةٌ؟ = (নারীকে) তোমার বোরকা কি নতুন? | (To a woman) Is your abaya new? | (Tegen een vrouw) Is je abaya nieuw?
+q1b نَعَمْ، عَبَاءَتِي جَدِيدَةٌ. = হ্যাঁ, নতুন। | Yes, it's new. | Ja, nieuw.
+q2a أَيُّ لَوْنٍ يُعْجِبُكَ؟ = কোন রং তোমার ভালো লাগে? | Which colour do you like? | Welke kleur vind je mooi? ♀ أَيُّ لَوْنٍ يُعْجِبُكِ؟
+q2b يُعْجِبُنِي اللَّوْنُ الْأَزْرَقُ. = নীল রং। | Blue. | Blauw.
+q3a هَلِ السِّرْوَالُ وَاسِعٌ؟ = প্যান্টটি কি ঢিলা? | Are the trousers loose? | Zit de broek ruim?
+q3b لَا، السِّرْوَالُ ضَيِّقٌ. = না, প্যান্টটি আঁটসাঁট। | No, they're tight. | Nee, hij zit krap.
+q4a مَتَى تَكْوِي مَلَابِسَكَ؟ = কখন পোশাক ইস্ত্রি করো? | When do you iron your clothes? | Wanneer strijk je je kleren? ♀ مَتَى تَكْوِينَ مَلَابِسَكِ؟
+q4b أَكْوِي مَلَابِسِي فِي الْمَسَاءِ. = সন্ধ্যায়। | In the evening. | 's Avonds.
+-- cmd
+c0a اِلْبَسِ الْمِعْطَفَ. = কোট পরো | Put on your coat | Trek je jas aan ♀ اِلْبَسِي الْمِعْطَفَ.
+c0b لَا تَلْبَسِ الْقَمِيصَ الْوَسِخَ. = ময়লা শার্ট পোরো না | don't wear a dirty shirt | draag geen vies overhemd ♀ لَا تَلْبَسِي الْقَمِيصَ الْوَسِخَ.
+c1a اِخْتَرْ لَوْنًا جَمِيلًا. = সুন্দর একটি রং বেছে নাও | Choose a nice colour | Kies een mooie kleur ♀ اِخْتَارِي لَوْنًا جَمِيلًا.
+c1b لَا تَخْتَرِ اللَّوْنَ الْأَحْمَرَ. = লাল রং বেছো না | don't choose red | kies geen rood ♀ لَا تَخْتَارِي اللَّوْنَ الْأَحْمَرَ.
+c2a زَرِّرْ قَمِيصَكَ. = শার্টের বোতাম লাগাও | Do up your shirt buttons | Doe de knopen van je overhemd dicht ♀ زَرِّرِي قَمِيصَكِ.
+c2b لَا تَفُكَّ الْأَزْرَارَ. = বোতাম খুলো না | don't undo the buttons | maak de knopen niet open ♀ لَا تَفُكِّي الْأَزْرَارَ.
+c3a اِرْبِطْ حِذَاءَكَ. = জুতার ফিতা বাঁধো | Tie your shoelaces | Strik je veters ♀ اِرْبِطِي حِذَاءَكِ.
+c3b لَا تَخْلَعْ حِذَاءَكَ هُنَا. = এখানে জুতা খুলো না | don't take your shoes off here | trek je schoenen hier niet uit ♀ لَا تَخْلَعِي حِذَاءَكِ هُنَا.
+c4a اُنْشُرِ الْمَلَابِسَ فِي الشَّمْسِ. = পোশাক রোদে মেলে দাও | Hang the clothes out in the sun | Hang de kleren in de zon ♀ اُنْشُرِي الْمَلَابِسَ فِي الشَّمْسِ.
+c4b لَا تَكْوِ الْحِجَابَ. = হিজাব ইস্ত্রি কোরো না | don't iron the hijab | strijk de hidjab niet ♀ لَا تَكْوِي الْحِجَابَ.
+-- req
+r0a اِكْوِي قَمِيصِي، مِنْ فَضْلِكِ. = (নারীকে) অনুগ্রহ করে আমার শার্টটা ইস্ত্রি করে দাও। | (To a woman) Please iron my shirt for me. | (Tegen een vrouw) Wil je mijn overhemd strijken, alsjeblieft?
+r0b بِكُلِّ سُرُورٍ. = সানন্দে। | With pleasure. | Graag.
+r1a أَعْطِنِي الْحِزَامَ الْأَسْوَدَ، لَوْ سَمَحْتَ. = দয়া করে কালো বেল্টটা দাও। | Please give me the black belt. | Geef me de zwarte riem, alsjeblieft. ♀ أَعْطِينِي الْحِزَامَ الْأَسْوَدَ، لَوْ سَمَحْتِ.
+r1b تَفَضَّلْ. = এই নাও। | Here you are. | Alsjeblieft. ♀ تَفَضَّلِي.
+r2a هَلْ أَلْبَسُ مِعْطَفَكَ؟ = তোমার কোটটা কি পরতে পারি? | May I wear your coat? | Mag ik je jas aan? ♀ هَلْ أَلْبَسُ مِعْطَفَكِ؟
+r2b بِالطَّبْعِ. = অবশ্যই। | Of course. | Natuurlijk.
+r3a اِخْتَارِي لِي لَوْنًا، مِنْ فَضْلِكِ. = (নারীকে) আমার জন্য একটা রং বেছে দাও। | (To a woman) Choose a colour for me. | (Tegen een vrouw) Kies een kleur voor me.
+r3b الْأَزْرَقُ مُنَاسِبٌ لَكَ. = নীল তোমাকে মানায়। | Blue suits you. | Blauw staat je goed. ♀ الْأَزْرَقُ مُنَاسِبٌ لَكِ.
+-- dlg
+g0(مَرْيَمُ) مَا شَاءَ اللَّهُ! ثَوْبُكَ جَمِيلٌ. = মাশাআল্লাহ! তোমার জামাটা সুন্দর। | MashaAllah! Your thobe is lovely. | MashaAllah! Je gewaad is mooi. SA مَا شَاءَ الله! ثُوبَكْ حِلُو.
+g1(أَحْمَدُ) شُكْرًا. هَذَا ثَوْبٌ جَدِيدٌ لِلْجُمُعَةِ. = ধন্যবাদ। এটা জুমআর জন্য নতুন জামা। | Thanks. This is a new thobe for Jumu'ah. | Dank je. Dit is een nieuw gewaad voor het vrijdaggebed. SA مَشْكُورَة. هَذَا ثُوبْ جَدِيدْ لِلْجُمْعَة.
+g2(مَرْيَمُ) وَالطَّاقِيَّةُ؟ = আর টুপি? | And the cap? | En de kalotje? SA وِالطَّاقِيَّة؟
+g3(أَحْمَدُ) أَلْبَسُ الطَّاقِيَّةَ الْبَيْضَاءَ. = সাদা টুপিটা পরব। | I'll wear the white cap. | Ik zet het witte kalotje op. SA أَلْبِسْ الطَّاقِيَّة الْبِيضَا.
+g4(مَرْيَمُ) وَأَنَا… أَيَّ عَبَاءَةٍ أَلْبَسُ؟ = আর আমি… কোন বোরকাটা পরব? | And me… which abaya shall I wear? | En ik… welke abaya trek ik aan? SA وَأَنَا… أَيّْ عَبَايَة أَلْبِس؟
+g5(أَحْمَدُ) عِنْدَكِ عَبَاءَةٌ سَوْدَاءُ وَعَبَاءَةٌ زَرْقَاءُ. = তোমার একটা কালো বোরকা আর একটা নীল বোরকা আছে। | You have a black abaya and a blue abaya. | Je hebt een zwarte abaya en een blauwe abaya. SA عِنْدِكْ عَبَايَة سُودَا وْعَبَايَة زَرْقَا.
+g6(مَرْيَمُ) الْعَبَاءَةُ الزَّرْقَاءُ ضَيِّقَةٌ قَلِيلًا. = নীল বোরকাটা একটু আঁটসাঁট। | The blue abaya is a little tight. | De blauwe abaya zit een beetje strak. SA الْعَبَايَة الزَّرْقَا ضَيْقَة شْوَيّ.
+g7(أَحْمَدُ) اِخْتَارِي السَّوْدَاءَ؛ الْعَبَاءَةُ السَّوْدَاءُ وَاسِعَةٌ. = কালোটা বেছে নাও; কালো বোরকাটা ঢিলা। | Choose the black one; the black abaya is loose. | Kies de zwarte; de zwarte abaya zit ruim. SA اخْتَارِي السُّودَا؛ الْعَبَايَة السُّودَا وَاسْعَة.
+g8(مَرْيَمُ) صَحِيحٌ. وَالْحِجَابُ؟ أَسْوَدُ أَمْ أَزْرَقُ؟ = ঠিক। আর হিজাব? কালো না নীল? | True. And the hijab? Black or blue? | Klopt. En de hoofddoek? Zwart of blauw? SA صَحّ. وِالطَّرْحَة؟ سُودَا وَلَّا زَرْقَا؟
+g9(أَحْمَدُ) الْحِجَابُ الْأَزْرَقُ مُنَاسِبٌ. = নীল হিজাবটা মানানসই। | The blue hijab goes well. | De blauwe hoofddoek past goed. SA الطَّرْحَة الزَّرْقَا مُنَاسْبَة.
+g10(مَرْيَمُ) حَسَنًا. أَيْنَ حِذَائِي؟ = আচ্ছা। আমার জুতা কোথায়? | All right. Where are my shoes? | Goed. Waar zijn mijn schoenen? SA طَيِّب. وِينْ جَزْمَتِي؟
+g11(أَحْمَدُ) حِذَاؤُكِ هُنَا. = তোমার জুতা এখানে। | Your shoes are here. | Je schoenen zijn hier. SA جَزْمَتِكْ هِنَا.
+g12(مَرْيَمُ) شُكْرًا. أَنَا جَاهِزَةٌ! = ধন্যবাদ। আমি প্রস্তুত! | Thanks. I'm ready! | Dank je. Ik ben klaar! SA مَشْكُور. أَنَا جَاهْزَة!
+g13(أَحْمَدُ) هَيَّا بِنَا! وَابْدَئِي بِالْيُمْنَى. = চলো যাই! আর ডান দিক থেকে শুরু কোরো। | Let's go! And start with the right foot. | Kom, we gaan! En begin met rechts. SA يَلَّا! وِابْدِي بِالْيِمِين.
+-- story
+p0 الْيَوْمَ يَوْمُ الْجُمُعَةِ. = আজ শুক্রবার। | Today is Friday. | Vandaag is het vrijdag.
+p1 أَسْتَحِمُّ وَأَقُصُّ أَظَافِرِي، ثُمَّ أَفْتَحُ حَقِيبَةَ الْمَلَابِسِ. = গোসল করি ও নখ কাটি, তারপর পোশাকের ব্যাগ খুলি। | I shower and cut my nails, then I open the clothes bag. | Ik douche en knip mijn nagels, daarna open ik de kledingtas.
+p2 عِنْدِي ثَوْبٌ أَبْيَضُ وَقَمِيصٌ أَزْرَقُ وَقَمِيصٌ أَخْضَرُ. = আমার একটি সাদা জুব্বা, একটি নীল শার্ট ও একটি সবুজ শার্ট আছে। | I have a white robe, a blue shirt and a green shirt. | Ik heb een wit gewaad, een blauw overhemd en een groen overhemd.
+p3 الْقَمِيصُ الْأَزْرَقُ جَمِيلٌ، لَكِنَّهُ وَسِخٌ. = নীল শার্টটি সুন্দর, কিন্তু ময়লা। | The blue shirt is beautiful, but it is dirty. | Het blauwe overhemd is mooi, maar het is vuil.
+p4 وَالْقَمِيصُ الْأَخْضَرُ ضَيِّقٌ. = আর সবুজটি আঁটসাঁট। | And the green shirt is tight. | En het groene overhemd is te strak.
+p5 أَخْتَارُ الثَّوْبَ الْأَبْيَضَ. = আমি সাদা জুব্বাটি বেছে নিই। | I choose the white robe. | Ik kies het witte gewaad.
+p6 أَكْوِي الثَّوْبَ، وَأُزَرِّرُ الْأَزْرَارَ، وَأَنْظُرُ فِي الْمِرْآةِ. = জুব্বা ইস্ত্রি করি, বোতাম লাগাই এবং আয়নায় তাকাই। | I iron the robe, do up the buttons and look in the mirror. | Ik strijk het gewaad, doe de knopen dicht en kijk in de spiegel.
+p7 الثَّوْبُ نَظِيفٌ وَوَاسِعٌ، الْحَمْدُ لِلَّهِ! = জুব্বাটি পরিষ্কার ও ঢিলা, আলহামদুলিল্লাহ! | The robe is clean and loose, praise be to Allah! | Het gewaad is schoon en ruim, alle lof aan Allah!
+p8 أُمَشِّطُ شَعْرِي، وَأَلْبَسُ طَاقِيَّةً بَيْضَاءَ وَجَوْرَبًا أَسْوَدَ. = চুল আঁচড়াই, একটি সাদা টুপি ও কালো মোজা পরি। | I comb my hair and put on a white cap and black socks. | Ik kam mijn haar en doe een wit mutsje en zwarte sokken aan.
+p9 ثُمَّ أَبْحَثُ عَنْ حِذَائِي، وَأَنْتَعِلُهُ، وَأَبْدَأُ بِالْيُمْنَى. = তারপর জুতা খুঁজে ডান পা দিয়ে শুরু করে পরি। | Then I look for my shoes and put them on, starting with the right. | Dan zoek ik mijn schoenen en trek ze aan, te beginnen met rechts.
+p10 بَعْدَ الصَّلَاةِ أَخْلَعُ الثَّوْبَ وَأُعَلِّقُهُ، وَأُبَدِّلُ مَلَابِسِي. = নামাজের পরে জুব্বা খুলে ঝুলিয়ে রাখি এবং পোশাক বদলাই। | After the prayer I take off the robe and hang it up, and I change my clothes. | Na het gebed trek ik het gewaad uit en hang het op, en ik kleed me om.
+p11 أَلْبَسُ سِرْوَالًا قَدِيمًا، وَأَغْسِلُ الْقَمِيصَ الْأَزْرَقَ بِالصَّابُونِ، ثُمَّ أَنْشُرُهُ فِي الشَّمْسِ. = একটি পুরোনো পায়জামা পরি, সাবান দিয়ে নীল শার্টটি ধুই, তারপর রোদে মেলে দিই। | I put on old trousers and wash the blue shirt with soap, then I hang it out in the sun. | Ik trek een oude broek aan en was het blauwe overhemd met zeep, daarna hang ik het in de zon.
+p12 فِي الْمَسَاءِ أَطْوِي الْمَلَابِسَ النَّظِيفَةَ وَأَضَعُهَا فِي الْحَقِيبَةِ. = সন্ধ্যায় পরিষ্কার পোশাক ভাঁজ করে ব্যাগে রাখি। | In the evening I fold the clean clothes and put them in the bag. | ’s Avonds vouw ik de schone kleren op en leg ze in de tas.
+p13 أُرَتِّبُ الْأَلْوَانَ أَيْضًا: الْأَبْيَضُ هُنَا، وَالْأَسْوَدُ وَالْأَزْرَقُ هُنَاكَ. = রংগুলোও গোছাই: সাদা এখানে, কালো ও নীল ওখানে। | I sort the colours too: white here, and black and blue there. | Ik sorteer ook de kleuren: wit hier, en zwart en blauw daar.
+p14 الْمِعْطَفُ الطَّوِيلُ لِلْمَطَرِ، وَالثَّوْبُ الْجَدِيدُ لِلْجُمُعَةِ. = লম্বা কোটটি বৃষ্টির জন্য, আর নতুন জুব্বা জুমআর জন্য। | The long coat is for the rain, and the new robe is for Friday. | De lange jas is voor de regen, en het nieuwe gewaad is voor de vrijdag.
+p15 وَأَنْتَ، أَيُّ لَوْنٍ يُعْجِبُكَ؟ = আর তোমার কোন রং ভালো লাগে? | And you, which colour do you like? | En jij, welke kleur vind jij mooi? ♀ وَأَنْتِ، أَيُّ لَوْنٍ يُعْجِبُكِ؟
+-- sw
+x0 قَمِيصِي أَزْرَقُ. = আমার শার্ট নীল। | My shirt is blue. | Mijn overhemd is blauw.
+x1 أَخْتَارُ الْقَمِيصَ الْأَزْرَقَ. = আমি নীল শার্টটি বেছে নিই। | I choose the blue shirt. | Ik kies het blauwe overhemd.
+x2 أَكْوِي السِّرْوَالَ. = আমি প্যান্টটি ইস্ত্রি করি। | I iron the trousers. | Ik strijk de broek.
+x3 أَلْبَسُ الْمِعْطَفَ. = আমি কোটটি পরি। | I put on the coat. | Ik trek de jas aan.
+x4 أُعَلِّقُ الْمِعْطَفَ الْجَدِيدَ. = আমি নতুন কোটটি ঝুলিয়ে রাখি। | I hang up the new coat. | Ik hang de nieuwe jas op.
+x5 أَغْسِلُ الثَّوْبَ الْوَسِخَ. = আমি ময়লা জামাটি ধুই। | I wash the dirty robe. | Ik was het vuile gewaad.
+x6 يُعْجِبُنِي اللَّوْنُ الْأَخْضَرُ. = সবুজ রং আমার ভালো লাগে। | I like the colour green. | Ik vind de kleur groen mooi.
+x7 أَعْطِنِي الْمِعْطَفَ، لَوْ سَمَحْتَ. = দয়া করে কোটটা দাও। | Give me the coat, please. | Geef me de jas, alsjeblieft. ♀ أَعْطِينِي الْمِعْطَفَ، لَوْ سَمَحْتِ.
+cn নারীকে বললে: اِلْبَسِي — اِخْتَارِي — زَرِّرِي — لَا تَفُكِّي — لَا تَكْوِي লক্ষ্য করুন: পুরুষের আমরে মাঝের আলিফ পড়ে যায়, নারীর রূপে ফিরে আসে (পাঠ ৪); শেষের ي পড়ে গেলে নারীর রূপে যমীরের ي যুক্ত হয় (পাঠ ২): اِخْتَرْ ← اِخْتَارِي        اِكْوِ ← اِكْوِي | To a woman: اِلْبَسِي — اِخْتَارِي — زَرِّرِي — لَا تَفُكِّي — لَا تَكْوِي Notice: in the masculine amr the middle alif drops and comes back in the feminine (lesson 4); when the final ي drops, the feminine form takes the ي of the damir (lesson 2): اِخْتَرْ ← اِخْتَارِي اِكْوِ ← اِكْوِي | Tegen een vrouw: اِلْبَسِي — اِخْتَارِي — زَرِّرِي — لَا تَفُكِّي — لَا تَكْوِي Let op: in de mannelijke amr valt de middelste alif weg en komt in het vrouwelijk terug (les 4); valt de laatste ي weg, dan krijgt de vrouwelijke vorm de ي van het damir (les 2): اِخْتَرْ ← اِخْتَارِي اِكْوِ ← اِكْوِي
+duo {"q":[["r1","ahmad","yusuf",{"w":1}],["q0","yusuf","ahmad",{"w":1}],["q2","yusuf","ahmad",{"w":1}]],"c":["c0","c1"],"t":["d1","d8"]}
+img الْجُمُعَة	p0

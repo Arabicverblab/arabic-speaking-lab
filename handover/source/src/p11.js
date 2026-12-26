@@ -1,0 +1,118 @@
+/* পাঠ ১১ : অতিথি */
+const M = d => PX('me', Object.assign({ x: 62, y: 172, k: 1 }, d));
+const Q = (w, x, d) => pp(PX(w, Object.assign({ x, y: 172, k: .92 }, d)));
+const rel = (p, w) => (x) => headOf(p, x, 116, .62) + W(`M${x} 82V94`, '#546E7A', 4) + Q(w, x, { y: 170, k: .72, f: 'laugh' });
+const bellR = (x, y, k) => o('bell', x, y, k) + ring(x, y - 46 * k, k * 1.1);
+/* খোলা দরজায় অতিথি (ডানে), আমরা বাঁয়ে */
+const atDoor = (bg, us, gs, x = '') => sc(bg, `<g transform="translate(182 172) scale(1.5)">` + R(-36, -108, 72, 108, 3, '#5D4037') + sky('day', -30, -102, 60, 88, 1) + R(-30, -20, 60, 20, 0, '#A5D6A7') + '</g>', gs.map(pp).join(''), us.map(pp).join(''), x);
+const Gs = (d = {}) => [PX('amm', Object.assign({ x: 166, y: 170, k: .84, look: [-1, 0] }, d)), PX('hamza', { x: 206, y: 170, k: .94, look: [-1, 0] })];
+const We = (d = {}, e = {}) => [PX('dad', Object.assign({ x: 34, y: 172, k: .84, look: [1, 0] }, e)), PX('me', Object.assign({ x: 82, y: 174, k: .84, look: [1, 0] }, d))];
+const knock = (x, y) => W(`M${x} ${y}l9 -7M${x + 2} ${y + 11}h11M${x} ${y + 22}l9 7`, '#FFB300', 4);
+const S = {
+  k0: () => sc('yel', pp(PX('man', { x: 120, y: 172, k: 1.12, f: 'laugh', R: [172, 80], L: [92, 122] })), o('gift', 84, 134, .46), o('door', 206, 172, 1.1), heart(56, 50, 11)),
+  k1: () => wrap('blue', pan(2) + rel('dad', 'amm')(62) + rel('dad', 'aunt')(180)),
+  k2: () => wrap('pink', pan(2) + rel('mom', 'khal')(62) + rel('mom', 'khala')(180)),
+  k3: () => sc('mint', o('home', 60, 172, .92), o('home', 184, 172, .92), W('M122 172V140M112 172V146M132 172V146M106 156H138', '#fff', 5), pp(PX('jar', { x: 184, y: 176, k: .74, f: 'laugh', L: [150, 88] })), arrow(184, 52, 184, 72, 0)),
+  k4: () => s0('sky', n1(60, 20, '١'), n1(180, 20, '٢'), W('M120 20V160', '#fff', 4), o('home', 60, 156, 1.02), o('majlis', 180, 152, 1.06)),
+  k5: () => s0('yel', n1(60, 20, '١'), n1(180, 20, '٢'), W('M120 20V160', '#fff', 4), o('sofa', 60, 138, .92), bellR(180, 146, .92)),
+  k6: () => big('blue', 'gift', 1.42),
+  k7: () => s0('mint', pan(3), o('dates', 42, 142, .68), o('coffee', 120, 146, .68), o('sweets', 198, 142, .64)),
+  d0: () => sc('yel', bellR(196, 84, .74), Q('maryam', 126, { f: 'wow', look: [1, -.3], R: [148, 82] }), pp(M({ x: 58, f: 'wow', look: [1, -.3], R: [80, 84] }))),
+  d1: () => sc('blue', opn(184, 170, 1.22, sky('day', -30, -106, 60, 88, 1) + R(-30, -20, 60, 20, 0, '#A5D6A7')), Q('maryam', 42, { k: .86, look: [1, 0] }), pp(M({ x: 88, look: [1, 0], L: [118, 106], R: [122, 96] }))),
+  d2: () => atDoor('mint', We({ f: 'laugh', L: [62, 104], R: [118, 104] }, { f: 'laugh', R: [60, 90] }), Gs({ f: 'laugh', L: [140, 96] }), ''),
+  d3: () => atDoor('pch', We({ f: 'talk', R: [112, 88] }, { f: 'talk' }), Gs({ f: 'laugh' }), bubI(78, 66, ['h', duaI, 's'], 1)),
+  d4: () => sc('lil', o('majlis', 194, 156, 1.02), Q('amm', 120, { k: .84, walk: 1, look: [1, 0] }), Q('hamza', 84, { k: .9, walk: 1, look: [1, 0] }), pp(M({ x: 40, look: [1, 0], R: [66, 88], k: .92 })), arrow(104, 40, 148, 44, -.3)),
+  d5: () => sc('yel', sofaB(160, 172, .92), pp(PX('amm', { x: 156, y: 162, k: .9, sit: -1, look: [-1, 0], f: 'laugh' })), pp(M({ x: 46, look: [1, 0], L: [70, 108], R: [104, 116] })), arrow(156, 24, 156, 50, 0)),
+  d6: () => sc('mint', sofaB(120, 172, 1.24), pp(PX('amm', { x: 172, y: 160, k: .9, sit: -1, look: [-1, 0] })), pp(M({ x: 72, y: 160, k: .92, sit: 1, f: 'talk', look: [1, 0], R: [106, 108] })), bubI(80, 60, [famI, '?'], 1)),
+  d7: () => sc('pink', pp(PX('amm', { x: 192, y: 172, k: .94, f: 'laugh', look: [-1, 0], L: [158, 112] })), (() => { const p = M({ x: 58, f: 'talk', look: [1, 0], L: [88, 122], R: [120, 116] }); return p.b + o('gift', 108, 128, .5) + p.a; })(), bubI(66, 60, [duaI, 'h', headOf('amm', 0, 42, .52)], 1)),
+  d8: () => sc('yel', dtab(36, 214, 132), `<g transform="translate(92 62) rotate(34) scale(1)">${at(6, 44, O.coffee().replace(/<path d="M30 -20[^>]*>|<ellipse[^>]*>/g, ''), 1)}</g>`, W('M140 82Q152 88 152 112', '#5D3317', 6), at(152, 128, P('M-20 -30H20L14 0H-14z', '#fff', '#90A4AE', 2.4) + E(0, -29, 17, 4, '#4E2A14'), 1), steam(172, 96)),
+  d9: () => sc('mint', sofaB(180, 172, .74), pp(PX('amm', { x: 188, y: 163, k: .82, sit: -1, look: [-1, 0], f: 'laugh' })), (() => { const p = M({ x: 58, look: [1, .2], L: [76, 118], R: [120, 118] }); return p.b + tray(102, 116, .92, 'dates', 'sweets') + p.a; })()),
+  d10: () => sc('blue', Q('hamza', 186, { k: 1.3, f: 'laugh', look: [-1, 0], L: [150, 112] }), (() => { const p = M({ x: 58, f: 'laugh', look: [1, 0], L: [78, 122], R: [118, 116] }); return p.b + o('sweets', 110, 120, .5) + p.a; })(), heart(122, 52, 13), heart(150, 72, 9)),
+  d11: () => atDoor('lil', [PX('me', { x: 66, y: 174, k: .96, look: [1, 0], f: 'laugh', R: [98, 74] })], [PX('amm', { x: 166, y: 170, k: .84, look: [-1, 0], f: 'laugh', L: [142, 88] }), PX('hamza', { x: 206, y: 170, k: .94, walk: 1, look: [1, 0] })], bubI(74, 58, ['wave', 'h'], 1)),
+  d12: () => sc('pch', winS('eve', 20, 22, 48, 40), o('door', 180, 170, 1.34), pp(M({ x: 104, look: [1, 0], R: [148, 104], L: [140, 112] })), arrow(118, 34, 160, 30, -.25), ok(214, 30, 12)),
+
+  q0a: () => duo('blue', { w: 'dad', say: [headOf('amm', 0, 42, .46), 'door:.34', '?'], R: [90, 100] }, { w: 'ahmad' }, { mid: o('door', 124, 172, .8) }),
+  q0b: () => sc('blue', `<g transform="translate(164 172) scale(1.5)">${R(-36, -108, 72, 108, 3, '#5D4037') + sky('day', -30, -102, 60, 88, 1) + R(-30, -20, 60, 20, 0, '#A5D6A7')}</g>`, pp(PX('amm', { x: 146, y: 170, k: .84, look: [-1, 0], f: 'laugh', L: [122, 84] })), pp(PX('hamza', { x: 188, y: 170, k: .94, look: [-1, 0] })), Q('ahmad', 48, { f: 'talk', look: [1, 0], R: [84, 96] })),
+  q1a: () => duo('yel', { w: 'mom', say: ['door:.34', '<g>' + W('M-10 -10l7 6M-13 0h9M-10 10l7 -6', '#FFB300', 4) + '</g>', headOf('amm', 0, 42, .46), '?'], R: [90, 100] }, { w: 'ahmad' }, { mid: o('door', 124, 172, .8) + knock(150, 100) }),
+  q1b: () => sc('yel', o('door', 92, 170, 1.24), pp(PX('jar', { x: 170, y: 172, k: 1, look: [-1, 0], L: [134, 96] })), W('M126 84l-8 -6M122 96h-9M126 108l-8 6', '#FFB300', 4), o('home', 218, 96, .38)),
+  q2a: () => duo('pink', { w: 'maryam', say: ['plate:.36', '>', guestI, '?'], R: [98, 104] }, { w: 'mom' }),
+  q2b: () => duo('pink', { w: 'maryam' }, { w: 'mom', say: ['tea:.36', '+', 'dates:.38'], L: [150, 104] }),
+  q3a: () => duo('mint', { w: 'ahmad', say: ['coffee:.34', '?', 'tea:.36'], R: [98, 100] }, { w: 'amm' }),
+  q3b: () => duo('mint', { w: 'ahmad' }, { w: 'amm', f: 'laugh', say: ['tea:.38', 'palm'], L: [150, 104] }),
+  q4a: () => duo('blue', { w: 'yusuf', say: ['clock', '>', headOf('khal', 0, 42, .52), '?'], R: [98, 116] }, { w: 'ahmad' }),
+  q4b: () => duo('blue', { w: 'yusuf' }, { w: 'ahmad', say: ['calw:.38', '>', headOf('khal', 0, 42, .52)], L: [150, 104] }),
+  q5a: () => duo('lil', { w: 'maryam', say: ['day', '>', headOf('gma', 0, 42, .52), '?'], R: [98, 104] }, { w: 'dad' }),
+  q5b: () => duo('lil', { w: 'maryam' }, { w: 'dad', say: ['n', 'n:day', 'calw:.38', headOf('gma', 0, 42, .52)], L: [150, 104] }),
+  q6a: () => duo('yel', { w: 'amm', say: [famI, ':)', '?'], R: [98, 100] }, { w: 'ahmad' }),
+  q6b: () => duo('yel', { w: 'amm' }, { w: 'ahmad', f: 'laugh', say: [famI, 'thumb', duaI], L: [170, 104], R: [196, 104] }),
+  q7a: () => duo('pch', { w: 'yusuf', say: ['clock', headOf('amm', 0, 42, .46), '>', 'home:.34', '?'], R: [98, 116] }, { w: 'ahmad' }),
+  q7b: () => s0('pch', sky('eve', 0, 0, 240, 180, 0), R(0, 146, 240, 40, 0, '#5D4037'), o('home', 182, 158, 1.0), pp(PX('amm', { x: 76, y: 170, k: .96, walk: 1, look: [1, 0] })), arrow(98, 74, 132, 74, -.2)),
+  q8a: () => duo('mint', { w: 'amm', say: [guestI, 'h', '?'], R: [98, 100] }, { w: 'ahmad', x: 206 }, { mid: Q('maryam', 158, { k: .84, look: [-1, 0] }) }),
+  q8b: () => duo('mint', { w: 'amm' }, { w: 'ahmad', x: 206, f: 'laugh', say: ['y', 'h', guestI, 'h'] }, { mid: Q('maryam', 158, { k: .84, look: [-1, 0], f: 'laugh', L: [138, 92], R: [178, 92] }) }),
+
+  c0a: () => cm('ok', o('door', 204, 172, .96) + pp(PX('yusuf', { x: 142, y: 172, k: .9, f: 'talk', look: [1, 0], R: [170, 88] })) + bubI(144, 80, ['go', '?'], 1)),
+  c0b: () => cm('no', opn(194, 158, .72) + pp(PX('yusuf', { x: 150, y: 158, k: .74, walk: 1, look: [1, 0] })) + arrow(150, 78, 182, 78, -.2), { by: 104 }),
+  c1a: () => cm('ok', o('door', 200, 172, 1.08) + pp(PX('yusuf', { x: 134, y: 172, k: .92, look: [1, 0], R: [164, 100] })) + W('M168 82l7 -7M172 94h9M168 106l7 6', '#FFB300', 4)),
+  c1b: () => cm('no', bellR(162, 146, .82) + bigHand(172, 110) + W('M128 64l10 8M196 64l-10 8', '#E53935', 5), { by: 106 }),
+  c2a: () => cm('ok', pp(PX('amm', { x: 208, y: 172, k: .84, look: [-1, 0], f: 'laugh' })) + pp(PX('yusuf', { x: 144, y: 172, k: .88, f: 'talk', look: [1, 0], L: [122, 104], R: [172, 104] })) + bubI(146, 78, ['h', 's'], 1)),
+  c2b: () => cm('no', o('door', 142, 154, .72) + pp(PX('amm', { x: 188, y: 156, k: .72, f: 'worry', look: [-1, 0] })) + clk(166, 72, 14, 8, 0), { by: 104 }),
+  c3a: () => cm('ok', pp(PX('gma', { x: 208, y: 172, k: .88, look: [-1, 0], f: 'laugh' })) + (() => { const p = PX('yusuf', { x: 140, y: 172, k: .88, walk: 1, f: 'laugh', look: [1, 0], R: [174, 118] }); return p.b + o('gift', 176, 124, .3) + p.a; })()),
+  c3b: () => cm('no', pp(PX('gma', { x: 144, y: 156, k: .74, f: 'sad' })) + pp(PX('yusuf', { x: 192, y: 158, k: .72, look: [1, 0] })) + T('؟', 208, 82, 26, '#E53935'), { by: 104 }),
+  c4a: () => cm('ok', pp(PX('ahmad', { x: 176, y: 172, k: .96, walk: -1, look: [-1, 0], f: 'laugh' })) + arrow(150, 118, 100, 118, 0), { w: 'yusuf' }),
+  c4b: () => cm('no', sky('night', 114, 48, 108, 80, 4) + clk(140, 72, 15, 1, 0) + pp(PX('ahmad', { x: 162, y: 156, k: .72, walk: 1, look: [1, 0], f: 'worry' })) + o('home', 202, 152, .36), { w: 'yusuf', by: 104 }),
+
+  r0a: () => duo('blue', { w: 'amm', say: ['go', '?'], R: [90, 96] }, { w: 'ahmad' }, { mid: opn(134, 172, .84) }),
+  r0b: () => duo('blue', { w: 'amm', was: ['go', '?'] }, { w: 'ahmad', f: 'laugh', say: ['y', 'home:.34', 'h'], L: [156, 104], R: [226, 104] }, { mid: opn(134, 172, .84) }),
+  r1a: () => duo('yel', { w: 'ahmad', say: ['tea:.38', '>', headOf('amm', 0, 42, .46)], give: 'tea', hk: .42 }, { w: 'amm' }),
+  r1b: () => duo('yel', { w: 'ahmad', was: ['tea:.38'] }, { w: 'amm', f: 'laugh', say: [':)', 'h', 'n::('], hold: 'tea', hk: .42 }),
+  r2a: () => duo('mint', { w: 'amm', say: ['dates:.38', 'palm'], R: [98, 100] }, { w: 'ahmad' }),
+  r2b: () => duo('mint', { w: 'amm', was: ['dates:.38'] }, { w: 'ahmad', f: 'laugh', say: [':)', 'y'], give: 'dates', hk: .46 }),
+  r3a: () => duo('lil', { w: 'yusuf', say: ['wave', '>', headOf('khala', 0, 42, .52)], R: [98, 88] }, { w: 'ahmad' }),
+  r3b: () => duo('lil', { w: 'yusuf', was: ['wave'] }, { w: 'ahmad', say: ['y', 'up', 'wave'], L: [160, 74] }),
+};
+/* সংলাপ */
+const dr = (L1, R1, mid = '', bg = 'yel') => duo(bg, L1, R1, { mid });
+const dC = o('door', 128, 172, .98), dO = opn(130, 172, .9, sky('day', -30, -106, 60, 88, 1) + R(-30, -20, 60, 20, 0, '#A5D6A7'));
+const onS = (A, say, sayB, x = '') => { const b = PX('amm', { x: 176, y: 162, k: .9, sit: -1, look: [-1, 0], f: sayB ? 'laugh' : '', L: [150, 112] }), a = PX(A.w, Object.assign({ x: 50, y: 172, k: .96, look: [1, 0] }, say ? { f: 'talk' } : {}, A.d)); return sc('mint', sofaB(172, 172, .8), pp(b), x, pp(a), say ? bubI(58, 60, say, 1) : '', sayB ? bubI(170, 60, sayB, -1) : ''); };
+Object.assign(S, {
+  g0: () => dr({ w: 'ahmad', say: ['bell:.36', '!'], R: [98, 84], f: 'wow' }, { w: 'mom' }, bellR(126, 150, .42)),
+  g1: () => dr({ w: 'ahmad' }, { w: 'mom', say: ['door:.34', '<g>' + W('M-10 0H-2M10 0H2M-10 0l4 -4M-10 0l4 4M10 0l-4 -4M10 0l-4 4', '#E53935', 4) + '</g>'], L: [148, 104] }, ''),
+  g2: () => dr({ w: 'ahmad', say: ['door:.34', '?'], R: [94, 96] }, { w: 'amm' }, dC),
+  g3: () => dr({ w: 'ahmad' }, { w: 'amm', say: [headOf('amm', 0, 42, .52), '>', headOf('ahmad', 0, 42, .46), 'h'], L: [172, 112] }, dC),
+  g4: () => dr({ w: 'ahmad', f: 'laugh', say: ['h', 's', 'home:.34'], L: [28, 100], R: [96, 100] }, { w: 'amm' }, dO),
+  g5: () => dr({ w: 'mom' }, { w: 'amm', say: ['wave', 'gift:.36', '>', famI], give: 'gift', hk: .44 }),
+  g6: () => dr({ w: 'mom', f: 'laugh', say: ['wave', 'h', duaI], hold: 'gift', hk: .44 }, { w: 'amm' }),
+  g7: () => dr({ w: 'mom', hold: 'gift', hk: .44 }, { w: 'amm', f: 'laugh', say: [duaI, headOf('mom', 0, 42, .52)], L: [168, 104], R: [194, 104] }),
+  g8: () => onS({ w: 'ahmad', d: { R: [92, 104] } }, ['down', 'tea:.36', '?', 'coffee:.34']),
+  g9: () => onS({ w: 'ahmad' }, null, ['tea:.38', 'palm', 'n::(']),
+  g10: () => { const p = PX('mom', { x: 50, y: 172, k: .94, f: 'talk', look: [1, 0], L: [70, 118], R: [110, 116] }); return sc('mint', sofaB(180, 172, .74), pp(PX('amm', { x: 186, y: 163, k: .84, sit: -1, look: [-1, 0] })), p.b, tray(94, 114, .88, 'tea', 'dates'), p.a, bubI(58, 56, ['h', guestI, 'tea:.34', 'dates:.34', 'sweets:.34'], 1)); },
+  g11: () => onS({ w: 'mom', d: { f: 'laugh' } }, null, ['s', duaI, famI]),
+  g12: () => dr({ w: 'ahmad' }, { w: 'amm', say: ['home:.36', 'wave', 'h'], L: [148, 88] }, dO),
+  g13: () => dr({ w: 'ahmad', f: 'laugh', say: ['wave', 'calw:.36', 'up'], R: [92, 82] }, { w: 'amm', f: 'laugh', walk: 1, look: [.6, 0] }, dO),
+  p0: () => sc('yel', o('calw', 48, 86, .74), clk(110, 50, 22, 4, 0), o('door', 206, 172, 1.14), pp(PX('dad', { x: 74, y: 172, k: .88, look: [1, 0] })), pp(M({ x: 128, y: 174, k: .84, look: [1, 0] }))),
+  p1: () => wrap('mint', pan(3) + sky('dawn', 20, 46, 44, 34, 5) + bed(44, 160, .4, { w: 'me', f: 'wow' }) + clk(42, 104, 13, 5, 0) + pp(PX('dad', { x: 98, y: 168, k: .72, look: [1, 0], R: [116, 128], L: [112, 134] })) + sofaB(134, 168, .3) + arrow(112, 78, 144, 78, -.2) + sweep('me', { x: 176, y: 168, k: .66 })),
+  p2: () => wrap('pch', pan(2) + stv(82, 168, .62, 1) + potS(82, 118, .5) + pp(PX('mom', { x: 34, y: 170, k: .82, look: [1, 0], R: [62, 106] })) + o('meat', 88, 78, .3) + o('lentils', 56, 72, .28) + dtab(170, 232, 134) + pp(PX('maryam', { x: 150, y: 172, k: .88, look: [1, .4], R: [180, 118] })) + o('sweets', 204, 129, .46) + o('milk', 190, 82, .3) + o('sugar', 216, 82, .3)),
+  p3: () => wrap('yel', pan(2) + o('mosque', 62, 160, .84) + clk(62, 62, 18, 4, 0) + bellR(180, 150, .82)),
+  p4: () => atDoor('mint', [PX('dad', { x: 32, y: 172, k: .84, walk: 1, look: [1, 0], f: 'laugh' }), PX('me', { x: 86, y: 174, k: .86, walk: 1, look: [1, 0], f: 'talk', R: [118, 90] })], [PX('zawj', { x: 162, y: 170, k: .82, look: [-1, 0], f: 'laugh' }), PX('aunt', { x: 206, y: 170, k: .8, look: [-1, 0], f: 'laugh' })], bubI(88, 72, ['h', 's', duaI], 1)),
+  p5: () => wrap('blue', pan(2) + (() => { const a = PX('me', { x: 32, y: 168, k: .72, look: [1, 0], R: [58, 124] }), b = PX('zawj', { x: 82, y: 168, k: .74, look: [-1, 0], L: [59, 124] }); return a.b + b.b + a.a + b.a + E(58, 124, 6, 5, SK); })() + headOf('dad', 34, 98, .5) + headOf('gpa', 62, 98, .5) + o('sofa', 92, 92, .3) + (() => { const a = PX('mom', { x: 154, y: 170, k: .84, f: 'laugh', look: [1, 0], R: [180, 118] }), b = PX('aunt', { x: 208, y: 170, k: .84, f: 'laugh', look: [-1, 0], L: [182, 118] }); return a.b + b.b + a.a + b.a; })() + heart(180, 58, 9)),
+  p6: () => wrap('pink', pan(2) + (() => { const a = PX('aunt', { x: 32, y: 170, k: .8, look: [1, 0], R: [60, 112] }), b = PX('gpa', { x: 92, y: 170, k: .78, look: [-1, 0], f: 'laugh', L: [68, 118] }); return a.b + b.b + o('thawb', 63, 132, .42) + a.a + b.a; })() + (() => { const a = PX('aunt', { x: 150, y: 170, k: .8, look: [1, 0], R: [178, 112] }), b = PX('me', { x: 210, y: 170, k: .8, look: [-1, 0], f: 'laugh', L: [186, 118] }); return a.b + b.b + o('book', 181, 126, .36) + a.a + b.a; })() + star(182, 74, 8)),
+  p7: () => wrap('yel', pan(2) + o('dates', 40, 140, .52) + o('coffee', 86, 142, .54) + dtab(130, 230, 128) + o('eplate', 154, 123, .36) + o('eplate', 206, 123, .36) + o('lentils', 180, 123, .4) + arrow(180, 60, 180, 78, 0)),
+  p8: () => dine('mint', [seat('dad', 40, { k: .84, y: 168, look: [1, 0] }), seat('zawj', 94, { k: .84, y: 168, f: 'laugh', look: [1, 0] }), seat('me', 148, { k: .88, y: 164, f: 'talk' }), seat('gpa', 200, { k: .84, y: 168, look: [-1, 0] })], o('meat', 68, 123, .32) + o('lentils', 122, 123, .36) + o('rice', 176, 123, .36), 10, 230, 128, bubI(150, 66, [famI, '?'], 1)),
+  p9: () => sc('sky', Q('zawj', 52, { k: 1, f: 'talk', look: [1, 0], R: [94, 96] }), bub(104, 14, 128, 70, 92, 84, at(-40, 20, O.globe(), .5) + W('M-18 0H-6', '#E53935', 4) + at(6, 0, boardS(-10, -14, 26, 22, W('M-6 -6h16M-6 2h10', '#E8F5E9', 2))) + at(44, 0, o('story', 0, 20, .46))), Q('me', 176, { k: .84, look: [-1, 0] })),
+  p10: () => sc('pch', (() => { const p = M({ x: 58, f: 'talk', look: [1, 0], R: [112, 110], L: [84, 120] }); return p.b + o('sweets', 106, 116, .52) + p.a; })(), Q('zawj', 188, { k: .96, look: [-1, 0] }), bubI(66, 60, ['sweets:.38', '>', headOf('zawj', 0, 42, .52)], 1)),
+  p11: () => duo('pch', { w: 'me', hold: 'sweets', hk: .42 }, { w: 'zawj', f: 'laugh', say: [':)', 'h', 'n::('], L: [152, 92] }),
+  p12: () => { const p = PX('zawj', { x: 120, y: 206, k: 1.3, f: 'laugh', L: [96, 146], R: [144, 146] }); return s0('yel', p.b, W('M102 142q18 12 36 0', 'rgba(255,255,255,.5)', 3), p.a, o('eplate', 204, 156, .5), bubI(146, 56, ['n:plate:.4', ':)'], 1)); },
+  p13: () => atDoor('lil', [PX('dad', { x: 32, y: 172, k: .84, look: [1, 0], R: [58, 84] }), PX('me', { x: 84, y: 174, k: .84, look: [1, 0], f: 'talk', R: [112, 84] })], [PX('zawj', { x: 164, y: 170, k: .8, look: [-1, 0], L: [144, 90] }), PX('aunt', { x: 206, y: 170, k: .78, look: [-1, 0], f: 'laugh' })], sky('eve', 138, 20, 88, 62, 2) + bubI(84, 66, ['wave', duaI, 'h'], 1)),
+  p14: () => wrap('mint', pan(2) + o('sinkw', 78, 168, .78) + pp(PX('me', { x: 34, y: 170, k: .82, look: [1, .5], R: [60, 112], L: [54, 116] })) + o('spoono', 70, 116, .3) + o('cup', 96, 96, .26) + foam(68, 114, .4) + sofaB(180, 160, .56) + arrow(210, 88, 160, 88, .2)),
+  p15: () => sc('pch', sofaB(120, 172, 1.24), pp(PX('mom', { x: 80, y: 160, k: .86, sit: 1, f: 'sleep' })), pp(PX('me', { x: 156, y: 160, k: .9, sit: 1, f: 'yawn' })), bubI(150, 58, ['h', guestI, 's'], 1), o('drop', 52, 72, .18), o('drop', 186, 74, .18)),
+  p16: () => { const p = M({ x: 60, y: 196, k: 1.24, f: 'talk', R: [100, 126] }); return s0('sky', pp(p), bub(100, 10, 130, 70, 98, 92, at(-36, 24, O.home(), .5) + `<g transform="translate(6 0)">${guestI[0]}</g>` + qm(46, 17, 48))); },
+  x0: () => sc('blue', `<g transform="translate(164 172) scale(1.5)">${R(-36, -108, 72, 108, 3, '#5D4037') + sky('day', -30, -102, 60, 88, 1) + R(-30, -20, 60, 20, 0, '#A5D6A7')}</g>`, pp(PX('gpa', { x: 144, y: 170, k: .82, look: [-1, 0], f: 'laugh' })), pp(PX('gma', { x: 188, y: 170, k: .8, look: [-1, 0], f: 'laugh' })), Q('ahmad', 48, { f: 'talk', look: [1, 0], R: [84, 96] })),
+  x1: () => duo('pink', { w: 'maryam' }, { w: 'mom', say: ['coffee:.36', '+', 'sweets:.38'], L: [150, 104] }),
+  x2: () => duo('mint', { w: 'ahmad' }, { w: 'amm', f: 'laugh', say: ['coffee:.38', 'palm'], L: [150, 104] }),
+  x3: () => sc('yel', dtab(36, 214, 132), `<g transform="translate(92 60) rotate(56)">${at(0, 44, O.juice(), .8)}</g>`, W('M128 78Q148 84 148 104', '#FF9800', 7), o('cup', 150, 127, .6)),
+  x4: () => duo('mint', { w: 'amm', say: ['sweets:.38', 'palm'], R: [98, 100] }, { w: 'ahmad' }),
+  x5: () => duo('blue', { w: 'yusuf' }, { w: 'ahmad', say: ['eve', '>', headOf('khal', 0, 42, .52)], L: [150, 104] }),
+  x6: () => duo('lil', { w: 'yusuf', say: ['wave', '>', headOf('amm', 0, 42, .52)], R: [98, 88] }, { w: 'ahmad' }),
+  x7: () => sc('blue', opWin(PX('me', { x: 66, y: 172, k: .92, look: [1, -.1], R: [100, 92] })), Q('maryam', 28, { k: .84, look: [1, 0] })),
+});
+return S;

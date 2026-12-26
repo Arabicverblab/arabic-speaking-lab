@@ -1,0 +1,131 @@
+### 16 قَاعَةُ الدَّرْسِ rt:يَوْمٌ فِي قَاعَةِ الدَّرْسِ
+-- know
+k0 هَذِهِ قَاعَةُ الدَّرْسِ. = এটি ক্লাসরুম (পাঠকক্ষ)। | This is the classroom. | Dit is het klaslokaal.
+k1 هَذِهِ سَبُّورَةٌ بَيْضَاءُ. = এটি একটি সাদা বোর্ড। | This is a whiteboard. | Dit is een whiteboard.
+k2 هَذِهِ شَاشَةٌ كَبِيرَةٌ. = এটি একটি বড় পর্দা। | This is a big screen. | Dit is een groot scherm.
+k3 هَذَا الْأُسْتَاذُ. = ইনি শিক্ষক (প্রফেসর)। | This is the teacher (professor). | Dit is de docent (professor).
+k4 هَذَا زَمِيلِي عُمَرُ. = এ আমার সহপাঠী উমার। | This is my classmate Umar. | Dit is mijn klasgenoot Umar. ♀ هَذِهِ زَمِيلَتِي عَائِشَةُ. ♀T এ আমার সহপাঠী আয়েশা। | This is my classmate Aisha. | Dit is mijn klasgenoot Aisha.
+k5 هَذَا الصَّفُّ الْأَوَّلُ. = এটি প্রথম সারি। | This is the first row. | Dit is de eerste rij.
+k6 هَذِهِ مُحَاضَرَةُ الصَّبَاحِ. = এটি সকালের লেকচার। | This is the morning lecture. | Dit is het ochtendcollege.
+k7 هَذَا دَرْسٌ جَدِيدٌ. = এটি একটি নতুন পাঠ। | This is a new lesson. | Dit is een nieuwe les.
+k8 هَذِهِ مَادَّتِي الْمُفَضَّلَةُ: النَّحْوُ. = এটি আমার প্রিয় বিষয়: নাহু। | This is my favourite subject: nahw. | Dit is mijn lievelingsvak: nahw.
+k9 هَذَا سُؤَالٌ، وَهَذَا جَوَابُهُ. = এটি একটি প্রশ্ন, আর এটি তার উত্তর। | This is a question, and this is its answer. | Dit is een vraag, en dit is het antwoord.
+k10 هَذَا مِثَالٌ عَلَى السَّبُّورَةِ. = এটি বোর্ডে লেখা একটি উদাহরণ। | This is an example written on the board. | Dit is een voorbeeld op het bord.
+k11 هَذِهِ مُلَاحَظَاتِي. = এগুলো আমার নোট। | These are my notes. | Dit zijn mijn aantekeningen.
+k12 هَذِهِ مَجْمُوعَتِي. = এটি আমার দল। | This is my team. | Dit is mijn team.
+k13 هَذِهِ قَائِمَةُ الْحُضُورِ. = এটি হাজিরা তালিকা। | This is the register (attendance list). | Dit is de presentielijst.
+-- do
+d0 أَحْضُرُ الْمُحَاضَرَةَ مُبَكِّرًا. = আমি তাড়াতাড়ি লেকচারে উপস্থিত হই। | I attend the lecture early. | Ik ben vroeg bij het college.
+d1 أَدْخُلُ الْقَاعَةَ وَأُسَلِّمُ عَلَى زُمَلَائِي. = ক্লাসরুমে ঢুকি এবং সহপাঠীদের সালাম দিই। | I go into the classroom and greet my classmates with salam. | Ik ga de klas in en groet mijn klasgenoten met salam. ♀ أَدْخُلُ الْقَاعَةَ وَأُسَلِّمُ عَلَى زَمِيلَاتِي.
+d2 أَجْلِسُ فِي الصَّفِّ الْأَوَّلِ بِجَانِبِ عُمَرَ. = প্রথম সারিতে উমারের পাশে বসি। | I sit next to Umar in the front row. | Ik ga naast Umar zitten op de eerste rij. ♀ أَجْلِسُ فِي الصَّفِّ الْأَوَّلِ بِجَانِبِ عَائِشَةَ. ♀T প্রথম সারিতে আয়েশার পাশে বসি। | I sit next to Aisha in the front row. | Ik ga naast Aisha zitten op de eerste rij.
+d3 أُخْرِجُ دَفْتَرِي وَقَلَمِي مِنَ الْحَقِيبَةِ. = ব্যাগ থেকে খাতা ও কলম বের করি। | I take my notebook and pen out of my bag. | Ik haal mijn schrift en pen uit mijn tas.
+d4 أُغْلِقُ هَاتِفِي. = ফোন বন্ধ করি। | I switch off the phone. | Ik zet de telefoon uit.
+d5 يُسَجِّلُ الْأُسْتَاذُ الْحُضُورَ، فَأَقُولُ: «حَاضِرٌ». = শিক্ষক হাজিরা নেন; আমি বলি: «উপস্থিত»। | The teacher takes the register; I say: «Present». | De leraar neemt de presentie op; ik zeg: «Aanwezig». ♀ يُسَجِّلُ الْأُسْتَاذُ الْحُضُورَ، فَأَقُولُ: «حَاضِرَةٌ».
+d6 أَسْكُتُ وَأَنْتَبِهُ إِلَى الْأُسْتَاذِ. = চুপ থাকি এবং শিক্ষকের দিকে মনোযোগ দিই। | I stay quiet and pay attention to the teacher. | Ik ben stil en let op de leraar.
+d7 يَبْدَأُ الْأُسْتَاذُ الدَّرْسَ، وَيَشْرَحُ الْقَاعِدَةَ. = শিক্ষক পাঠ শুরু করেন এবং নিয়মটি ব্যাখ্যা করেন। | The teacher starts the lesson and explains the rule. | De leraar begint de les en legt de regel uit.
+d8 أَسْتَمِعُ إِلَى الشَّرْحِ وَأَنْظُرُ إِلَى السَّبُّورَةِ. = মন দিয়ে ব্যাখ্যা শুনি এবং বোর্ডের দিকে তাকাই। | I listen carefully to the explanation and look at the board. | Ik luister goed naar de uitleg en kijk naar het bord.
+d9 أُسَجِّلُ الْمُلَاحَظَاتِ فِي دَفْتَرِي. = খাতায় নোট লিখে রাখি। | I write notes in my notebook. | Ik schrijf aantekeningen in mijn schrift.
+d10 لَا أَفْهَمُ مِثَالًا، فَأَرْفَعُ يَدِي وَأَسْأَلُ. = একটি উদাহরণ বুঝি না, তাই হাত তুলে জিজ্ঞেস করি। | I don't understand an example, so I raise my hand and ask. | Ik begrijp een voorbeeld niet, dus ik steek mijn hand op en vraag het.
+d11 أُنَاقِشُ الْقَاعِدَةَ مَعَ مَجْمُوعَتِي. = দলের সঙ্গে নিয়মটি নিয়ে আলোচনা করি। | I discuss the rule with the group. | Ik bespreek de regel met de groep.
+d12 أُوَزِّعُ أَوْرَاقَ الْوَاجِبِ عَلَى زُمَلَائِي. = সহপাঠীদের মধ্যে বাড়ির কাজের কাগজ বিতরণ করি। | I hand out the homework sheets to my classmates. | Ik deel de huiswerkbladen uit aan mijn klasgenoten. ♀ أُوَزِّعُ أَوْرَاقَ الْوَاجِبِ عَلَى زَمِيلَاتِي.
+d13 تَنْتَهِي الْمُحَاضَرَةُ، فَأَشْكُرُ الْأُسْتَاذَ وَأَخْرُجُ. = লেকচার শেষ হয়; আমি শিক্ষককে ধন্যবাদ দিয়ে বের হই। | The lecture ends; I thank the teacher and leave. | Het college is afgelopen; ik bedank de docent en ga weg.
+-- qa
+q0a مَنْ يَشْرَحُ النَّحْوَ؟ = নাহু কে পড়ান? | Who teaches nahw? | Wie geeft nahw?
+q0b الْأُسْتَاذُ سَعِيدٌ. = উস্তায সাঈদ। | Ustadh Sa'id. | Ustadh Sa'id.
+q1a أَيْنَ تَجْلِسُ فِي الْقَاعَةِ؟ = ক্লাসরুমে কোথায় বসো? | Where do you sit in the classroom? | Waar zit je in de klas? ♀ أَيْنَ تَجْلِسِينَ فِي الْقَاعَةِ؟
+q1b فِي الصَّفِّ الْأَوَّلِ. = প্রথম সারিতে। | In the front row. | Op de eerste rij.
+q2a هَلْ حَضَرْتَ الْمُحَاضَرَةَ أَمْسِ؟ = গতকাল লেকচারে উপস্থিত ছিলে? | Were you at the lecture yesterday? | Was je gisteren bij het college? ♀ هَلْ حَضَرْتِ الْمُحَاضَرَةَ أَمْسِ؟
+q2b نَعَمْ، حَضَرْتُهَا. = হ্যাঁ, ছিলাম। | Yes, I was. | Ja.
+q3a مَنْ غَابَ الْيَوْمَ؟ = আজ কে অনুপস্থিত? | Who is absent today? | Wie is er vandaag afwezig?
+q3b غَابَ يُوسُفُ. = ইউসুফ। | Yusuf. | Yusuf.
+q4a لِمَاذَا غَابَ؟ = কেন অনুপস্থিত? | Why is he absent? | Waarom is hij afwezig?
+q4b سَافَرَ إِلَى رَاجْشَاهِي. = রাজশাহী গেছে। | He has gone to Rajshahi. | Hij is naar Rajshahi.
+q5a مَا مَادَّتُكَ الْمُفَضَّلَةُ؟ = তোমার প্রিয় বিষয় কী? | What's your favourite subject? | Wat is je lievelingsvak? ♀ مَا مَادَّتُكِ الْمُفَضَّلَةُ؟
+q5b النَّحْوُ، وَأُحِبُّ التَّفْسِيرَ أَيْضًا. = নাহু; তাফসিরও ভালোবাসি। | Nahw; I love tafsir too. | Nahw; ik hou ook van tafsir.
+q6a هَلْ مَجْمُوعَتُكَ كَبِيرَةٌ؟ = তোমার দল কি বড়? | Is your team big? | Is je team groot? ♀ هَلْ مَجْمُوعَتُكِ كَبِيرَةٌ؟
+q6b لَا، مَجْمُوعَتِي صَغِيرَةٌ. = না, ছোট। | No, small. | Nee, klein.
+q7a مَاذَا تَعَلَّمْتَ الْيَوْمَ؟ = আজ কী শিখলে? | What did you learn today? | Wat heb je vandaag geleerd? ♀ مَاذَا تَعَلَّمْتِ الْيَوْمَ؟
+q7b تَعَلَّمْتُ الْأَمْرَ لِلْجَمَاعَةِ. = দলের জন্য আমর। | The imperative for a group. | De gebiedende wijs voor een groep.
+q8a هَلْ فَهِمْتَ الشَّرْحَ؟ = ব্যাখ্যা বুঝেছ? | Did you understand the explanation? | Heb je de uitleg begrepen? ♀ هَلْ فَهِمْتِ الشَّرْحَ؟
+q8b نَعَمْ، فَهِمْتُهُ جَيِّدًا. = হ্যাঁ, ভালোভাবে বুঝেছি। | Yes, I understood it well. | Ja, heel goed.
+q9a كَيْفَ الْأُسْتَاذُ؟ = শিক্ষক কেমন? | What is the teacher like? | Hoe is de leraar?
+q9b يَشْرَحُ بِوُضُوحٍ، وَيُجِيبُ عَنْ كُلِّ سُؤَالٍ. = স্পষ্ট করে বোঝান, প্রতিটি প্রশ্নের উত্তর দেন। | He explains clearly and answers every question. | Hij legt duidelijk uit en beantwoordt elke vraag.
+-- cmd
+c0a اِفْتَحُوا كُتُبَكُمْ. = (দলকে) তোমরা তোমাদের বই খোলো | (to a group) Open your books | (tegen een groep) Open jullie boeken
+c0b لَا تَفْتَحُوا الْكُتُبَ الْآنَ. = এখন বই খুলো না | don't open your book now | sla je boek nu niet open
+ sg1 اِفْتَحْ كِتَابَكَ.
+c1a اِسْتَمِعُوا إِلَى الشَّرْحِ. = (দলকে) ব্যাখ্যাটা মন দিয়ে শোনো | (to a group) Listen to the explanation | (tegen een groep) Luister naar de uitleg
+c1b لَا تَتَكَلَّمُوا وَقْتَ الشَّرْحِ. = ব্যাখ্যার সময় কথা বোলো না | don't talk during the explanation | praat niet tijdens de uitleg
+ sg1 اِسْتَمِعْ.
+c2a اُكْتُبُوا الْمِثَالَ. = (দলকে) উদাহরণটি লেখো | (to a group) Write the example | (tegen een groep) Schrijf het voorbeeld op
+c2b لَا تَكْتُبُوا بِالْقَلَمِ الْأَحْمَرِ. = লাল কলমে লিখো না | don't write in red pen | schrijf niet met rode pen
+ sg1 اُكْتُبْ.
+c3a اِنْتَبِهُوا إِلَى السَّبُّورَةِ. = (দলকে) বোর্ডে মনোযোগ দাও | (to a group) Pay attention to the board | (tegen een groep) Let op het bord
+c3b لَا تَنْظُرُوا إِلَى الْهَوَاتِفِ. = ফোনের দিকে তাকিয়ো না | don't look at your phone | kijk niet op je telefoon
+ sg1 اِنْتَبِهْ.
+c4a شَارِكُوا فِي الْمُنَاقَشَةِ. = (দলকে) আলোচনায় অংশ নাও | (to a group) Take part in the discussion | (tegen een groep) Doe mee aan de discussie
+c4b لَا تَسْكُتُوا كُلَّ الْوَقْتِ. = পুরো সময় চুপ থেকো না | don't stay silent the whole time | zwijg niet de hele tijd
+ sg1 شَارِكْ.
+c5a اُحْضُرُوا مُبَكِّرًا. = (দলকে) তাড়াতাড়ি উপস্থিত হও | (to a group) Come early | (tegen een groep) Wees op tijd aanwezig
+c5b لَا تَغِيبُوا بِدُونِ سَبَبٍ. = কারণ ছাড়া অনুপস্থিত থেকো না | don't be absent without a reason | blijf niet zonder reden weg
+ sg1 اُحْضُرْ مُبَكِّرًا.
+-- req
+r0a كَرِّرِ الْمِثَالَ، مِنْ فَضْلِكَ يَا أُسْتَاذُ. = স্যার, অনুগ্রহ করে উদাহরণটা আবার বলুন। | Sir, please say the example again. | Meneer, wilt u het voorbeeld nog eens zeggen?
+r0b حَسَنًا، اِسْمَعُوا جَيِّدًا. = আচ্ছা, সবাই ভালো করে শোনো। | All right, everyone listen carefully. | Goed, luister allemaal goed.
+r1a هَلْ أَسْأَلُ سُؤَالًا؟ = একটা প্রশ্ন করতে পারি? | May I ask a question? | Mag ik iets vragen?
+r1b تَفَضَّلْ، اِسْأَلْ. = বলো, জিজ্ঞেস করো। | Go ahead, ask. | Ga je gang, vraag maar. ♀ تَفَضَّلِي، اِسْأَلِي.
+r2a اِرْفَعْ صَوْتَكَ قَلِيلًا، لَوْ سَمَحْتَ. = দয়া করে একটু জোরে বলো। | Please speak a little louder. | Praat wat harder, alsjeblieft. ♀ اِرْفَعِي صَوْتَكِ قَلِيلًا، لَوْ سَمَحْتِ.
+r2b آسِفٌ. قُلْتُ: «فَهِمْتُ الدَّرْسَ». = দুঃখিত। বলেছি: «পাঠটা বুঝেছি»। | Sorry. I said: «I understood the lesson». | Sorry. Ik zei: «Ik heb de les begrepen». ♀ آسِفَةٌ. قُلْتُ: «فَهِمْتُ الدَّرْسَ».
+r3a أَعْطِنِي دَفْتَرَكَ لَحْظَةً يَا عُمَرُ. = উমার, তোমার খাতাটা এক মুহূর্তের জন্য দাও। | Umar, give me your notebook for a moment. | Umar, geef me even je schrift. ♀ أَعْطِينِي دَفْتَرَكِ لَحْظَةً يَا عَائِشَةُ. ♀T আয়েশা, তোমার খাতাটা এক মুহূর্তের জন্য দাও। | Aisha, give me your notebook for a moment. | Aisha, geef me even je schrift.
+r3b بِكُلِّ سُرُورٍ، تَفَضَّلْ. = সানন্দে, এই নাও। | With pleasure, here you are. | Graag, alsjeblieft. ♀ بِكُلِّ سُرُورٍ، تَفَضَّلِي.
+-- dlg
+g0(الْأُسْتَاذُ) السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ. = আসসালামু আলাইকুম ওয়া রাহমাতুল্লাহ। | Assalamu alaikum wa rahmatullah. | Assalamu alaikum wa rahmatullah. SA السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ الله.
+g1(الطُّلَّابُ) وَعَلَيْكُمُ السَّلَامُ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ. = ওয়া আলাইকুমুস সালাম ওয়া রাহমাতুল্লাহি ওয়া বারাকাতুহ। | Wa alaikum assalam wa rahmatullahi wa barakatuh. | Wa alaikum assalam wa rahmatullahi wa barakatuh. SA وَعَلَيْكُمُ السَّلَامُ وَرَحْمَةُ الله وَبَرَكَاتُه.
+g2(الْأُسْتَاذُ) تَفَضَّلُوا بِالْجُلُوسِ. أَغْلِقُوا هَوَاتِفَكُمْ، وَافْتَحُوا كُتُبَكُمْ. = বসো। তোমাদের ফোন বন্ধ করো এবং বই খোলো। | Please sit down. Switch off your phones and open your books. | Ga zitten. Zet je telefoon uit en sla je boek open. SA تَفَضَّلُوا اقْعِدُوا. سَكِّرُوا جَوَّالَاتْكُمْ، وِافْتَحُوا كُتُبْكُمْ.
+g3(الْأُسْتَاذُ) مَنِ الْغَائِبُ الْيَوْمَ؟ = আজ কে অনুপস্থিত? | Who is absent today? | Wie is er vandaag afwezig? SA مِينْ الْغَايِبْ الْيُوم؟
+g4(عُمَرُ) يُوسُفُ يَا أُسْتَاذُ؛ سَافَرَ إِلَى رَاجْشَاهِي. = ইউসুফ, স্যার; সে রাজশাহী গেছে। | Yusuf, teacher; he has travelled to Rajshahi. | Yusuf, meester; hij is naar Rajshahi gereisd. SA يُوسُفْ يَا أُسْتَاذ؛ سَافَرْ رَاجْشَاهِي.
+g5(الْأُسْتَاذُ) حَسَنًا. دَرْسُ الْيَوْمِ عَنِ الْأَمْرِ لِلْجَمَاعَةِ. اِسْتَمِعُوا جَيِّدًا. = আচ্ছা। আজকের পাঠ দলের জন্য আমর নিয়ে। ভালো করে শোনো। | All right. Today's lesson is about the imperative for a group. Listen carefully. | Goed. De les van vandaag gaat over de gebiedende wijs voor een groep. Luister goed. SA طَيِّب. دَرْسْ الْيُومْ عَنْ الْأَمِرْ لِلْجَمَاعَة. اسْمَعُوا زِين.
+g6(الْأُسْتَاذُ) نَقُولُ لِوَاحِدٍ: «اُكْتُبْ»، وَنَقُولُ لِلْجَمَاعَةِ: «اُكْتُبُوا». = একজনকে বলি: «উকতুব», আর দলকে বলি: «উকতুবূ»। | To one person we say «uktub», and to a group we say «uktubu». | Tegen één persoon zeggen we «uktub», en tegen een groep «uktubu». SA نْقُولْ لِوَاحِد: «اكْتِبْ»، وْنْقُولْ لِلْجَمَاعَة: «اكْتِبُوا».
+g7(أَحْمَدُ) يَا أُسْتَاذُ، لَا أَفْهَمُ: لِمَاذَا نَكْتُبُ أَلِفًا بَعْدَ الْوَاوِ؟ = স্যার, বুঝতে পারছি না: ওয়াওয়ের পরে আলিফ লিখি কেন? | Teacher, I don't understand: why do we write an alif after the waw? | Meester, ik begrijp het niet: waarom schrijven we een alif na de waw? SA يَا أُسْتَاذ، مَا فَهِمْت: لِيشْ نِكْتِبْ أَلِفْ بَعْدْ الْوَاو؟
+g8(الْأُسْتَاذُ) سُؤَالٌ جَيِّدٌ! هَذِهِ أَلِفٌ نَكْتُبُهَا، وَلَا نَقْرَؤُهَا. = ভালো প্রশ্ন! এই আলিফ আমরা লিখি, কিন্তু পড়ি না। | Good question! This is an alif that we write but do not pronounce. | Goede vraag! Deze alif schrijven we wel, maar we spreken hem niet uit. SA سُؤَالْ زِين! هَذِي أَلِفْ نِكْتِبْهَا، وْمَا نِقْرَاهَا.
+g9(أَحْمَدُ) فَهِمْتُ، جَزَاكَ اللَّهُ خَيْرًا. = বুঝেছি, আল্লাহ আপনাকে উত্তম প্রতিদান দিন। | I understand. May Allah reward you with good. | Ik begrijp het. Moge Allah u met het goede belonen. SA فِهِمْت، الله يِجْزَاكْ خِير.
+g10(الْأُسْتَاذُ) وَإِيَّاكَ. الْآنَ اعْمَلُوا فِي مَجْمُوعَاتٍ، وَاكْتُبُوا أَمْثِلَةً مِنْ عِنْدِكُمْ. = তোমাকেও। এখন দলে কাজ করো এবং নিজেদের থেকে উদাহরণ লেখো। | And you too. Now work in groups and write examples of your own. | Jij ook. Werk nu in groepjes en schrijf eigen voorbeelden. SA وِيَّاك. الْحِينْ اشْتَغْلُوا مَجْمُوعَات، وِاكْتِبُوا أَمْثِلَة مِنْ عِنْدْكُمْ.
+g11(عُمَرُ) أَيْنَ نَكْتُبُ: فِي الدَّفْتَرِ أَمْ عَلَى السَّبُّورَةِ؟ = খাতায় লিখব, না বোর্ডে? | Where shall we write: in the notebook or on the board? | Waar schrijven we: in het schrift of op het bord? SA وِينْ نِكْتِب: فِي الدَّفْتَرْ وَلَّا عَلَى السَّبُّورَة؟
+g12(الْأُسْتَاذُ) اُكْتُبُوا فِي الدَّفْتَرِ، وَلَا تَتَكَلَّمُوا بِصَوْتٍ مُرْتَفِعٍ. = খাতায় লেখো, আর জোরে কথা বোলো না। | Write in your notebooks, and don't talk loudly. | Schrijf in je schrift, en praat niet hard. SA اكْتِبُوا فِي الدَّفْتَر، وْلَا تِتْكَلَّمُونْ بِصُوتْ عَالِي.
+g13(الْأُسْتَاذُ) أَحْسَنْتُمْ! اِنْتَهَتِ الْمُحَاضَرَةُ. لَا تَنْسَوُا الْوَاجِبَ. = শাবাশ তোমাদের! লেকচার শেষ। বাড়ির কাজ ভুলো না। | Well done, everyone! The lecture is over. Don't forget the homework. | Goed gedaan, allemaal! Het college is afgelopen. Vergeet het huiswerk niet. SA كَفُو عَلَيْكُمْ! خِلْصَتْ الْمُحَاضَرَة. لَا تِنْسُونْ الْوَاجِب.
+-- story
+p0 بَدَأَتِ الْمُحَاضَرَةُ بَعْدَ الظُّهْرِ. = যোহরের পরে লেকচার শুরু হলো। | The lecture began after the Dhuhr prayer. | Het college begon na het Dhuhr-gebed.
+p1 دَخَلَ الطُّلَّابُ الْقَاعَةَ وَجَلَسُوا فِي مَقَاعِدِهِمْ. = ছাত্ররা ক্লাসরুমে ঢুকে নিজ নিজ আসনে বসল। | The students entered the hall and sat in their seats. | De studenten gingen de zaal binnen en gingen op hun plaatsen zitten.
+p2 جَلَسَ أَحْمَدُ وَعُمَرُ فِي الصَّفِّ الْأَوَّلِ، أَمَامَ السَّبُّورَةِ. = আহমাদ আর উমার প্রথম সারিতে, বোর্ডের সামনে বসল। | Ahmad and Umar sat in the first row, in front of the board. | Ahmad en Umar zaten op de eerste rij, voor het bord.
+p3 دَخَلَ الْأُسْتَاذُ سَعِيدٌ وَسَلَّمَ، وَقَالَ: «أَخْرِجُوا دَفَاتِرَكُمْ، وَاكْتُبُوا التَّارِيخَ». = উস্তায সাঈদ ঢুকে সালাম দিলেন, আর বললেন: “তোমাদের খাতা বের করো এবং তারিখ লেখো।” | Professor Said entered, gave the greeting and said: “Take out your notebooks and write the date”. | Docent Said kwam binnen, groette en zei: “Pak jullie schriften en schrijf de datum op”.
+p4 ثُمَّ قَرَأَ قَائِمَةَ الْأَسْمَاءِ. = তারপর তিনি নামের তালিকা পড়লেন। | Then he read the list of names. | Daarna las hij de namenlijst voor.
+p5 غَابَ طَالِبَانِ: الْأَوَّلُ مَرِيضٌ، وَالثَّانِي فَاتَهُ الْقِطَارُ. = দুজন ছাত্র অনুপস্থিত ছিল: প্রথমজন অসুস্থ, আর দ্বিতীয়জনের ট্রেন ছুটে গেছে। | Two students were absent: the first is ill, and the second missed the train. | Twee studenten waren afwezig: de eerste is ziek en de tweede miste de trein.
+p6 مَادَّةُ الْيَوْمِ هِيَ النَّحْوُ. = আজকের বিষয় নাহু। | Today's subject is grammar. | Het vak van vandaag is grammatica.
+p7 شَرَحَ الْأُسْتَاذُ الدَّرْسَ بِأَمْثِلَةٍ كَثِيرَةٍ عَلَى الشَّاشَةِ. = শিক্ষক পর্দায় অনেক উদাহরণ দিয়ে পাঠটি ব্যাখ্যা করলেন। | The professor explained the lesson with many examples on the screen. | De docent legde de les uit met veel voorbeelden op het scherm.
+p8 بَعْضُ الطُّلَّابِ يَسْتَمِعُونَ وَيُسَجِّلُونَ الْمُلَاحَظَاتِ، وَطَالِبٌ وَاحِدٌ يَنْظُرُ مِنَ النَّافِذَةِ! = কিছু ছাত্র মন দিয়ে শুনছে ও নোট লিখছে, আর একজন ছাত্র জানালা দিয়ে তাকিয়ে আছে! | Some students are listening and taking notes, and one student is looking out of the window! | Sommige studenten luisteren en maken aantekeningen, en één student kijkt uit het raam!
+p9 قَالَ لَهُ الْأُسْتَاذُ وَهُوَ يَبْتَسِمُ: «اِنْتَبِهْ يَا نَبِيلُ. = শিক্ষক মুচকি হেসে তাকে বললেন: “মনোযোগ দাও, নাবীল। | The professor said to him, smiling: “Pay attention, Nabil. | De docent zei glimlachend tegen hem: “Let op, Nabil.
+p10 هَلْ كَتَبْتَ الْجَوَابَ عَلَى جِدَارِ الْمَدْرَسَةِ؟» = তুমি কি উত্তরটা স্কুলের দেয়ালে লিখেছ?” | Did you write the answer on the wall of the school?” | Heb je het antwoord op de muur van de school geschreven?”
+p11 ضَحِكَ الْجَمِيعُ، وَضَحِكَ نَبِيلٌ أَيْضًا. = সবাই হাসল, নাবীলও হাসল। | Everyone laughed, and Nabil laughed too. | Iedereen lachte, en Nabil lachte ook.
+p12 بَعْدَ ذَلِكَ وَزَّعَ الْأُسْتَاذُ أَوْرَاقًا وَقَالَ: «اِعْمَلُوا فِي مَجْمُوعَاتٍ، وَنَاقِشُوا هَذِهِ الْأَسْئِلَةَ، وَلَا تَتَكَلَّمُوا بِصَوْتٍ مُرْتَفِعٍ». = এরপর শিক্ষক কাগজ বিতরণ করে বললেন: “দলে কাজ করো, এই প্রশ্নগুলো নিয়ে আলোচনা করো, আর জোরে কথা বোলো না।” | After that the professor handed out papers and said: “Work in groups, discuss these questions, and do not speak loudly”. | Daarna deelde de docent bladen uit en zei: “Werk in groepen, bespreek deze vragen en praat niet hard”.
+p13 فَكَّرَ الطُّلَّابُ، وَنَاقَشُوا، وَكَتَبُوا. = ছাত্ররা ভাবল, আলোচনা করল আর লিখল। | The students thought, discussed and wrote. | De studenten dachten na, bespraken en schreven.
+p14 شَارَكَ أَحْمَدُ فِي مَجْمُوعَةِ عُمَرَ. = আহমাদ উমারের দলে অংশ নিল। | Ahmad took part in Umar's group. | Ahmad deed mee in de groep van Umar.
+p15 أَخْطَأَ عُمَرُ فِي كَلِمَةٍ، فَأَعْطَاهُ أَحْمَدُ الْمِمْحَاةَ وَقَالَ: «لَا بَأْسَ، نَحْنُ نَتَعَلَّمُ مِنَ الْخَطَأِ». = উমার একটি শব্দে ভুল করল, তাই আহমাদ তাকে রাবারটা দিয়ে বলল: “সমস্যা নেই, আমরা ভুল থেকেই শিখি।” | Umar made a mistake in a word, so Ahmad gave him the eraser and said: “Never mind, we learn from mistakes”. | Umar maakte een fout in een woord, dus gaf Ahmad hem de gum en zei: “Geeft niets, wij leren van fouten”.
+p16 فِي نِهَايَةِ الدَّرْسِ رَفَعَ نَبِيلٌ يَدَهُ وَسَأَلَ سُؤَالًا صَعْبًا. = পাঠের শেষে নাবীল হাত তুলে একটি কঠিন প্রশ্ন করল। | At the end of the lesson Nabil raised his hand and asked a hard question. | Aan het einde van de les stak Nabil zijn hand op en stelde een moeilijke vraag.
+p17 سَكَتَ الطُّلَّابُ، وَفَرِحَ الْأُسْتَاذُ وَقَالَ: «أَحْسَنْتَ يَا نَبِيلُ! = ছাত্ররা চুপ হয়ে গেল, আর শিক্ষক খুশি হয়ে বললেন: “শাবাশ, নাবীল! | The students fell silent, and the professor was pleased and said: “Well done, Nabil! | De studenten werden stil, en de docent was blij en zei: “Goed gedaan, Nabil!
+p18 هَذَا سُؤَالٌ جَيِّدٌ». = এটি একটি ভালো প্রশ্ন।” | This is a good question”. | Dit is een goede vraag”.
+p19 أَجَابَ عَنْهُ، وَكَتَبَ مِثَالًا جَدِيدًا عَلَى السَّبُّورَةِ. = তিনি প্রশ্নটির উত্তর দিলেন এবং বোর্ডে একটি নতুন উদাহরণ লিখলেন। | He answered it and wrote a new example on the board. | Hij beantwoordde hem en schreef een nieuw voorbeeld op het bord.
+p20 ثُمَّ قَالَ: «اِنْتَهَتِ الْمُحَاضَرَةُ. = তারপর বললেন: “লেকচার শেষ। | Then he said: “The lecture is over. | Toen zei hij: “Het college is afgelopen.
+p21 رَاجِعُوا الدَّرْسَ، وَلَا تَنْسَوُا الْوَاجِبَ». = পাঠটা আবার পড়ো, আর বাড়ির কাজ ভুলো না।” | Review the lesson, and do not forget the homework”. | Herhaal de les en vergeet het huiswerk niet”.
+p22 خَرَجَ الطُّلَّابُ وَهُمْ يَضْحَكُونَ، وَعَبَرُوا الْجِسْرَ إِلَى الْمَطْعَمِ مَعًا. = ছাত্ররা হাসতে হাসতে বের হলো, আর সেতু পার হয়ে একসঙ্গে রেস্তোরাঁয় গেল। | The students went out laughing, and crossed the bridge to the restaurant together. | De studenten gingen lachend naar buiten en staken samen de brug over naar het restaurant.
+-- sw
+s0 اِفْتَحْ كِتَابَكَ. = (একজনকে) তোমার বই খোলো | (to one person) Open your book | (tegen één persoon) Open je boek ♀ اِفْتَحِي كِتَابَكِ.
+s1 اِسْتَمِعْ. = (একজনকে) মন দিয়ে শোনো | (to one person) Listen | (tegen één persoon) Luister ♀ اِسْتَمِعِي.
+s2 اُكْتُبْ. = (একজনকে) লেখো | (to one person) Write | (tegen één persoon) Schrijf ♀ اُكْتُبِي.
+s3 اِنْتَبِهْ. = (একজনকে) মনোযোগ দাও | (to one person) Pay attention | (tegen één persoon) Let op ♀ اِنْتَبِهِي.
+s4 شَارِكْ. = (একজনকে) অংশ নাও | (to one person) Take part | (tegen één persoon) Doe mee ♀ شَارِكِي.
+s5 اُحْضُرْ مُبَكِّرًا. = (একজনকে) তাড়াতাড়ি উপস্থিত হও | (to one person) Come early | (tegen één persoon) Wees op tijd aanwezig ♀ اُحْضُرِي مُبَكِّرًا.
+x0 أَجْلِسُ فِي الصَّفِّ الْأَوَّلِ بِجَانِبِ يُوسُفَ. = প্রথম সারিতে ইউসুফের পাশে বসি। | I sit in the first row next to Yusuf. | Ik zit op de eerste rij naast Yusuf. ♀ أَجْلِسُ فِي الصَّفِّ الْأَوَّلِ بِجَانِبِ زَيْنَبَ. ♀T প্রথম সারিতে যায়নাবের পাশে বসি। | I sit in the first row next to Zaynab. | Ik zit op de eerste rij naast Zaynab.
+x1 غَابَ عُمَرُ. = উমার অনুপস্থিত। | Umar was absent. | Umar was afwezig.
+cn একজন নারীকে: اِفْتَحِي — اِسْتَمِعِي — اُكْتُبِي — لَا تَتَكَلَّمِي (পাঠ ২ থেকে পরিচিত)। শুধু নারীদের দলকে: اِفْتَحْنَ — اُكْتُبْنَ — এ রূপ এখন শুধু চিনে রাখুন। ছেলে-মেয়ে মিশ্র দলকে পুরুষবাচক রূপ: اِفْتَحُوا। ভদ্রতা: পুরো ক্লাসকে চুপ করাতে اُسْكُتُوا রূঢ় শোনায়; শিক্ষকেরা সাধারণত বলেন: اِنْتَبِهُوا، مِنْ فَضْلِكُمْ। | To a woman: اِفْتَحِي — اِسْتَمِعِي — اُكْتُبِي — لَا تَتَكَلَّمِي (familiar from lesson 2). To a group of women only: اِفْتَحْنَ — اُكْتُبْنَ — for now just recognise this form. To a mixed group of boys and girls, the masculine form: اِفْتَحُوا. Politeness: to quieten a whole class, اُسْكُتُوا sounds harsh; teachers usually say: اِنْتَبِهُوا، مِنْ فَضْلِكُمْ. | Tegen een vrouw: اِفْتَحِي — اِسْتَمِعِي — اُكْتُبِي — لَا تَتَكَلَّمِي (bekend uit les 2). Tegen alleen vrouwen: اِفْتَحْنَ — اُكْتُبْنَ — herken deze vorm voorlopig alleen. Tegen een gemengde groep jongens en meisjes de mannelijke vorm: اِفْتَحُوا. Beleefdheid: om een hele klas stil te krijgen klinkt اُسْكُتُوا bot; leraren zeggen meestal: اِنْتَبِهُوا، مِنْ فَضْلِكُمْ.
+duo {"q":[["r2","prof","umar",{"w":1,"b":"s"}],["q1","mom","ahmad",{"w":1}],["q2","umar","ahmad",{"w":1}]],"c":[],"t":["d3","d11"]}
+img نحو	k8,q0a,q0b,q5b,p6 ; اُكْتُبُوا	k10,d7,d10,q9b,c2a,g5 ; تفسير	q5b ; اُكْتُبْ	g6 ; اِفْتَحُوا	p7 ; اِسْتَمِعُوا	p7 ; الْجَوَابُ	p10 ; اِسْمَعُوا	p19

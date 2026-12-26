@@ -1,0 +1,111 @@
+### 7 غُرْفَتِي rt:غُرْفَتِي قَبْلَ التَّرْتِيبِ وَبَعْدَهُ
+-- know
+k0 هَذِهِ غُرْفَتِي. = এটি আমার ঘর। | This is my room. | Dit is mijn kamer.
+k1 هَذَا بَابٌ، وَهَذِهِ نَافِذَةٌ. = এটি একটি দরজা, আর এটি একটি জানালা। | This is a door, and this is a window. | Dit is een deur, en dit is een raam.
+k2 هَذَا جِدَارٌ أَبْيَضُ. = এটি একটি সাদা দেয়াল। | This is a white wall. | Dit is een witte muur.
+k3 هَذِهِ الْأَرْضُ، وَهَذَا السَّقْفُ. = এটি মেঝে, আর এটি ছাদ। | This is the floor, and this is the ceiling. | Dit is de vloer, en dit is het plafond.
+k4 هَذِهِ خِزَانَةٌ كَبِيرَةٌ. = এটি একটি বড় আলমারি। | This is a big wardrobe. | Dit is een grote kast.
+k5 هَذَا مَكْتَبٌ، وَهَذَا دُرْجٌ. = এটি একটি পড়ার টেবিল, আর এটি একটি ড্রয়ার। | This is a desk, and this is a drawer. | Dit is een bureau, en dit is een la.
+k6 هَذِهِ مِرْوَحَةٌ، وَهَذَا مُكَيِّفٌ. = এটি একটি পাখা, আর এটি একটি এসি। | This is a fan, and this is an air conditioner. | Dit is een ventilator, en dit is een airco.
+k7 هَذِهِ سَجَّادَةٌ حَمْرَاءُ. = এটি একটি লাল কার্পেট। | This is a red rug. | Dit is een rood kleed.
+k8 هَذَا مِشْجَبٌ. = এটি কাপড় ঝোলানোর স্ট্যান্ড। | This is the clothes stand. | Dit is de kapstok.
+k9 هَذِهِ سَلَّةُ الْمُهْمَلَاتِ، وَهَذِهِ مِكْنَسَةٌ. = এটি ময়লার ঝুড়ি, আর এটি একটি ঝাড়ু। | This is the bin, and this is a broom. | Dit is de prullenbak, en dit is een bezem.
+k10 هَذِهِ زَاوِيَةُ الْغُرْفَةِ. = এটি ঘরের কোণ। | This is the corner of the room. | Dit is de hoek van de kamer.
+-- do
+d0 أَدْفَعُ الْبَابَ وَأَدْخُلُ الْغُرْفَةَ. = আমি দরজা ঠেলে ঘরে ঢুকি। | I push the door and go into the room. | Ik duw de deur open en ga de kamer in.
+d1 أَضَعُ الْحَقِيبَةَ بِجَانِبِ الْمَكْتَبِ. = আমি ব্যাগটি পড়ার টেবিলের পাশে রাখি। | I put the bag next to the desk. | Ik zet de tas naast het bureau.
+d2 أُعَلِّقُ الْقَمِيصَ عَلَى الْمِشْجَبِ. = আমি শার্টটি স্ট্যান্ডে ঝুলিয়ে রাখি। | I hang the shirt on the stand. | Ik hang het overhemd aan de kapstok.
+d3 أَفْتَحُ النَّافِذَةَ. = আমি জানালাটি খুলি। | I open the window. | Ik doe het raam open.
+d4 الْجَوُّ حَارٌّ. أُشَغِّلُ الْمِرْوَحَةَ. = গরম লাগছে। আমি পাখাটি চালাই। | I'm hot. I switch on the fan. | Ik heb het warm. Ik zet de ventilator aan.
+d5 أَسْحَبُ الدُّرْجَ وَآخُذُ قَلَمًا. = আমি ড্রয়ার টেনে একটি কলম নিই। | I pull out the drawer and take a pen. | Ik trek de la open en pak een pen.
+d6 أَسْتَرِيحُ قَلِيلًا عَلَى السَّرِيرِ. = আমি খাটে একটু বিশ্রাম নিই। | I rest on the bed for a while. | Ik rust even op het bed.
+d7 أَرْفَعُ الْحِذَاءَ عَنِ الْأَرْضِ. = আমি জুতাটি মেঝে থেকে তুলি। | I pick the shoe up off the floor. | Ik raap de schoen van de vloer op.
+d8 أَجْمَعُ الْأَوْرَاقَ مِنَ الْأَرْضِ. = আমি মেঝে থেকে কাগজগুলো কুড়াই। | I pick the papers up off the floor. | Ik raap de papieren van de vloer op.
+d9 أَرْمِي الْأَوْرَاقَ فِي سَلَّةِ الْمُهْمَلَاتِ. = আমি কাগজগুলো ময়লার ঝুড়িতে ফেলি। | I throw the papers in the bin. | Ik gooi de papieren in de prullenbak.
+d10 أَنْفُضُ الْوِسَادَةَ وَالْبَطَّانِيَّةَ. = আমি বালিশ ও কম্বল ঝাড়ি। | I shake out the pillow and blanket. | Ik schud het kussen en de deken uit.
+d11 أَكْنُسُ الْأَرْضَ بِالْمِكْنَسَةِ. = আমি ঝাড়ু দিয়ে মেঝে ঝাড়ু দিই। | I sweep the floor with the broom. | Ik veeg de vloer met de bezem.
+d12 أَنْقُلُ الْكُرْسِيَّ إِلَى الزَّاوِيَةِ. = আমি চেয়ারটি কোণে সরিয়ে নিই। | I move the chair into the corner. | Ik zet de stoel in de hoek.
+d13 أَفْرُشُ السَّجَّادَةَ أَمَامَ السَّرِيرِ. = আমি খাটের সামনে কার্পেটটি বিছাই। | I spread the rug in front of the bed. | Ik leg het kleed voor het bed.
+-- qa
+q0a أَيْنَ الْمِرْوَحَةُ؟ = পাখাটি কোথায়? | Where is the fan? | Waar is de ventilator?
+q0b الْمِرْوَحَةُ فَوْقَ السَّرِيرِ. = খাটের ওপরে। | Above the bed. | Boven het bed.
+q1a مَاذَا تَحْتَ السَّرِيرِ؟ = খাটের নিচে কী? | What's under the bed? | Wat ligt er onder het bed?
+q1b تَحْتَ السَّرِيرِ حَقِيبَةٌ. = একটি ব্যাগ। | A bag. | Een tas.
+q2a أَيْنَ الْمَكْتَبُ؟ = পড়ার টেবিল কোথায়? | Where is the desk? | Waar staat het bureau?
+q2b الْمَكْتَبُ بَيْنَ النَّافِذَةِ وَالْخِزَانَةِ. = জানালা ও আলমারির মাঝে। | Between the window and the wardrobe. | Tussen het raam en de kast.
+q3a أَيْنَ تَضَعُ حِذَاءَكَ؟ = জুতা কোথায় রাখো? | Where do you put your shoes? | Waar zet je je schoenen? ♀ أَيْنَ تَضَعِينَ حِذَاءَكِ؟
+q3b أَضَعُ حِذَائِي خَلْفَ الْبَابِ. = দরজার পেছনে। | Behind the door. | Achter de deur.
+q4a كَيْفَ غُرْفَتُكَ؟ = তোমার ঘর কেমন? | What is your room like? | Hoe is je kamer? ♀ كَيْفَ غُرْفَتُكِ؟
+q4b غُرْفَتِي صَغِيرَةٌ وَجَمِيلَةٌ. = ছোট ও সুন্দর। | Small and nice. | Klein en mooi.
+q5a هَلْ فِي غُرْفَتِكِ مُكَيِّفٌ؟ = (নারীকে) তোমার ঘরে কি এসি আছে? | (To a woman) Is there air conditioning in your room? | (Tegen een vrouw) Is er airco in je kamer?
+q5b لَا، فِي غُرْفَتِي مِرْوَحَةٌ. = না, পাখা আছে। | No, there's a fan. | Nee, er is een ventilator.
+q6a مَنْ يَكْنُسُ الْغُرْفَةَ؟ = ঘর কে ঝাড়ু দেয়? | Who sweeps the room? | Wie veegt de kamer?
+q6b أَنَا أَكْنُسُ الْغُرْفَةَ. = আমি। | I do. | Ik.
+q7a هَلْ غُرْفَتُكَ مُرَتَّبَةٌ؟ = তোমার ঘর কি গোছানো? | Is your room tidy? | Is je kamer netjes? ♀ هَلْ غُرْفَتُكِ مُرَتَّبَةٌ؟
+q7b الْحَمْدُ لِلَّهِ، نَعَمْ. = আলহামদুলিল্লাহ, হ্যাঁ। | Alhamdulillah, yes. | Alhamdulillah, ja.
+-- cmd
+c0a شَغِّلِ الْمِرْوَحَةَ. = পাখা চালাও | Switch on the fan | Zet de ventilator aan ♀ شَغِّلِي الْمِرْوَحَةَ.
+c0b لَا تُشَغِّلِ الْمُكَيِّفَ. = এসি চালিয়ো না | don't switch on the air conditioning | zet de airco niet aan ♀ لَا تُشَغِّلِي الْمُكَيِّفَ.
+c1a اُكْنُسِ الْأَرْضَ. = মেঝে ঝাড়ু দাও | Sweep the floor | Veeg de vloer ♀ اُكْنُسِي الْأَرْضَ.
+c1b لَا تَتْرُكِ الْأَوْرَاقَ عَلَى الْأَرْضِ. = কাগজ মেঝেতে ফেলে রেখো না | don't leave paper on the floor | laat geen papier op de vloer liggen ♀ لَا تَتْرُكِي الْأَوْرَاقَ عَلَى الْأَرْضِ.
+c2a اِرْمِ الْوَرَقَةَ فِي السَّلَّةِ. = কাগজটি ঝুড়িতে ফেলো | Throw the paper in the bin | Gooi het papier in de prullenbak ♀ اِرْمِي الْوَرَقَةَ فِي السَّلَّةِ.
+c2b لَا تَرْمِ الْوَرَقَةَ عَلَى الْأَرْضِ. = মেঝেতে ফেলো না | don't throw it on the floor | gooi het niet op de vloer ♀ لَا تَرْمِي الْوَرَقَةَ عَلَى الْأَرْضِ.
+c3a اِدْفَعِ الْبَابَ. = দরজাটি ঠেলো | Push the door | Duw de deur open ♀ اِدْفَعِي الْبَابَ.
+c3b لَا تَدْفَعِ الْكُرْسِيَّ. = চেয়ারটি ঠেলো না | don't push the chair | duw de stoel niet ♀ لَا تَدْفَعِي الْكُرْسِيَّ.
+c4a اِسْتَرِحْ قَلِيلًا. = একটু বিশ্রাম নাও | Rest a little | Rust even uit ♀ اِسْتَرِيحِي قَلِيلًا.
+c4b لَا تَنَمْ عَلَى الْأَرْضِ. = মেঝেতে ঘুমিয়ো না | don't sleep on the floor | slaap niet op de vloer ♀ لَا تَنَامِي عَلَى الْأَرْضِ.
+-- req
+r0a هَلْ أَدْخُلُ؟ = আসতে পারি? | May I come in? | Mag ik binnenkomen?
+r0b تَفَضَّلْ بِالدُّخُولِ. = ভেতরে আসুন। | Come in. | Kom binnen. ♀ تَفَضَّلِي بِالدُّخُولِ.
+r1a اِفْتَحِ النَّافِذَةَ، مِنْ فَضْلِكَ. = অনুগ্রহ করে জানালাটি খুলুন। | Please open the window. | Doet u het raam open, alstublieft? ♀ اِفْتَحِي النَّافِذَةَ، مِنْ فَضْلِكِ.
+r1b حَسَنًا. = আচ্ছা। | All right. | Goed.
+r2a لَوْ سَمَحْتَ، أَعْطِنِي الْمِكْنَسَةَ. = দয়া করে ঝাড়ুটি দিন। | Please give me the broom. | Geeft u me de bezem, alstublieft. ♀ لَوْ سَمَحْتِ، أَعْطِينِي الْمِكْنَسَةَ.
+r2b تَفَضَّلْ. = এই নিন। | Here you are. | Alstublieft. ♀ تَفَضَّلِي.
+r3a اُنْقُلِ الْكُرْسِيَّ إِلَى هُنَا، لَوْ سَمَحْتَ. = দয়া করে চেয়ারটি এখানে আনুন। | Please bring the chair here. | Wilt u de stoel hierheen brengen? ♀ اُنْقُلِي الْكُرْسِيَّ إِلَى هُنَا، لَوْ سَمَحْتِ.
+r3b بِكُلِّ سُرُورٍ. = সানন্দে। | With pleasure. | Graag.
+r4a رَتِّبْ غُرْفَتَكَ الْيَوْمَ. = আজ তোমার ঘর গোছাও। | Tidy your room today. | Ruim vandaag je kamer op. ♀ رَتِّبِي غُرْفَتَكِ الْيَوْمَ.
+r4b إِنْ شَاءَ اللَّهُ. = ইনশাআল্লাহ। | InshaAllah. | InshaAllah.
+-- dlg
+g0(الْأُمُّ) هَلْ أَدْخُلُ يَا أَحْمَدُ؟ = আহমাদ, আসব? | May I come in, Ahmad? | Mag ik binnenkomen, Ahmad? SA أَدْخُلْ يَا أَحْمَد؟ ♀ هَلْ أَدْخُلُ يَا فَاطِمَةُ؟ ♀SA أَدْخُلْ يَا فَاطْمَة؟ ♀T ফাতিমা, আসব? | May I come in, Fatima? | Mag ik binnenkomen, Fatima?
+g1(أَحْمَدُ) نَعَمْ يَا أُمِّي، تَفَضَّلِي بِالدُّخُولِ. = হ্যাঁ মা, ভেতরে আসুন। | Yes, Mum, please come in. | Ja, mama, kom binnen. SA إِيه يَا يُمَّه، تَفَضَّلِي ادْخُلِي.
+g2(الْأُمُّ) مَا هَذِهِ الْفَوْضَى؟! الْقَمِيصُ عَلَى الْأَرْضِ! = এ কী এলোমেলো অবস্থা! শার্ট মেঝেতে! | What a mess this is! The shirt is on the floor! | Wat een rommel! Het overhemd ligt op de grond! SA وِشْ هَالْفَوْضَى؟! الْقَمِيصْ عَلَى الْأَرْض!
+g3(أَحْمَدُ) آسِفٌ. أُعَلِّقُ الْقَمِيصَ عَلَى الْمِشْجَبِ الْآنَ. = দুঃখিত। এখনই শার্টটি স্ট্যান্ডে ঝুলিয়ে রাখছি। | Sorry. I'll hang the shirt on the stand now. | Sorry. Ik hang het overhemd nu aan de kapstok. SA آسِف. الْحِينْ أَعَلِّقْ الْقَمِيصْ عَلَى الشَّمَّاعَة. ♀ آسِفَةٌ. أُعَلِّقُ الْقَمِيصَ عَلَى الْمِشْجَبِ الْآنَ. ♀SA آسْفَة. الْحِينْ أَعَلِّقْ الْقَمِيصْ عَلَى الشَّمَّاعَة.
+g4(الْأُمُّ) وَأَيْنَ حِذَاؤُكَ؟ = আর তোমার জুতা কোথায়? | And where are your shoes? | En waar zijn je schoenen? SA وِوِينْ جَزْمَتَك؟ ♀ وَأَيْنَ حِذَاؤُكِ؟ ♀SA وِوِينْ جَزْمَتِك؟
+g5(أَحْمَدُ) حِذَائِي تَحْتَ السَّرِيرِ. = আমার জুতা খাটের নিচে। | My shoes are under the bed. | Mijn schoenen staan onder het bed. SA جَزْمَتِي تَحْتْ السَّرِير.
+g6(الْأُمُّ) ضَعِ الْحِذَاءَ خَلْفَ الْبَابِ، مِنْ فَضْلِكَ. = জুতাটা দরজার পেছনে রাখো। | Put the shoes behind the door, please. | Zet de schoenen achter de deur, alsjeblieft. SA حُطّْ الْجَزْمَة وَرَا الْبَاب، الله يِخَلِّيك. ♀ ضَعِي الْحِذَاءَ خَلْفَ الْبَابِ، مِنْ فَضْلِكِ. ♀SA حُطِّي الْجَزْمَة وَرَا الْبَاب، الله يِخَلِّيكِ.
+g7(أَحْمَدُ) بِكُلِّ سُرُورٍ. = সানন্দে। | With pleasure. | Met plezier. SA أَبْشِرِي.
+g8(الْأُمُّ) وَمَاذَا تَحْتَ الْمَكْتَبِ؟ = আর পড়ার টেবিলের নিচে কী? | And what's under the desk? | En wat ligt er onder het bureau? SA وِوِشْ تَحْتْ الْمَكْتَب؟
+g9(أَحْمَدُ) أَوْرَاقِي. أَجْمَعُ الْأَوْرَاقَ الْآنَ. = আমার কাগজ। এখনই কাগজগুলো কুড়িয়ে নিচ্ছি। | My papers. I'll gather the papers now. | Mijn papieren. Ik raap ze nu op. SA أَوْرَاقِي. الْحِينْ أَجْمَعْ الْأَوْرَاق.
+g10(الْأُمُّ) وَاكْنُسِ الْأَرْضَ بَعْدَ قَلِيلٍ. = আর একটু পরে মেঝে ঝাড়ু দিয়ো। | And sweep the floor in a little while. | En veeg straks de vloer. SA وِاكْنِسْ الْأَرْضْ بَعْدْ شْوَيّ. ♀ وَاكْنُسِي الْأَرْضَ بَعْدَ قَلِيلٍ. ♀SA وِاكْنِسِي الْأَرْضْ بَعْدْ شْوَيّ.
+g11(أَحْمَدُ) إِنْ شَاءَ اللَّهُ. = ইনশাআল্লাহ। | InshaAllah. | InshaAllah. SA إِنْ شَاءَ الله.
+g12(الْأُمُّ) مَا شَاءَ اللَّهُ! الْغُرْفَةُ الْآنَ مُرَتَّبَةٌ وَنَظِيفَةٌ. = (কিছুক্ষণ পর) মাশাআল্লাহ! ঘর এখন গোছানো ও পরিষ্কার। | (A little later) MashaAllah! The room is tidy and clean now. | (Even later) MashaAllah! De kamer is nu netjes en schoon. SA مَا شَاءَ الله! الْغُرْفَة الْحِينْ مْرَتَّبَة وْنَظِيفَة.
+g13(أَحْمَدُ) الْحَمْدُ لِلَّهِ. الْجَوُّ حَارٌّ؛ أُشَغِّلُ الْمِرْوَحَةَ وَأَسْتَرِيحُ. = আলহামদুলিল্লাহ। গরম লাগছে; পাখা চালিয়ে বিশ্রাম নিই। | Alhamdulillah. It's hot; I'll switch on the fan and rest. | Alhamdulillah. Het is warm; ik zet de ventilator aan en rust uit. SA الْحَمْدُ لِلَّه. الْجَوّْ حَارّ؛ أَشَغِّلْ الْمَرْوَحَة وْأَرْتَاح.
+-- story
+p0 اُنْظُرْ إِلَى غُرْفَتِي! = আমার ঘরটা দেখো! | Look at my room! | Kijk naar mijn kamer! ♀ اُنْظُرِي إِلَى غُرْفَتِي!
+p1 مَا هَذِهِ الْفَوْضَى؟ = এ কী এলোমেলো অবস্থা? | What is this mess? | Wat is dit voor rommel?
+p2 الْجَوْرَبُ الْأَسْوَدُ تَحْتَ السَّرِيرِ، وَالسِّرْوَالُ عَلَى الْكُرْسِيِّ، وَالطَّاقِيَّةُ عَلَى الْأَرْضِ. = কালো মোজা খাটের নিচে, প্যান্ট চেয়ারের ওপর, টুপি মেঝেতে। | The black sock is under the bed, the trousers are on the chair and the cap is on the floor. | De zwarte sok ligt onder het bed, de broek ligt op de stoel en het mutsje ligt op de vloer. ♀ الْجَوْرَبُ الْأَسْوَدُ تَحْتَ السَّرِيرِ، وَالسِّرْوَالُ عَلَى الْكُرْسِيِّ، وَالْحِجَابُ عَلَى الْأَرْضِ. ♀T কালো মোজা খাটের নিচে, পায়জামা চেয়ারে, আর হিজাব মেঝেতে। | The black sock is under the bed, the trousers are on the chair, and the headscarf is on the floor. | De zwarte sok ligt onder het bed, de broek op de stoel en de hoofddoek op de grond.
+p3 وَأَيْنَ حِزَامِي؟ = আর আমার বেল্ট কোথায়? | And where is my belt? | En waar is mijn riem?
+p4 حِزَامِي خَلْفَ الْبَابِ! = বেল্ট দরজার পেছনে! | My belt is behind the door! | Mijn riem is achter de deur!
+p5 وَعَلَى الْمَكْتَبِ أَوْرَاقٌ وَمَجَلَّاتٌ وَمِسْطَرَةٌ وَزُجَاجَةٌ فَارِغَةٌ. = টেবিলে কাগজ, ম্যাগাজিন, স্কেল ও একটি খালি বোতল। | And on the desk there are papers, magazines, a ruler and an empty bottle. | En op het bureau liggen papieren, tijdschriften, een liniaal en een lege fles.
+p6 أَبْدَأُ الْآنَ. = এখন শুরু করি। | I start now. | Ik begin nu.
+p7 أُزِيحُ السِّتَارَةَ، وَأَفْتَحُ النَّافِذَةَ، وَأُشَغِّلُ الْمِرْوَحَةَ؛ الْمُكَيِّفُ لَا يَعْمَلُ. = পর্দা সরাই, জানালা খুলি, পাখা চালাই; এসি কাজ করে না। | I move the curtain aside, open the window and switch on the fan; the air conditioner does not work. | Ik schuif het gordijn opzij, open het raam en zet de ventilator aan; de airco doet het niet.
+p8 أَجْمَعُ الْمَلَابِسَ: أَضَعُ الْوَسِخَ فِي السَّلَّةِ، وَأُعَلِّقُ النَّظِيفَ عَلَى الْمِشْجَبِ. = কাপড় জড়ো করি: ময়লাগুলো ঝুড়িতে রাখি, পরিষ্কারগুলো স্ট্যান্ডে ঝুলাই। | I gather the clothes: I put the dirty ones in the basket and hang the clean ones on the coat stand. | Ik verzamel de kleren: de vuile leg ik in de mand en de schone hang ik aan de kapstok.
+p9 ثُمَّ أَرْمِي الْأَوْرَاقَ الْقَدِيمَةَ، وَأَضَعُ الْمَجَلَّاتِ فِي الدُّرْجِ. = তারপর পুরোনো কাগজ ফেলি এবং ম্যাগাজিন ড্রয়ারে রাখি। | Then I throw away the old papers and put the magazines in the drawer. | Dan gooi ik de oude papieren weg en leg de tijdschriften in de la.
+p10 أَنْفُضُ الْبَطَّانِيَّةَ وَالسَّجَّادَةَ، وَأَسْحَبُ السَّرِيرَ قَلِيلًا، وَأَكْنُسُ الْأَرْضَ مِنَ الزَّاوِيَةِ إِلَى الْبَابِ. = কম্বল ও কার্পেট ঝাড়ি, খাট একটু টেনে সরাই এবং কোণ থেকে দরজা পর্যন্ত মেঝে ঝাড়ু দিই। | I shake out the blanket and the rug, pull the bed out a little and sweep the floor from the corner to the door. | Ik klop de deken en het tapijt uit, trek het bed een beetje naar voren en veeg de vloer van de hoek tot de deur.
+p11 ثُمَّ أَفْرُشُ السَّجَّادَةَ أَمَامَ السَّرِيرِ، وَأُعِيدُ الْمِكْنَسَةَ إِلَى الْمَطْبَخِ. = তারপর খাটের সামনে কার্পেট বিছাই এবং ঝাড়ু রান্নাঘরে ফিরিয়ে রাখি। | Then I spread the rug in front of the bed and return the broom to the kitchen. | Dan leg ik het tapijt voor het bed en breng de bezem terug naar de keuken.
+p12 الْآنَ غُرْفَتِي نَظِيفَةٌ وَمُرَتَّبَةٌ: الْمِصْبَاحُ عَلَى الْمَكْتَبِ، وَالْكُتُبُ بَيْنَ الْقَامُوسِ وَالْجِدَارِ، وَالْحَقِيبَةُ بِجَانِبِ الْخِزَانَةِ. = এখন ঘর পরিষ্কার ও গোছানো: বাতি টেবিলে, বই অভিধান ও দেয়ালের মাঝে, ব্যাগ আলমারির পাশে। | Now my room is clean and tidy: the lamp is on the desk, the books are between the dictionary and the wall, and the bag is beside the wardrobe. | Nu is mijn kamer schoon en opgeruimd: de lamp staat op het bureau, de boeken staan tussen het woordenboek en de muur, en de tas staat naast de kast.
+p13 أَسْتَرِيحُ عَلَى السَّرِيرِ وَأَنْظُرُ إِلَى السَّقْفِ. = খাটে শুয়ে আরাম করি ও ছাদের দিকে তাকাই। | I rest on the bed and look at the ceiling. | Ik rust op het bed en kijk naar het plafond.
+p14 الْحَمْدُ لِلَّهِ! = আলহামদুলিল্লাহ! | Praise be to Allah! | Alle lof aan Allah!
+p15 كَيْفَ غُرْفَتُكَ أَنْتَ؟ = তোমার ঘর কেমন? | And your room, how is it? | En jouw kamer, hoe is die? ♀ كَيْفَ غُرْفَتُكِ أَنْتِ؟
+-- sw
+x0 تَحْتَ السَّرِيرِ حِذَاءٌ. = খাটের নিচে জুতা। | There are shoes under the bed. | Onder het bed staan schoenen.
+x1 تَحْتَ السَّرِيرِ كِتَابٌ. = খাটের নিচে একটি বই। | There is a book under the bed. | Onder het bed ligt een boek.
+x2 أَضَعُ الْكُرْسِيَّ بِجَانِبِ الْمَكْتَبِ. = আমি চেয়ারটি পড়ার টেবিলের পাশে রাখি। | I put the chair beside the desk. | Ik zet de stoel naast het bureau.
+x3 أُعَلِّقُ الْمِعْطَفَ عَلَى الْمِشْجَبِ. = আমি কোটটি স্ট্যান্ডে ঝুলিয়ে রাখি। | I hang the coat on the stand. | Ik hang de jas aan de kapstok.
+x4 أَفْتَحُ الْخِزَانَةَ. = আমি আলমারিটি খুলি। | I open the wardrobe. | Ik open de kast.
+x5 أَرْفَعُ الْكِتَابَ عَنِ الْأَرْضِ. = আমি বইটি মেঝে থেকে তুলি। | I pick the book up from the floor. | Ik raap het boek van de vloer.
+x6 أَضَعُ حَقِيبَتِي خَلْفَ الْبَابِ. = আমি আমার ব্যাগ দরজার পেছনে রাখি। | I put my bag behind the door. | Ik zet mijn tas achter de deur.
+x7 لَوْ سَمَحْتَ، أَعْطِنِي الْوِسَادَةَ. = দয়া করে বালিশটি দিন। | Please give me the pillow. | Geef me het kussen, alstublieft. ♀ لَوْ سَمَحْتِ، أَعْطِينِي الْوِسَادَةَ.
+cn নারীকে বললে: شَغِّلِي الْمِرْوَحَةَ — اِرْمِي الْوَرَقَةَ — لَا تَرْمِي الْوَرَقَةَ — اِسْتَرِيحِي قَلِيلًا লক্ষ্য করুন: يَرْمِي থেকে আমর ও নিষেধে শেষের ي পড়ে যায়: اِرْمِ، لَا تَرْمِ يَسْتَرِيحُ থেকে আমরে মাঝের ي পড়ে যায়: اِسْتَرِحْ; নারীর রূপে ফিরে আসে: اِسْتَرِيحِي | To a woman: شَغِّلِي الْمِرْوَحَةَ — اِرْمِي الْوَرَقَةَ — لَا تَرْمِي الْوَرَقَةَ — اِسْتَرِيحِي قَلِيلًا Notice: from يَرْمِي the final ي drops in the amr and prohibition: اِرْمِ، لَا تَرْمِ يَسْتَرِيحُ from it the middle ي drops in the amr: اِسْتَرِحْ; it comes back in the feminine: اِسْتَرِيحِي | Tegen een vrouw: شَغِّلِي الْمِرْوَحَةَ — اِرْمِي الْوَرَقَةَ — لَا تَرْمِي الْوَرَقَةَ — اِسْتَرِيحِي قَلِيلًا Let op: bij يَرْمِي valt de laatste ي weg in de amr en het verbod: اِرْمِ، لَا تَرْمِ يَسْتَرِيحُ hierbij valt in de amr de middelste ي weg: اِسْتَرِحْ; in het vrouwelijk komt hij terug: اِسْتَرِيحِي
+duo {"q":[["r2","ahmad","yusuf",{"w":1}],["q3","yusuf","ahmad",{"w":1}],["q4","yusuf","ahmad",{"w":1}]],"c":["c0","c1"],"t":["d1","d7"]}
+img أ ب ت	p12

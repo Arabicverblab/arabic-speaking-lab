@@ -1,0 +1,17 @@
+module.exports={
+ pl:{k5:'فُرْشَاةٌ',k6:'مَعْجُونٌ',k9:'وَجْهٌ',k10:'عَيْنٌ',k11:'شَعْرٌ'},plain:['k8','k12'],
+ cf:'k9 k11;k8 k12;k1 k2 k0;d1 d7 d6;d2 d3 d8;d5 d4;d9 d8 d13;d10 d11 d12;q0b q1b;c0a c0b;c2b c3b;g3 g1;g7 g9 g11;g0 g5;g2 g4;p2 p6 p8;p10 p11 p9;p4 p5;p12 p13;p14 g12',
+ ord:'d2 d3 d8 d13 q0b g11',
+ na:{q0:'q1 q2 q3 q4',q1:'q2 q3',q3:'q1 q2 q4',q4:'q0 q2 q3',g0:'g7 g13',g6:'g1 g13',g10:'g1 g13 g3'},nonx:'g2 g4 g8 g12',
+ w:{},
+ sen:['I wake up at dawn, switch off the alarm, then go into the bathroom.','I stand in front of the washbasin and look in the mirror: my hair is long and I am sleepy!','I turn on the tap, rub my hands with soap and wash my face with cold water.','Where is my toothbrush?','I search in the box: here are scissors and a comb.','I look at the shelf: the toothbrush and the toothpaste are here!','I squeeze the toothpaste and brush my teeth, then I rinse the brush.','My nails are long; I take the scissors, cut my nails and put them in a piece of paper.','Then I shower quickly, dry my hair with the towel and comb my hair.','Now it is my brother\'s turn: “Come in, the bathroom is free.','Don\'t use my towel, please!','Your towel is beside the mirror.”','I fold my blanket, move the curtain aside and drink a glass of water.','Then I switch off the lamp, carry my bag on my shoulder and smile.','Praise be to Allah, I am ready!'],
+ snl:['Ik word bij het ochtendgloren wakker, zet de wekker uit en ga dan de badkamer in.','Ik sta voor de wastafel en kijk in de spiegel: mijn haar is lang en ik heb slaap!','Ik draai de kraan open, wrijf mijn handen in met zeep en was mijn gezicht met koud water.','Waar is mijn tandenborstel?','Ik zoek in het doosje: hier zijn een schaar en een kam.','Ik kijk naar de plank: de tandenborstel en de tandpasta zijn hier!','Ik knijp de tandpasta uit en poets mijn tanden, daarna spoel ik de borstel af.','Mijn nagels zijn lang; ik pak de schaar, knip mijn nagels en leg ze in een papiertje.','Daarna douche ik snel, droog mijn haar met de handdoek en kam mijn haar.','Nu is mijn broer aan de beurt: “Ga je gang, de badkamer is vrij.','Gebruik mijn handdoek niet, alsjeblieft!','Jouw handdoek hangt naast de spiegel.”','Ik vouw mijn deken op, schuif het gordijn opzij en drink een glas water.','Dan doe ik de lamp uit, draag mijn tas op mijn schouder en glimlach.','Alle lof aan Allah, ik ben klaar!'],
+ sw:[
+  {b:'d2',x:[['x0','أَغْسِلُ يَدَيَّ بِالصَّابُونِ.','আমি সাবান দিয়ে দুই হাত ধুই।','I wash my hands with soap.','Ik was mijn handen met zeep.']]},
+  {b:'d6',x:[['x1','أَشْطُفُ الْكُوبَ.','আমি কাপটি ধুয়ে ফেলি।','I rinse the cup.','Ik spoel de beker af.']]},
+  {b:'d8',x:[['x2','أُجَفِّفُ يَدَيَّ بِالْمِنْشَفَةِ.','আমি তোয়ালে দিয়ে দুই হাত মুছি।','I dry my hands with the towel.','Ik droog mijn handen af met de handdoek.']]},
+  {b:'d9',x:[['x3','أُعَلِّقُ الْحَقِيبَةَ.','আমি ব্যাগটি ঝুলিয়ে রাখি।','I hang up the bag.','Ik hang de tas op.']]},
+  {b:'d13',x:[['x4','أُعِيدُ الصَّابُونَ إِلَى الرَّفِّ.','আমি সাবানটি তাকে ফিরিয়ে রাখি।','I put the soap back on the shelf.','Ik leg de zeep terug op de plank.']]},
+  {b:'q4b',x:[['x5','الصَّابُونُ عَلَى الرَّفِّ.','সাবানটি তাকের ওপর।','The soap is on the shelf.','De zeep ligt op de plank.']]},
+  {b:'r0a',x:[['x6','أَعْطِنِي الصَّابُونَ، مِنْ فَضْلِكَ.','অনুগ্রহ করে সাবানটা দিন।','Give me the soap, please.','Geef me de zeep, alstublieft.'],['x7','أَعْطِنِي الْفُرْشَاةَ، مِنْ فَضْلِكَ.','অনুগ্রহ করে ব্রাশটা দিন।','Give me the brush, please.','Geef me de borstel, alstublieft.']]}]
+};

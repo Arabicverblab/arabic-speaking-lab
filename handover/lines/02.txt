@@ -1,0 +1,117 @@
+### 2 الْقَلَمُ وَالدَّفْتَرُ rt:وَاجِبُ الْيَوْمِ
+-- know
+k0 هَذَا قَلَمٌ. = এটি একটি কলম। | This is a pen. | Dit is een pen.
+k1 هَذَا قَلَمُ رَصَاصٍ. = এটি একটি পেনসিল। | This is a pencil. | Dit is een potlood.
+k2 هَذَا دَفْتَرٌ. = এটি একটি খাতা। | This is a notebook. | Dit is een schrift.
+k3 هَذَا اسْمِي. = এটি আমার নাম। | This is my name. | Dit is mijn naam.
+k4 هَذَا حَرْفٌ. = এটি একটি বর্ণ। | This is a letter. | Dit is een letter.
+k5 هَذَا خَطٌّ جَمِيلٌ. = এটি সুন্দর হাতের লেখা। | This is beautiful handwriting. | Dit is een mooi handschrift.
+k6 هَذَا خَطَأٌ. = এটি একটি ভুল। | This is a mistake. | Dit is een fout.
+k7 هَذَا تَارِيخُ الْيَوْمِ. = এটি আজকের তারিখ। | This is today's date. | Dit is de datum van vandaag.
+k8 هَذَا وَاجِبُ الْيَوْمِ. = এটি আজকের বাড়ির কাজ। | This is today's homework. | Dit is het huiswerk van vandaag.
+k9 هَذِهِ وَرَقَةٌ. = এটি একটি কাগজ। | This is a sheet of paper. | Dit is een vel papier.
+k10 هَذِهِ مِمْحَاةٌ. = এটি একটি রাবার। | This is an eraser. | Dit is een gum.
+k11 هَذِهِ مِسْطَرَةٌ. = এটি একটি স্কেল। | This is a ruler. | Dit is een liniaal.
+k12 هَذِهِ مِبْرَاةٌ. = এটি একটি শার্পনার। | This is a sharpener. | Dit is een puntenslijper.
+k13 هَذِهِ جُمْلَةٌ. = এটি একটি বাক্য। | This is a sentence. | Dit is een zin.
+-- do
+d0 أَفْتَحُ الدَّفْتَرَ. = আমি খাতাটি খুলি। | I open the notebook. | Ik doe het schrift open.
+d1 أُمْسِكُ قَلَمَ الرَّصَاصِ. = আমি পেনসিলটি ধরি। | I hold the pencil. | Ik hou het potlood vast.
+d2 أَبْرِي الْقَلَمَ. = আমি পেনসিলটি চোখা করি। | I sharpen the pencil. | Ik slijp het potlood.
+d3 أَكْتُبُ اسْمِي وَالتَّارِيخَ. = আমি আমার নাম ও তারিখ লিখি। | I write my name and the date. | Ik schrijf mijn naam en de datum.
+d4 أَرْسُمُ خَطًّا بِالْمِسْطَرَةِ. = আমি স্কেল দিয়ে একটি রেখা টানি। | I draw a line with the ruler. | Ik trek een lijn met de liniaal.
+d5 أَنْسَخُ جُمْلَةً مِنَ الْكِتَابِ. = আমি বই থেকে একটি বাক্য লিখে নিই। | I copy a sentence from the book. | Ik schrijf een zin uit het boek over.
+d6 أَقْرَأُ الْجُمْلَةَ. = আমি বাক্যটি পড়ি। | I read the sentence. | Ik lees de zin.
+d7 هُنَا خَطَأٌ! = এখানে একটা ভুল! | There's a mistake here! | Hier staat een fout!
+d8 أَمْسَحُ الْخَطَأَ بِالْمِمْحَاةِ. = আমি রাবার দিয়ে ভুলটি মুছি। | I rub out the mistake with the eraser. | Ik gum de fout uit.
+d9 أُصَحِّحُ الْكَلِمَةَ. = আমি শব্দটি শুদ্ধ করি। | I correct the word. | Ik verbeter het woord.
+d10 أُنْهِي الْوَاجِبَ. = আমি বাড়ির কাজ শেষ করি। | I finish my homework. | Ik maak mijn huiswerk af.
+d11 أُغْلِقُ الدَّفْتَرَ. = আমি খাতাটি বন্ধ করি। | I close the notebook. | Ik doe het schrift dicht.
+d12 أَضَعُ الْقَلَمَ عَلَى الطَّاوِلَةِ. = আমি পেনসিলটি টেবিলে রাখি। | I put the pencil on the table. | Ik leg het potlood op tafel.
+-- qa
+q0a مَا اسْمُكَ؟ = তোমার নাম কী? | What's your name? | Hoe heet je? ♀ مَا اسْمُكِ؟
+q0b اِسْمِي أَحْمَدُ. = আমার নাম আহমাদ। | My name is Ahmad. | Ik heet Ahmad. ♀ اِسْمِي فَاطِمَةُ. ♀T আমার নাম ফাতিমা। | My name is Fatima. | Ik heet Fatima.
+q1a مَا اسْمُكِ؟ = (নারীকে) তোমার নাম কী? | (To a woman) What's your name? | (Tegen een vrouw) Hoe heet je?
+q1b اِسْمِي مَرْيَمُ. = মারইয়াম। | Maryam. | Maryam.
+q2a مَاذَا تَفْعَلُ؟ = কী করছ? | What are you doing? | Wat ben je aan het doen? ♀ مَاذَا تَفْعَلِينَ؟
+q2b أَكْتُبُ الْوَاجِبَ. = বাড়ির কাজ লিখছি। | I'm writing my homework. | Ik maak mijn huiswerk.
+q3a مَاذَا تَرْسُمِينَ؟ = (নারীকে) কী আঁকছ? | (To a woman) What are you drawing? | (Tegen een vrouw) Wat teken je?
+q3b أَرْسُمُ صُورَةً جَمِيلَةً. = সুন্দর একটি ছবি। | A beautiful picture. | Een mooie tekening.
+q4a هَلْ عِنْدَكَ مِمْحَاةٌ؟ = তোমার কাছে রাবার আছে? | Do you have an eraser? | Heb je een gum? ♀ هَلْ عِنْدَكِ مِمْحَاةٌ؟
+q4b لَا، آسِفٌ. = না, দুঃখিত। | No, sorry. | Nee, sorry. ♀ لَا، آسِفَةٌ.
+q5a لِمَنْ هَذَا الْقَلَمُ؟ = কলমটি কার? | Whose pen is this? | Van wie is deze pen?
+q5b هَذَا قَلَمُ أَخِي. = আমার ভাইয়ের। | My brother's. | Van mijn broer.
+q6a كَمْ قَلَمًا عِنْدَكِ؟ = (নারীকে) কয়টি কলম আছে? | (To a woman) How many pens are there? | (Tegen een vrouw) Hoeveel pennen zijn er?
+q6b عِنْدِي أَقْلَامٌ كَثِيرَةٌ. = অনেক। | Lots. | Veel.
+q7a هَلْ تُصَحِّحِينَ الْوَاجِبَ؟ = (নারীকে) কাজটি কি শুদ্ধ করছ? | (To a woman) Are you correcting the work? | (Tegen een vrouw) Verbeter je het werk?
+q7b نَعَمْ، أُصَحِّحُ الْأَخْطَاءَ. = হ্যাঁ, ভুলগুলো শুদ্ধ করছি। | Yes, I'm correcting the mistakes. | Ja, ik verbeter de fouten.
+-- cmd
+c0a اُكْتُبِ اسْمَكَ. = তোমার নাম লেখো | Write your name | Schrijf je naam ♀ اُكْتُبِي اسْمَكِ.
+c0b لَا تَكْتُبْ عَلَى الطَّاوِلَةِ. = টেবিলে লিখো না | don't write on the table | schrijf niet op de tafel ♀ لَا تَكْتُبِي عَلَى الطَّاوِلَةِ.
+ f ["اُكْتُبِي اسْمَكِ.","لَا تَكْتُبِي عَلَى الطَّاوِلَةِ."]
+c1a اِمْسَحِ الْخَطَأَ بِالْمِمْحَاةِ. = রাবার দিয়ে ভুল মোছো | Rub out the mistake with the eraser | Gum de fout uit ♀ اِمْسَحِي الْخَطَأَ بِالْمِمْحَاةِ.
+c1b لَا تَشْطُبِ الْكَلِمَةَ. = শব্দটি কেটো না | don't cross out the word | streep het woord niet door ♀ لَا تَشْطُبِي الْكَلِمَةَ.
+ f ["اِمْسَحِي الْخَطَأَ بِالْمِمْحَاةِ.","لَا تَشْطُبِي الْكَلِمَةَ."]
+c2a اُرْسُمْ خَطًّا بِالْمِسْطَرَةِ. = স্কেল দিয়ে রেখা টানো | Draw lines with the ruler | Trek lijnen met de liniaal ♀ اُرْسُمِي خَطًّا بِالْمِسْطَرَةِ.
+c2b لَا تَرْسُمْ فِي الْكِتَابِ. = বইয়ে এঁকো না | don't draw in the book | teken niet in het boek ♀ لَا تَرْسُمِي فِي الْكِتَابِ.
+ f ["اُرْسُمِي خَطًّا بِالْمِسْطَرَةِ.","لَا تَرْسُمِي فِي الْكِتَابِ."]
+c3a اِبْرِ الْقَلَمَ. = পেনসিল চোখা করো | Sharpen the pencil | Slijp het potlood ♀ اِبْرِي الْقَلَمَ.
+c3b لَا تَطْوِ الْوَرَقَةَ. = কাগজ ভাঁজ কোরো না | don't fold the paper | vouw het papier niet ♀ لَا تَطْوِي الْوَرَقَةَ.
+ f ["اِبْرِي الْقَلَمَ.","لَا تَطْوِي الْوَرَقَةَ."]
+c4a صَحِّحِ الْأَخْطَاءَ. = ভুলগুলো শুদ্ধ করো | Correct the mistakes | Verbeter de fouten ♀ صَحِّحِي الْأَخْطَاءَ.
+c4b لَا تَنْسَخِ الْوَاجِبَ! = বাড়ির কাজ নকল কোরো না! | don't copy your homework! | schrijf je huiswerk niet over! ♀ لَا تَنْسَخِي الْوَاجِبَ!
+ f ["صَحِّحِي الْأَخْطَاءَ.","لَا تَنْسَخِي الْوَاجِبَ!"]
+-- req
+r0a هَلْ عِنْدَكَ قَلَمٌ، لَوْ سَمَحْتَ؟ = আপনার কাছে কলম আছে? | Do you have a pen? | Heeft u een pen?
+r0b بِالطَّبْعِ، تَفَضَّلْ. = অবশ্যই, এই নিন। | Of course, here you are. | Natuurlijk, alstublieft. ♀ بِالطَّبْعِ، تَفَضَّلِي.
+r1a أَعْطِنِي الْمِسْطَرَةَ، مِنْ فَضْلِكَ. = স্কেলটা দিন, অনুগ্রহ করে। | Give me the ruler, please. | Geef me de liniaal, alstublieft.
+r1b تَفَضَّلْ. = এই নিন। | Here you are. | Alstublieft. ♀ تَفَضَّلِي.
+r2a هَلْ أَسْتَعِيرُ مِمْحَاتَكِ؟ = (নারীকে) তোমার রাবারটা নিতে পারি? | (To a woman) May I take your eraser? | (Tegen een vrouw) Mag ik je gum pakken?
+r2b نَعَمْ، تَفَضَّلْ. = হ্যাঁ, নাও। | Yes, take it. | Ja, pak maar. ♀ نَعَمْ، تَفَضَّلِي.
+r3a آسِفٌ، هَذَا خَطَأٌ. = দুঃখিত, এটা ভুল। | Sorry, that's wrong. | Sorry, dat is fout. ♀ آسِفَةٌ، هَذَا خَطَأٌ.
+r3b لَا بَأْسَ. = অসুবিধা নেই। | No problem. | Geen probleem.
+r4a أَحْسَنْتِ! = (নারীকে) শাবাশ! | (To a woman) Well done! | (Tegen een vrouw) Goed zo!
+r4b شُكْرًا. = ধন্যবাদ। | Thank you. | Dank je.
+-- dlg
+g0(أَحْمَدُ) مَاذَا تَكْتُبِينَ يَا مَرْيَمُ؟ = মারইয়াম, কী লিখছ? | What are you writing, Maryam? | Wat schrijf je, Maryam? SA وِشْ تِكْتِبِينْ يَا مَرْيَم؟
+g1(مَرْيَمُ) أَكْتُبُ الْوَاجِبَ. وَأَنْتَ، مَاذَا تَفْعَلُ؟ = বাড়ির কাজ লিখছি। আর তুমি কী করছ? | I'm writing my homework. And you, what are you doing? | Ik schrijf mijn huiswerk. En jij, wat doe jij? SA أَكْتِبْ الْوَاجِب. وِانْتَ، وِشْ تِسَوِّي؟ ♀ أَكْتُبُ الْوَاجِبَ. وَأَنْتِ، مَاذَا تَفْعَلِينَ؟ ♀SA أَكْتِبْ الْوَاجِب. وِانْتِ، وِشْ تِسَوِّين؟
+g2(أَحْمَدُ) أَرْسُمُ صُورَةً. هَلْ عِنْدَكِ مِمْحَاةٌ؟ = ছবি আঁকছি। তোমার কাছে রাবার আছে? | I'm drawing a picture. Do you have an eraser? | Ik teken een plaatje. Heb jij een gum? SA أَرْسِمْ صُورَة. عِنْدِكْ مَسَّاحَة؟
+g3(مَرْيَمُ) نَعَمْ، تَفَضَّلْ. = হ্যাঁ, নাও। | Yes, here you are. | Ja, alsjeblieft. SA إِيه، تَفَضَّلْ. ♀ نَعَمْ، تَفَضَّلِي. ♀SA إِيه، تَفَضَّلِي.
+g4(أَحْمَدُ) شُكْرًا. وَأَيْنَ الْمِبْرَاةُ؟ = ধন্যবাদ। আর শার্পনার কোথায়? | Thanks. And where is the sharpener? | Dank je. En waar is de puntenslijper? SA مَشْكُورَة. وِوِينْ الْبَرَّايَة؟
+g5(مَرْيَمُ) هُنَا، عَلَى الطَّاوِلَةِ. = এই যে, টেবিলের ওপর। | Here, on the table. | Hier, op de tafel. SA هِنَا، عَلَى الطَّاوْلَة.
+g6(أَحْمَدُ) اُنْظُرِي! مَا أَجْمَلَ الصُّورَةَ! = দেখো! কী সুন্দর ছবি! | Look! What a beautiful picture! | Kijk! Wat een mooi plaatje! SA شُوفِي! مَا أَحْلَى الصُّورَة!
+g7(مَرْيَمُ) أَحْسَنْتَ! صَحِّحْ وَاجِبِي، مِنْ فَضْلِكَ. = শাবাশ! আমার কাজটা একটু শুদ্ধ করে দাও। | Well done! Please correct my homework. | Goed zo! Verbeter alsjeblieft mijn huiswerk. SA كَفُو! صَحِّحْ وَاجِبِي، لَوْ سَمَحْت. ♀ أَحْسَنْتِ! صَحِّحِي وَاجِبِي، مِنْ فَضْلِكِ. ♀SA كَفُو! صَحِّحِي وَاجِبِي، لَوْ سَمَحْتِي.
+g8(أَحْمَدُ) بِالطَّبْعِ … هُنَا خَطَأٌ! = অবশ্যই … এখানে একটা ভুল! | Of course … there's a mistake here! | Natuurlijk … hier staat een fout! SA أَكِيد … هِنَا فِيه غَلَط!
+g9(مَرْيَمُ) أَيْنَ؟ = কোথায়? | Where? | Waar? SA وِين؟
+g10(أَحْمَدُ) فِي السَّطْرِ الْأَوَّلِ. اِمْسَحِي الْخَطَأَ بِالْمِمْحَاةِ. = প্রথম লাইনে। রাবার দিয়ে ভুলটা মোছো। | In the first line. Rub out the mistake with the eraser. | In de eerste regel. Gum de fout uit. SA فِي أَوَّلْ سَطِر. امْسَحِي الْغَلَطْ بِالْمَسَّاحَة.
+g11(مَرْيَمُ) وَأَيْنَ الْمِمْحَاةُ؟ عِنْدَكَ! = রাবার কোথায়? তোমার কাছেই তো! | And where is the eraser? You've got it! | En waar is de gum? Jij hebt hem! SA وِوِينْ الْمَسَّاحَة؟ عِنْدَك! ♀ وَأَيْنَ الْمِمْحَاةُ؟ عِنْدَكِ! ♀SA وِوِينْ الْمَسَّاحَة؟ عِنْدِك!
+g12(أَحْمَدُ) آسِفٌ! تَفَضَّلِي. = দুঃখিত! এই নাও। | Sorry! Here you are. | Sorry! Alsjeblieft. SA آسِف! تَفَضَّلِي. ♀ آسِفَةٌ! تَفَضَّلِي. ♀SA آسْفَة! تَفَضَّلِي.
+g13(مَرْيَمُ) لَا بَأْسَ. شُكْرًا. = অসুবিধা নেই। ধন্যবাদ। | No problem. Thanks. | Geen probleem. Dank je. SA مَا عَلِيه. مَشْكُور. ♀SA مَا عَلِيه. مَشْكُورَة.
+-- story
+p0 أَنَا أَحْمَدُ. = আমি আহমাদ। | I am Ahmad. | Ik ben Ahmad. ♀ أَنَا فَاطِمَةُ. ♀T আমি ফাতিমা। | I am Fatima. | Ik ben Fatima.
+p1 هَذَا دَفْتَرِي، وَهَذَا قَلَمُ رَصَاصٍ. = এটি আমার খাতা, আর এটি একটি পেনসিল। | This is my notebook, and this is a pencil. | Dit is mijn schrift en dit is een potlood.
+p2 أَبْرِي الْقَلَمَ بِالْمِبْرَاةِ، ثُمَّ أَكْتُبُ اسْمِي وَالتَّارِيخَ فِي السَّطْرِ الْأَوَّلِ. = শার্পনার দিয়ে পেনসিল চোখা করি, তারপর প্রথম লাইনে আমার নাম ও তারিখ লিখি। | I sharpen the pencil with the sharpener, then write my name and the date on the first line. | Ik slijp het potlood met de puntenslijper en schrijf dan mijn naam en de datum op de eerste regel.
+p3 أَفْتَحُ الْكِتَابَ، وَأَقْرَأُ الْفَصْلَ الْأَوَّلَ، وَأَنْسَخُ مِنَ الْكِتَابِ جُمْلَةً جَمِيلَةً. = বই খুলি, প্রথম অধ্যায় পড়ি এবং বই থেকে একটি সুন্দর বাক্য লিখে নিই। | I open the book, read the first chapter and copy a beautiful sentence from the book. | Ik open het boek, lees het eerste hoofdstuk en schrijf een mooie zin uit het boek over.
+p4 خَطِّي جَمِيلٌ، لَكِنْ فِي الْجُمْلَةِ خَطَأٌ! = আমার হাতের লেখা সুন্দর, কিন্তু বাক্যটিতে একটা ভুল আছে! | My handwriting is nice, but there is a mistake in the sentence! | Mijn handschrift is mooi, maar er staat een fout in de zin!
+p5 آخُذُ الْقَامُوسَ وَأَنْظُرُ إِلَى الْكَلِمَةِ. = অভিধান নিয়ে শব্দটি দেখি। | I take the dictionary and look up the word. | Ik pak het woordenboek en zoek het woord op.
+p6 ثُمَّ أَمْسَحُ الْخَطَأَ بِالْمِمْحَاةِ، وَأُصَحِّحُ الْكَلِمَةَ، وَأُنْهِي الْوَاجِبَ. = তারপর রাবার দিয়ে ভুল মুছি, শব্দটি শুদ্ধ করি এবং বাড়ির কাজ শেষ করি। | Then I rub out the mistake with the eraser, correct the word and finish my homework. | Dan gum ik de fout uit, verbeter het woord en maak mijn huiswerk af.
+p7 وَأَنْتِ يَا مَرْيَمُ، مَاذَا تَفْعَلِينَ؟ = আর তুমি মারইয়াম, কী করছ? | And you, Maryam, what are you doing? | En jij, Maryam, wat doe jij?
+p8 هَلْ تَرْسُمِينَ فِي الْمَجَلَّةِ؟ = ম্যাগাজিনে আঁকছ? | Drawing in the magazine? | Teken je in het tijdschrift?
+p9 لَا تَرْسُمِي فِي الْمَجَلَّةِ، مِنْ فَضْلِكِ! = দয়া করে ম্যাগাজিনে এঁকো না! | Please don't draw in the magazine! | Teken alsjeblieft niet in het tijdschrift!
+p10 خُذِي هَذِهِ الْوَرَقَةَ، وَارْسُمِي بِالْمِسْطَرَةِ وَالْقَلَمِ. = এই কাগজটি নাও, স্কেল ও কলম দিয়ে আঁকো। | Take this paper and draw with the ruler and the pen. | Neem dit papier en teken met de liniaal en de pen.
+p11 أَحْسَنْتِ! = শাবাশ! | Well done! | Goed zo!
+p12 هَذَا رَسْمٌ جَمِيلٌ. = আঁকাটা সুন্দর। | The drawing is beautiful. | De tekening is mooi.
+p13 اُكْتُبِي اسْمَكِ هُنَا، ثُمَّ ضَعِي الْوَرَقَةَ عَلَى الرَّفِّ. = এখানে তোমার নাম লেখো, তারপর কাগজটি তাকে রাখো। | Write your name here, then put the paper on the shelf. | Schrijf hier je naam en leg het papier dan op de plank.
+p14 وَالْآنَ أُغْلِقُ دَفْتَرِي وَأُعِيدُ الْكِتَابَ إِلَى الطَّاوِلَةِ. = এখন আমি খাতা বন্ধ করি এবং বইটি টেবিলে ফিরিয়ে রাখি। | Now I close the notebook and put the book back on the table. | Nu doe ik het schrift dicht en leg het boek terug op de tafel.
+-- sw
+x0 أَضَعُ الدَّفْتَرَ عَلَى الرَّفِّ. = আমি খাতাটি তাকে রাখি। | I put the notebook on the shelf. | Ik leg het schrift op de plank.
+x1 أَضَعُ الْمِسْطَرَةَ عَلَى الْكُرْسِيِّ. = আমি স্কেলটি চেয়ারে রাখি। | I put the ruler on the chair. | Ik leg de liniaal op de stoel.
+x2 هَذَا دَفْتَرُ أَخِي. = এটি আমার ভাইয়ের খাতা। | This is my brother's notebook. | Dit is het schrift van mijn broer.
+x3 هَذِهِ مِسْطَرَةُ أَخِي. = এটি আমার ভাইয়ের স্কেল। | This is my brother's ruler. | Dit is de liniaal van mijn broer.
+x4 هَلْ عِنْدَكَ قَلَمٌ؟ = তোমার কাছে কলম আছে? | Do you have a pen? | Heb je een pen? ♀ هَلْ عِنْدَكِ قَلَمٌ؟
+x5 هَلْ عِنْدَكَ مِبْرَاةٌ؟ = তোমার কাছে শার্পনার আছে? | Do you have a sharpener? | Heb je een puntenslijper? ♀ هَلْ عِنْدَكِ مِبْرَاةٌ؟
+x6 أَعْطِنِي الدَّفْتَرَ، مِنْ فَضْلِكَ. = খাতাটা দিন, অনুগ্রহ করে। | Give me the notebook, please. | Geef me het schrift, alstublieft.
+x7 أَعْطِنِي الْوَرَقَةَ، مِنْ فَضْلِكَ. = কাগজটা দিন, অনুগ্রহ করে। | Give me the paper, please. | Geef me het papier, alstublieft.
+cn 
+duo {"q":[["q0","yusuf","ahmad",{"w":1,"b":"s"}],["q4","yusuf","ahmad",{"w":1,"b":"s"}],["q2","yusuf","ahmad",{"w":1}]],"c":["c0","c1"],"t":["d1","d6"]}
+img أَحْمَدُ	k3,d3,q0b,c0a,p0,p2 ; ب	k4 ; بِسْمِ اللَّهِ	k5 ; مَرْيَمُ	q1b,p13 ; أ ب ت	p5 ; فَاطِمَةُ	k3,d3,q0b,c0a,p0,p2

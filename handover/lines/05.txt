@@ -1,0 +1,105 @@
+### 5 النَّظَافَةُ الشَّخْصِيَّةُ rt:أَنَا جَاهِزٌ!
+-- know
+k0 هَذَا حَمَّامٌ. = এটি একটি বাথরুম। | This is a bathroom. | Dit is een badkamer.
+k1 هَذِهِ مِغْسَلَةٌ. = এটি একটি বেসিন। | This is a washbasin. | Dit is een wastafel.
+k2 هَذَا صُنْبُورٌ. = এটি একটি কল। | This is a tap. | Dit is een kraan.
+k3 هَذِهِ مِرْآةٌ. = এটি একটি আয়না। | This is a mirror. | Dit is een spiegel.
+k4 هَذَا صَابُونٌ. = এটি সাবান। | This is soap. | Dit is zeep.
+k5 هَذِهِ فُرْشَاةُ أَسْنَانٍ. = এটি একটি টুথব্রাশ। | This is a toothbrush. | Dit is een tandenborstel.
+k6 هَذَا مَعْجُونُ أَسْنَانٍ. = এটি টুথপেস্ট। | This is toothpaste. | Dit is tandpasta.
+k7 هَذِهِ مِنْشَفَةٌ. = এটি একটি তোয়ালে। | This is a towel. | Dit is een handdoek.
+k8 هَذَا مُشْطٌ، وَهَذَا مِقَصٌّ. = এটি একটি চিরুনি, আর এটি একটি কাঁচি। | This is a comb, and these are scissors. | Dit is een kam, en dit is een schaar.
+k9 هَذَا وَجْهِي. = এটি আমার মুখ। | This is my face. | Dit is mijn gezicht.
+k10 هَذِهِ عَيْنِي. = এটি আমার চোখ। | This is my eye. | Dit is mijn oog.
+k11 هَذَا شَعْرِي. = এটি আমার চুল। | This is my hair. | Dit is mijn haar.
+k12 هَذَا ظُفْرٌ، وَهَذِهِ سِنٌّ. = এটি একটি নখ, আর এটি একটি দাঁত। | This is a nail, and this is a tooth. | Dit is een nagel, en dit is een tand.
+-- do
+d0 أَدْخُلُ الْحَمَّامَ. = আমি বাথরুমে ঢুকি। | I go into the bathroom. | Ik ga de badkamer in.
+d1 أَفْتَحُ الصُّنْبُورَ. = আমি কল খুলি। | I turn on the tap. | Ik draai de kraan open.
+d2 أَغْسِلُ وَجْهِي بِالْمَاءِ الْبَارِدِ. = আমি ঠান্ডা পানি দিয়ে মুখ ধুই। | I wash my face with cold water. | Ik was mijn gezicht met koud water.
+d3 أَفْرُكُ يَدَيَّ بِالصَّابُونِ. = আমি সাবান দিয়ে দুই হাত কচলাই। | I rub both hands with soap. | Ik wrijf mijn handen in met zeep.
+d4 أَعْصِرُ الْمَعْجُونَ عَلَى الْفُرْشَاةِ. = আমি ব্রাশে পেস্ট চিপে দিই। | I squeeze toothpaste onto the brush. | Ik knijp tandpasta op de tandenborstel.
+d5 أُنَظِّفُ أَسْنَانِي. = আমি দাঁত মাজি। | I brush my teeth. | Ik poets mijn tanden.
+d6 أَشْطُفُ الْفُرْشَاةَ. = আমি ব্রাশটি ধুয়ে ফেলি। | I rinse the brush. | Ik spoel de tandenborstel af.
+d7 أُغْلِقُ الصُّنْبُورَ. = আমি কল বন্ধ করি। | I turn off the tap. | Ik draai de kraan dicht.
+d8 أُجَفِّفُ وَجْهِي بِالْمِنْشَفَةِ. = আমি তোয়ালে দিয়ে মুখ মুছি। | I dry my face with the towel. | Ik droog mijn gezicht af met de handdoek.
+d9 أُعَلِّقُ الْمِنْشَفَةَ. = আমি তোয়ালেটি ঝুলিয়ে রাখি। | I hang up the towel. | Ik hang de handdoek op.
+d10 أَنْظُرُ فِي الْمِرْآةِ. = আমি আয়নায় তাকাই। | I look in the mirror. | Ik kijk in de spiegel.
+d11 أُمَشِّطُ شَعْرِي. = আমি চুল আঁচড়াই। | I comb my hair. | Ik kam mijn haar.
+d12 أَبْتَسِمُ. = আমি মুচকি হাসি। | I smile. | Ik glimlach.
+d13 أُعِيدُ الْمُشْطَ إِلَى الرَّفِّ. = আমি চিরুনি তাকে ফিরিয়ে রাখি। | I put the comb back on the shelf. | Ik leg de kam terug op de plank.
+d14 أُطْفِئُ الضَّوْءَ وَأَخْرُجُ. = আমি আলো নিভিয়ে বেরিয়ে আসি। | I switch off the light and come out. | Ik doe het licht uit en kom naar buiten.
+-- qa
+q0a مَاذَا تَفْعَلُ فِي الْحَمَّامِ؟ = বাথরুমে কী করো? | What do you do in the bathroom? | Wat doe je in de badkamer? ♀ مَاذَا تَفْعَلِينَ فِي الْحَمَّامِ؟
+q0b أَغْسِلُ وَجْهِي، ثُمَّ أُنَظِّفُ أَسْنَانِي. = মুখ ধুই, তারপর দাঁত মাজি। | I wash my face, then brush my teeth. | Ik was mijn gezicht en poets dan mijn tanden.
+q1a بِمَاذَا تُجَفِّفُ وَجْهَكَ؟ = কী দিয়ে মুখ মোছো? | What do you dry your face with? | Waarmee droog je je gezicht af? ♀ بِمَاذَا تُجَفِّفِينَ وَجْهَكِ؟
+q1b بِالْمِنْشَفَةِ. = তোয়ালে দিয়ে। | With a towel. | Met een handdoek.
+q2a هَلْ تُحِبِّينَ الْمَاءَ الْبَارِدَ؟ = (নারীকে) ঠান্ডা পানি পছন্দ করো? | (To a woman) Do you like cold water? | (Tegen een vrouw) Hou je van koud water?
+q2b لَا، أُحِبُّ الْمَاءَ السَّاخِنَ. = না, গরম পানি। | No, hot water. | Nee, warm water.
+q3a مَتَى تَقُصُّ أَظَافِرَكَ؟ = কখন নখ কাটো? | When do you cut your nails? | Wanneer knip je je nagels? ♀ مَتَى تَقُصِّينَ أَظَافِرَكِ؟
+q3b كُلَّ أُسْبُوعٍ. = প্রতি সপ্তাহে। | Every week. | Elke week.
+q4a أَيْنَ مُشْطِي؟ = আমার চিরুনি কোথায়? | Where is my comb? | Waar is mijn kam?
+q4b مُشْطُكِ عَلَى الرَّفِّ. = (নারীকে) তোমার চিরুনি তাকের ওপর। | (To a woman) Your comb is on the shelf. | (Tegen een vrouw) Je kam ligt op de plank.
+-- cmd
+c0a نَظِّفْ أَسْنَانَكَ. = দাঁত মাজো | Brush your teeth | Poets je tanden ♀ نَظِّفِي أَسْنَانَكِ.
+c0b لَا تَنْسَ الْفُرْشَاةَ. = ব্রাশ ভুলো না | don't forget your toothbrush | vergeet je tandenborstel niet ♀ لَا تَنْسَيِ الْفُرْشَاةَ.
+c1a مَشِّطْ شَعْرَكَ. = চুল আঁচড়াও | Comb your hair | Kam je haar ♀ مَشِّطِي شَعْرَكِ.
+c1b لَا تَسْتَعْمِلْ مُشْطِي. = আমার চিরুনি ব্যবহার কোরো না | don't use my comb | gebruik mijn kam niet ♀ لَا تَسْتَعْمِلِي مُشْطِي.
+c2a جَفِّفْ وَجْهَكَ. = মুখ মোছো | Dry your face | Droog je gezicht af ♀ جَفِّفِي وَجْهَكِ.
+c2b لَا تَتَأَخَّرْ فِي الْحَمَّامِ. = বাথরুমে দেরি কোরো না | don't take long in the bathroom | blijf niet te lang in de badkamer ♀ لَا تَتَأَخَّرِي فِي الْحَمَّامِ.
+c3a اِسْتَحِمَّ بِسُرْعَةٍ. = জলদি গোসল করো | Have a quick bath | Douche snel ♀ اِسْتَحِمِّي بِسُرْعَةٍ.
+c3b لَا تَسْتَحِمَّ بِالْمَاءِ الْبَارِدِ. = ঠান্ডা পানিতে গোসল কোরো না | don't bathe in cold water | douche niet met koud water ♀ لَا تَسْتَحِمِّي بِالْمَاءِ الْبَارِدِ.
+c4a قُصَّ أَظَافِرَكَ. = নখ কাটো | Cut your nails | Knip je nagels ♀ قُصِّي أَظَافِرَكِ.
+c4b لَا تَفْرُكْ عَيْنَكَ. = চোখ কচলিয়ো না | don't rub your eyes | wrijf niet in je ogen ♀ لَا تَفْرُكِي عَيْنَكِ.
+-- req
+r0a أَعْطِنِي الْمِنْشَفَةَ، مِنْ فَضْلِكَ. = অনুগ্রহ করে তোয়ালেটা দিন। | Please give me the towel. | Geeft u me de handdoek, alstublieft? ♀ أَعْطِينِي الْمِنْشَفَةَ، مِنْ فَضْلِكِ.
+r0b تَفَضَّلْ. = এই নিন। | Here you are. | Alstublieft. ♀ تَفَضَّلِي.
+r1a هَلْ أَسْتَعْمِلُ صَابُونَكَ؟ = তোমার সাবান কি ব্যবহার করতে পারি? | May I use your soap? | Mag ik je zeep gebruiken? ♀ هَلْ أَسْتَعْمِلُ صَابُونَكِ؟
+r1b بِالطَّبْعِ. = অবশ্যই। | Of course. | Natuurlijk.
+r2a بِسُرْعَةٍ، لَوْ سَمَحْتِ! الْآنَ دَوْرِي. = (নারীকে) দয়া করে জলদি! এখন আমার পালা। | (To a woman) Hurry, please! It's my turn now. | (Tegen een vrouw) Schiet op, alsjeblieft! Ik ben nu aan de beurt.
+r2b لَحْظَةً! = এক মুহূর্ত! | Just a moment! | Momentje!
+r3a ضَعِي الْمُشْطَ عَلَى الرَّفِّ، مِنْ فَضْلِكِ. = (নারীকে) অনুগ্রহ করে চিরুনি তাকে রাখো। | (To a woman) Please put the comb on the shelf. | (Tegen een vrouw) Leg de kam op de plank, alsjeblieft.
+r3b حَسَنًا. = আচ্ছা। | All right. | Goed.
+-- dlg
+g0(أَحْمَدُ) يَا مَرْيَمُ، هَلِ الْحَمَّامُ فَارِغٌ؟ = মারইয়াম, বাথরুম কি খালি? | Maryam, is the bathroom free? | Maryam, is de badkamer vrij? SA يَا مَرْيَم، الْحَمَّامْ فَاضِي؟
+g1(مَرْيَمُ) لَا، الْحَمَّامُ مَشْغُولٌ! = না, বাথরুমে লোক আছে! | No, the bathroom is occupied! | Nee, de badkamer is bezet! SA لَا، فِيه أَحَدْ فِي الْحَمَّام!
+g2(أَحْمَدُ) بِسُرْعَةٍ، مِنْ فَضْلِكِ. الْآنَ دَوْرِي. = দয়া করে জলদি। এখন আমার পালা। | Quickly, please. It's my turn now. | Snel, alsjeblieft. Nu ben ik aan de beurt. SA بِسُرْعَة الله يِخَلِّيكِ. الْحِينْ دَوْرِي.
+g3(مَرْيَمُ) لَحْظَةً… أُنَظِّفُ أَسْنَانِي. = এক মুহূর্ত… দাঁত মাজছি। | Just a moment… I'm brushing my teeth. | Even wachten… ik poets mijn tanden. SA لَحْظَة… أَفَرِّشْ أَسْنَانِي.
+g4(أَحْمَدُ) لَا تَتَأَخَّرِي! = দেরি কোরো না! | Don't take long! | Doe niet zo lang! SA لَا تِتْأَخَّرِين!
+g5(مَرْيَمُ) تَفَضَّلْ، الْحَمَّامُ فَارِغٌ الْآنَ. = এসো, বাথরুম এখন খালি। | Go ahead, the bathroom is free now. | Ga je gang, de badkamer is nu vrij. SA تَفَضَّلْ، الْحَمَّامْ فَاضِي الْحِين. ♀ تَفَضَّلِي، الْحَمَّامُ فَارِغٌ الْآنَ. ♀SA تَفَضَّلِي، الْحَمَّامْ فَاضِي الْحِين.
+g6(أَحْمَدُ) شُكْرًا. أَيْنَ مِنْشَفَتِي؟ = ধন্যবাদ। আমার তোয়ালে কোথায়? | Thanks. Where is my towel? | Dank je. Waar is mijn handdoek? SA مَشْكُورَة. وِينْ مِنْشَفْتِي؟
+g7(مَرْيَمُ) مِنْشَفَتُكَ عَلَى الرَّفِّ. = তোমার তোয়ালে তাকের ওপর। | Your towel is on the shelf. | Je handdoek ligt op de plank. SA مِنْشَفْتَكْ عَلَى الرَّفّ. ♀ مِنْشَفَتُكِ عَلَى الرَّفِّ. ♀SA مِنْشَفْتِكْ عَلَى الرَّفّ.
+g8(أَحْمَدُ) لَا، هَذِهِ مِنْشَفَتُكِ! = না, এটা তো তোমার তোয়ালে! | No, this is your towel! | Nee, dit is jouw handdoek! SA لَا، هَذِي مِنْشَفْتِكْ أَنْتِ!
+g9(مَرْيَمُ) آسِفَةٌ! مِنْشَفَتُكَ هُنَا، تَفَضَّلْ. = দুঃখিত! তোমারটা এখানে, নাও। | Sorry! Your towel is here, take it. | Sorry! Jouw handdoek is hier, alsjeblieft. SA آسْفَة! مِنْشَفْتَكْ هِنَا، تَفَضَّل. ♀ آسِفَةٌ! مِنْشَفَتُكِ هُنَا، تَفَضَّلِي. ♀SA آسْفَة! مِنْشَفْتِكْ هِنَا، تَفَضَّلِي.
+g10(أَحْمَدُ) وَأَيْنَ مُشْطِي؟ = আর আমার চিরুনি কোথায়? | And where is my comb? | En waar is mijn kam? SA وِوِينْ مُشْطِي؟
+g11(مَرْيَمُ) مُشْطُكَ فِي الْعُلْبَةِ. = তোমার চিরুনি বাক্সে। | Your comb is in the box. | Je kam zit in het doosje. SA مُشْطَكْ فِي الْعُلْبَة. ♀ مُشْطُكِ فِي الْعُلْبَةِ. ♀SA مُشْطِكْ فِي الْعُلْبَة.
+g12(أَحْمَدُ) الْحَمْدُ لِلَّهِ، أَنَا جَاهِزٌ! = আলহামদুলিল্লাহ, আমি প্রস্তুত! | Alhamdulillah, I'm ready! | Alhamdulillah, ik ben klaar! SA الْحَمْدُ لِلَّه، أَنَا جَاهِز! ♀ الْحَمْدُ لِلَّهِ، أَنَا جَاهِزَةٌ! ♀SA الْحَمْدُ لِلَّه، أَنَا جَاهْزَة!
+g13(مَرْيَمُ) مَا أَسْرَعَكَ! = তুমি কত তাড়াতাড়ি করলে! | How quick you are! | Wat ben jij snel! SA مَا أَسْرَعَك! ♀ مَا أَسْرَعَكِ! ♀SA مَا أَسْرَعِك!
+-- story
+p0 أَسْتَيْقِظُ فِي الْفَجْرِ، وَأُطْفِئُ الْمُنَبِّهَ، ثُمَّ أَدْخُلُ الْحَمَّامَ. = আমি ফজরে জাগি, অ্যালার্ম বন্ধ করি, তারপর বাথরুমে ঢুকি। | I wake up at dawn, switch off the alarm, then go into the bathroom. | Ik word bij het ochtendgloren wakker, zet de wekker uit en ga dan de badkamer in.
+p1 أَقُومُ أَمَامَ الْمِغْسَلَةِ وَأَنْظُرُ فِي الْمِرْآةِ: شَعْرِي طَوِيلٌ، وَأَنَا نَعْسَانُ! = বেসিনের সামনে দাঁড়িয়ে আয়নায় তাকাই: আমার চুল লম্বা, আর ঘুমও পাচ্ছে! | I stand in front of the washbasin and look in the mirror: my hair is long and I am sleepy! | Ik sta voor de wastafel en kijk in de spiegel: mijn haar is lang en ik heb slaap! ♀ أَقُومُ أَمَامَ الْمِغْسَلَةِ وَأَنْظُرُ فِي الْمِرْآةِ: شَعْرِي طَوِيلٌ، وَأَنَا نَعْسَى!
+p2 أَفْتَحُ الصُّنْبُورَ، وَأَفْرُكُ يَدَيَّ بِالصَّابُونِ، وَأَغْسِلُ وَجْهِي بِالْمَاءِ الْبَارِدِ. = কল খুলি, সাবান দিয়ে দুই হাত কচলাই এবং ঠান্ডা পানি দিয়ে মুখ ধুই। | I turn on the tap, rub my hands with soap and wash my face with cold water. | Ik draai de kraan open, wrijf mijn handen in met zeep en was mijn gezicht met koud water.
+p3 أَيْنَ فُرْشَاتِي؟ = আমার ব্রাশ কোথায়? | Where is my toothbrush? | Waar is mijn tandenborstel?
+p4 أَبْحَثُ فِي الْعُلْبَةِ: هُنَا مِقَصٌّ وَمُشْطٌ. = বাক্সে খুঁজি: এখানে কাঁচি ও চিরুনি। | I search in the box: here are scissors and a comb. | Ik zoek in het doosje: hier zijn een schaar en een kam.
+p5 أَنْظُرُ إِلَى الرَّفِّ: الْفُرْشَاةُ وَالْمَعْجُونُ هُنَا! = তাকের দিকে তাকাই: ব্রাশ ও পেস্ট এখানে! | I look at the shelf: the toothbrush and the toothpaste are here! | Ik kijk naar de plank: de tandenborstel en de tandpasta zijn hier!
+p6 أَعْصِرُ الْمَعْجُونَ وَأُنَظِّفُ أَسْنَانِي، ثُمَّ أَشْطُفُ الْفُرْشَاةَ. = পেস্ট চিপে দাঁত মাজি, তারপর ব্রাশ ধুয়ে ফেলি। | I squeeze the toothpaste and brush my teeth, then I rinse the brush. | Ik knijp de tandpasta uit en poets mijn tanden, daarna spoel ik de borstel af.
+p7 أَظَافِرِي طَوِيلَةٌ؛ آخُذُ الْمِقَصَّ وَأَقُصُّ أَظَافِرِي، وَأَضَعُهَا فِي وَرَقَةٍ. = আমার নখ লম্বা; কাঁচি নিয়ে নখ কাটি এবং একটি কাগজে রাখি। | My nails are long; I take the scissors, cut my nails and put them in a piece of paper. | Mijn nagels zijn lang; ik pak de schaar, knip mijn nagels en leg ze in een papiertje.
+p8 ثُمَّ أَسْتَحِمُّ بِسُرْعَةٍ، وَأُجَفِّفُ شَعْرِي بِالْمِنْشَفَةِ، وَأُمَشِّطُ شَعْرِي. = তারপর জলদি গোসল করি, তোয়ালে দিয়ে চুল মুছি ও চুল আঁচড়াই। | Then I shower quickly, dry my hair with the towel and comb my hair. | Daarna douche ik snel, droog mijn haar met de handdoek en kam mijn haar.
+p9 الْآنَ دَوْرُ أَخِي: «تَفَضَّلْ، الْحَمَّامُ فَارِغٌ. = এখন ভাইয়ের পালা: "এসো, বাথরুম খালি। | Now it is my brother's turn: “Come in, the bathroom is free. | Nu is mijn broer aan de beurt: “Ga je gang, de badkamer is vrij.
+p10 لَا تَسْتَعْمِلْ مِنْشَفَتِي، مِنْ فَضْلِكَ! = আমার তোয়ালে ব্যবহার কোরো না কিন্তু! | Don't use my towel, please! | Gebruik mijn handdoek niet, alsjeblieft!
+p11 مِنْشَفَتُكَ بِجَانِبِ الْمِرْآةِ». = তোমার তোয়ালে আয়নার পাশে।" | Your towel is beside the mirror.” | Jouw handdoek hangt naast de spiegel.”
+p12 أَطْوِي بَطَّانِيَّتِي، وَأُزِيحُ السِّتَارَةَ، وَأَشْرَبُ كُوبَ مَاءٍ. = কম্বল ভাঁজ করি, পর্দা সরাই এবং এক গ্লাস পানি পান করি। | I fold my blanket, move the curtain aside and drink a glass of water. | Ik vouw mijn deken op, schuif het gordijn opzij en drink een glas water.
+p13 ثُمَّ أُطْفِئُ الْمِصْبَاحَ، وَأَحْمِلُ حَقِيبَتِي عَلَى كَتِفِي، وَأَبْتَسِمُ. = তারপর বাতি নিভিয়ে ব্যাগ কাঁধে নিই এবং মুচকি হাসি। | Then I switch off the lamp, carry my bag on my shoulder and smile. | Dan doe ik de lamp uit, draag mijn tas op mijn schouder en glimlach.
+p14 الْحَمْدُ لِلَّهِ، أَنَا جَاهِزٌ! = আলহামদুলিল্লাহ, আমি প্রস্তুত! | Praise be to Allah, I am ready! | Alle lof aan Allah, ik ben klaar! ♀ الْحَمْدُ لِلَّهِ، أَنَا جَاهِزَةٌ!
+-- sw
+x0 أَغْسِلُ يَدَيَّ بِالصَّابُونِ. = আমি সাবান দিয়ে দুই হাত ধুই। | I wash my hands with soap. | Ik was mijn handen met zeep.
+x1 أَشْطُفُ الْكُوبَ. = আমি কাপটি ধুয়ে ফেলি। | I rinse the cup. | Ik spoel de beker af.
+x2 أُجَفِّفُ يَدَيَّ بِالْمِنْشَفَةِ. = আমি তোয়ালে দিয়ে দুই হাত মুছি। | I dry my hands with the towel. | Ik droog mijn handen af met de handdoek.
+x3 أُعَلِّقُ الْحَقِيبَةَ. = আমি ব্যাগটি ঝুলিয়ে রাখি। | I hang up the bag. | Ik hang de tas op.
+x4 أُعِيدُ الصَّابُونَ إِلَى الرَّفِّ. = আমি সাবানটি তাকে ফিরিয়ে রাখি। | I put the soap back on the shelf. | Ik leg de zeep terug op de plank.
+x5 الصَّابُونُ عَلَى الرَّفِّ. = সাবানটি তাকের ওপর। | The soap is on the shelf. | De zeep ligt op de plank.
+x6 أَعْطِنِي الصَّابُونَ، مِنْ فَضْلِكَ. = অনুগ্রহ করে সাবানটা দিন। | Give me the soap, please. | Geef me de zeep, alstublieft. ♀ أَعْطِينِي الصَّابُونَ، مِنْ فَضْلِكِ.
+x7 أَعْطِنِي الْفُرْشَاةَ، مِنْ فَضْلِكَ. = অনুগ্রহ করে ব্রাশটা দিন। | Give me the brush, please. | Geef me de borstel, alstublieft. ♀ أَعْطِينِي الْفُرْشَاةَ، مِنْ فَضْلِكِ.
+cn নারীকে বললে: نَظِّفِي أَسْنَانَكِ — مَشِّطِي شَعْرَكِ — لَا تَتَأَخَّرِي লক্ষ্য করুন: "তোমার" বোঝাতে পুরুষকে ـكَ, নারীকে ـكِ শেষ হরফে তাশদীদ থাকলে আমর ও নিষেধে সুকুনের বদলে শেষে যবর হয়: قُصَّ — لَا تَقُصَّ        اِسْتَحِمَّ — لَا تَسْتَحِمَّ | To a woman: نَظِّفِي أَسْنَانَكِ — مَشِّطِي شَعْرَكِ — لَا تَتَأَخَّرِي Notice: for "your", ـكَ to a man and ـكِ to a woman. If the last letter has a shaddah, the amr and prohibition end in a fatha instead of a sukun: قُصَّ — لَا تَقُصَّ اِسْتَحِمَّ — لَا تَسْتَحِمَّ | Tegen een vrouw: نَظِّفِي أَسْنَانَكِ — مَشِّطِي شَعْرَكِ — لَا تَتَأَخَّرِي Let op: voor "jouw" ـكَ tegen een man en ـكِ tegen een vrouw. Heeft de laatste letter een shadda, dan eindigen de amr en het verbod op een fatha in plaats van een sukun: قُصَّ — لَا تَقُصَّ اِسْتَحِمَّ — لَا تَسْتَحِمَّ
+duo {"q":[["r0","ahmad","yusuf",{"w":1}],["q0","yusuf","ahmad",{"w":1}],["q1","yusuf","ahmad",{"w":1}]],"c":["c0","c1"],"t":["d1","d6"]}
+img 

@@ -1,0 +1,117 @@
+### 3 الْحَقِيبَةُ rt:أَيْنَ نَظَّارَتِي؟
+-- know
+k0 هَذَا جَيْبٌ. = এটি একটি পকেট। | This is a pocket. | Dit is een zak.
+k1 هَذَا سَحَّابُ الْحَقِيبَةِ. = এটি ব্যাগের চেইন। | This is the bag's zip. | Dit is de rits van de tas.
+k2 هَذَا مِفْتَاحٌ. = এটি একটি চাবি। | This is a key. | Dit is een sleutel.
+k3 هَذَا هَاتِفٌ. = এটি একটি ফোন। | This is a phone. | Dit is een telefoon.
+k4 هَذَا شَاحِنُ الْهَاتِفِ. = এটি ফোনের চার্জার। | This is the phone charger. | Dit is de oplader van de telefoon.
+k5 هَذَا مِنْدِيلٌ. = এটি একটি রুমাল। | This is a handkerchief. | Dit is een zakdoek.
+k6 هَذِهِ حَقِيبَتِي. = এটি আমার ব্যাগ। | This is my bag. | Dit is mijn tas.
+k7 هَذِهِ مَحْفَظَةٌ. = এটি একটি মানিব্যাগ। | This is a wallet. | Dit is een portemonnee.
+k8 هَذِهِ بِطَاقَتِي. = এটি আমার কার্ড। | This is my card. | Dit is mijn pas.
+k9 هَذِهِ نَظَّارَةٌ. = এটি একটি চশমা। | These are glasses. | Dit is een bril.
+k10 هَذِهِ مِظَلَّةٌ. = এটি একটি ছাতা। | This is an umbrella. | Dit is een paraplu.
+k11 هَذِهِ زُجَاجَةُ مَاءٍ. = এটি একটি পানির বোতল। | This is a water bottle. | Dit is een waterfles.
+k12 هَذِهِ عُلْبَةُ الطَّعَامِ. = এটি খাবারের বাক্স। | This is the lunch box. | Dit is de broodtrommel.
+-- do
+d0 أُفَرِّغُ الْحَقِيبَةَ. = আমি ব্যাগটি খালি করি। | I empty the bag. | Ik maak de tas leeg.
+d1 أُرَتِّبُ الْكُتُبَ وَالدَّفَاتِرَ. = আমি বই ও খাতা গোছাই। | I sort out my books and notebooks. | Ik ruim mijn boeken en schriften op.
+d2 أُدْخِلُ الْكُتُبَ فِي الْحَقِيبَةِ. = আমি বইগুলো ব্যাগে ঢোকাই। | I put the books in my bag. | Ik stop de boeken in mijn tas.
+d3 أَضَعُ الْأَقْلَامَ فِي الْجَيْبِ. = আমি কলমগুলো পকেটে রাখি। | I put the pens in my pocket. | Ik stop de pennen in mijn zak.
+d4 أَمْلَأُ الزُّجَاجَةَ بِالْمَاءِ. = আমি বোতলে পানি ভরি। | I fill the bottle with water. | Ik vul de fles met water.
+d5 أَشْحَنُ الْهَاتِفَ. = আমি ফোন চার্জ দিই। | I charge my phone. | Ik laad mijn telefoon op.
+d6 أُغْلِقُ السَّحَّابَ. = আমি চেইন বন্ধ করি। | I close the zip. | Ik doe de rits dicht.
+d7 أَبْحَثُ عَنِ الْمِفْتَاحِ. = আমি চাবিটি খুঁজি। | I look for the key. | Ik zoek de sleutel.
+d8 أَتَذَكَّرُ: الْمِفْتَاحُ عَلَى الرَّفِّ! = মনে পড়ল: চাবি তাকের ওপর! | I remember: the key is on the shelf! | Nu weet ik het weer: de sleutel ligt op de plank!
+d9 آخُذُ الْمِفْتَاحَ مِنَ الرَّفِّ. = আমি তাক থেকে চাবিটি নিই। | I take the key from the shelf. | Ik pak de sleutel van de plank.
+d10 أُخْرِجُ النَّظَّارَةَ مِنَ الْعُلْبَةِ. = আমি বাক্স থেকে চশমাটি বের করি। | I take the glasses out of the case. | Ik haal de bril uit het etui.
+d11 أَحْمِلُ الْحَقِيبَةَ عَلَى كَتِفِي. = আমি ব্যাগটি কাঁধে নিই। | I put the bag on my shoulder. | Ik hang de tas over mijn schouder.
+d12 لَا أَنْسَى الْمِظَلَّةَ! = ছাতাটা ভুলি না! | I don't forget the umbrella! | Ik vergeet de paraplu niet!
+-- qa
+q0a مَاذَا فِي حَقِيبَتِكَ؟ = তোমার ব্যাগে কী আছে? | What's in your bag? | Wat zit er in je tas? ♀ مَاذَا فِي حَقِيبَتِكِ؟
+q0b فِي حَقِيبَتِي كُتُبٌ وَدَفَاتِرُ. = বই ও খাতা। | Books and notebooks. | Boeken en schriften.
+q1a أَيْنَ الْمِفْتَاحُ؟ = চাবিটি কোথায়? | Where is the key? | Waar is de sleutel?
+q1b الْمِفْتَاحُ فِي الْجَيْبِ. = পকেটে। | In the pocket. | In de zak.
+q2a عَنْ مَاذَا تَبْحَثِينَ؟ = (নারীকে) কী খুঁজছ? | (To a woman) What are you looking for? | (Tegen een vrouw) Wat zoek je?
+q2b أَبْحَثُ عَنِ النَّظَّارَةِ. = চশমাটা খুঁজছি। | I'm looking for my glasses. | Ik zoek mijn bril.
+q3a هَلْ حَقِيبَتُكَ ثَقِيلَةٌ؟ = তোমার ব্যাগ কি ভারী? | Is your bag heavy? | Is je tas zwaar? ♀ هَلْ حَقِيبَتُكِ ثَقِيلَةٌ؟
+q3b نَعَمْ، ثَقِيلَةٌ جِدًّا. = হ্যাঁ, খুব ভারী। | Yes, very heavy. | Ja, heel zwaar.
+q4a لِمَنْ هَذِهِ الْمِظَلَّةُ؟ = ছাতাটি কার? | Whose umbrella is this? | Van wie is deze paraplu?
+q4b هَذِهِ مِظَلَّةُ أُخْتِي. = আমার বোনের। | My sister's. | Van mijn zus.
+q5a مَتَى تُرَتِّبُ حَقِيبَتَكَ؟ = কখন ব্যাগ গোছাও? | When do you pack your bag? | Wanneer pak je je tas in? ♀ مَتَى تُرَتِّبِينَ حَقِيبَتَكِ؟
+q5b أُرَتِّبُ الْحَقِيبَةَ كُلَّ لَيْلَةٍ. = প্রতি রাতে। | Every night. | Elke avond.
+q6a هَلْ تَحْمِلِينَ الْحَقِيبَةَ عَلَى كَتِفِكِ؟ = (নারীকে) ব্যাগ কি কাঁধে নাও? | (To a woman) Do you carry your bag on your shoulder? | (Tegen een vrouw) Draag je je tas op je schouder?
+q6b نَعَمْ، أَحْمِلُ الْحَقِيبَةَ عَلَى كَتِفِي. = হ্যাঁ। | Yes. | Ja.
+q7a هَلْ تَنْسَى الْمِفْتَاحَ؟ = তুমি কি চাবি ভুলে যাও? | Do you forget your keys? | Vergeet je je sleutels? ♀ هَلْ تَنْسَيْنَ الْمِفْتَاحَ؟
+q7b نَعَمْ، أَنْسَى الْمِفْتَاحَ كَثِيرًا! = হ্যাঁ, প্রায়ই! | Yes, often! | Ja, vaak!
+-- cmd
+c0a اِحْمِلِ الْحَقِيبَةَ. = ব্যাগটি নাও | Take the bag | Pak de tas ♀ اِحْمِلِي الْحَقِيبَةَ.
+c0b لَا تَضَعِ الْحَقِيبَةَ عَلَى الْكُرْسِيِّ. = চেয়ারে রেখো না | don't put it on the chair | zet hem niet op de stoel ♀ لَا تَضَعِي الْحَقِيبَةَ عَلَى الْكُرْسِيِّ.
+ f ["اِحْمِلِي الْحَقِيبَةَ.","لَا تَضَعِي الْحَقِيبَةَ عَلَى الْكُرْسِيِّ."]
+c1a أَخْرِجِ الْكُتُبَ مِنَ الْحَقِيبَةِ. = বইগুলো বের করো | Take out the books | Haal de boeken eruit ♀ أَخْرِجِي الْكُتُبَ مِنَ الْحَقِيبَةِ.
+c1b لَا تُدْخِلِ الْمِظَلَّةَ فِي الْحَقِيبَةِ. = ছাতা ব্যাগে ঢুকিয়ো না | don't put the umbrella in the bag | stop de paraplu niet in de tas ♀ لَا تُدْخِلِي الْمِظَلَّةَ فِي الْحَقِيبَةِ.
+ f ["أَخْرِجِي الْكُتُبَ مِنَ الْحَقِيبَةِ.","لَا تُدْخِلِي الْمِظَلَّةَ فِي الْحَقِيبَةِ."]
+c2a اِشْحَنِ الْهَاتِفَ. = ফোন চার্জ দাও | Charge your phone | Laad je telefoon op ♀ اِشْحَنِي الْهَاتِفَ.
+c2b لَا تَنْسَ الشَّاحِنَ. = চার্জার ভুলো না | don't forget the charger | vergeet de oplader niet ♀ لَا تَنْسَيِ الشَّاحِنَ.
+ f ["اِشْحَنِي الْهَاتِفَ.","لَا تَنْسَيِ الشَّاحِنَ."]
+c3a رَتِّبِ الْحَقِيبَةَ. = ব্যাগ গোছাও | Pack your bag | Pak je tas in ♀ رَتِّبِي الْحَقِيبَةَ.
+c3b لَا تَبْحَثْ فِي حَقِيبَتِي! = আমার ব্যাগে খুঁজো না! | don't search in my bag! | zoek niet in mijn tas! ♀ لَا تَبْحَثِي فِي حَقِيبَتِي!
+ f ["رَتِّبِي الْحَقِيبَةَ.","لَا تَبْحَثِي فِي حَقِيبَتِي!"]
+c4a عَلِّقِ الْمِظَلَّةَ. = ছাতাটি ঝুলিয়ে রাখো | Hang up the umbrella | Hang de paraplu op ♀ عَلِّقِي الْمِظَلَّةَ.
+c4b لَا تُفَرِّغِ الزُّجَاجَةَ. = বোতল খালি কোরো না | don't empty the bottle | maak de fles niet leeg ♀ لَا تُفَرِّغِي الزُّجَاجَةَ.
+ f ["عَلِّقِي الْمِظَلَّةَ.","لَا تُفَرِّغِي الزُّجَاجَةَ."]
+-- req
+r0a اِحْمِلِ الْحَقِيبَةَ، مِنْ فَضْلِكَ. = ব্যাগটি একটু নিন। | Hold the bag for a moment, please. | Houdt u de tas even vast? ♀ اِحْمِلِي الْحَقِيبَةَ، مِنْ فَضْلِكِ.
+r0b بِكُلِّ سُرُورٍ. = সানন্দে। | With pleasure. | Graag.
+r1a هَلْ أَسْتَعِيرُ شَاحِنَكَ؟ = আপনার চার্জারটা নিতে পারি? | May I take your charger? | Mag ik uw oplader lenen?
+r1b بِالطَّبْعِ، تَفَضَّلْ. = অবশ্যই। | Of course. | Natuurlijk. ♀ بِالطَّبْعِ، تَفَضَّلِي.
+r2a أَعْطِينِي مِنْدِيلًا، لَوْ سَمَحْتِ. = (নারীকে) একটা রুমাল দিন। | (To a woman) Give me a handkerchief. | (Tegen een vrouw) Geef me een zakdoek.
+r2b تَفَضَّلْ. = এই নিন। | Here you are. | Alstublieft. ♀ تَفَضَّلِي.
+r3a لَحْظَةً، مِنْ فَضْلِكَ! = এক মুহূর্ত, অনুগ্রহ করে! | Just a moment, please! | Een momentje, alstublieft! ♀ لَحْظَةً، مِنْ فَضْلِكِ!
+r3b حَسَنًا. = আচ্ছা। | All right. | Goed.
+r4a مَعَ السَّلَامَةِ. = বিদায়। | Goodbye. | Tot ziens.
+r4b مَعَ السَّلَامَةِ. = বিদায়। | Goodbye. | Tot ziens.
+-- dlg
+g0(يُوسُفُ) هَيَّا يَا أَحْمَدُ! = চলো আহমাদ! | Come on, Ahmad! | Kom op, Ahmad! SA يَلَّا يَا أَحْمَد! ♀ هَيَّا يَا فَاطِمَةُ! ♀SA يَلَّا يَا فَاطْمَة! ♀T চলো ফাতিমা! | Come on, Fatima! | Kom op, Fatima!
+g1(أَحْمَدُ) لَحْظَةً، أَبْحَثُ عَنِ الْمِفْتَاحِ. = এক মুহূর্ত, চাবি খুঁজছি। | Just a moment, I'm looking for the key. | Even wachten, ik zoek de sleutel. SA لَحْظَة، أَدَوِّرْ الْمِفْتَاح.
+g2(يُوسُفُ) الْمِفْتَاحُ عَلَى الطَّاوِلَةِ. = চাবি টেবিলের ওপর। | The key is on the table. | De sleutel ligt op tafel. SA الْمِفْتَاحْ عَلَى الطَّاوْلَة.
+g3(أَحْمَدُ) شُكْرًا. وَأَيْنَ الْهَاتِفُ؟ = ধন্যবাদ। আর ফোন কোথায়? | Thanks. And where is the phone? | Dank je. En waar is de telefoon? SA مَشْكُور. وِوِينْ الْجَوَّال؟ ♀SA مَشْكُورَة. وِوِينْ الْجَوَّال؟
+g4(يُوسُفُ) الْهَاتِفُ فِي جَيْبِكَ! = ফোন তো তোমার পকেটে! | The phone is in your pocket! | De telefoon zit in je zak! SA الْجَوَّالْ فِي جِيبَك! ♀ الْهَاتِفُ فِي جَيْبِكِ! ♀SA الْجَوَّالْ فِي جِيبِك!
+g5(أَحْمَدُ) الْحَمْدُ لِلَّهِ! = আলহামদুলিল্লাহ! | Alhamdulillah! | Alhamdulillah! SA الْحَمْدُ لِلَّه!
+g6(يُوسُفُ) هَلْ فِي الْحَقِيبَةِ زُجَاجَةُ مَاءٍ؟ = ব্যাগে পানির বোতল আছে? | Is there a bottle of water in the bag? | Zit er een fles water in de tas? SA فِيه قَارُورَةْ مُويَة فِي الشَّنْطَة؟
+g7(أَحْمَدُ) نَعَمْ، وَفِي الْحَقِيبَةِ كُتُبٌ كَثِيرَةٌ. = হ্যাঁ, আর ব্যাগে অনেক বইও আছে। | Yes, and there are lots of books in the bag too. | Ja, en er zitten ook veel boeken in de tas. SA إِيه، وْفِي الشَّنْطَة كُتُبْ كَثِيرَة.
+g8(يُوسُفُ) مَا أَثْقَلَ الْحَقِيبَةَ! = ব্যাগটা কী ভারী! | How heavy the bag is! | Wat is de tas zwaar! SA مَا أَثْقَلْ الشَّنْطَة!
+g9(أَحْمَدُ) لَا بَأْسَ، أَحْمِلُ الْحَقِيبَةَ عَلَى كَتِفِي. = অসুবিধা নেই, ব্যাগ কাঁধে নিই। | No problem, I'll carry the bag on my shoulder. | Geen probleem, ik draag de tas op mijn schouder. SA مَا عَلِيه، أَشِيلْ الشَّنْطَة عَلَى كِتْفِي.
+g10(يُوسُفُ) لَا تَنْسَ الْمِظَلَّةَ. = ছাতাটা ভুলো না। | Don't forget the umbrella. | Vergeet de paraplu niet. SA لَا تِنْسَى الشَّمْسِيَّة. ♀ لَا تَنْسَيِ الْمِظَلَّةَ. ♀SA لَا تِنْسِينْ الشَّمْسِيَّة.
+g11(أَحْمَدُ) لَحْظَةً … أَيْنَ الْمِظَلَّةُ؟ = এক মুহূর্ত … ছাতা কোথায়? | Just a moment … where is the umbrella? | Even wachten … waar is de paraplu? SA لَحْظَة … وِينْ الشَّمْسِيَّة؟
+g12(يُوسُفُ) فِي يَدِكَ يَا أَحْمَدُ! = তোমার হাতেই তো, আহমাদ! | It's in your hand, Ahmad! | Hij zit in je hand, Ahmad! SA فِي يَدَّكْ يَا أَحْمَد! ♀ فِي يَدِكِ يَا فَاطِمَةُ! ♀SA فِي يَدِّكْ يَا فَاطْمَة! ♀T তোমার হাতেই তো, ফাতিমা! | It's in your hand, Fatima! | Hij zit in je hand, Fatima!
+g13(أَحْمَدُ) صَحِيحٌ! هَيَّا بِنَا. = ঠিক! চলো যাই। | Right! Let's go. | Klopt! Kom, we gaan. SA صَحّ! يَلَّا نِمْشِي.
+-- story
+p0 هَذِهِ حَقِيبَتِي. = এটি আমার ব্যাগ। | This is my bag. | Dit is mijn tas.
+p1 فِي الْحَقِيبَةِ كِتَابٌ وَدَفْتَرٌ وَقِصَّةٌ جَمِيلَةٌ، وَفِي الْجَيْبِ قَلَمٌ وَمِسْطَرَةٌ وَمِمْحَاةٌ. = ব্যাগে একটি বই, একটি খাতা ও একটি সুন্দর গল্প আছে, আর পকেটে কলম, স্কেল ও রাবার। | In the bag there is a book, a notebook and a nice story, and in the pocket a pen, a ruler and an eraser. | In de tas zitten een boek, een schrift en een mooi verhaal, en in het vakje een pen, een liniaal en een gum.
+p2 أُرَتِّبُ حَقِيبَتِي كُلَّ لَيْلَةٍ: أُفَرِّغُ الْحَقِيبَةَ، وَأُخْرِجُ الْأَوْرَاقَ الْقَدِيمَةَ، وَأُدْخِلُ دَفْتَرَ الْوَاجِبِ. = প্রতি রাতে ব্যাগ গোছাই: ব্যাগ খালি করি, পুরোনো কাগজ বের করি, বাড়ির কাজের খাতা ঢোকাই। | Every night I pack my bag: I empty the bag, take out the old papers and put in the homework notebook. | Elke avond pak ik mijn tas in: ik maak de tas leeg, haal de oude papieren eruit en stop het huiswerkschrift erin.
+p3 ثُمَّ أَمْلَأُ الزُّجَاجَةَ بِالْمَاءِ، وَأَشْحَنُ الْهَاتِفَ، وَأُغْلِقُ السَّحَّابَ. = তারপর বোতলে পানি ভরি, ফোন চার্জ দিই এবং চেইন বন্ধ করি। | Then I fill the bottle with water, charge the phone and close the zip. | Dan vul ik de fles met water, laad ik de telefoon op en doe ik de rits dicht.
+p4 لَكِنِّي أَنْسَى كَثِيرًا! = কিন্তু আমি প্রায়ই ভুলে যাই! | But I often forget! | Maar ik vergeet vaak iets!
+p5 الْيَوْمَ أَبْحَثُ عَنْ نَظَّارَتِي. = আজ আমার চশমা খুঁজছি। | Today I'm looking for my glasses. | Vandaag zoek ik mijn bril.
+p6 أَنْظُرُ إِلَى الطَّاوِلَةِ: هُنَا مَجَلَّةٌ وَقَامُوسٌ وَمِبْرَاةٌ. = টেবিলের দিকে তাকাই: এখানে ম্যাগাজিন, অভিধান ও শার্পনার। | I look at the table: here are the magazine, the dictionary and the sharpener. | Ik kijk naar de tafel: hier liggen het tijdschrift, het woordenboek en de puntenslijper.
+p7 أَبْحَثُ فِي الْحَقِيبَةِ: هُنَا مِنْدِيلٌ وَمَحْفَظَةٌ وَبِطَاقَةٌ. = ব্যাগে খুঁজি: এখানে রুমাল, মানিব্যাগ ও কার্ড। | I look in the bag: here are the handkerchief, the wallet and the card. | Ik zoek in de tas: hier zitten de zakdoek, de portemonnee en de kaart.
+p8 أَيْنَ النَّظَّارَةُ؟ = চশমা কোথায়? | Where are the glasses? | Waar is de bril?
+p9 لَحْظَةً … أَتَذَكَّرُ الْآنَ: النَّظَّارَةُ فِي الْعُلْبَةِ، وَالْعُلْبَةُ عَلَى الرَّفِّ! = এক মুহূর্ত … এখন মনে পড়ছে: চশমা বাক্সে, আর বাক্স তাকের ওপর! | Just a moment … now I remember: the glasses are in the box, and the box is on the shelf! | Momentje … nu weet ik het weer: de bril zit in het doosje, en het doosje staat op de plank!
+p10 الْحَمْدُ لِلَّهِ. = আলহামদুলিল্লাহ। | Alhamdulillah. | Alhamdulillah.
+p11 آخُذُ النَّظَّارَةَ وَالْمِظَلَّةَ، وَأَحْمِلُ الْحَقِيبَةَ عَلَى كَتِفِي. = চশমা ও ছাতা নিই এবং ব্যাগ কাঁধে তুলি। | I take the glasses and the umbrella and put the bag on my shoulder. | Ik pak de bril en de paraplu en hang de tas over mijn schouder.
+p12 مَا أَثْقَلَ الْحَقِيبَةَ! = ব্যাগটা কী ভারী! | How heavy the bag is! | Wat is de tas zwaar!
+p13 وَأَنْتَ، مَاذَا فِي حَقِيبَتِكَ؟ = আর তোমার ব্যাগে কী আছে? | And what is in your bag? | En wat zit er in jouw tas? ♀ وَأَنْتِ، مَاذَا فِي حَقِيبَتِكِ؟
+p14 هَلْ تُرَتِّبُ الْحَقِيبَةَ كُلَّ لَيْلَةٍ؟ = প্রতি রাতে কি ব্যাগ গোছাও? | Do you pack your bag every night? | Pak jij elke avond je tas in? ♀ هَلْ تُرَتِّبِينَ الْحَقِيبَةَ كُلَّ لَيْلَةٍ؟
+p15 لَا تَنْسَ الْمِفْتَاحَ! = চাবি ভুলো না! | Don't forget the key! | Vergeet de sleutel niet! ♀ لَا تَنْسَيِ الْمِفْتَاحَ!
+-- sw
+x0 هَذَا مِفْتَاحِي. = এটি আমার চাবি। | This is my key. | Dit is mijn sleutel.
+x1 هَذِهِ مِظَلَّتِي. = এটি আমার ছাতা। | This is my umbrella. | Dit is mijn paraplu.
+x2 الْهَاتِفُ فِي الْحَقِيبَةِ. = ফোনটি ব্যাগে। | The phone is in the bag. | De telefoon zit in de tas.
+x3 النَّظَّارَةُ فِي الْعُلْبَةِ. = চশমাটি বাক্সে। | The glasses are in the case. | De bril zit in de koker.
+x4 أَبْحَثُ عَنِ الْمِظَلَّةِ. = আমি ছাতাটি খুঁজি। | I look for the umbrella. | Ik zoek de paraplu.
+x5 أَبْحَثُ عَنِ الْقَلَمِ. = আমি কলমটি খুঁজি। | I look for the pen. | Ik zoek de pen.
+x6 لَا تَنْسَ الْهَاتِفَ. = ফোনটা ভুলো না। | Don't forget the phone. | Vergeet de telefoon niet. ♀ لَا تَنْسَيِ الْهَاتِفَ.
+x7 لَا تَنْسَ النَّظَّارَةَ. = চশমাটা ভুলো না। | Don't forget the glasses. | Vergeet de bril niet. ♀ لَا تَنْسَيِ النَّظَّارَةَ.
+cn 
+duo {"q":[["q0","yusuf","ahmad",{"w":1}],["q3","yusuf","ahmad",{"w":1}],["q5","mom","yusuf",{"w":1}]],"c":["c0","c1"],"t":["d1","d6"]}
+img أ ب ت	p6
