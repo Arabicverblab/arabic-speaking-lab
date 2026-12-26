@@ -27,7 +27,7 @@ const V=`أَنْظُرُ|আমি তাকাই|I look|ik kijk
 أُخْرِجُ|আমি বের করি|I take out|ik haal eruit
 أَحْمِلُ|আমি বহন করি|I carry|ik draag
 أَسْتَيْقِظُ|আমি জেগে উঠি|I wake up|ik word wakker
-أُطْفِئُ|আমি বন্ধ করি|I switch off|ik zet uit
+أُطْفِئُ|আমি নেভাই|I switch off|ik zet uit
 أَتَثَاءَبُ|আমি হাই তুলি|I yawn|ik gaap
 أَتَمَطَّى|আমি আড়মোড়া ভাঙি|I stretch|ik rek me uit
 أَقُومُ|আমি উঠি|I get up|ik sta op
@@ -96,7 +96,7 @@ const V=`أَنْظُرُ|আমি তাকাই|I look|ik kijk
 نُجْلِسُ|আমরা বসাই|we seat|wij laten zitten
 نَجْلِسُ|আমরা বসি|we sit|wij zitten
 أُكْرِمُ|আমি সম্মান করি|I honour|ik eer
-أُوَدِّعُ|আমি বিদায় দিই|I say goodbye|ik neem afscheid
+أُوَدِّعُ|আমি বিদায় জানাই|I say goodbye|ik neem afscheid
 أَطْلُبُ|আমি চাই|I request|ik vraag om
 أَنْتَظِرُ|আমি অপেক্ষা করি|I wait|ik wacht
 أَتَّصِلُ|আমি ফোন করি|I call|ik bel
@@ -106,7 +106,7 @@ const V=`أَنْظُرُ|আমি তাকাই|I look|ik kijk
 أُخْبِرُ|আমি জানাই|I tell|ik vertel
 أَحْفَظُ|আমি সংরক্ষণ করি|I save|ik bewaar
 أُرْسِلُ|আমি পাঠাই|I send|ik stuur
-أَسْتَعِدُّ|আমি তৈরি হই|I get ready|ik maak me klaar
+أَسْتَعِدُّ|আমি প্রস্তুত হই|I get ready|ik maak me klaar
 أَخْرُجُ|আমি বের হই|I go out|ik ga naar buiten
 أَتَأَكَّدُ|আমি নিশ্চিত হই|I make sure|ik controleer
 أَنْزِلُ|আমি নামি|I go down|ik ga naar beneden
@@ -130,7 +130,7 @@ const V=`أَنْظُرُ|আমি তাকাই|I look|ik kijk
 أَسْتَمِعُ|আমি মন দিয়ে শুনি|I listen|ik luister
 أُسَجِّلُ|আমি লিখে রাখি|I note down|ik noteer
 أُنَاقِشُ|আমি আলোচনা করি|I discuss|ik bespreek
-أُوَزِّعُ|আমি বিলি করি|I hand out|ik deel uit
+أُوَزِّعُ|আমি বিতরণ করি|I hand out|ik deel uit
 أَذْهَبُ|আমি যাই|I go|ik ga
 أَحْجِزُ|আমি বুক করি|I reserve|ik reserveer
 أَسْتَعِيرُ|আমি ধার নিই|I borrow|ik leen
@@ -139,25 +139,25 @@ const V=`أَنْظُرُ|আমি তাকাই|I look|ik kijk
 أَهْمِسُ|আমি ফিসফিস করি|I whisper|ik fluister
 أَسْتَفِيدُ|আমি উপকৃত হই|I benefit|ik heb er iets aan
 أَبْقَى|আমি থাকি|I stay|ik blijf
-أُذَاكِرُ|আমি পড়া তৈরি করি|I study|ik studeer
-أُرَاجِعُ|আমি ঝালিয়ে নিই|I revise|ik herhaal de stof
+أُذَاكِرُ|আমি (পরীক্ষার) পড়া পড়ি|I study|ik studeer
+أُرَاجِعُ|আমি রিভিশন দিই|I revise|ik herhaal de stof
 أَنَامُ|আমি ঘুমাই|I sleep|ik slaap
-أُرَكِّزُ|আমি মন দিই|I concentrate|ik concentreer me
-أَتَسَوَّقُ|আমি বাজার করি|I shop|ik doe boodschappen
-أَفْحَصُ|আমি পরখ করি|I check|ik bekijk goed
+أُرَكِّزُ|আমি মনোযোগ দিই|I concentrate|ik concentreer me
+أَتَسَوَّقُ|আমি কেনাকাটা করি|I shop|ik doe boodschappen
+أَفْحَصُ|আমি পরীক্ষা করি|I check|ik bekijk goed
 أَعُدُّ|আমি গুনি|I count|ik tel
 أُفَضِّلُ|আমি বেশি পছন্দ করি|I prefer|ik heb liever
 أَرْجِعُ|আমি ফিরি|I return|ik ga terug
-أَتَجَوَّلُ|আমি ঘুরে দেখি|I walk around|ik kijk rond
-أَلْمِسُ|আমি ছুঁয়ে দেখি|I touch|ik raak aan
+أَتَجَوَّلُ|আমি ঘুরি|I walk around|ik kijk rond
+أَلْمِسُ|আমি ছুঁই|I touch|ik raak aan
 أُجَرِّبُ|আমি পরে দেখি|I try on|ik pas
 أُسَاوِمُ|আমি দরদাম করি|I bargain|ik ding af
-أَسْتَلِمُ|আমি বুঝে নিই|I receive|ik neem aan
+أَسْتَلِمُ|আমি গ্রহণ করি|I receive|ik neem aan
 أُعْطِي|আমি দিই|I give|ik geef
 أُشَمِّرُ|আমি হাতা গুটাই|I roll up|ik stroop op
 أَسْتَنْشِقُ|আমি নাকে পানি নিই|I rinse my nose|ik spoel mijn neus
 أُبَلِّلُ|আমি ভেজাই|I wet|ik maak nat
-أُخَلِّلُ|আমি আঙুল চালাই|I run fingers through|ik ga met vingers door
+أُخَلِّلُ|আমি খিলাল করি|I run fingers through|ik ga met vingers door
 أَسْمَعُ|আমি শুনি|I hear|ik hoor
 أَتَوَضَّأُ|আমি ওযু করি|I make wudu|ik doe woedoe
 أَسْتَقْبِلُ|আমি মুখ ফেরাই|I face|ik richt me naar
@@ -168,7 +168,7 @@ const V=`أَنْظُرُ|আমি তাকাই|I look|ik kijk
 أَنْطِقُ|আমি উচ্চারণ করি|I pronounce|ik spreek uit
 أُرِيدُ|আমি চাই|I want|ik wil
 أُخْطِئُ|আমি ভুল করি|I make a mistake|ik maak een fout
-أَتَدَبَّرُ|আমি ভাবি|I reflect|ik denk na
+أَتَدَبَّرُ|আমি গভীরভাবে চিন্তা করি|I reflect|ik denk na
 أُحَاوِلُ|আমি চেষ্টা করি|I try|ik probeer
 أَصْعَدُ|আমি উঠি|I go up|ik ga omhoog
 أَجْتَمِعُ|আমি মিটিং করি|I meet|ik vergader
@@ -182,16 +182,16 @@ const V=`أَنْظُرُ|আমি তাকাই|I look|ik kijk
 أَحْذِفُ|আমি মুছে ফেলি|I delete|ik verwijder
 أَرْبِطُ|আমি যুক্ত করি|I connect|ik verbind
 أَطْبَعُ|আমি প্রিন্ট করি|I print|ik print
-أُحَمِّلُ|আমি নামাই|I download|ik download
-أُحَدِّثُ|আমি হালনাগাদ করি|I update|ik werk bij
-أَتَدَرَّبُ|আমি চর্চা করি|I practise|ik oefen
-أَضْغَطُ|আমি চাপি|I press|ik druk
+أُحَمِّلُ|আমি ডাউনলোড করি|I download|ik download
+أُحَدِّثُ|আমি আপডেট করি|I update|ik werk bij
+أَتَدَرَّبُ|আমি অনুশীলন করি|I practise|ik oefen
+أَضْغَطُ|আমি চাপ দিই|I press|ik druk
 أُشَاهِدُ|আমি দেখি|I watch|ik kijk naar
-أَتَصَفَّحُ|আমি ঘেঁটে দেখি|I browse|ik blader door
+أَتَصَفَّحُ|আমি ব্রাউজ করি|I browse|ik blader door
 أَحْظُرُ|আমি ব্লক করি|I block|ik blokkeer
 أَحْتَرِمُ|আমি সম্মান করি|I respect|ik respecteer
 أَعْطِسُ|আমি হাঁচি দিই|I sneeze|ik nies
-أَسْعُلُ|আমি কাশি|I cough|ik hoest
+أَسْعُلُ|আমি কাশি দিই|I cough|ik hoest
 أَسْتَلْقِي|আমি শুয়ে পড়ি|I lie down|ik ga liggen
 أَبْتَلِعُ|আমি গিলি|I swallow|ik slik door
 أَدْهُنُ|আমি মাখি|I apply|ik smeer

@@ -1,12 +1,12 @@
 # Where the work stopped
-Last updated: 26 Dec 2026, 11:50 UTC. Work item numbers are those of HANDOVER.md.
+Last updated: 26 Dec 2026, 12:40 UTC. Work item numbers are those of HANDOVER.md.
 
 | Item | State |
 |---|---|
 | 1. Nothing asked before it is taught | **Live on main since 26 Dec 11:33 UTC, commit f312b14.** Tested on all 30 lessons, boy and girl, class, solo and pair. The list for the owner (question types, words taught in earlier lessons) is not written yet. |
 | 2. Boy and girl in the pictures | Not started; first search only, `pictures-boy-girl.md`. |
-| 3. Meanings close to the Arabic | Not started, apart from the faults in `corrections.md` part B. |
-| 4. Correctness of the Arabic | All 30 lessons read line by line; forms chosen in `corrections.md`; **none is in the app yet**. Still to read: plurals, the word meanings (`lines/gloss.txt`), and the options that `V=1 node build.js` prints. |
+| 3. Meanings close to the Arabic | **Written for all 30 lessons** in `source/src/fix.txt` (one line per changed item: `id :: new Arabic :: Bengali | English | Dutch`, empty = unchanged); applied by `source/fix.js` when `gen.js` runs. Word cards, girl forms (`fem.js`), extra word meanings (`gloss2.js`) follow. Not live yet: full tests still to pass. |
+| 4. Correctness of the Arabic | All 30 lessons read line by line; forms chosen in `corrections.md` and **entered in `source/src/fix.txt`; built, not live yet**. Still to read: plurals, the word meanings (`lines/gloss.txt`), and the options that `V=1 node build.js` prints. |
 | 5. Agreement of picture, Arabic, meaning, question | Not started. |
 | Word file for the owner (old line, new line, kind, reason in Bengali) | Not started. |
 

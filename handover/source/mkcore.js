@@ -14,7 +14,7 @@ const tail=`
   const LS = {};
   /* গল্পের বক্তা আহমাদ: সেখানে «আমি» মানেই আহমাদের চেহারা; শুধু শিক্ষার্থীকে করা প্রশ্নে «আমি» */
   /* যেসব ছবিতে ছেলে বন্ধুদের সঙ্গে মেলামেশা বা মসজিদের হালকা, সেখানে মেয়ে বাছলেও আহমাদই থাকে */
-  const YOU = new Set('1/p15 3/p13 3/p14 3/p15 4/p15 6/p15 7/p15 9/p17 11/p16 18/p22 18/p23 19/p21'.split(' '));
+  const YOU = new Set('1/p15 3/p13 3/p14 3/p15 4/p15 6/p15 7/p15 9/p17 11/p16 18/p22 18/p23 19/p21 26/p26 28/p23'.split(' '));
   /* মেয়ে শিক্ষার্থীর ছবি: আহমাদ ও বন্ধুদের জায়গায় ফাতিমা ও বান্ধবীরা। কোন ছবি বইয়ের মতোই থাকবে, তা পাঠের FEM থেকে আসে */
   const GC = { fatima: { shirt: '#80CBC4', girl: '#00796B' }, zaynab: { shirt: '#C5E1A5', girl: '#689F38' }, aisha: { shirt: '#FFCC80', girl: '#F57C00', glasses: 1 }, salma: { shirt: '#B39DDB', girl: '#5E35B1' }, zamila: { shirt: '#E6EE9C', girl: '#9E9D24' }, shaykha: { girl: '#455A64', dress: '#78909C', glasses: 1, k: 1.12 }, doctora: { girl: '#0288D1', shirt: '#4FC3F7', coat: 1, glasses: 1, k: 1.1 } };
   const FM0 = { ahmad: 'fatima', yusuf: 'zaynab', umar: 'aisha', cousin: 'salma' };

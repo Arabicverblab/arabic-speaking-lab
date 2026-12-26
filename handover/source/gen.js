@@ -1,9 +1,9 @@
 /* বইয়ের JSON + src/mNN.js (হাতে লেখা মেটা) → পাঠের লাইন, অর্থ, আর কুইজের নিরাপদ বিকল্প */
 const fs=require('fs'),vm=require('vm');const R=__dirname+'/data/',D=__dirname+'/src/';/* data/: অ্যাপের লাইনের উৎস */
-const JR=f=>JSON.parse(fs.readFileSync(R+f,'utf8')),EN=JR('en.json'),NL=JR('nl.json'),SA=JR('saudi.json');
+const FIX=require('./fix.js');const JR=f=>JSON.parse(fs.readFileSync(R+f,'utf8')),EN=JR('en.json'),NL=JR('nl.json'),SA=JR('saudi.json');
 const VB=require(D+'verbs.js'),NAMES=VB.NAMES;const GJ=JR('gloss.json'),GL=GJ.L,GW=GJ.W;
 const numT=v=>{const B='এক দুই তিন চার পাঁচ ছয় সাত আট নয় দশ এগারো বারো তেরো চৌদ্দ পনেরো ষোলো সতেরো আঠারো উনিশ'.split(' '),BT={20:'বিশ',30:'ত্রিশ',40:'চল্লিশ',50:'পঞ্চাশ',60:'ষাট',70:'সত্তর',80:'আশি',90:'নব্বই',100:'একশ'},E='one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split(' '),ET={20:'twenty',30:'thirty',40:'forty',50:'fifty',60:'sixty',70:'seventy',80:'eighty',90:'ninety',100:'one hundred'},N='een twee drie vier vijf zes zeven acht negen tien elf twaalf dertien veertien vijftien zestien zeventien achttien negentien'.split(' '),NT={20:'twintig',30:'dertig',40:'veertig',50:'vijftig',60:'zestig',70:'zeventig',80:'tachtig',90:'negentig',100:'honderd'};return v<20?[B[v-1],E[v-1],N[v-1]]:[BT[v],ET[v],NT[v]]};const CF=JR('cmdf.json'),cmdF=i=>CF[i]||null;
-const SKL={};for(const k in GW){const z=k.replace(/[\u064B-\u0650]$/,'');if(SKL[z]==null)SKL[z]=GW[k]}
+const G2=require('./gloss2.js');const SKL={};for(const k in GW){const z=k.replace(/[\u064B-\u0650]$/,'');if(SKL[z]==null)SKL[z]=GW[k]}
 const les=n=>JR(String(n).padStart(2,'0')+'.json');
 const UN=[['আমার সামগ্রী','My things','Mijn spullen'],['আমার দিন','My day','Mijn dag'],['আমার ঘর','My home','Mijn huis'],['আমার পরিবার','My family','Mijn familie'],['পথে','On the way','Onderweg'],['বিশ্ববিদ্যালয়ে','At university','Op de universiteit'],['বাজারে','At the market','Op de markt'],['মসজিদে','At the mosque','In de moskee'],['কাজ ও প্রযুক্তি','Work and technology','Werk en techniek'],['স্বাস্থ্য ও অনুভূতি','Health and feelings','Gezondheid en gevoelens']];
 const TT=[["The book", "Het boek"], ["Pen and notebook", "Pen en schrift"], ["The bag", "De tas"], ["Waking up", "Wakker worden"], ["Personal hygiene", "Persoonlijke hygiëne"], ["My clothes", "Mijn kleren"], ["My room", "Mijn kamer"], ["The kitchen", "De keuken"], ["At the dining table", "Aan tafel"], ["Getting to know each other", "Kennismaken"], ["The guest", "De gast"], ["The phone", "De telefoon"], ["Leaving the house", "Van huis gaan"], ["Transport", "Vervoer"], ["Asking the way", "De weg vragen"], ["The classroom", "Het klaslokaal"], ["The library", "De bibliotheek"], ["The exam", "Het examen"], ["Vegetables and fruit", "Groente en fruit"], ["The clothes shop", "De kledingwinkel"], ["Price and payment", "Prijs en betalen"], ["Wudu", "De woedoe"], ["Prayer at the mosque", "Het gebed in de moskee"], ["The Quran circle", "De Koranles"], ["At the office", "Op kantoor"], ["The computer", "De computer"], ["The smartphone", "De smartphone"], ["At the doctor", "Bij de dokter"], ["At the pharmacy", "Bij de apotheek"], ["My feelings", "Mijn gevoelens"]];
@@ -44,7 +44,7 @@ function gen(n,ids){
  /* খ */
  let d=0;rows('أَفْعَلُ وَأَقُولُ').forEach(r=>{const k=r.findIndex(x=>isAr(x)&&!/^[٠-٩]+$/.test(x));if(k<0||r[k]==='أَفْعَلُ')return;const ar=r[k],w=ar.split(' ')[0].replace(/[.،؛:!]/g,''),id='d'+d++;const o={st:'do',id,b:{ar,t:t3(r[k+1])}};
   if(VB[w]&&ar.split(' ').length>1){o.a={ar:w,t:VB[w]}}else{o.a=o.b;delete o.b;if(!VB[w]&&/^[أن]/.test(w)&&!(M.nov||[]).includes(id))warn.push('verb? '+w)}
-  const y=w.replace(/^أَ/,'يَ').replace(/^أُ/,'يُ').replace(/^آ/,'يَأْ').replace(/^نَ/,'يَ').replace(/^نُ/,'يُ'),v=allV(n).find(v=>v[1].split(' ')[0]===y);if(v&&VB[w])o.v=[...v.slice(0,4),t3(v[4])];add(o)});
+  const y=w.replace(/^أَ/,'يَ').replace(/^أُ/,'يُ').replace(/^آ/,'يَأْ').replace(/^نَ/,'يَ').replace(/^نُ/,'يُ'),v=allV(n).find(v=>v[1].split(' ')[0]===y);if(v&&VB[w])o.v=[...v.slice(0,4),t3(v[4])];if(o.v&&G2.VERB[n+o.id])o.v=G2.VERB[n+o.id].map((z,q)=>z||o.v[q]);add(o)});
  /* গ-ঙ */
  rows('أَسْأَلُ وَأُجِيبُ').forEach((r,i)=>{const [a,b]=sp(r[2],'—');add({st:'qa',id:'q'+i,p:[`q${i}a`,`q${i}b`],a:{ar:r[0],t:a},b:{ar:r[1],t:b}})});
  const cf=cmdF(n-1);rows('الْأَمْرُ وَالنَّهْيُ').forEach((r,i)=>{let one='';if(r.length===4&&isAr(r[2])){one=r[0];r=r.slice(1)}const [a,b]=sp(r[2],'/');const o={st:'cmd',id:'c'+i,p:[`c${i}a`,`c${i}b`],a:{ar:r[0],t:a},b:{ar:r[1],t:b}};if(cf&&cf[i])o.f=cf[i];if(one)o.sg1=one;add(o)});
@@ -56,7 +56,9 @@ function gen(n,ids){
  if(!st||st.length!==s.length)warn.push('story '+(st&&st.length)+' vs '+s.length);
  s.forEach((x,i)=>{const id='p'+i,t=(st||[])[i]||['','',''];if(!t[1]||!t[2])warn.push('story tr '+i);const same=it.find(o=>[o.a,o.b].some(z=>z&&z.ar===x));add({st:'story',id,p:[have.has(id)?id:same?same.p[same.b&&same.b.ar===x&&same.p[1]?1:0]:id],a:{ar:x,t:[t[0],t[1]||t[0],t[2]||t[0]]}})});
  /* শব্দ বদল */
+ FIX(n,it,false);
  (M.sw||[]).forEach(f=>{const src=it.find(o=>o.p.includes(f.b)&&o.st!=='story');if(!src){warn.push('sw base '+f.b);return}const bl=src.p[1]===f.b||src.p.length===1&&src.b?src.b:src.a;f.x.forEach(x=>add({st:'sw',id:x[0],a:{ar:x[1],t:x.slice(2,5)},base:{p:f.b,ar:bl.ar,t:bl.t},...(x[5]?{bk:1}:{})}))});
+ FIX(n,it,true);
  for(const id of ids)if(!used.has(id))warn.push('unused pic '+id);
  /* একই প্রশ্নে যেগুলো পাশাপাশি আসবে না */
  const LN=it.filter(o=>o.st!=='sw').flatMap(o=>o.p.length>1?[[o.p[0],o.a.ar,o.st+'a',o.id],[o.p[1],o.b.ar,o.st+'b',o.id]]:[[o.p[0],(o.b||o.a).ar,o.st+'a',o.id]]);
@@ -70,7 +72,7 @@ function gen(n,ids){
  /* শব্দের অর্থ */
  const gl={},words=new Set();it.forEach(o=>[o.a,o.b].forEach(x=>x&&x.ar.split(/\s+/).forEach(w=>words.add(w.replace(/[.،؟!:«»…؛]/g,'')))));const miss=[];
  const lk=w=>{const v=GW[w]!=null?GW[w]:SKL[w.replace(/[\u064B-\u0650]$/,'').replace(/(تِي|تُهُ|تَكَ)$/,'ة')];if(v==null)return null;return GL[Array.isArray(v)?v[0]:v]};
- for(const w of words){if(!w)continue;const e=lk(w)||lk(w.replace(/^اِ/,'ا'))||lk(w.replace(/^و[َ]/,''));if(M.w&&M.w[w]){gl[w]=[w,...M.w[w]];continue}if(!e){miss.push(w);continue}gl[w]=[e[0],e[1],EN[e[1]]||'',NL[e[1]]||'']}
+ for(const w of words){if(!w)continue;if(G2.FORCE[w]){gl[w]=[w,...G2.FORCE[w]];continue}const e=lk(w)||lk(w.replace(/^اِ/,'ا'))||lk(w.replace(/^و[َ]/,''));if(M.w&&M.w[w]){gl[w]=[w,...M.w[w]];continue}if(!e&&G2[w]){gl[w]=[w,...G2[w]];continue}if(!e){miss.push(w);continue}gl[w]=[e[0],e[1],EN[e[1]]||'',NL[e[1]]||'']}
  const ord=(M.ord||'').split(' ').filter(Boolean);ord.forEach(x=>{const l=LN.find(z=>z[0]===x);if(!l||l[1].split(' ').length<3)warn.push('ord '+x)});
  const box=sec('الْأَمْرُ وَالنَّهْيُ').b.find(b=>b[0]==='box');
  const data={n,ar:J.ar,t:[J.pre[0][1],`Lesson ${n}: ${TT[n-1][0]}`,`Les ${n}: ${TT[n-1][1]}`],rt:ps[1],cast,items:it,gloss:gl,cf:cfm,ord};if(!cf&&box){const k=box[1].replace(/\s+/g,' ').trim(),nums=[];const g=k.replace(/পাঠ ([০-৯\d]+)/g,(_,d)=>{nums.push(d.replace(/[০-৯]/g,c=>'০১২৩৪৫৬৭৮৯'.indexOf(c)));return 'পাঠ {n}'});const f=D=>{let i=0;const v=D[box[1]]||D[k]||D[g];if(!v){warn.push('box tr');return ''}return v.replace(/\{n\}/g,()=>nums[i++]||'')};data.cn=[box[1],f(EN),f(NL)];}
