@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Arabic Speaking Lab</title>
-<meta name="claude:search" content="Arabic Speaking Lab: a Bengali-language app for practising spoken Arabic, covering all thirty lessons, reviews and unit tests of a printed coursebook, with a progress dashboard and a searchable glossary. Learners hear every sentence in the phone's Arabic voice, act out sequences of actions, role-play dialogues, and do self-checking exercises and a unit test. Teal and mint panels with large, fully vocalised right-to-left Arabic.">
+<meta name="claude:search" content="Arabic Speaking Lab: a Bengali-language app for practising spoken Arabic, covering all thirty lessons, reviews and unit tests of a printed coursebook, with a progress dashboard and a searchable glossary. A second set of thirty lessons teaches each line from a drawn picture. Learners hear every sentence in the phone's Arabic voice, act out sequences of actions, role-play dialogues, and do self-checking exercises and a unit test. Teal and mint panels with large, fully vocalised right-to-left Arabic.">
 <meta name="theme-color" content="#2E6B5E">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
@@ -481,6 +481,15 @@ details.how .hi svg{width:16px;height:16px}
 .ghero .gart{width:44px;height:44px;border-radius:13px}.ghero .gart svg{width:30px;height:30px}
 .goal{grid-template-columns:32px minmax(0,1fr)}.goal .gi{width:32px;height:32px;border-radius:10px}.goal .gi svg{width:18px;height:18px}.goal .gn{left:26px;width:17px;height:17px;font-size:10.5px}
 .nextc{padding:9px 12px;border-radius:16px;gap:10px}.nextc svg{max-width:26px;max-height:26px}
+/* ছবির পাঠের কার্ড */
+.pcard,.pcr{text-decoration:none;color:var(--ink)}
+.pcard{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;align-items:center;margin:14px 0 6px;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:14px;box-shadow:var(--sh)}
+.pcs{display:grid;grid-template-columns:1fr 1fr;gap:7px}.pcs>span{display:block;width:62px;border-radius:15px;overflow:hidden;line-height:0}.pcs svg,.pci svg{display:block;width:100%;height:auto}
+.pct{display:flex;flex-direction:column;align-items:flex-start;gap:4px}.pct>b{font-size:19px;line-height:1.3}.pct>span{font-size:14.5px;line-height:1.45;color:var(--mute)}.pcard .btn{grid-column:1/3}
+.pcr{display:flex;align-items:center;gap:11px;margin:8px 0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:6px 12px 6px 7px;min-height:52px}
+.pci{flex:none;width:40px;border-radius:11px;overflow:hidden;line-height:0}.pcr b{flex:1;font-size:15.5px;line-height:1.35}.pca{flex:none;width:22px;height:22px;color:var(--teal2)}
+.pcard:focus-visible,.pcr:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+@media(min-width:560px){.pcard{grid-template-columns:auto minmax(0,1fr) auto}.pcard .btn{grid-column:auto}.pcs>span{width:84px}}
 </style>
 </head>
 <body>
@@ -522,7 +531,7 @@ details.how .hi svg{width:16px;height:16px}
 <script src="ex.js"></script>
 <script src="extra.js"></script>
 <script src="art.js"></script>
-<script src="ord-alt.js"></script><script src="app.js"></script>
+<script src="ord-alt.js"></script><script src="pic.js"></script><script src="app.js"></script>
 <script>(function(){var o={};try{o=JSON.parse(localStorage.getItem('asl-v2'))||{}}catch(e){}if(o.lang&&o.lang!=="bn")document.write('<script src="i18n-'+o.lang+'.js"><\/script>');if(o.armode==="sa")document.write('<script src="saudi-data.js"><\/script>');})();</script>
 <script src="i18n.js"></script>
 <script src="saudi.js"></script>

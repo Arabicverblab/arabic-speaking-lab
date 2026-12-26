@@ -36,13 +36,15 @@ man = {"name": "Arabic Speaking Lab", "short_name": "Speaking Lab", "description
        "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
                  {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}]}
 json.dump(man, open(os.path.join(REPO, 'manifest.webmanifest'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-core = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png'] + sorted(f for f in files if f.endswith('.js') and not f.startswith(('i18n-', 'saudi-data'))) + ['data/index.json']
+core = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png'] + sorted(f for f in files if f.endswith('.js') and not f.startswith(('i18n-', 'saudi-data', 'pic/l/'))) + ['data/index.json', 'pic/', 'pic/index.html', 'pic/style.css']
+# picture lessons (pic/l/*.js): cached too, but a failed one never blocks the update
+more = sorted(f for f in files if f.startswith('pic/l/'))
 h = hashlib.sha256()
 for f in sorted(files) + ['manifest.webmanifest']:
     h.update(f.encode()); h.update(open(os.path.join(REPO, f), 'rb').read())
 ver = h.hexdigest()[:10]
-sw = """const V='asl-%s';const CORE=%s;
-self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(CORE.map(f=>new Request(f,{cache:'reload'})))).then(()=>self.skipWaiting()));});
+sw = """const V='asl-%s';const CORE=%s;const MORE=%s;
+self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(CORE.map(f=>new Request(f,{cache:'reload'}))).then(()=>Promise.allSettled(MORE.map(f=>c.add(new Request(f,{cache:'reload'})))))).then(()=>self.skipWaiting()));});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==V&&k.startsWith('asl-')).map(k=>caches.delete(k)))).then(()=>self.clients.claim()));});
 self.addEventListener('fetch',e=>{const r=e.request;if(r.method!=='GET')return;const u=new URL(r.url);
  const font=u.hostname==='fonts.googleapis.com'||u.hostname==='fonts.gstatic.com';
@@ -51,6 +53,6 @@ self.addEventListener('fetch',e=>{const r=e.request;if(r.method!=='GET')return;c
   e.respondWith(fetch(r,{cache:'no-cache'}).then(res=>{if(res&&res.ok){const cp=res.clone();caches.open(V).then(c=>c.put(r,cp));}return res;})
    .catch(()=>caches.open(V).then(c=>c.match(r,{ignoreSearch:true}).then(h=>h||c.match('index.html')))));return;}
  e.respondWith(caches.open(V).then(c=>c.match(r,{ignoreSearch:!font}).then(hit=>hit||fetch(r,font?undefined:{cache:'no-cache'}).then(res=>{if(res&&(res.ok||res.type==='opaque'))c.put(r,res.clone());return res;}))));});
-""" % (ver, json.dumps(core))
+""" % (ver, json.dumps(core), json.dumps(more))
 open(os.path.join(REPO, 'sw.js'), 'w').write(sw)
 print('files', len(files), 'version', ver)

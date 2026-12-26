@@ -1098,6 +1098,7 @@ async function renderHome() {
       <span class="nm">ইউনিট ${bnNum(cu + 1)}: ${esc(ubn(cu))}</span>
       <span class="npr"><span class="bar"><i style="width:${cp}%"></i></span>${bnNum(cp)}%</span>
       <button class="btn p" data-go="item-${cn}">${IC.play} ${cp > 0 ? 'চালিয়ে যান' : 'শুরু করুন'}</button></div></section>
+    ${window.PICS ? PICS.home() : ''}
     ${noticeHTML()}
     <div class="stats">
       <div class="stat"><b>${bnNum(done)}<small>/${bnNum(lessons.length)}</small></b><span>পাঠ সম্পন্ন</span><i class="bar"><i style="width:${pct}%"></i></i></div>
@@ -1132,6 +1133,7 @@ async function renderUnit(ui) {
     <div class="bdi"><span class="kick">ইউনিট ${bnNum(ui + 1)}</span><div class="ar" lang="ar">${esc(u.ar)}</div><b>${esc((UNIT_BN(ui).split(':')[1] || UNIT_BN(ui)).trim())}</b>
     <span class="small">${bnNum(ls.length)}টি পাঠ · ${bnNum(u.items.filter(n => items[n].kind === 'test').length)}টি পরীক্ষা${u.items.some(n => items[n].kind === 'review') ? ' · পুনরালোচনা' : ''}</span>
     <div class="uprog"><span class="bar"><i style="width:${Math.round(ld / ls.length * 100)}%"></i></span><span>${bnNum(ld)}/${bnNum(ls.length)} পাঠ শেষ</span></div></div></div>
+  ${window.PICS ? PICS.unit(ui + 1) : ''}
   <h3 class="sect">অধ্যায়সমূহ</h3>
   <div class="igrid">${u.items.map(n => { const x = items[n], ok = unlockedN(n), d = itemDone(n), sc = IS(n).score;
     const lab = x.kind === 'lesson' ? (x.bn.split(':')[0] || '').trim() : KL[x.kind] || '';
@@ -1196,12 +1198,15 @@ async function route() {
   decorate(h);
   stamp(); S.view = h; save();
 }
+const lesNo = n => IDX.items.slice(0, n + 1).filter(x => x.kind === 'lesson').length;
 function decorate(h) {
   const m = /^item-(\d+)$/.exec(h) || /^unit-(\d+)$/.exec(h);
   let ui = -1; if (m) ui = h[0] === 'u' ? +m[1] : unitOf(+m[1]);
   if (/^lesson-|^test$/.test(h)) ui = 0;
   document.body.style.setProperty('--c', ui >= 0 ? UC[ui] : '#2E6B5E');
   const lh = app.querySelector('.lhead');
+  { const n = /^item-\d+$/.test(h) ? +h.slice(5) : /^lesson-\d$/.test(h) ? +h.slice(7) - 1 : -1;
+    if (lh && window.PICS && n >= 0 && IDX.items[n] && IDX.items[n].kind === 'lesson' && !app.querySelector('.pcr')) lh.insertAdjacentHTML('afterend', PICS.lesson(lesNo(n))); }
   if (lh && !lh.classList.contains('uhead') && ui >= 0 && !app.querySelector('.crumb')) {
     const it = m && h[0] === 'i' ? IDX.items[+m[1]] : null;
     if (it) lh.insertAdjacentHTML('beforeend', `<span class="lart">${ART.icon(+m[1], it.kind, 60)}</span>`);

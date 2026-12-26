@@ -10,3 +10,6 @@ To publish a new version:
 
 build.py copies the source, adds the install tags to index.html and writes a new
 sw.js version, so installed apps load the new version the next time they open online.
+
+The thirty picture lessons live in pic/ (their own page, pic/index.html). pic.js draws
+the cards on the home, unit and lesson pages that open them.
