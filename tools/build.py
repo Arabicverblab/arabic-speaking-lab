@@ -37,10 +37,10 @@ wr('manifest.webmanifest', json.dumps({"name": "Arabic Speaking Lab", "short_nam
   "id": "./", "lang": "bn", "dir": "ltr", "start_url": "./", "scope": "./", "display": "standalone", "orientation": "portrait",
   "background_color": "#fffdf7", "theme_color": "#174a40", "icons": [icon(192), icon(512)]}, ensure_ascii=False, indent=1))
 
-core = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'pic/', 'pic/index.html'] + ['lab/' + f for f in main]
+core = ['./', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'pic/'] + ['lab/' + f for f in main]  # folder addresses only: some hosts redirect .../index.html
 more = ['lab/l/' + f for f in less]
 h = hashlib.sha256()
-for f in sorted(set(core + more) - {'./', 'pic/'}): h.update(f.encode()); h.update(open(os.path.join(REPO, f), 'rb').read())
+for f in sorted(set(core + more + ['index.html', 'pic/index.html']) - {'./', 'pic/'}): h.update(f.encode()); h.update(open(os.path.join(REPO, f), 'rb').read())
 ver = h.hexdigest()[:10]
 # One version's files always come from one cache, so a page never mixes two versions.
 # The browser looks for a new sw.js at each opening; the new version shows at the next one.
@@ -51,8 +51,9 @@ self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.
 self.addEventListener('fetch',e=>{const r=e.request;if(r.method!=='GET')return;const u=new URL(r.url);
  const font=u.hostname==='fonts.googleapis.com'||u.hostname==='fonts.gstatic.com';
  if(u.origin!==location.origin&&!font)return;
- e.respondWith(caches.open(font?F:V).then(c=>c.match(r,{ignoreSearch:!font}).then(hit=>hit||fetch(r,font?undefined:{cache:'no-cache'}).then(res=>{if(res&&(res.ok||res.type==='opaque'))c.put(r,res.clone());return res;})
-  .catch(x=>{if(r.mode==='navigate')return c.match('index.html');throw x;}))));});
+ if(r.mode==='navigate'&&u.pathname.endsWith('/index.html')){e.respondWith(caches.open(V).then(c=>c.match(u.href.replace(/index\\.html.*$/,''))).then(h=>h||fetch(r)));return;}
+ e.respondWith(caches.open(font?F:V).then(c=>c.match(r,{ignoreSearch:!font}).then(hit=>hit||fetch(r,font?undefined:{cache:'no-cache'}).then(res=>{if(res&&!res.redirected&&(res.ok||res.type==='opaque'))c.put(r,res.clone());return res;})
+  .catch(x=>{if(r.mode==='navigate')return c.match('./');throw x;}))));});
 """ % (ver, json.dumps(core), json.dumps(more))
 wr('sw.js', sw)
 print('version', ver)
