@@ -84,8 +84,8 @@ function load(n) {
 let MD = {};
 function model(n) {
   if (MD[n]) return MD[n];
-  const L = LD[n], g = girl(), F = g ? L.fem : {}, K = new Set(g ? L.fk : []), P = p => p.includes('/') ? p : n + '/' + p, mg = (a, b) => b ? Object.assign({}, a, b) : a;
-  const I = L.items.map(it => { const r = F[it.id] || {}, o = Object.assign({}, it, { n, a: mg(it.a, r.a), b: mg(it.b, r.b), p: it.p.map(P) }); if (it.base) o.base = Object.assign({}, mg(it.base, r.base), { p: P(it.base.p) }); for (const k of ['who', 'g', 'sg1', 'pf']) if (r[k]) o[k] = r[k]; if (g) delete o.f; if (K.has(it.id)) o.m = 'a'; return o; });
+  const L = LD[n], g = girl(), F = g ? L.fem : L.mal || {}, K = new Set(g ? L.fk : []), P = p => p.includes('/') ? p : n + '/' + p, mg = (a, b) => b ? Object.assign({}, a, b) : a;
+  const I = L.items.map(it => { const r = F[it.id] || {}, o = Object.assign({}, it, { n, a: mg(it.a, r.a), b: mg(it.b, r.b), p: it.p.map(P) }); if (it.base) o.base = Object.assign({}, mg(it.base, r.base), { p: P(it.base.p) }); for (const k of ['who', 'g', 'sg1', 'pf']) if (r[k]) o[k] = r[k]; if (g) delete o.f; else if (r.a && it.st === 'qa') o.f = [it.a.ar]; if (K.has(it.id)) o.m = 'a'; return o; });
   const by = id => I.find(x => x.id === id), CF = {};
   for (const a in L.cf) for (const b of L.cf[a]) { const x = P(a), y = P(b); (CF[x] = CF[x] || new Set()).add(y); (CF[y] = CF[y] || new Set()).add(x); }
   const LN = I.flatMap(x => TWO(x) ? [{ x, k: 'a', p: x.p[0], l: x.a }, { x, k: 'b', p: x.p[1], l: x.b }] : [{ x, k: 'a', p: x.p[0], l: full(x) }]);
@@ -427,7 +427,7 @@ function matchG(c) {
 const dlgT = () => girl() && P.I.some(x => x.m) ? T('ah') : T('first');
 function hear({ x }) { mark(x); scr(isC() ? T('tC') : P.at ? P.t : T('first'), pic(x.p[0], x), bub(x.a, 0, nm(P.M, x.who)), x); fit(); act(1, [T('go'), 'go', next]); sp(); warn(); }
 function role() {
-  const M = P.M, W = [...new Set(P.I.map(x => x.who))].map(w => ({ w, l: P.I.filter(x => x.who === w) })).filter(z => z.l.length > 1 || P.I.length < 6).sort((a, b) => b.l.length - a.l.length).slice(0, 4), mine = girl() ? /فَاطِمَة|مَرْيَم/ : /أَحْمَد/; W.sort((a, b) => mine.test(b.w) - mine.test(a.w));
+  const M = P.M; let W = [...new Set(P.I.map(x => x.who))].map(w => ({ w, l: P.I.filter(x => x.who === w) })).filter(z => z.l.length > 1 || P.I.length < 6).sort((a, b) => b.l.length - a.l.length).slice(0, 4); const mine = girl() ? /فَاطِمَة|مَرْيَم/ : /أَحْمَد/, ow = W.filter(z => /فَاطِمَة|مَرْيَم|زَيْنَب|عَائِشَة|سَلْمَى|الْأُمّ|الْجَدَّة|الْمُعَلِّمَة|الطَّبِيبَة|الْمُمَرِّضَة/.test(z.w) === girl()); /* ছেলে ছেলের কথা বলে, মেয়ে মেয়ের */ if (ow.length) W = ow; W.sort((a, b) => mine.test(b.w) - mine.test(a.w));
   scr(T('role'), '', `<p class="big c rp">${T("rolep")}</p><div class="rl${W.length > 4 ? " r5" : W.length > 3 ? " r4" : ""}">${W.map((z, i) => `<button data-i="${i}"><span class="p">${pic(z.l[0].p[0], z.l[0])}</span><span class="t"><b>${nm(M, z.w)}</b><span class="sub">${T('rolen', { n: D(z.l.length) })}</span></span></button>`).join('')}</div>`); fit();
   act(0, [T('skip'), 'alt', next]); $$('.rl button').forEach(b => b.onclick = () => { const w = W[b.dataset.i].w; P.q.splice(P.at + 1, 0, ...P.I.map(x => ({ x, k: 'turn', me: x.who === w }))); next(); });
 }
