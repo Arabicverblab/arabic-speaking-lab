@@ -1,9 +1,11 @@
 # Build the GitHub Pages copy of Arabic Speaking Lab.
-# usage: python3 -I tools/build.py SRC REPO
+# usage: python3 -I tools/build.py SRC REPO KEYFILE
+#   KEYFILE = the lesson key (never put it in this repository; see tools/lock.js)
 #   SRC  = built picture lessons: index.html, app.js, core.js, index.js, style.css, l/NN.js
 #   REPO = this repository (keeps its icons, tools/ and .nojekyll)
-import os, sys, json, shutil, hashlib
-SRC, REPO = sys.argv[1], sys.argv[2]
+import os, sys, json, shutil, hashlib, subprocess
+SRC, REPO, KEYF = sys.argv[1], sys.argv[2], sys.argv[3]
+FREE = [1]  # units that open without an account. Change here, then build again.
 rd = lambda p: open(p, encoding='utf-8').read()
 def wr(p, s): open(os.path.join(REPO, p), 'w', encoding='utf-8').write(s)
 os.makedirs(os.path.join(REPO, 'lab', 'l'), exist_ok=True)
@@ -11,7 +13,11 @@ main = ['app.js', 'core.js', 'index.js', 'style.css']
 less = sorted(f for f in os.listdir(os.path.join(SRC, 'l')) if f.endswith('.js'))
 assert len(less) == 30, len(less)
 for f in main: shutil.copy(os.path.join(SRC, f), os.path.join(REPO, 'lab', f))
-for f in less: shutil.copy(os.path.join(SRC, 'l', f), os.path.join(REPO, 'lab', 'l', f))
+unit = lambda f: (int(f[:2]) - 1) // 3 + 1
+for d in ('l', 'x'): shutil.rmtree(os.path.join(REPO, 'lab', d), ignore_errors=True); os.makedirs(os.path.join(REPO, 'lab', d))
+opened, locked = [f for f in less if unit(f) in FREE], [f for f in less if unit(f) not in FREE]
+for f in opened: shutil.copy(os.path.join(SRC, 'l', f), os.path.join(REPO, 'lab', 'l', f))
+if locked: subprocess.run(['node', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'lock.js'), KEYF, os.path.join(REPO, 'lab', 'x')] + [os.path.join(SRC, 'l', f) for f in locked], check=True)
 
 html = rd(os.path.join(SRC, 'index.html'))
 def rep(s, a, b):
@@ -22,8 +28,8 @@ html = rep(html, '<link rel="preconnect" href="https://fonts.googleapis.com">',
   '<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">\n<link rel="apple-touch-icon" href="icon-192.png">\n'
   '<meta name="mobile-web-app-capable" content="yes">\n<meta name="apple-mobile-web-app-capable" content="yes">\n'
   '<meta name="apple-mobile-web-app-title" content="Speaking Lab">\n<link rel="preconnect" href="https://fonts.googleapis.com">')
-html = rep(html, 'href="style.css"', 'href="lab/style.css"')
-html = rep(html, '<script src="core.js"></script>', '<script>window.DIR="lab/";</script>\n<script src="lab/core.js"></script>')
+html = rep(html, 'href="style.css"', 'href="lab/style.css">\n<link rel="stylesheet" href="lab/acc.css"')
+html = rep(html, '<script src="core.js"></script>', '<script>window.DIR="lab/";window.FREE=%s;</script>\n<script src="lab/acc.js"></script>\n<script src="lab/core.js"></script>' % json.dumps(FREE))
 html = rep(html, 'src="index.js"', 'src="lab/index.js"'); html = rep(html, 'src="app.js"', 'src="lab/app.js"')
 html = rep(html, '</body>', '<script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){});});}</script>\n</body>')
 wr('index.html', html)
@@ -37,8 +43,8 @@ wr('manifest.webmanifest', json.dumps({"name": "Arabic Speaking Lab", "short_nam
   "id": "./", "lang": "bn", "dir": "ltr", "start_url": "./", "scope": "./", "display": "standalone", "orientation": "portrait",
   "background_color": "#fffdf7", "theme_color": "#174a40", "icons": [icon(192), icon(512)]}, ensure_ascii=False, indent=1))
 
-core = ['./', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'pic/'] + ['lab/' + f for f in main]  # folder addresses only: some hosts redirect .../index.html
-more = ['lab/l/' + f for f in less]
+core = ['./', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'pic/'] + ['lab/' + f for f in main + ['acc.js', 'acc.css']]  # folder addresses only: some hosts redirect .../index.html
+more = ['lab/l/' + f for f in opened] + ['lab/x/' + f[:2] + '.bin' for f in locked]
 h = hashlib.sha256()
 for f in sorted(set(core + more + ['index.html', 'pic/index.html']) - {'./', 'pic/'}): h.update(f.encode()); h.update(open(os.path.join(REPO, f), 'rb').read())
 ver = h.hexdigest()[:10]

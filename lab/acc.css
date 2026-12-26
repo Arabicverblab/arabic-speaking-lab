@@ -1,0 +1,28 @@
+/* অ্যাকাউন্ট, লগইন ও শিক্ষক-পাতা */
+.acs{z-index:20}.acs>div{position:relative;gap:12px;max-width:480px;padding-top:16px;max-height:94%}.acs .cx{position:absolute;right:8px;top:8px;color:#fff;z-index:1}.acs .acw~*,.acs h2{margin-top:0}
+.acs>div:has(.acw) .cx,.acs>div:has(>h2) .cx{color:var(--mut)}
+.ach{margin:-16px -18px 2px;padding:20px 52px 18px;text-align:center;color:#fff;background:radial-gradient(120% 90% at 100% 0%,#3F6E94 0%,rgba(63,110,148,0) 60%),linear-gradient(150deg,#174a40,#2E6B5E 60%,#1f5c4f)}
+.ach>.ar{display:grid;place-items:center;width:54px;height:54px;margin:0 auto 8px;border-radius:17px;font-size:30px;line-height:1;padding-bottom:9px;color:#ffe2a3;background:rgba(255,255,255,.12);border:1.5px solid rgba(255,226,163,.7)}.ach>.ar svg{width:27px;height:27px;margin-top:9px}
+.ach b{display:block;font-size:21px;line-height:1.3}.ach p{font-size:16px;line-height:1.45;color:#d9ece6;margin-top:3px}
+.acs form{display:grid;gap:12px}.acs label{font-size:16px;font-weight:600;margin-bottom:-7px}
+.acf{position:relative;display:flex;align-items:center}.acf>svg{position:absolute;left:14px;width:20px;height:20px;color:var(--mut);pointer-events:none}
+.acf input,#tq{width:100%;min-height:52px;border:2px solid var(--line);border-radius:16px;background:var(--sf);color:var(--ink);font:inherit;font-size:17px;padding:8px 14px 8px 44px}.acf input::placeholder,#tq::placeholder{color:var(--mut);opacity:.75}
+.acf input:focus,#tq:focus{outline:0;border-color:var(--teal);box-shadow:0 0 0 3px var(--sf2)}.acf .eye{position:absolute;right:4px;width:46px;height:46px;display:grid;place-items:center;color:var(--mut)}.acf .eye svg{width:22px;height:22px}.acf .eye[aria-pressed=true]{color:var(--or)}.acf input[name=pw]{padding-right:52px}
+.acm{background:var(--orl);border-radius:14px;padding:9px 13px;font-size:16.5px;line-height:1.4;font-weight:600}
+.aco{display:flex;align-items:center;gap:10px;color:var(--mut);font-size:15.5px}.aco:before,.aco:after{content:"";flex:1;height:1px;background:var(--line)}
+.acs .go,.acs .alt,.tp a.alt{display:flex;align-items:center;justify-content:center;gap:9px;text-align:center;text-decoration:none}.acs .go[disabled]{opacity:.75}.go.wa{background:#1f8a4f;box-shadow:0 5px 0 #125c33}.go.wa:active{box-shadow:0 1px 0 #125c33}.acs .fg{justify-self:end;margin:-6px 0}
+.spn{width:18px;height:18px;border-radius:50%;border:3px solid rgba(255,255,255,.4);border-top-color:#fff;animation:acsp .7s linear infinite}@keyframes acsp{to{transform:rotate(360deg)}}
+.act{display:flex;margin:4px 0}.act>div{flex:1;text-align:center;position:relative;font-size:15.5px;color:var(--mut)}.act>div+div:before{content:"";position:absolute;top:15px;left:-50%;right:50%;height:3px;background:var(--line)}
+.act i{position:relative;display:grid;place-items:center;width:33px;height:33px;margin:0 auto 4px;border-radius:50%;font-style:normal;font-weight:700;background:var(--sf);border:3px solid var(--line)}.act i svg{width:16px;height:16px}
+.act .dn i{background:#1f8a4f;border-color:#1f8a4f;color:#fff}.act .on{color:var(--ink);font-weight:700}.act .on i{border-color:var(--or);background:var(--or);color:#fff}.act>div.dn:before,.act>div.on:before{background:#1f8a4f}
+.acw{display:flex;align-items:center;gap:14px;padding-right:40px}.acw .av{flex:none;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;font-size:24px;font-weight:700;background:var(--deep);color:#ffe2a3}.acw b{display:block;font-size:20px;line-height:1.3}.acw small{display:block;font-size:15.5px;color:var(--mut);overflow-wrap:anywhere;line-height:1.35}
+.st.a,.st.p,.st.b{display:inline-block;border-radius:20px;padding:2px 11px;font-size:15px;font-weight:600;margin-top:5px}.st.a{background:var(--grl)}.st.p,.st.b{background:var(--orl)}
+/* প্রথম পাতায় */
+.ab0{position:relative}.ab0 i{position:absolute;right:1px;top:2px;min-width:20px;height:20px;border-radius:10px;padding:0 5px;background:var(--or);color:#fff;font-style:normal;font-size:14px;line-height:20px;text-align:center}
+.acd{display:flex;align-items:center;gap:13px;width:100%;text-align:start;background:var(--sf);border:2px solid var(--gold);border-radius:22px;padding:11px 13px;margin-bottom:12px}.acd .ci{flex:none;width:46px;height:46px;border-radius:15px;display:grid;place-items:center;background:var(--sf2);color:var(--teal)}.acd .ci svg{width:25px;height:25px}.acd>span:not(.ci){flex:1}.acd b{display:block;font-size:18px;line-height:1.3}.acd small{font-size:15.5px;color:var(--mut)}
+.acd .cb{display:flex;gap:9px;margin-top:9px}.acd .cb>*{min-height:46px;font-size:17px;padding:4px 8px}.acd .cb .go{flex:1.3}
+.lk{position:absolute;right:7px;top:7px;width:31px;height:31px;border-radius:50%;display:grid;place-items:center;background:#174a40;color:#ffe2a3;box-shadow:0 0 0 2px #fff}.lk svg{width:17px;height:17px}.lc{position:relative}
+/* শিক্ষক-পাতা */
+main.tp{max-width:680px;gap:14px}#tq{padding-left:14px}#tl{display:grid;gap:12px}#tl .al{flex:none}.mt0{margin:14px 0;text-align:center}.tc{background:var(--sf);border:2px solid var(--line);border-radius:22px;padding:12px 14px}.tc>b{display:block;font-size:19px;line-height:1.3}.tc>small{display:block;font-size:15.5px;color:var(--mut);overflow-wrap:anywhere;line-height:1.45}.tc .acm{margin-top:8px}.tc .tb{display:flex;gap:9px;margin-top:10px}.tc .tb>.go,.tc .tb>.alt{min-height:48px;font-size:17px}.tc .tb>.go{flex:1.4}
+@media(min-width:620px){.acs{place-items:center}.acs>div{border-radius:28px}}
+@media(prefers-reduced-motion:reduce){.spn{animation-duration:2s}}
