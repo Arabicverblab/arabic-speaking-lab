@@ -98,6 +98,7 @@ function gen(n,ids){
  }
  /* বদলানো বাক্যে আগে না-পড়া শব্দ থাকলে (nv) সেটা আগে পড়ানো হয়, তারপর বলতে বলা হয় */
  {const W=x=>[x.a,x.b].filter(Boolean).flatMap(l=>l.ar.split(' ')).map(stmN).filter(Boolean),put=x=>W(x).forEach(k=>READ.add(k));it.filter(o=>!['sw','dlg','story'].includes(o.st)).forEach(put);it.filter(o=>o.st==='sw').forEach(o=>{if([o.a].flatMap(l=>l.ar.split(' ')).map(stmN).some(k=>k&&!READ.has(k)))o.nv=1});it.filter(o=>o.st==='sw'||o.st==='dlg').forEach(put)}
+ G2.fixGloss(n,data.gloss);
  const femDef=data._f;delete data._f;
  return {femDef,json:JSON.stringify(data).replace(/\{"st"/g,'\n{"st"'),idx:{n,u:Math.ceil(n/3),ut:UN[Math.ceil(n/3)-1],ar:J.ar,t:data.t,st:it.reduce((a,o)=>{a[o.st]=(a[o.st]||0)+1;return a},{}),tt:require('./titles.js')(n)},data};
 }
