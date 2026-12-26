@@ -1,0 +1,3 @@
+build-tools: /usr/local/lib/android/sdk/build-tools/37.0.0
+commit: 4418a65d06158013ea3ee231767f23c22af6a4e8
+f535ba1cb38eb6e92588a17f2cb65edaf0296b65289d715719fbb4054697eda9  speaking-lab-unsigned.apk
