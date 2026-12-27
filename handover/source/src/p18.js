@@ -132,7 +132,7 @@ Object.assign(S, {
   x3: () => duo('blue', { w: 'dad' }, { w: 'ahmad', say: [[R(-17, -14, 34, 28, 3, '#fff', 'stroke="#546E7A" stroke-width="2.4"') + R(-17, -14, 34, 7, 2, '#E53935') + T('٣٠', 0, 11, 17, '#E53935'), 40], '>', exI] }),
   x4: () => wrap('lil', bed(196, 148, .6) + winS('day', 150, 24, 50, 40) + o('calw', 34, 52, .5) + loopB(74, 30) + chair(64, 176, 1.0, 1) + pp(PX('me', { x: 64, y: 174, k: .98, sit: 1, look: [.7, .6], R: [112, 112] })) + table(94, 134, 60, 42) + obk(124, 104, .5)),
   x5: () => duo('lil', { w: 'me', say: [hardI, '?'], R: [98, 100] }, { w: 'umar' }),
-  x6: () => duo('yel', { w: 'yusuf', say: ['pen:.34', '+', 'pencil:.34', 'palm'], R: [98, 116] }, { w: 'murq', hold: 'pens' }),
+  x6: () => duo('yel', { w: 'yusuf', say: ['pen:.34', '+', 'pen:.34', 'palm'], R: [98, 116] }, { w: 'murq', hold: 'pen' }),
   x7: () => duo('mint', { w: 'umar' }, { w: 'ahmad', f: 'laugh', say: [':)', 'thumb', ['<g>' + R(-26, -16, 52, 32, 4, '#D1C4E9') + prI(17.5)[0] + '</g>', 56]] }),
 });
 return S;

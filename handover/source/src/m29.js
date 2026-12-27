@@ -2,7 +2,7 @@ module.exports={
  plain:['k0','k2','k3','k5','k6','k8','k9'],pl:{k1:'صَيْدَلِيٌّ',k4:'أَقْرَاصٌ',k7:'جُرْحٌ',k10:'جُرْعَةٌ',k11:'مَعِدَةٌ',k12:'حَسَاسِيَّةٌ'},
  cf:'k0 p25;k1 p16;k2 c0a;k3 k8;k4 k5;k5 d9;k6 d11 r4a;k7 d10;k9 q7b d3;k10 q2b d6;k11 q6b;k12 q4b p7;d0 d1;d1 q1b g1;d5 c2a;d6 c1a;d7 r3a;d8 d9;d9 d10;d12 d13;q0b x0;q2b x1;q3b x2;q6b x3;q8b x4;q9b x5;r0a x6 r0b;r3a x7 r3b;c0a c0b;c1a c1b;c2a c2b;c3a c3b;c4a c4b;r1a r1b;r2a r2b;r4a r4b;g0 g1;g3 q2a g5;g4 k10;g5 g6;g7 g8;g9 g10;g11 g12;g13 g14;p4 p5;p5 p6;p6 p8;p7 p6;p10 p12;p11 p10;p13 p14;p14 r1b;p18 p19;p20 p21;p22 p20;p23 d4;p24 d11',
  nov:['d5','q3b'],
- ord:'d0 d1 d2 d3 d5 d6 d8 d10 d12 q1b q2b q5b q7b q8b g2 g4 p2 p5 p9 p13 p25',
+ ord:'d0 d1 d2 d5 d6 d8 d10 d12 q1b q2b q5b q7b q8b g2 g4 p2 p5 p9 p13 p25',
  na:{q0:'q2 q3 q8 q9',q1:'q3 q6 q8 q9',q2:'q0 q1 q6 q9',q3:'q0 q1 q6 q9',q4:'q2 q3 q8 q9',q5:'q2 q3 q8 q9',q6:'q2 q3 q8 q9',q7:'q2 q3 q8 q9',q8:'q0 q1 q6 q9',q9:'q2 q3 q6 q8',r0:'r3 r4',r1:'r3 r4',r2:'r3 r4',r3:'r1 r4',r4:'r1 r0',g0:'g4 g6 g12',g3:'g1 g6 g12',g5:'g1 g4 g12',g7:'g1 g4 g6',g10:'g1 g4 g6',g11:'g4 g6 g8'},nonx:'g1 g2 g4 g6 g8 g9 g12 g13 g14',
  w:{'مَرْهَمًا':['মলম','an ointment','een zalf']},
  story:[

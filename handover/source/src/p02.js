@@ -109,7 +109,7 @@ Object.assign(S, {
   p7: () => dt({ f: 'talk', say: [headOf('maryam', 0, 42, .52), 'pencil', '?'], point: [108, 112] }, {}, flat(176, 134, 56, '#F8BBD0')),
   p8: () => { const m = PX('maryam', { x: 58, y: 172, k: 1.02, look: [1, .5], R: [120, 116], L: [92, 128] }); return sc('pink', m.b, table(88, 134, 146, 40), at(166, 134, P('M-52 0L-38 -40H44L52 0z', '#fff', '#EC407A', 2.5) + carPic(-32, -36, 34, 22) + W('M40 -28H14M42 -18H14', '#7E57C2', 3)), W('M124 124q10 -14 20 -4t18 -4', '#1E88E5', 4), o('pencil', 122, 124, .46, 24), m.a, qm(206, 74, 54)); },
   p9: () => s0('pink', shadow(120, 162, 60), o('mag', 120, 158, 1.25), W('M88 92q14 -24 28 0t26 0', '#1E88E5', 6), o('pencil', 142, 92, .7, 30), ban(120, 94, 64)),
-  p10: () => duo('mint', { w: 'ahmad', say: ['paper', '+', 'ruler', 'pencil'], give: 'paper' }, { w: 'maryam', L: [146, 116] }),
+  p10: () => duo('mint', { w: 'ahmad', say: ['paper', '+', 'ruler', 'pen'], give: 'paper' }, { w: 'maryam', L: [146, 116] }),
   p11: () => duo('yel', { w: 'ahmad', f: 'laugh', say: ['s', 'thumb', 's'], R: [94, 92] }, { w: 'maryam', f: 'laugh' }),
   p13: () => s0('blue', pg(scenery(30, 62, 84, 56) + R(38, 124, 68, 24, 4, '#FFF8E1', 'stroke="#FB8C00" stroke-width="2.4"') + T('مَرْيَمُ', 72, 144, 18, '#C62828'), 72, 156, 104, 104), o('pencil', 34, 142, .5, -30), arrow(128, 100, 158, 84, .2), shelf(146, 104, 88, { h: 36, gap: [2, 5] }), o('paper', 188, 104, .4), C(24, 34, 12, '#FB8C00'), T('١', 24, 40, 18, '#fff'), C(218, 40, 12, '#FB8C00'), T('٢', 218, 46, 18, '#fff')),
   p14: () => { const p = A({ look: [1, .4], R: [150, 106], L: [96, 112] }); return sc('mint', table(100, 126, 130, 44), p.b, o('notebookc', 124, 126, .52), book(176, 104, 34, 44, '#26A69A', {}), p.a, arrow(208, 48, 184, 76, -.2)); },
