@@ -40,14 +40,16 @@ const now = f => [{ fieldPath: f, setToServerValue: 'REQUEST_TIME' }];
 const mkU = o => commit({ update: { name: `${DB}/users/${U.uid}`, fields: enc({ name: o.name, phone: o.phone, email: o.email, st: 'pending' }) }, updateTransforms: now('at'), currentDocument: { exists: false } });
 
 /* ---------- অগ্রগতি: দুই জায়গারটা মিলিয়ে, কিছু না হারিয়ে ---------- */
-const PF = ['done', 'box', 'days', 'last', 'rs', 't', 'me', 'lvl', 'ar', 'lang'];
+const PF = ['done', 'box', 'days', 'last', 'rd', 'rs', 't', 'me', 'lvl', 'ar', 'lang'];
 const only = s => { const o = {}; for (const k of PF) if (s && s[k] != null) o[k] = s[k]; return o; };
 function merge(a, b) {
   if (!a || !b) return only(a || b); const n = (a.t || 0) >= (b.t || 0) ? a : b, o = n === a ? b : a, m = only(Object.assign({}, only(o), only(n))), ra = a.rs || 0, rb = b.rs || 0;
   /* «সব মুছে নতুন করে» চাপলে তার আগের হিসাব আর ফেরে না */
-  const w = ra === rb ? null : ra > rb ? a : b; if (w) { for (const k of ['done', 'box', 'days', 'last']) m[k] = w[k]; m.rs = w.rs; return m; }
+  const w = ra === rb ? null : ra > rb ? a : b; if (w) { for (const k of ['done', 'box', 'days', 'last']) m[k] = w[k]; m.rd = w.rd || {}; m.rs = w.rs; return m; }
   m.done = Object.assign({}, a.done, b.done); m.box = Object.assign({}, a.box);
   for (const k in b.box || {}) { const x = m.box[k], y = b.box[k]; if (!x || (y.t || 0) > (x.t || 0) || ((y.t || 0) === (x.t || 0) && y.d > x.d)) m.box[k] = y; }
+  /* কোন লাইন পড়া হয়েছে (১) আর কোন রূপ দেখা হয়েছে (২): দুই ফোনের বেশিটা থাকে */
+  m.rd = JSON.parse(JSON.stringify(a.rd || {})); for (const n in b.rd || {}) { const q = m.rd[n] = m.rd[n] || {}; for (const i in b.rd[n]) q[i] = Math.max(q[i] || 0, b.rd[n][i]); }
   m.days = [...new Set([...(a.days || []), ...(b.days || [])])].sort((x, y) => x - y).slice(-60); m.last = n.last || o.last || 0; return m;
 }
 const stable = v => v && typeof v === 'object' && !Array.isArray(v) ? '{' + Object.keys(v).sort().map(k => k + ':' + stable(v[k])).join(',') + '}' : JSON.stringify(v);
@@ -111,7 +113,7 @@ async function enter(r, o) {
   /* এই ফোনে লগইনের আগে যা পড়া হয়েছে তা অ্যাকাউন্টে যায়, আর ফোনের খোলা খাতাটা খালি হয় (পরের জনের কাছে যেন না যায়) */
   const mine = rd(pkey()); let rem = null; try { rem = await getP(); } catch (e) {}
   const m = merge(merge(anon && steps(anon) || !mine && !rem ? anon : null, mine), rem), base = Object.assign({}, anon, mine, m); if (!m.t) base.t = 0; wr(pkey(), base); wr('asl-dirty', U.uid);
-  if (anon) wr(PK, Object.assign({}, anon, { done: {}, box: {}, days: [], last: 0, me: null, rs: 0, t: 0 }));
+  if (anon) wr(PK, Object.assign({}, anon, { done: {}, box: {}, days: [], last: 0, rd: {}, me: null, rs: 0, t: 0 }));
 }
 function out() { U = null; tok = ''; up = null; clearTimeout(sT); sT = 0; wr(AK, null); wr('asl-dirty', null); }
 /* সার্ভার বলল এই লগইন আর চলে না: ফোনের অগ্রগতি থেকে যায়, আবার লগইন করলে মিলে যায় */
