@@ -1,4 +1,4 @@
-PIC.add(22,K=>{const {SK,f,g,at,wrap,person,star,heart,arrow,ok,bub,bulb,R,C,E,P,W,T,o,pp,sc,s0,PX,bubI,duo,cm,isGl,headOf,n1,clk,foam,speed,shirtC,shoeC,pan,opn,flame,duaI,strt,pinM,obk,dayN,prI,nBadge,nTok,clp,SKO,dbl,rr,drp,drN,rgB,hndB,armB,footB,legsF,toesT,inter,armO,fcB,nose,hbk,armsU,tapW,midS,stlS,hwI,hwX,whoI,fwI,nyI,eye,BLUE}=K;const O=K.O;
+PIC.add(22,K=>{const {SK,f,g,at,wrap,person,star,heart,arrow,ok,bub,bulb,R,C,E,P,W,T,o,pp,sc,s0,PX,bubI,duo,cm,isGl,SLV,headOf,n1,clk,foam,speed,shirtC,shoeC,pan,opn,flame,duaI,strt,pinM,obk,dayN,prI,nBadge,nTok,clp,SKO,dbl,rr,drp,drN,rgB,hndB,armB,footB,legsF,toesT,inter,armO,fcB,nose,hbk,armsU,tapW,midS,stlS,hwI,hwX,whoI,fwI,nyI,eye}=K;const O=K.O;
 const O_={
 bag:a => W('M-16 -84Q-16 -100 0 -100T16 -84', '#BF360C', 6) + P('M-40 -66Q-40 -88 -18 -88H18Q40 -88 40 -66V-10Q40 0 30 0H-30Q-40 0 -40 -10z', '#FF7043') + P('M-40 -62Q0 -44 40 -62V-66Q40 -88 18 -88H-18Q-40 -88 -40 -66z', '#F4511E') + R(-26, -38, 52, 30, 7, '#FFAB91', 'stroke="#F4511E" stroke-width="2"') + W('M-20 -30H20', '#BF360C', 2.5) + R(-4, -60, 8, 12, 2, '#FFD54F') + (a || ''),
 faucet:() => P('M-44 -84V-50H-14Q-2 -50 -2 -38V-26H18V-42Q18 -70 -8 -70H-30V-84z', '#90A4AE', '#607D8B', 2) + R(-26, -86, 9, 18, 2, '#78909C') + R(-42, -96, 42, 11, 5, '#E53935') + R(-50, -88, 9, 42, 3, '#78909C'),
@@ -30,7 +30,7 @@ k0: () => midS(R(30, 40, 180, 10, 4, '#78909C'), [58, 118, 178].map(x => tapW(x,
 k1: () => wrap('mint', pan(2) + tapW(58, 126, .84, 34, 9) + stlS(180, 142, 1.7) + drp(214, 90, 1.4) + drp(150, 84, 1.4)),
 k2: () => wrap('blue', pan(2) + P1(tapW(34, 92, .5, 60, 8) + hndB(44, 150, .5, 20) + o('pray', 90, 164, .56) + arrow(56, 62, 76, 74, 0)) + P2(armsUp0()) ),
 k3: () => wrap('yel', pan(2) + P1(armB(74, 150, .8) ) + hndB(180, 156, 1.0) + rgB(180, 122, 27)),
-k4: () => wrap('mint', pan(2) + `<g transform="translate(62 160)">${R(-20, -12, 40, 30, 4, BLUE)}${dbl([rr(-26, -50, 52, 42, 16), rr(-22, -106, 14, 70, 7)])}${W('M-6 -46v16M6 -46v16M17 -44v14', '#C98B5A', 2.4)}</g>` + hndB(182, 160, 1.02) + arrow(214, 62, 204, 78, 0)),
+k4: () => wrap('mint', pan(2) + `<g transform="translate(62 160)">${R(-20, -12, 40, 30, 4, SLV())}${dbl([rr(-26, -50, 52, 42, 16), rr(-22, -106, 14, 70, 7)])}${W('M-6 -46v16M6 -46v16M17 -44v14', '#C98B5A', 2.4)}</g>` + hndB(182, 160, 1.02) + arrow(214, 62, 204, 78, 0)),
 k5: () => wrap('pch', pan(2) + P1(fac2('me', 62, 98, 1.8, { f: 'talk' })) + rgB(62, 116, 19) + P2(fac2('me', 180, 98, 1.8, {})) + rgB(181, 104, 15)),
 k6: () => wrap('blue', pan(2) + P1(armB(76, 138, .82, { roll: 1 }) + W('M84 114L108 74', '#E53935', 4) ) + P2(armB(196, 138, .82, { roll: 1 })) + rgB(196, 138, 19)),
 k7: () => wrap('lil', pan(2) + P1(fac2('me', 62, 104, 1.7, {})) + rgB(62, 100, 45) + (isGl('me') ? at(178, 104, EAR(), 1) : P2(fac2('me', 172, 104, 1.7, {})) + rgB(203, 108, 14)) + arrow(222, 76, 210, 92, 0)),

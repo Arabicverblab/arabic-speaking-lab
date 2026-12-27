@@ -105,7 +105,7 @@ r1a: () => strt({}, busS(100, 172, .96, { open: 1, driver: 'driver' }), pp(PX('a
 r1b: () => strt({}, busS(100, 172, .96, { open: 1, driver: 'driver' }), pp(PX('ahmad', { x: 208, y: 168, k: .9, look: [-1, 0] })), bubI(170, 74, ['y', stopI, uniT], -1)),
 r2a: () => inBus({}, onSeat('ahmad', 56, 172, 1.02, { f: 'talk' }), onSeat('yusuf', 160, 172, 1.02, { look: [-1, 0] }), bub(66, 4, 128, 48, 70, 74, headOf('ahmad', -40, 40, .48) + at(0, 2, o('alarm', 0, 15, .32), 1) + at(38, 0, o('busstop', 6, 16, .32), 1))),
 r2b: () => inBus({}, onSeat('ahmad', 56, 172, 1.02, { f: 'sleep', look: [0, 0] }), onSeat('yusuf', 160, 172, 1.02, { f: 'talk', look: [-1, 0] }), zz(66, 62, .8), bub(150, 4, 86, 46, 164, 74, at(-18, 0, ic1('y'), 1) + at(16, 0, arrow(0, 14, 0, -13, 0), 1))),
-r3a: () => duo('yel', { w: 'yusuf', say: [hd1('yusuf'), 'palm', stT, 'clock'], R: [98, 100] }, { w: 'ahmad' }),
+r3a: () => duo('yel', { w: 'yusuf', say: [hd1('yusuf'), 'palm', bsT, 'clock'], R: [98, 100] }, { w: 'ahmad' }),
 r3b: () => duo('yel', { w: 'yusuf' }, { w: 'ahmad', f: 'laugh', say: [':)', 'thumb'], L: [160, 66] }),
 };
 const F = (A, B, x) => duo('lil', Object.assign({ w: 'dad' }, A), Object.assign({ w: 'ahmad' }, B), x || {});
